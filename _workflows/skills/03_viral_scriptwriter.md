@@ -163,4 +163,4 @@ Ghi `02_script_voice.md` theo đúng khuôn (bảng cột: `ID | Chương | Tho�
 
 ## Bàn giao
 
-Báo chủ kênh: thời lượng ước lượng, số khối, 3 open loop chính, hook đã chọn (và 2 phương án dự phòng), mọi giả định, câu hỏi cần chủ kênh trả lời. Với Shorts mới, thêm cụm gây tò mò, thời điểm dự kiến nghe trọn và phương án hình/chữ 0–3 s. Nhắc: **duyệt G2 trước khi thu âm** (`/approve <ep_id> G2`); khuyến nghị thu theo từng khối `assets/voice/B01.wav`, `B02.wav`…
+Báo chủ kênh: thời lượng ước lượng, số khối, 3 open loop chính, hook đã chọn (và 2 phương án dự phòng), mọi giả định, câu hỏi cần chủ kênh trả lời. Với Shorts mới, thêm cụm gây tò mò, thời điểm dự kiến nghe trọn và phương án hình/chữ 0–3 s. Nhắc: **duyệt G2 trước khi thu âm** (`/approve <ep_id> G2`); khuyến nghị thu theo từng khối `assets/voice/B01.wav`, `B02.wav`… Trước khi bàn giao, `/make-script` giao vai trò `soat_kich_ban` soát kịch bản (mục 5 của lệnh) — báo kết quả soát; AI soát không thay chủ kênh duyệt G2.

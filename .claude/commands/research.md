@@ -1,5 +1,5 @@
 ---
-description: Chế độ B — giao agy chạy skill 02 nghiên cứu sâu chủ đề của tập → hồ sơ nghiên cứu chờ duyệt G1
+description: Chế độ B — giao vai trò nghien_cuu (mặc định agy) chạy skill 02 nghiên cứu sâu chủ đề của tập → hồ sơ nghiên cứu chờ duyệt G1
 argument-hint: <ep_id> [model]
 ---
 
@@ -21,14 +21,14 @@ $ARGUMENTS
 
 ## 2. Nhận việc trong `<P>/STATUS.md`
 
-Dòng `<EP>`: Giai đoạn `Ý tưởng` · Phụ trách `Antigravity` · `🔄 Đang làm` · ghi chú `Nghiên cứu (skill 02) — Claude giao`.
+Dòng `<EP>`: Giai đoạn `Ý tưởng` · Phụ trách = người làm vai trò `nghien_cuu` (`agy` → `Antigravity`, `claude_code` → `Claude`) · `🔄 Đang làm` · ghi chú `Nghiên cứu (skill 02) — Claude giao`.
 
-## 3. Giao agy
+## 3. Giao vai trò `nghien_cuu`
 
 `touch "<scratchpad>/agy_mark"`, rồi chạy (`run_in_background: true` — nghiên cứu sâu thường > 10 phút):
 
 ```bash
-bash _workflows/bin/agy_run.sh -m "<MODEL>" <<'AGY_PROMPT_EOF'
+node _workflows/bin/role_run.mjs nghien_cuu --ep <EP> -m "<MODEL>" <<'AGY_PROMPT_EOF'
 Thực hiện skill `_workflows/skills/02_deep_topic_research.md` cho tập dưới đây. Đọc TOÀN BỘ file skill trước khi làm, làm đủ mọi bước, kể cả kiểm tra đầu vào (Bước 0) và tự kiểm đầu ra (Bước 12).
 
 - EP_ID: <EP>
@@ -40,7 +40,7 @@ Chỉ tạo/sửa đúng 1 file: <D>/01_research_or_dna.md — điền PHẦN B,
 AGY_PROMPT_EOF
 ```
 
-(`MODEL` rỗng → bỏ `-m "<MODEL>"`.) Xử lý lỗi như mục 4 của `/agy`.
+(`MODEL` rỗng → bỏ `-m "<MODEL>"`.) **Giao theo vai trò `nghien_cuu`:** `node _workflows/bin/studio.mjs roles --role nghien_cuu --ep <EP>` cho biết kết nối chính/dự phòng (`studio.config.json`, dự án ghi đè trong `project.json → roles`). `role_run.mjs` giao cho kết nối chính; hết hạn mức (mã 6) hoặc lỗi kết nối (mã 3) thì tự chuyển sang dự phòng. Mã thoát: **0** xong → kiểm như dưới · **10** vai trò gán cho Claude → Claude tự làm đúng yêu cầu trong khối trên (bước kiểm giữ nguyên) · **11/12/13** làm theo hướng dẫn nó in · **2–6** xử lý như mục 4 của `/agy` (6 = hết hạn mức và không còn dự phòng).
 
 ## 4. Kiểm kết quả (Claude)
 
@@ -53,5 +53,5 @@ AGY_PROMPT_EOF
 ## 5. `<P>/STATUS.md` & báo cáo
 
 - Dòng `<EP>` → Phụ trách `Chủ kênh` · `👀 Chờ duyệt` · ghi chú `G1: duyệt hồ sơ nghiên cứu → /approve <EP> G1`.
-- Nhật ký: `- <ngày> · Claude (giao Antigravity, <model thật>) · Nghiên cứu chủ đề cho <EP>.`
+- Nhật ký: `- <ngày> · Claude (vai trò nghien_cuu → <kết nối>, <model thật>) · Nghiên cứu chủ đề cho <EP>.`
 - Báo chủ kênh: câu hỏi chính, số số liệu đã/chưa kiểm chứng, phát hiện bất ngờ nhất, rủi ro thông tin, kết quả kiểm URL, bước tiếp (`/approve <EP> G1` rồi `/make-script <EP>`).

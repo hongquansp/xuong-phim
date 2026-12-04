@@ -34,7 +34,7 @@
     "steps": {
       "type": "array",
       "minItems": 1,
-      "description": "Các bước sản xuất theo thứ tự. Bước có gate phải được chủ kênh duyệt trước khi bước sau chạy. role = vai trò AI (giai đoạn 3, studio.config.json) hoặc vai trò người.",
+      "description": "Các bước sản xuất theo thứ tự. Bước có gate phải được chủ kênh duyệt trước khi bước sau chạy. role = mã vai trò trong _workflows/roles.json (vai trò AI hoặc vai trò người).",
       "items": {
         "type": "object",
         "required": ["id", "title", "gate", "role", "output"],

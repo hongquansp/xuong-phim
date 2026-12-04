@@ -1,5 +1,5 @@
 ---
-description: Claude viết kịch bản thu âm (skill 03) từ hồ sơ nghiên cứu/DNA của tập — chờ chủ kênh duyệt G2 trước khi thu âm
+description: Claude viết kịch bản thu âm (skill 03) từ hồ sơ nghiên cứu/DNA của tập, AI soát trước (vai trò soat_kich_ban) — chờ chủ kênh duyệt G2 trước khi thu âm
 argument-hint: <ep_id>
 ---
 
@@ -42,8 +42,32 @@ node _workflows/bin/studio.mjs overlap <D>/02_script_voice.md <D>/raw_ref/transc
 
 Bảng kịch bản phải được `estimate-timing` đọc ra đủ số khối (nếu báo "không thấy bảng" → sửa định dạng bảng).
 
-## 5. `<P>/STATUS.md` & báo cáo
+## 5. AI soát kịch bản trước G2 (vai trò `soat_kich_ban` — D7)
+
+AI soát **không thay** chủ kênh duyệt G2: chỉ ghi nhận xét để Claude sửa lỗi rõ ràng trước khi trình. Chủ kênh nói không cần soát cho tập này → bỏ qua, ghi "chưa soát" trong báo cáo. Soát **chỉ đọc**; kết quả nằm trong câu trả lời, Claude tự lưu.
+
+```bash
+node _workflows/bin/role_run.mjs soat_kich_ban --ep <EP> --read-only --title "Soát kịch bản <EP> trước G2" <<'AGY_PROMPT_EOF'
+Soát kịch bản thu âm của tập <EP> TRƯỚC khi chủ kênh duyệt G2. CHỈ ĐỌC — không tạo/sửa file nào, không duyệt.
+Đọc: <D>/02_script_voice.md · <D>/01_research_or_dna.md · <D>/00_input_brief.md · formats/<format_id>/rules.md · <P>/rules.md
+
+Liệt kê từng vấn đề theo dạng "B## · vấn đề · đề xuất sửa", xếp nặng trước:
+1. Dữ kiện: mọi con số, tên, năm, khẳng định trong cột Thoại đọc phải khớp một dòng [F#] của hồ sơ nghiên cứu — chỉ ra chỗ không có [F#], lệch số, nói quá ("duy nhất", kỷ lục…) hay bỏ bối cảnh làm sai nghĩa.
+2. Mở đầu: Shorts — kế hoạch 0–3 giây theo formats/short_giai_thich/rules.md mục 1 (một lời hứa, vào hành động ngay, ý gây tò mò nghe trọn ≤ 2–3 giây); video dài — lời hứa trước giây 15.
+3. Một lời hứa: hook, tiêu đề dự kiến và phần kết cùng một trọng tâm.
+4. Chế độ A (nếu có <D>/raw_ref/transcript.txt): đoạn nào nghe giống lời video mẫu.
+5. Tiếng Việt: câu khó đọc thành tiếng, từ/tên riêng/số dễ đọc sai.
+
+Dòng cuối: "KẾT LUẬN: ĐẠT để trình G2" hoặc "KẾT LUẬN: CẦN SỬA — <n> lỗi nặng".
+AGY_PROMPT_EOF
+```
+
+- **Mã 0:** lưu nguyên văn câu trả lời vào `<D>/02_script_review.md` với frontmatter `file: 02_script_review` · `ep_id` · `role: soat_kich_ban` · `reviewed_by: <kết nối, model thật>` · `date` · `note: "AI soát — không phải chốt duyệt"`. Sửa trong kịch bản các lỗi **dữ kiện** và lỗi rõ ràng (rồi chạy lại mục 4); điểm Claude không đồng ý → giữ nguyên, ghi lý do vào cuối file soát để chủ kênh xem.
+- **Mã 10** (vai trò soát đang gán cho Claude — cùng người viết): soát lại một lượt riêng theo đúng danh sách trên và lưu như mã 0, nhưng báo chủ kênh nên gán `soat_kich_ban` cho model khác (`studio.mjs roles` cảnh báo ⚠).
+- **Mã khác** (hết hạn mức, lỗi): không chặn G2 — ghi "chưa soát được (<lý do>)" vào báo cáo.
+
+## 6. `<P>/STATUS.md` & báo cáo
 
 - Dòng `<EP>` → Phụ trách `Chủ kênh` · `👀 Chờ duyệt` · ghi chú `G2: duyệt kịch bản TRƯỚC KHI THU ÂM → /approve <EP> G2`.
-- Nhật ký: `- <ngày> · Claude · Viết kịch bản <EP>: <số khối> khối, ~<thời lượng ước lượng>.`
-- Báo chủ kênh theo mục "Bàn giao" của skill 03: thời lượng ước lượng so với mục tiêu, hook đã chọn + 2 phương án dự phòng, 3 open loop chính, giả định, câu hỏi cho chủ kênh, cách thu âm khuyến nghị (theo khối `assets/voice/B01.wav`…).
+- Nhật ký: `- <ngày> · Claude · Viết kịch bản <EP>: <số khối> khối, ~<thời lượng ước lượng>; AI soát: <kết nối> — <n> điểm, đã sửa <m>.`
+- Báo chủ kênh: kết quả AI soát (kết luận, điểm đã sửa, điểm Claude giữ nguyên kèm lý do, đường dẫn `02_script_review.md`); rồi theo mục "Bàn giao" của skill 03: thời lượng ước lượng so với mục tiêu, hook đã chọn + 2 phương án dự phòng, 3 open loop chính, giả định, câu hỏi cho chủ kênh, cách thu âm khuyến nghị (theo khối `assets/voice/B01.wav`…).

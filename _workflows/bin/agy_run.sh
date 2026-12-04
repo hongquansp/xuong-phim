@@ -26,6 +26,9 @@
 #
 # Mã thoát: 0 thành công · 2 sai cách gọi · 3 lỗi model/agy · 4 agy bị từ chối
 #           thao tác (đầu ra có thể thiếu) · 5 agy sửa file được bảo vệ
+#           · 6 hết hạn mức (429 / RESOURCE_EXHAUSTED) — role_run.mjs chuyển sang kết nối dự phòng
+#
+# Biến môi trường (role_run.mjs đặt): STUDIO_ROLE, STUDIO_PROJECT → ghi kèm vào .studio/history.jsonl
 # =============================================================================
 set -uo pipefail
 
@@ -136,8 +139,8 @@ case "$PROMPT" in
 esac
 RUN_TITLE="${AGY_TASK_TITLE:-$AUTO_TITLE}"
 RUN_EP="$(printf '%s\n' "$PROMPT" | grep -o 'ep[0-9]\{2,3\}_[a-z0-9_]*' | head -1)"
-node -e 'require("fs").writeFileSync(process.argv[1], JSON.stringify({kind: "agy", title: process.argv[2], ep: process.argv[3], model: process.argv[4], started: Math.floor(Date.now() / 1000)}))' \
-  "$RUN_FILE" "$RUN_TITLE" "$RUN_EP" "${MODEL_ID:-mặc định}" 2>/dev/null
+node -e 'require("fs").writeFileSync(process.argv[1], JSON.stringify({kind: "agy", title: process.argv[2], ep: process.argv[3], model: process.argv[4], role: process.argv[5] || null, project: process.argv[6] || null, quota_group: "google_gemini", started: Math.floor(Date.now() / 1000)}))' \
+  "$RUN_FILE" "$RUN_TITLE" "$RUN_EP" "${MODEL_ID:-mặc định}" "${STUDIO_ROLE:-}" "${STUDIO_PROJECT:-}" 2>/dev/null
 finish_run() {
   local rc="$1"
   [ -f "$RUN_FILE" ] && node -e '
@@ -179,6 +182,10 @@ FINAL_RC=0
 if [ "$RC" -ne 0 ] || { [ -n "$STATUS_LINE" ] && [ "$STATUS_LINE" != "SUCCESS" ] && [ "$STATUS_LINE" != "NOJSON" ]; }; then
   echo "[agy_run] agy kết thúc lỗi (mã $RC, status=$STATUS_LINE) — xem dòng AGY_ERROR/error: ở trên" >&2
   FINAL_RC=3
+  if grep -qiE '(^|[^0-9])429([^0-9]|$)|RESOURCE_EXHAUSTED|quota|rate.?limit' "$OUT" 2>/dev/null; then
+    echo "[agy_run] → hết hạn mức (429) — mã 6; vai trò có kết nối dự phòng thì role_run.mjs tự chuyển" >&2
+    FINAL_RC=6
+  fi
 fi
 if [ -n "$DENIED" ]; then
   echo "[agy_run] ⚠ agy bị từ chối thao tác: $DENIED — file đầu ra có thể thiếu hoặc chưa đủ" >&2

@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as P from '../lib/paths.mjs';
+import * as R from '../lib/roles.mjs';
 
 const FPS = 30;
 const DEFAULT_RATE_SPS = 3.8; // âm tiết/giây — hiệu chỉnh bằng speech_rate_sps trong brief
@@ -177,8 +178,10 @@ function validateSchema(v, s, root, p, errs) {
   if (typeOk(v, 'object')) {
     for (const k of s.required || []) if (!(k in v)) errs.push(`${p}: thiếu trường bắt buộc "${k}"`);
     for (const [k, x] of Object.entries(v)) {
+      if (s.propertyNames?.pattern && !new RegExp(s.propertyNames.pattern, 'u').test(k)) errs.push(`${p}: tên khóa "${k}" không khớp mẫu ${s.propertyNames.pattern}`);
       if (s.properties && k in s.properties) validateSchema(x, s.properties[k], root, `${p}.${k}`, errs);
       else if (s.additionalProperties === false) errs.push(`${p}: trường lạ "${k}" (schema không cho phép)`);
+      else if (s.additionalProperties && typeof s.additionalProperties === 'object') validateSchema(x, s.additionalProperties, root, `${p}.${k}`, errs); // bảng khóa → giá trị cùng khuôn
     }
   }
 }
@@ -837,6 +840,96 @@ function cmdProjects() {
   out(cur ? `Dự án đang chọn: ${cur}` : 'Chưa chọn dự án — chạy: studio.mjs project <mã_dự_án>');
 }
 
+// ------------------------------------------------------------- vai trò AI ---
+// Dự án của lệnh: --project, hoặc dự án chứa --ep, hoặc dự án đang chọn (có thể null = chỉ xem mặc định của xưởng)
+function projectFromFlags(flags) {
+  if (flags.project && flags.project !== true) { try { P.projectDir(flags.project); } catch (e) { die(e.message); } return flags.project; }
+  if (flags.ep && flags.ep !== true) { try { return P.resolveEpisode(flags.ep).project; } catch (e) { die(e.message); } }
+  return P.currentProject();
+}
+const connLabel = (c) => (c ? `${c.id}${c.model ? ` (${c.model})` : ''}` : '—');
+
+function cmdRoles(flags) {
+  const project = projectFromFlags(flags);
+  if (flags.role && flags.role !== true) {
+    let r;
+    try { r = R.resolveRole(flags.role, project); } catch (e) { die(e.message); }
+    const cat = R.loadCatalog();
+    const errs = [...R.connErrors(r.role, r.primary, cat), ...R.connErrors(r.role, r.backup, cat).map((e) => `dự phòng: ${e}`)];
+    if (flags.json) { out(JSON.stringify({ project, ...r, errors: errs }, null, 2)); if (errs.length || !r.primary) exitCode = 1; return; }
+    out(`${r.role.id} — ${r.role.name}${project ? ` · dự án ${project}` : ''} (gán theo: ${r.source ?? 'chưa gán'})`);
+    out(`  chính:    ${connLabel(r.primary)}${r.primary ? ` — ${r.primary.name ?? ''} [${r.primary.runner ?? '?'}]` : ''}`);
+    out(`  dự phòng: ${connLabel(r.backup)}${r.backup ? ` — ${r.backup.name ?? ''} [${r.backup.runner ?? '?'}]` : ''}`);
+    if (r.role.skill) out(`  skill:    _workflows/skills/${r.role.skill}.md`);
+    errs.forEach(bad);
+    if (!r.primary) bad('vai trò chưa được gán');
+    return;
+  }
+  const { cat, cfg, rows, problems } = R.checkAll(project);
+  out(`Vai trò${project ? ` — dự án ${project} (ghi đè trong project.json → roles)` : ' — mặc định của xưởng'} · danh mục: _workflows/roles.json · kết nối: studio.config.json`);
+  out('');
+  out(`${'Vai trò'.padEnd(20)} ${'Chính'.padEnd(18)} ${'Dự phòng'.padEnd(16)} Theo   Khả năng bắt buộc`);
+  for (const r of rows) {
+    const icon = r.errs.length ? '✗' : r.warns.length ? '⚠' : '✓';
+    out(`${icon} ${r.role.id.padEnd(18)} ${connLabel(r.primary).padEnd(18)} ${connLabel(r.backup).padEnd(16)} ${(r.source === 'xưởng' ? 'xưởng' : r.source ? 'dự án' : '—').padEnd(6)} ${(r.role.requires ?? []).join(', ')}`);
+    r.errs.forEach((e) => out(`    ✗ ${e}`));
+    r.warns.forEach((w) => out(`    ⚠ ${w}`));
+  }
+  out('');
+  out(`Kết nối: ${Object.entries(cfg.connections ?? {}).map(([id, c]) => `${id}${c.enabled === false ? ' (tắt)' : ''}`).join(' · ')}`);
+  problems.forEach(bad);
+  const nErr = rows.filter((r) => r.errs.length).length + problems.length;
+  if (nErr) { out(`→ ${nErr} lỗi cấu hình vai trò`); exitCode = 1; }
+  else out(`✓ ${rows.length} vai trò đều được gán cho kết nối đủ khả năng`);
+  // Các bước của kiểu phim phải trỏ tới vai trò có thật
+  const badSteps = [];
+  for (const fid of P.listFormats()) { try { for (const s of P.loadFormat(fid).steps ?? []) for (const k of [s.role, s.alt_role].filter(Boolean)) if (!cat.roles[k]) badSteps.push(`${fid}/${s.id}: ${k}`); } catch {} }
+  if (badSteps.length) { bad(`Bước của kiểu phim trỏ vai trò lạ: ${badSteps.join(', ')}`); exitCode = 1; }
+}
+
+// Ghi lượt dùng (để theo dõi hạn mức theo vai trò / nhóm hạn mức) — agy_run.sh tự ghi lượt của agy
+function cmdLogUsage(role, flags) {
+  if (!role || !flags.connection) die('Cách dùng: log-usage <vai_trò> --connection <mã_kết_nối> [--ep <tập>] [--project <mã>] [--units N] [--unit ảnh] [--result ok|loi|het_han_muc] [--title "…"]');
+  const cat = R.loadCatalog(), cfg = R.loadConfig();
+  if (!cat.roles[role]) die(`Không có vai trò "${role}"`);
+  const c = cfg.connections?.[flags.connection];
+  if (!c) die(`Không có kết nối "${flags.connection}" trong studio.config.json`);
+  const project = projectFromFlags(flags);
+  const result = flags.result && flags.result !== true ? String(flags.result) : 'ok';
+  if (!['ok', 'loi', 'het_han_muc'].includes(result)) die('--result phải là ok | loi | het_han_muc');
+  const rec = {
+    kind: flags.connection, role, project: project ?? null, ep: flags.ep && flags.ep !== true ? path.basename(String(flags.ep)) : null,
+    title: flags.title && flags.title !== true ? String(flags.title) : `${cat.roles[role].name} — ${c.name}`,
+    units: flags.units ? Number(flags.units) : null, unit: flags.unit && flags.unit !== true ? String(flags.unit) : null,
+    quota_group: c.quota_group ?? null, result, rc: result === 'ok' ? 0 : result === 'het_han_muc' ? 6 : 1,
+  };
+  R.logUsage(rec);
+  ok(`Đã ghi: ${rec.role} · ${rec.kind}${rec.units ? ` · ${rec.units} ${rec.unit ?? ''}` : ''} · ${rec.result}`);
+}
+
+// Tóm tắt lượt dùng trong N giờ gần nhất, theo nhóm hạn mức và vai trò
+function cmdUsage(flags) {
+  const hours = Number(flags.hours) || 24;
+  const since = Date.now() / 1000 - hours * 3600;
+  const cfg = R.loadConfig();
+  const project = flags.project && flags.project !== true ? flags.project : null;
+  const hist = R.readHistory().filter((h) => (h.ended ?? h.started ?? 0) >= since && (!project || h.project === project));
+  out(`Lượt dùng ${hours} giờ qua${project ? ` · dự án ${project}` : ''} (.studio/history.jsonl): ${hist.length} lượt`);
+  const groups = new Map();
+  for (const h of hist) {
+    const g = h.quota_group ?? cfg.connections?.[h.kind]?.quota_group ?? h.kind ?? '?';
+    const key = `${g}|${h.role ?? '(chưa gắn vai trò)'}`;
+    const e = groups.get(key) ?? { n: 0, units: 0, unit: h.unit ?? null, fail: 0, quota: 0 };
+    e.n++; e.units += Number(h.units) || 0; if (h.rc && h.rc !== 0) e.fail++; if (h.rc === 6 || h.result === 'het_han_muc') e.quota++;
+    groups.set(key, e);
+  }
+  for (const [key, e] of [...groups.entries()].sort()) {
+    const [g, role] = key.split('|');
+    out(`  ${g.padEnd(16)} ${role.padEnd(20)} ${String(e.n).padStart(3)} lượt${e.units ? ` · ${e.units} ${e.unit ?? 'đơn vị'}` : ''}${e.fail ? ` · ${e.fail} lỗi` : ''}${e.quota ? ` · ${e.quota} lần hết hạn mức` : ''}`);
+  }
+  for (const [id, c] of Object.entries(cfg.connections ?? {})) if (c.quota_note && hist.some((h) => h.kind === id)) out(`  ℹ ${id}: ${c.quota_note}`);
+}
+
 // lint-core: lõi (và tầng kiểu phim) không được chứa dữ liệu riêng của một kênh — kế hoạch xưởng đa dự án, nguyên tắc 1.
 // Dấu vết lấy từ project.json của mọi dự án: tên, mã, mã/tên giọng, tên file nhân vật, link kênh.
 const CORE_SCAN = ['STUDIO_RULES.md', '_workflows', 'pipelines', 'studio_remotion/src', 'studio_remotion/scripts', 'formats', 'templates_dna'];
@@ -887,7 +980,7 @@ function cmdLintCore(flags) {
 
 // ------------------------------------------------- dự án mới & trình hướng dẫn ---
 const PROJECT_SCHEMA = () => readJson(path.join(P.SCHEMAS_DIR, 'project.schema.json'));
-const isBlank = (v) => v === null || v === undefined || v === '' || (Array.isArray(v) && !v.length) || (typeof v === 'string' && /^\[ĐIỀN/.test(v));
+const isBlank = (v) => v === null || v === undefined || v === '' || (Array.isArray(v) && !v.length) || (typeof v === 'object' && !Array.isArray(v) && !Object.keys(v).length) || (typeof v === 'string' && /^\[ĐIỀN/.test(v));
 const getPath = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
 const showVal = (v) => (typeof v === 'string' ? v : JSON.stringify(v));
 function deepMerge(base, add) {
@@ -941,7 +1034,7 @@ function cmdWizard(projectId) {
         for (const f of dnas) { const j = readJson(path.join(P.ROOT, 'templates_dna', f)); out(`  - \`templates_dna/${f}\` — ${j.niche ?? ''} (${j.format ?? '?'})`); }
         out('  Hoặc dán link video mẫu để bóc DNA mới (/analyze-sample) — nhớ luật cấm chép lời, footage, nhận diện kênh gốc (STUDIO_RULES.md mục 2).');
       }
-      if (step === 8) out('Vai trò AI: để {} = dùng cách gán mặc định của xưởng (studio.config.json, giai đoạn 3).');
+      if (step === 8) { out('Vai trò AI: để {} = dùng cách gán mặc định của xưởng (studio.config.json). Muốn gán riêng: mã vai trò → {"primary": kết nối, "backup": kết nối}. Bảng hiện tại:'); for (const r of R.checkAll(null).rows.filter((x) => x.role.kind === 'ai')) out(`  - ${r.role.id} (${r.role.name}): ${connLabel(r.primary)}${r.backup ? ' · dự phòng ' + connLabel(r.backup) : ''} — cần: ${(r.role.requires ?? []).join(', ')}`); }
     }
     const d = r.def;
     out(`- \`${r.path}\`${r.required ? ' (bắt buộc)' : ''}: ${d.description ?? ''}`);
@@ -1022,6 +1115,13 @@ const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy 
   new-project <mã> --name "<Tên>" [--formats a,b] [--from câu_trả_lời.json] [--dry]
                                               Tạo dự án từ khuôn _workflows/templates/project (P0 = draft, chờ chủ kênh duyệt)
   wizard [mã_dự_án]                           In các bước hồ sơ dự án kèm gợi ý, ví dụ, kiểu phim, theme, DNA (có mã: ô còn trống)
+  Vai trò AI (_workflows/roles.json · studio.config.json · project.json → roles)
+  roles [--project <mã> | --ep <tập>]         Bảng gán vai trò → kết nối chính/dự phòng + kiểm khả năng (mã 1 nếu lỗi)
+  roles --role <vai_trò> [--ep <tập>] [--json] Ai làm một vai trò (dùng cho role_run.mjs và các lệnh pipeline)
+  log-usage <vai_trò> --connection <mã> [--ep <tập>] [--units N --unit ảnh] [--result ok|loi|het_han_muc]
+                                              Ghi lượt dùng vào .studio/history.jsonl (agy_run.sh tự ghi lượt của agy)
+  usage [--hours 24] [--project <mã>]         Tóm tắt lượt dùng theo nhóm hạn mức và vai trò
+
   lint-core [--warn] [--max N]                Dò dữ liệu riêng của kênh (tên, mã giọng, nhân vật…) lọt vào lõi/kiểu phim
 
   Kiểm tra & dựng
@@ -1048,6 +1148,9 @@ switch (cmd) {
   case 'lint-core': cmdLintCore(flags); break;
   case 'new-project': cmdNewProject(pos[0], flags); break;
   case 'wizard': cmdWizard(pos[0]); break;
+  case 'roles': cmdRoles(flags); break;
+  case 'log-usage': cmdLogUsage(pos[0], flags); break;
+  case 'usage': cmdUsage(flags); break;
   case 'validate': cmdValidate(pos); break;
   case 'gate': cmdGate(epDirArg(pos[0]), flags); break;
   case 'estimate-timing': cmdEstimateTiming(epDirArg(pos[0]), flags); break;

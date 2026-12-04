@@ -42,6 +42,22 @@ node scripts/render.mjs <EP> --final    # bản cuối + _master.mp4 (-14 LUFS)
 
 - Dòng `✓ … N khung (cần N)` phải khớp. Có `✗` → không giao bản đó cho chủ kênh, tìm nguyên nhân.
 
+### Xem/nghe kiểm bản dựng (vai trò `kiem_ban_dung`)
+
+Claude chỉ xem được ảnh tĩnh; bản cuối (và bản nháp khi có thay đổi lớn) cần một lượt **xem và nghe** thật. `node _workflows/bin/studio.mjs roles --role kiem_ban_dung --ep <EP>` cho biết ai làm (mặc định `agy`).
+
+1. Video > 100 MB → nén bản riêng chỉ để kiểm: `ffmpeg -i <bản dựng> -vf scale=-2:720 -c:v libx264 -crf 30 -c:a aac -b:a 96k <D>/renders/_qa_<tên>.mp4` (video dài 7 phút → khoảng 30 MB; Shorts thường dưới 100 MB, nếu vượt thì giữ khổ và dùng `-crf 26`).
+2. Giao, chỉ đọc:
+   ```bash
+   node _workflows/bin/role_run.mjs kiem_ban_dung --ep <EP> --read-only --title "Kiểm bản dựng <EP>" <<'AGY_PROMPT_EOF'
+   Xem và nghe kiểm bản dựng <D>/renders/<file>. CHỈ ĐỌC — không sửa file.
+   Đối chiếu <D>/03_storyboard.json và <D>/02_script_voice.md. Liệt kê theo mốc giờ (mm:ss): chữ sai dấu/tràn/che chủ thể, hình không khớp lời,
+   giọng vấp/cắt, nhạc át giọng, chuyển cảnh giật, khung đen. Shorts: kiểm riêng 0–3 giây cả có tiếng và tắt tiếng (formats/short_giai_thich/rules.md mục 1).
+   Dòng cuối: "KẾT LUẬN: ĐẠT" hoặc "KẾT LUẬN: CẦN SỬA — <n> lỗi".
+   AGY_PROMPT_EOF
+   ```
+3. Lỗi có thật → sửa, dựng lại; báo chủ kênh những gì AI đã kiểm và những gì chưa kiểm được. Mã khác 0 → ghi "chưa xem/nghe kiểm được (<lý do>)", không ghi là đã kiểm. AI kiểm **không thay** chủ kênh duyệt G4.
+
 ## 4. `<P>/STATUS.md` & báo cáo
 
 - Bản nháp: dòng `<EP>` → `⏳ Chờ` · ghi chú `Đã có bản nháp renders/<file> — còn: <các điểm script in sau "Bản NHÁP">`.

@@ -23,7 +23,7 @@
       "id": "brief",
       "title": "Brief",
       "gate": "G0",
-      "role": "chu_kenh",
+      "role": "nguoi_san_xuat",
       "skill": null,
       "command": "/new-ep",
       "output": "00_input_brief.md"
@@ -42,12 +42,22 @@
     {
       "id": "kich_ban",
       "title": "Kịch bản thu âm",
-      "gate": "G2",
+      "gate": null,
       "role": "bien_kich",
       "skill": "03_viral_scriptwriter",
       "command": "/make-script",
       "output": "02_script_voice.md",
       "note": "Video dài: hook 15 giây đầu + chương"
+    },
+    {
+      "id": "soat_kich_ban",
+      "title": "AI soát kịch bản (trước G2)",
+      "gate": "G2",
+      "role": "soat_kich_ban",
+      "skill": null,
+      "command": "/make-script",
+      "output": "02_script_review.md",
+      "note": "Đối chiếu số liệu với hồ sơ nghiên cứu, kế hoạch mở đầu, trùng lời video mẫu; chỉ ghi nhận xét. AI soát không thay chủ kênh duyệt G2 (D7)."
     },
     {
       "id": "giong",
@@ -102,7 +112,7 @@
       "id": "dang",
       "title": "Upload, lên lịch",
       "gate": null,
-      "role": "chu_kenh",
+      "role": "nguoi_san_xuat",
       "skill": null,
       "command": null,
       "output": "—"

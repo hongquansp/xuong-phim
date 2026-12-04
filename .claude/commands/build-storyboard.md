@@ -1,5 +1,5 @@
 ---
-description: Đồng bộ thời lượng âm thanh + skill 04 → 03_storyboard.json khớp 30fps và danh sách prompt B-roll (agy tối ưu prompt)
+description: Đồng bộ thời lượng âm thanh + skill 04 → 03_storyboard.json khớp 30fps và danh sách prompt B-roll (vai trò prompt_hinh — mặc định agy — tối ưu prompt)
 argument-hint: <ep_id> [--no-agy] [model]
 ---
 
@@ -41,12 +41,12 @@ Sau đó: `node _workflows/bin/studio.mjs validate <D>/audio_timing.json` phải
 `scaffold-storyboard` → chia cảnh → chọn template → chữ/camera/chuyển cảnh/SFX → asset & prompt nháp → `retime` → `validate` ĐẠT.
 **Không tự tính khung hình bằng tay** — để `retime` làm.
 
-## 5. Gemini tối ưu prompt (Bước 8 — bỏ qua nếu `--no-agy`)
+## 5. Vai trò `prompt_hinh` tối ưu prompt (Bước 8 — bỏ qua nếu `--no-agy`)
 
 ```bash
 cp <D>/03_storyboard.json "<scratchpad>/sb_before.json"
 touch "<scratchpad>/agy_mark"
-bash _workflows/bin/agy_run.sh -m "<MODEL>" <<'AGY_PROMPT_EOF'
+node _workflows/bin/role_run.mjs prompt_hinh --ep <EP> -m "<MODEL>" <<'AGY_PROMPT_EOF'
 Thực hiện DUY NHẤT Bước 8 ("Tối ưu prompt bằng Gemini") của skill `_workflows/skills/04_storyboard_architect.md`. Đọc toàn bộ skill để hiểu ngữ cảnh (đặc biệt Bước 6 về công thức prompt và điều cấm), nhưng chỉ làm Bước 8.
 
 - EP_ID: <EP>
@@ -59,7 +59,7 @@ Thực hiện DUY NHẤT Bước 8 ("Tối ưu prompt bằng Gemini") của skil
 AGY_PROMPT_EOF
 ```
 
-(`MODEL` rỗng → bỏ `-m "<MODEL>"`; có thể > 10 phút → `run_in_background: true`.) Sau đó:
+(`MODEL` rỗng → bỏ `-m "<MODEL>"`; có thể > 10 phút → `run_in_background: true`.) **Giao theo vai trò `prompt_hinh`:** `node _workflows/bin/studio.mjs roles --role prompt_hinh --ep <EP>` cho biết kết nối chính/dự phòng (`studio.config.json`, dự án ghi đè trong `project.json → roles`). `role_run.mjs` giao cho kết nối chính; hết hạn mức (mã 6) hoặc lỗi kết nối (mã 3) thì tự chuyển sang dự phòng. Mã thoát: **0** xong → kiểm như dưới · **10** vai trò gán cho Claude → Claude tự làm đúng yêu cầu trong khối trên (bước kiểm giữ nguyên) · **11/12/13** làm theo hướng dẫn nó in · **2–6** xử lý như mục 4 của `/agy` (6 = hết hạn mức và không còn dự phòng). Mã 10 (dự phòng Claude) → Claude tự viết `03_prompt_patch.json` theo Bước 8 rồi gộp như dưới. Sau đó:
 
 1. `cmp <D>/03_storyboard.json "<scratchpad>/sb_before.json"` — khác nhau → agy đã sửa storyboard trái phép: **khôi phục từ bản sao**, báo vi phạm.
 2. File đã đổi ngoài `03_prompt_patch.json` → báo vi phạm phạm vi.
@@ -81,5 +81,5 @@ node _workflows/bin/studio.mjs chapters       <D>/03_storyboard.json
 ## 7. `<P>/STATUS.md` & báo cáo
 
 - Dòng `<EP>` → Phụ trách `Chủ kênh` · `👀 Chờ duyệt` · ghi chú `G3: duyệt storyboard + 03_broll_prompts.md TRƯỚC KHI tạo ảnh/video → /approve <EP> G3` (kèm `timing ước lượng` nếu đúng vậy).
-- Nhật ký: `- <ngày> · Claude<+ Antigravity (<model>) nếu có> · Storyboard <EP>: <số cảnh> cảnh, <thời lượng>, timing <measured|estimated>.`
+- Nhật ký: `- <ngày> · Claude<+ vai trò prompt_hinh → <kết nối> (<model>) nếu có> · Storyboard <EP>: <số cảnh> cảnh, <thời lượng>, timing <measured|estimated>.`
 - Báo chủ kênh theo mục cuối skill 04: số cảnh, độ dài cảnh trung bình, số asset theo loại, cảnh cần khai báo nội dung AI, nguồn timing, đường dẫn `03_broll_prompts.md`.

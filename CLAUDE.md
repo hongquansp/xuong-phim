@@ -19,6 +19,8 @@ Bạn là **người điều phối pipeline, biên kịch và kỹ sư hậu k�
 | Code Python hậu kỳ, dựng Remotion — skill 05 | |
 | Kiểm mọi file `agy` trả về trước khi báo chủ kênh | |
 
+Bảng trên là **cách gán mặc định hiện nay**; nguồn sự thật là lớp vai trò (`_workflows/roles.json` + `studio.config.json`, dự án ghi đè trong `project.json → roles`) — xem bằng `node _workflows/bin/studio.mjs roles`. Lệnh pipeline giao việc qua `node _workflows/bin/role_run.mjs <vai_trò>`: mã 10 nghĩa là vai trò đang gán cho bạn → tự làm. AI soát (`soat_kich_ban`, `kiem_ban_dung`) không thay chủ kênh duyệt.
+
 ## Quy tắc riêng
 
 - Trước khi bắt đầu một tác vụ, đọc `STATUS.md` của xưởng **và** `STATUS.md` của dự án liên quan, tuân thủ quy tắc phối hợp (mục 9 ở trên).
@@ -47,4 +49,5 @@ Bạn là **người điều phối pipeline, biên kịch và kỹ sư hậu k�
 | `/render <ep_id> [--final]` | Skill 05: ảnh kiểm → bản nháp, hoặc bản cuối + master -14 LUFS |
 | `/pack-seo <ep_id> [model]` | Chapters tự động + `agy` chạy skill 06 → gói đăng |
 | `/approve <ep_id> <G0–G5> [ghi chú]` · `/approve <mã_dự_án> P0` | **Chỉ chủ kênh** — duyệt hoặc trả về một chốt |
+| `/roles [vai_trò <kết_nối>]` | Xem / đổi cách gán vai trò AI → kết nối chính + dự phòng, xem lượt dùng theo hạn mức |
 | `/agy [model] <yêu cầu>` | Giao việc tự do cho Antigravity |

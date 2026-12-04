@@ -24,11 +24,26 @@
 | T-016 | Chuyển model `agy` sang gói Gemini Ultra (mặc định Carbon high) | — | Claude | ✅ Xong | 2026-11-29 | Chủ kênh: "Có ultra rồi thì đổi sang model xịn đi nhé". Mặc định mọi tác vụ giao agy = `gemini-4-carbon-high` (planner của Orchestrator). Sửa `agy_run.sh` (nhận carbon/neon/argon; không ghi `-m` → Carbon high; `-m default` → model mặc định của agy), `PROJECT_RULES.md` mục 3 + dòng cập nhật, `/agy`, `/analyze-sample`, skill 01. Thử: phân giải 8 tên đúng; gọi thật Carbon → "OK — Gemini 4 Carbon" |
 | T-022 | Chuẩn hóa 3 giây đầu cho Shorts tạo mới từ phân tích số liệu kênh | — | Codex | ✅ Xong | 2026-12-03 | Đã cập nhật mục 6.1 `PROJECT_RULES.md`, skill 03/04/05/06, khuôn kịch bản và nhật ký bằng chứng; rà mâu thuẫn/đường dẫn, chạy `estimate-timing …/_template --dry` xác nhận vẫn đọc đúng 3 khối mẫu; áp dụng cho Shorts tạo mới |
 | T-023 | Kế hoạch xưởng đa dự án → tool (tách lõi / kiểu phim / dự án con, trình hướng dẫn tạo dự án, vai trò AI) | — | Claude | ✅ Xong | 2026-12-05 | **Chủ kênh duyệt 2026-12-05** ("Duyệt hết theo đề xuất"), riêng D4: **xóa** `ep01_mui_mua`; D6 (dự án thử thứ hai): chủ kênh tự quyết sau. Kế hoạch: `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md` · thực hiện ở T-024 |
-| T-024 | Thực hiện kế hoạch xưởng đa dự án — giai đoạn 0–3 (mốc git, tách lõi/dự án, kiểu phim + trình hướng dẫn, vai trò AI) | — | Claude | 🔄 Đang làm | 2026-12-05 | Giai đoạn 4 (phim truyện) chờ chủ kênh chọn dự án phim; giai đoạn 5 (đóng gói tool) khi chủ kênh quyết định |
+| T-024 | Thực hiện kế hoạch xưởng đa dự án — giai đoạn 0–3 (mốc git, tách lõi/dự án, kiểu phim + trình hướng dẫn, vai trò AI) | — | Claude | ✅ Xong | 2026-12-05 | Commit `d85c3e6` (mốc) → `fd72b41` (GĐ1) → `96537b6` (GĐ2) → GĐ3. Giai đoạn 4 (phim truyện) chờ chủ kênh chọn dự án phim; giai đoạn 5 (đóng gói tool) khi chủ kênh quyết định |
 
 ## Nhật ký
 
 > Mới nhất ở trên. Mẫu: `- YYYY-MM-DD · <Ai> · <Việc đã làm / quyết định / đề xuất>`. Từ 2026-12-05, việc của một dự án ghi vào nhật ký `STATUS.md` của dự án đó; nhật ký trước ngày này giữ nguyên ở đây.
+- 2026-12-05 · Claude · Giai đoạn 3 xong — **lớp vai trò AI** (D1, D7):
+  - `_workflows/roles.json`: 14 vai trò AI (khả năng bắt buộc) + 3 vai trò người, schema `roles.schema.json`.
+  - `studio.config.json`: 6 kết nối (claude_code, agy, codex, elevenlabs, veo_flow, chủ kênh) — không chứa khóa; cách gán mặc định đúng như xưởng đang chạy. Dự án ghi đè trong `project.json → roles`.
+  - `studio.mjs roles` (bảng gán + kiểm khả năng, cảnh báo soát cùng kết nối), `log-usage`, `usage`; lệnh `/roles`.
+  - `_workflows/bin/role_run.mjs`: giao theo vai trò, kết nối chính hết hạn mức thì tự chuyển dự phòng. `agy_run.sh` thêm mã 6 = hết hạn mức (429) và ghi vai trò/dự án vào lịch sử; bảng tiến độ hiện vai trò.
+  - `/research`, `/analyze-sample`, `/build-storyboard`, `/pack-seo` giao theo vai trò.
+  - `/make-script` thêm bước **AI soát trước G2** (`soat_kich_ban` → agy, chỉ đọc, lưu `02_script_review.md`).
+  - `/render` thêm bước **xem/nghe kiểm** (`kiem_ban_dung`).
+  - `STUDIO_RULES.md` mục 3: thêm đoạn "Lớp vai trò AI" — AI soát không thay người duyệt.
+  - **Kiểm:**
+    - 17/17 vai trò gán cho kết nối đủ khả năng;
+    - dự án thử có gán sai bị bắt: thiếu khả năng, kết nối lạ, vai trò lạ, soát cùng kết nối;
+    - giả lỗi `agy` (model không có) → tự chuyển dự phòng Claude (mã 10);
+    - chạy thử (`--dry-run`) không ghi lịch sử;
+    - 23/23 JSON ĐẠT; lõi sạch; Python, TypeScript, bảng tiến độ chạy được.
 - 2026-12-05 · Claude · Giai đoạn 2 xong — **kiểu phim + trình hướng dẫn:**
   - Thêm `formats/short_giai_thich/` và `formats/video_dai/`: mỗi kiểu có `format.json` (thông số, các bước, chốt; schema `format.schema.json`) và `rules.md`.
   - Mục 6.1 `STUDIO_RULES.md` chuyển nguyên văn sang `formats/short_giai_thich/rules.md` mục 1 (D5); đoạn "Sau đăng" thành mục 6.2 chung cho mọi dự án. Skill 03–06 và khuôn kịch bản trỏ theo.

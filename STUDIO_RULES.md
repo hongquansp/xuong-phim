@@ -4,7 +4,7 @@
 > `CLAUDE.md` và `GEMINI.md` đều trỏ về file này. Nếu có mâu thuẫn, file này thắng.
 > Chỉ sửa file này khi chủ kênh đồng ý.
 >
-> Cập nhật lần cuối: 2026-12-05 · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
+> Cập nhật lần cuối: 2026-12-05 · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2); lớp vai trò AI (mục 3) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
 
 ---
 
@@ -68,7 +68,13 @@ Bắt đầu từ một ý tưởng, nghiên cứu sâu (skill 02), rồi viết
 - Codex chỉ là **công cụ do Claude gọi**, không phải agent thứ ba: không nhận việc trong `STATUS.md`, không viết/sửa file dự án. Luôn chạy chỉ đọc: `codex exec --skip-git-repo-check --ephemeral -s read-only -c model_reasoning_effort="low" -i <ảnh tham chiếu>… -` (prompt qua stdin).
 - File chạy: `codex.exe` trong extension ChatGPT của Cursor (`%USERPROFILE%\.cursor\extensions\openai.chatgpt-*\bin\windows-x86_64\`; số phiên bản trong tên thư mục đổi khi extension cập nhật). Ảnh ra ở `%USERPROFILE%\.codex\generated_images\<phiên>\` → Claude chép vào `assets/broll/_goc/`, phóng lên khung chuẩn rồi kiểm bằng mắt như ảnh của `agy`.
 - Giữ nhất quán: luôn kèm `-i` ảnh tham chiếu của dự án (dự án có nhân vật: bảng vai của tập — xem `rules.md` của dự án) và 1–2 ảnh đã duyệt cùng lớp hình; prompt nhắc khuôn nhân vật/phong cách + điều cấm (không chữ, không máu, không người thật/thương hiệu).
-- Dùng hạn mức tạo ảnh của tài khoản ChatGPT Plus — ghi vào Nhật ký số ảnh đã vẽ bằng Codex. Ảnh do Codex tạo vẫn là "tự tạo bằng AI" (`asset.source_license`) và tính vào khai báo nội dung tổng hợp.
+- Dùng hạn mức tạo ảnh của tài khoản ChatGPT Plus — ghi vào Nhật ký số ảnh đã vẽ bằng Codex (và `studio.mjs log-usage tao_anh --connection codex --units <số ảnh> --unit ảnh`). Ảnh do Codex tạo vẫn là "tự tạo bằng AI" (`asset.source_license`) và tính vào khai báo nội dung tổng hợp.
+
+**Lớp vai trò AI** (từ 2026-12-05, quyết định D1/D7 của kế hoạch xưởng đa dự án): bảng trên là **cách gán hiện nay** của các vai trò trong `_workflows/roles.json` (14 vai trò AI, mỗi vai trò ghi khả năng bắt buộc, + 3 vai trò người). Kết nối (công cụ/model và khả năng, **không chứa khóa**) và cách gán mặc định nằm ở `studio.config.json`; dự án ghi đè trong `project.json → roles`. Xem và kiểm: `node _workflows/bin/studio.mjs roles` · đổi: `/roles`.
+- Các lệnh pipeline giao việc **theo vai trò** qua `_workflows/bin/role_run.mjs`: kết nối chính hết hạn mức (mã 6) hoặc lỗi thì tự chuyển sang dự phòng; vai trò gán cho Claude → Claude tự làm. Mọi lần gọi `agy` vẫn đi qua `agy_run.sh`.
+- Chỉ kết nối đủ khả năng mới gán được cho vai trò; vai trò người (duyệt, quản trị, sản xuất) chỉ gán cho người.
+- **AI soát không bao giờ thay người duyệt.** Vai trò soát (`soat_kich_ban` trước G2, `kiem_ban_dung` trước G4) chỉ ghi nhận xét, nên dùng kết nối khác vai trò được soát.
+- Lượt dùng ghi vào `.studio/history.jsonl` theo vai trò và nhóm hạn mức: `studio.mjs usage`.
 
 ## 4. Pipeline, file trung gian & chốt duyệt
 
@@ -166,11 +172,13 @@ Bảng dưới là chuẩn nền tảng chung. Thông số cụ thể (khổ, th
 
 ```
 STUDIO_RULES.md  luật lõi (file này) · STATUS.md  bảng xưởng: việc chung + bảng các dự án + nhật ký chung
+studio.config.json  kết nối AI (không chứa khóa) + cách gán vai trò mặc định của xưởng
 _workflows/                         ── LÕI ──
   skills/        6 master prompt (SOP) cho từng công đoạn
   schemas/       JSON Schema: storyboard, DNA, audio_timing, project, format
-  bin/           studio.mjs (kiểm tra/xuất/dự án), agy_run.sh (gọi agy), dashboard.mjs (bảng tiến độ)
-  lib/           paths.mjs — nguồn sự thật về đường dẫn (bản Python: pipelines/studio_paths.py)
+  roles.json     danh mục vai trò AI/người + khả năng bắt buộc
+  bin/           studio.mjs (kiểm tra/xuất/dự án/vai trò), role_run.mjs (giao việc theo vai trò), agy_run.sh (gọi agy), dashboard.mjs (bảng tiến độ)
+  lib/           paths.mjs — nguồn sự thật về đường dẫn (bản Python: pipelines/studio_paths.py) · roles.mjs — phân giải vai trò → kết nối
   templates/     episode/ (khuôn tập) · project/ (khuôn dự án, có HƯỚNG DẪN · GỢI Ý · VÍ DỤ) — không sửa khi làm tập/dự án
   plans/         kế hoạch thay đổi xưởng
 templates_dna/   thư viện DNA nhịp độ & bố cục dùng chung mọi dự án
@@ -202,7 +210,7 @@ Dự án có hai agent: **Claude Code** (điều phối) và **Antigravity CLI (
 1. **`STATUS.md` là bảng điều phối, có hai cấp.** `STATUS.md` ở gốc = việc chung của xưởng + bảng các dự án + nhật ký chung; `projects/<id>/STATUS.md` = mỗi tập của dự án một dòng (tạo bằng `/new-ep`), cột *Giai đoạn* và *Phụ trách* đổi theo bước đang làm. Trước khi làm, đọc `STATUS.md` của xưởng **và** của dự án liên quan; khi nhận việc, ghi tên mình vào *Phụ trách* và đổi trạng thái sang `🔄 Đang làm`. Mã việc `T-xxx` đánh số liên tục trên toàn xưởng.
 2. **Không sửa việc của agent khác.** Không chỉnh file đang thuộc một tác vụ `🔄 Đang làm` của agent kia.
 3. **Ai làm thì người đó cập nhật.** Xong việc: cập nhật dòng của mình trong bảng và thêm một dòng vào *Nhật ký* (mới nhất ở trên). **Ngoại lệ:** việc Claude giao cho `agy` (qua `/agy` hoặc lệnh pipeline) do Claude cập nhật `STATUS.md` trước khi giao và sau khi kiểm kết quả; prompt giao việc có dòng `[ĐIỀU PHỐI]` và `agy` không sửa `STATUS.md` trong tác vụ đó.
-4. **Giao việc qua CLI:** Claude gọi `agy` bằng `/agy [model] <yêu cầu>` hoặc qua các lệnh pipeline; tất cả đều đi qua `_workflows/bin/agy_run.sh` (chế độ headless `agy -p`). Khi chạy headless, `agy` không hỏi lại được — nếu thiếu thông tin, nêu rõ giả định trong kết quả.
+4. **Giao việc qua CLI:** Claude gọi `agy` bằng `/agy [model] <yêu cầu>` hoặc qua các lệnh pipeline (giao theo vai trò bằng `_workflows/bin/role_run.mjs`, mục 3); mọi lần gọi `agy` đều đi qua `_workflows/bin/agy_run.sh` (chế độ headless `agy -p`). Khi chạy headless, `agy` không hỏi lại được — nếu thiếu thông tin, nêu rõ giả định trong kết quả.
 5. **Kết quả phải kiểm chứng được:** khi kết thúc tác vụ, liệt kê các file đã tạo/sửa và những gì còn dang dở. Claude kiểm file `agy` tạo ra (tồn tại, đúng schema, đúng skill) trước khi báo chủ kênh.
 6. **Chốt duyệt là của chủ kênh** (mục 4). Không agent nào tự duyệt hay bỏ qua chốt.
 7. **Không tự ý sửa `STUDIO_RULES.md`, `formats/*/rules.md` hay `rules.md` của dự án** — đề xuất thay đổi trong *Nhật ký* của `STATUS.md` để chủ kênh duyệt.

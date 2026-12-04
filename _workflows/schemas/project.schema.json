@@ -111,6 +111,25 @@
       }
     },
     "rules_file": { "type": ["string", "null"], "description": "Luật riêng của dự án (chỉ thêm/siết luật chung).", "x-wizard": { "step": 10, "title": "Luật riêng" }, "examples": ["rules.md"] },
-    "roles": { "type": "object", "description": "Ghi đè cách gán vai trò AI cho dự án này (giai đoạn 3). {} = dùng mặc định của xưởng.", "x-wizard": { "step": 8, "title": "Vai trò AI" } }
+    "roles": {
+      "type": "object",
+      "description": "Ghi đè cách gán vai trò AI cho dự án này: mã vai trò (_workflows/roles.json) → {primary, backup, model}. {} = dùng cách gán mặc định của xưởng (studio.config.json). Kiểm: studio.mjs roles --project <mã>.",
+      "x-wizard": { "step": 8, "title": "Vai trò AI" },
+      "x-hint": "Chỉ hiện kết nối đủ khả năng cho vai trò; vai trò soát nên dùng model khác model viết.",
+      "examples": [{ "seo": { "primary": "claude_code", "backup": null } }],
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]+$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["primary"],
+        "additionalProperties": false,
+        "properties": {
+          "primary": { "type": "string", "pattern": "^[a-z][a-z0-9_]+$" },
+          "backup": { "type": ["string", "null"], "pattern": "^[a-z][a-z0-9_]+$" },
+          "model": { "type": ["string", "null"] },
+          "backup_model": { "type": ["string", "null"] },
+          "note": { "type": "string" }
+        }
+      }
+    }
   }
 }
