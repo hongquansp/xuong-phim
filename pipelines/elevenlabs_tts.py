@@ -11,14 +11,14 @@ Script không bao giờ in key.
   uv run pipelines/elevenlabs_tts.py account                     gói, số ký tự đã dùng / còn lại
   uv run pipelines/elevenlabs_tts.py models                      model nào đọc được tiếng Việt
   uv run pipelines/elevenlabs_tts.py voices [--lang vi] [--gender female|male] [--limit 30] [--json f.json] [--mine]
-  uv run pipelines/elevenlabs_tts.py audition --ep episodes/<ep> --voices <spec>,<spec> [--text "..."] [--model id]
+  uv run pipelines/elevenlabs_tts.py audition --ep <ep_id> --voices <spec>,<spec> [--text "..."] [--model id]
         spec = voice_id (giọng đã có trong tài khoản) hoặc public_owner_id:voice_id (giọng thư viện — sẽ được thêm vào tài khoản)
-  uv run pipelines/elevenlabs_tts.py synth --ep episodes/<ep> [--only B03,B05] [--force] [--speed 1.1] [--seed N] [--replace "a=b"]
+  uv run pipelines/elevenlabs_tts.py synth --ep <ep_id> [--only B03,B05] [--force] [--speed 1.1] [--seed N] [--replace "a=b"]
         Đọc từng khối của 02_script_voice.md → assets/voice/B01.mp3 … (dùng tts_* trong frontmatter brief),
         chỉ tạo lại khối có lời thay đổi (tiết kiệm ký tự). Kèm B01.align.json (mốc từng ký tự, cùng giá —
         tắt bằng --no-timestamps) để audio_sync.py tính mốc từng từ cho phụ đề. Sau đó chạy pipelines/audio_sync.py.
-  uv run pipelines/elevenlabs_tts.py sfx --ep episodes/<ep> --name <ten_snake> --text "<mô tả EN>" --duration <giây> [--influence 0.5] [--force]
-  uv run pipelines/elevenlabs_tts.py music --ep episodes/<ep> --text "<mô tả>" --seconds <giây> [--out assets/music/bed.mp3] [--force]
+  uv run pipelines/elevenlabs_tts.py sfx --ep <ep_id> --name <ten_snake> --text "<mô tả EN>" --duration <giây> [--influence 0.5] [--force]
+  uv run pipelines/elevenlabs_tts.py music --ep <ep_id> --text "<mô tả>" --seconds <giây> [--out assets/music/bed.mp3] [--force]
 """
 from __future__ import annotations
 
@@ -34,6 +34,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+
+from studio_paths import StudioPathError, resolve_episode  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
@@ -427,7 +429,7 @@ def cmd_music(a) -> None:
         die("--seconds phải > 0 giây.", 2)
     ep = Path(a.ep)
     out_arg = Path(a.out)
-    out = out_arg if (out_arg.is_absolute() or out_arg.parts[:1] == ("episodes",)) else (ep / out_arg)
+    out = out_arg if (out_arg.is_absolute() or out_arg.parts[:1] == ("projects",)) else (ep / out_arg)
     if out.exists() and not a.force:
         print(f"↷ Bỏ qua {out} (đã có — dùng --force để tạo lại)")
         return
@@ -480,6 +482,11 @@ def main() -> None:
     mu.add_argument("--out", default="assets/music/bed.mp3")
     mu.add_argument("--force", action="store_true")
     a = ap.parse_args()
+    if getattr(a, "ep", None):  # mã tập hoặc thư mục tập → thư mục tập thật (projects/<dự_án>/episodes/<ep_id>)
+        try:
+            a.ep = str(resolve_episode(a.ep))
+        except StudioPathError as e:
+            die(str(e), 2)
     KEY = load_key()
     try:
         {

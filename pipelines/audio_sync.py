@@ -5,15 +5,15 @@
 """
 audio_sync.py — Đo thời lượng giọng đọc thật → audio_timing.json (source: measured).
 
-    uv run pipelines/audio_sync.py --ep episodes/<ep_id> [--gap 0.25] [--no-trim]
+    uv run pipelines/audio_sync.py --ep <ep_id | thư mục tập> [--gap 0.25] [--no-trim]
 
 Cách thu khuyến nghị: mỗi khối thoại một file, đặt đúng ID của kịch bản:
-    episodes/<ep_id>/assets/voice/B01.wav, B02.wav, …   (wav/mp3/m4a/flac/ogg/aac)
+    <thư mục tập>/assets/voice/B01.wav, B02.wav, …   (wav/mp3/m4a/flac/ogg/aac)
 
 Script sẽ:
   1. Cắt khoảng lặng đầu/cuối mỗi file (trừ khi --no-trim), chuẩn hóa 48 kHz mono.
   2. Nối các khối, chèn khoảng nghỉ --gap giây giữa hai khối → assets/voice/voice_full.wav
-  3. Ghi episodes/<ep_id>/audio_timing.json (mốc khung hình 30 fps của từng khối).
+  3. Ghi <thư mục tập>/audio_timing.json (mốc khung hình 30 fps của từng khối).
   4. Đo loudness, tốc độ đọc thật (âm tiết/giây), rồi kiểm schema bằng studio.mjs.
 
 Chưa hỗ trợ: tự căn một file thu liền (voice_full.wav) với kịch bản — hãy cắt theo khối.
@@ -31,6 +31,8 @@ import sys
 import unicodedata
 from datetime import date
 from pathlib import Path
+
+from studio_paths import StudioPathError, resolve_episode
 
 sys.stdout.reconfigure(encoding="utf-8")
 FPS = 30
@@ -170,7 +172,7 @@ def duration(path: Path) -> float:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Đo giọng đọc theo khối → audio_timing.json")
-    ap.add_argument("--ep", required=True, help="Thư mục tập, vd episodes/ep01_so_sanh_ai")
+    ap.add_argument("--ep", required=True, help="Mã tập (vd ep08_nhu_nguyet) hoặc thư mục tập (projects/<dự_án>/episodes/<ep_id>)")
     ap.add_argument("--gap", type=float, default=0.25, help="Khoảng nghỉ chèn giữa hai khối (giây)")
     ap.add_argument("--no-trim", action="store_true", help="Không cắt khoảng lặng đầu/cuối mỗi khối")
     ap.add_argument("--threshold", default="-45dB", help="Ngưỡng coi là im lặng khi cắt")
@@ -183,7 +185,10 @@ def main() -> None:
         if not shutil.which(tool):
             die(f"Thiếu '{tool}' trên PATH — cài ffmpeg (winget install Gyan.FFmpeg) rồi mở lại terminal.", 2)
 
-    ep = Path(a.ep)
+    try:
+        ep = resolve_episode(a.ep)
+    except StudioPathError as e:
+        die(str(e))
     script = ep / "02_script_voice.md"
     if not script.exists():
         die(f"Không thấy {script}")

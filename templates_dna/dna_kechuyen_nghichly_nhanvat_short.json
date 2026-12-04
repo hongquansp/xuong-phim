@@ -13,7 +13,7 @@
   },
   "analyzed_at": "2026-11-27",
   "analysis_inputs": {
-    "mechanical_summary": "episodes/ep02_coc_bach_dang/raw_ref/mechanical_summary.json",
+    "mechanical_summary": "projects/meo_ham_hoc/episodes/ep02_coc_bach_dang/raw_ref/mechanical_summary.json",
     "watched_video_directly": false,
     "keyframes_used": true,
     "transcript_used": true,

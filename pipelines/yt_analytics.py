@@ -4,16 +4,19 @@
 # ///
 """yt_analytics.py — Kết nối kênh YouTube (CHỈ ĐỌC) để lấy số liệu từng tập cho Claude phân tích.
 
-Lệnh (chạy từ thư mục gốc dự án):
-  uv run pipelines/yt_analytics.py auth                          đăng nhập Google một lần (mở trình duyệt)
-  uv run pipelines/yt_analytics.py status                        kiểm tra kết nối: tên kênh, sub, tiến độ bật kiếm tiền
-  uv run pipelines/yt_analytics.py pull [ep_id ...]              lấy số liệu → episodes/<ep>/05_metrics.json + 05_metrics.md
-  uv run pipelines/yt_analytics.py link <ep_id> <video_id|url>   gắn tay video vào tập (khi tự khớp tiêu đề không ra)
-  uv run pipelines/yt_analytics.py stayed <ep_id> <phần trăm>    ghi tay tỷ lệ "Ở lại xem" (API không có số này)
+Mỗi dự án con (projects/<id>/) là một kênh YouTube riêng. Lệnh (chạy từ thư mục gốc dự án):
+  uv run pipelines/yt_analytics.py [--project <id>] auth                đăng nhập Google cho kênh của dự án (mở trình duyệt)
+  uv run pipelines/yt_analytics.py [--project <id>] status              kiểm tra kết nối: tên kênh, sub, tiến độ bật kiếm tiền
+  uv run pipelines/yt_analytics.py [--project <id>] pull [ep_id ...]    lấy số liệu → <thư mục tập>/05_metrics.json + 05_metrics.md
+  uv run pipelines/yt_analytics.py link <ep_id> <video_id|url>          gắn tay video vào tập (khi tự khớp tiêu đề không ra)
+  uv run pipelines/yt_analytics.py stayed <ep_id> <phần trăm>           ghi tay tỷ lệ "Ở lại xem" (API không có số này)
+Không ghi --project: pull/status chạy cho MỌI dự án bật youtube.analytics trong project.json; auth dùng dự án
+đang chọn. Truyền ep_id thì tự biết tập thuộc dự án nào.
 
 Bí mật (không commit, không in ra màn hình, Claude không mở trực tiếp):
-  .secrets/youtube/client_secret.json   OAuth client kiểu "Desktop app" — chủ kênh tải từ Google Cloud
-  .secrets/youtube/token.json           script tự ghi sau lệnh auth
+  .secrets/youtube/client_secret.json            OAuth client kiểu "Desktop app" — dùng chung cho mọi kênh
+  project.json → youtube.token_file              khóa đăng nhập của kênh, script tự ghi sau lệnh auth
+                                                 (mặc định .secrets/projects/<id>/youtube/token.json)
 Quyền xin: yt-analytics.readonly + youtube.readonly — chỉ đọc, không sửa/đăng/xóa được gì trên kênh.
 
 Lưu ý số liệu: lượt xem/like/bình luận (Data API) trễ vài chục phút–1 giờ so với Studio "Thời gian thực"; số liệu Analytics (giờ xem, % xem,
@@ -38,11 +41,14 @@ import webbrowser
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import studio_paths as SP
+
 ROOT = Path(__file__).resolve().parent.parent
 SECRETS = ROOT / '.secrets' / 'youtube'
 CLIENT_F = SECRETS / 'client_secret.json'
+# Theo dự án đang xử lý — use_project() đặt lại
+PROJECT = ''
 TOKEN_F = SECRETS / 'token.json'
-EPISODES = ROOT / 'episodes'
 CHANNEL_DIR = ROOT / '.studio' / 'analytics'
 SCOPES = [
     'https://www.googleapis.com/auth/yt-analytics.readonly',
@@ -68,6 +74,21 @@ SRC_VI = {
     'SOUND_PAGE': 'Trang âm thanh',
     'SHORTS_CONTENT_LINKS': 'Liên kết từ Shorts',
 }
+
+def use_project(pid: str) -> dict:
+    """Chuyển ngữ cảnh sang kênh của một dự án: khóa đăng nhập + thư mục số liệu kênh."""
+    global PROJECT, TOKEN_F, CHANNEL_DIR
+    pj = SP.load_project(pid)
+    yt = pj.get('youtube') or {}
+    PROJECT = pid
+    TOKEN_F = ROOT / (yt.get('token_file') or f'.secrets/projects/{pid}/youtube/token.json')
+    CHANNEL_DIR = ROOT / '.studio' / 'analytics' / pid
+    return pj
+
+
+def analytics_projects() -> list[str]:
+    return [p for p in SP.list_projects() if (SP.load_project(p).get('youtube') or {}).get('analytics')]
+
 
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
@@ -130,7 +151,7 @@ def post_form(url: str, data: dict) -> dict:
 
 
 def save_token(tok: dict, refresh_token: str | None = None) -> None:
-    SECRETS.mkdir(parents=True, exist_ok=True)
+    TOKEN_F.parent.mkdir(parents=True, exist_ok=True)
     data = {
         'refresh_token': refresh_token or tok['refresh_token'],
         'access_token': tok['access_token'],
@@ -142,7 +163,7 @@ def save_token(tok: dict, refresh_token: str | None = None) -> None:
 
 def access_token() -> str:
     if not TOKEN_F.exists():
-        die('Chưa kết nối kênh — chạy: uv run pipelines/yt_analytics.py auth')
+        die(f'Dự án {PROJECT} chưa kết nối kênh — chạy: uv run pipelines/yt_analytics.py --project {PROJECT} auth')
     t = json.loads(TOKEN_F.read_text(encoding='utf-8'))
     if t.get('expires_at', 0) - 60 > time.time():
         return t['access_token']
@@ -152,7 +173,7 @@ def access_token() -> str:
                                          'refresh_token': t['refresh_token'], 'grant_type': 'refresh_token'})
     except ApiError as e:
         if 'invalid_grant' in e.message:
-            die('Phiên đăng nhập đã hết hạn hoặc bị thu hồi — chạy lại: uv run pipelines/yt_analytics.py auth '
+            die(f'Phiên đăng nhập của dự án {PROJECT} đã hết hạn hoặc bị thu hồi — chạy lại: uv run pipelines/yt_analytics.py --project {PROJECT} auth '
                 '(nếu app Google Cloud còn ở chế độ "Testing" thì phiên chỉ sống 7 ngày — xem hướng dẫn bước "Xuất bản app")')
         die(f'Không làm mới được phiên đăng nhập ({e})')
     save_token(tok, refresh_token=t['refresh_token'])
@@ -321,7 +342,7 @@ def episode_titles(ep: Path) -> list[str]:
 
 
 def episodes() -> list[Path]:
-    return sorted(p for p in EPISODES.iterdir() if p.is_dir() and not p.name.startswith('_'))
+    return SP.list_episodes(PROJECT)
 
 
 def metrics_path(ep: Path) -> Path:
@@ -514,7 +535,7 @@ def cmd_pull(a: argparse.Namespace) -> None:
     ups = uploads(ch)
     for line in auto_link(ups):
         print(f'↔ tự gắn: {line}')
-    targets = [EPISODES / e for e in a.ep] if a.ep else [ep for ep in episodes() if load_metrics(ep).get('video_id')]
+    targets = [SP.find_episode(e) for e in a.ep] if a.ep else [ep for ep in episodes() if load_metrics(ep).get('video_id')]
     if not targets:
         print('Chưa có tập nào gắn với video đã đăng. Video trên kênh:')
         for u in ups[:20]:
@@ -542,9 +563,8 @@ def cmd_pull(a: argparse.Namespace) -> None:
 
 
 def cmd_link(a: argparse.Namespace) -> None:
-    ep = EPISODES / a.ep
-    if not ep.is_dir():
-        die(f'Không có tập {a.ep}')
+    ep = SP.find_episode(a.ep)
+    use_project(SP.project_of(ep))
     vid = parse_video_id(a.video)
     v = api_get(DATA_API + 'videos', {'part': 'snippet', 'id': vid}).get('items', [])
     if not v:
@@ -557,7 +577,7 @@ def cmd_link(a: argparse.Namespace) -> None:
 
 
 def cmd_stayed(a: argparse.Namespace) -> None:
-    ep = EPISODES / a.ep
+    ep = SP.find_episode(a.ep)
     m = load_metrics(ep)
     if not m.get('video_id'):
         die(f'{a.ep} chưa gắn video — chạy pull hoặc link trước')
@@ -570,6 +590,7 @@ def cmd_stayed(a: argparse.Namespace) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description='Kết nối kênh YouTube (chỉ đọc) — lấy số liệu cho từng tập')
+    ap.add_argument('--project', help='mã dự án (projects/<id>) — bỏ trống: auth dùng dự án đang chọn, pull/status chạy mọi dự án bật analytics')
     sub = ap.add_subparsers(dest='cmd', required=True)
     p = sub.add_parser('auth', help='đăng nhập Google một lần')
     p.add_argument('--timeout', type=int, default=600, help='số giây chờ đăng nhập (mặc định 600)')
@@ -588,7 +609,33 @@ def main() -> None:
     p.set_defaults(fn=cmd_stayed)
     a = ap.parse_args()
     try:
-        a.fn(a)
+        if a.cmd in ('link', 'stayed'):
+            a.fn(a)  # tự biết dự án từ mã tập
+        elif a.cmd == 'auth':
+            pid = a.project or SP.current_project()
+            if not pid:
+                die('Có nhiều dự án — ghi rõ: uv run pipelines/yt_analytics.py --project <id> auth')
+            use_project(pid)
+            a.fn(a)
+        else:
+            if a.project:
+                pids = [a.project]
+            elif a.cmd == 'pull' and a.ep:
+                pids = sorted({SP.project_of(SP.find_episode(e)) for e in a.ep})
+            else:
+                pids = analytics_projects()
+            if not pids:
+                die('Chưa dự án nào bật youtube.analytics trong project.json')
+            all_eps = list(getattr(a, 'ep', []) or [])
+            for i, pid in enumerate(pids):
+                use_project(pid)
+                if len(pids) > 1:
+                    print(f'{"" if i == 0 else chr(10)}══ Dự án {pid} ══')
+                if all_eps:
+                    a.ep = [e for e in all_eps if SP.project_of(SP.find_episode(e)) == pid]
+                a.fn(a)
+    except SP.StudioPathError as e:
+        die(str(e), 2)
     except ApiError as e:
         hint = ''
         if e.status == 403 and ('has not been used' in e.message or 'disabled' in e.message):

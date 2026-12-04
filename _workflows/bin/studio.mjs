@@ -9,6 +9,7 @@
 // =============================================================================
 import fs from 'node:fs';
 import path from 'node:path';
+import * as P from '../lib/paths.mjs';
 
 const FPS = 30;
 const DEFAULT_RATE_SPS = 3.8; // âm tiết/giây — hiệu chỉnh bằng speech_rate_sps trong brief
@@ -21,7 +22,7 @@ const GATE_FILES = {
   G1: '01_research_or_dna.md',
   G2: '02_script_voice.md',
   G3: '03_storyboard.json',
-  G4: null, // bản dựng — theo dõi trong STATUS.md
+  G4: null, // bản dựng — theo dõi trong STATUS.md của dự án chứa tập
   G5: '04_youtube_seo.md',
 };
 
@@ -45,7 +46,8 @@ const writeJson = (p, obj) => fs.writeFileSync(p, JSON.stringify(obj, null, 2) +
 const r3 = (x) => Math.round(x * 1000) / 1000;
 const clen = (s) => [...String(s).normalize('NFC')].length; // số ký tự (code point)
 const norm = (s) => String(s).normalize('NFC').toLowerCase();
-const today = () => new Date().toISOString().slice(0, 10);
+// Ngày theo giờ máy (Việt Nam), không theo UTC — sau 0 giờ VN mà trước 7 giờ, UTC vẫn là hôm qua
+const today = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); };
 
 function fmtTs(sec) {
   const s = Math.floor(sec + 1e-9);
@@ -711,34 +713,124 @@ function cmdGate(epDir, flags) {
   }
 }
 
-const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy từ thư mục gốc dự án)
+// ------------------------------------------------------ dự án & đường dẫn ---
+// <tập> ở mọi lệnh = mã tập (vd ep08_nhu_nguyet) HOẶC đường dẫn thư mục tập.
+function epDirArg(arg) {
+  if (!arg) return arg; // để lệnh tự in cách dùng
+  try { return P.rel(P.resolveEpisode(arg).dir); } catch (e) { die(e.message); }
+}
+function epFileArg(arg, name) {
+  if (!arg) return arg;
+  try { return P.rel(P.resolveEpisodeFile(arg, name)); } catch (e) { die(e.message); }
+}
 
+function cmdWhere(arg, flags) {
+  if (!arg) die('Cách dùng: where <mã_tập> [--project]');
+  let hit;
+  try { hit = P.resolveEpisode(arg); } catch (e) { die(e.message); }
+  if (flags.project) {
+    if (!hit.project) die(`${arg} không nằm trong projects/<dự_án>/episodes/`);
+    out(P.rel(P.projectDir(hit.project)));
+  } else out(P.rel(hit.dir));
+}
+
+// Tạo tập: chép khuôn _workflows/templates/episode → projects/<dự_án>/episodes/<ep_id>
+function cmdNewEp(epId, flags) {
+  if (!epId) die('Cách dùng: new-ep <ep_id> [--project <mã_dự_án>] [--dry]');
+  if (!P.EP_ID_RE.test(epId)) die(`Mã tập "${epId}" sai mẫu ^ep[0-9]{2,3}_[a-z0-9_]+$ (chữ thường, không dấu, gạch dưới — vd ep10_tran_thu_do)`);
+  const project = flags.project || P.currentProject();
+  if (!project) die('Có nhiều dự án mà chưa chọn — ghi --project <mã> hoặc chạy: studio.mjs project <mã>');
+  let pdir;
+  try { pdir = P.projectDir(project); } catch (e) { die(e.message); }
+  const pj = P.loadProject(project);
+  if (pj.gate?.status !== 'approved') die(`Dự án ${project} chưa duyệt P0 (hồ sơ dự án, đang: ${pj.gate?.status ?? 'chưa có project.json'}) — chủ kênh duyệt: /approve ${project} P0`, 3);
+  if (pj.status === 'archived') die(`Dự án ${project} đã lưu trữ (status: archived) — không tạo tập mới`);
+  const dup = P.listEpisodes().find((e) => e.id === epId);
+  if (dup) die(`Mã tập ${epId} đã có ở dự án ${dup.project}: ${P.rel(dup.dir)}`);
+  const num = epId.match(/^ep(\d+)_/)[1];
+  const sameNum = P.listEpisodes(project).filter((e) => e.id.startsWith(`ep${num}_`));
+  if (sameNum.length) warn(`Số ep${num} đã được dùng trong ${project}: ${sameNum.map((e) => e.id).join(', ')}`);
+  const tpl = path.join(P.ROOT, '_workflows', 'templates', 'episode');
+  const dest = path.join(pdir, 'episodes', epId);
+  if (flags.dry) { out(`(thử) sẽ tạo ${P.rel(dest)} từ ${P.rel(tpl)}`); return; }
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  fs.cpSync(tpl, dest, { recursive: true });
+  for (const d of ['assets/voice', 'assets/broll', 'assets/sfx', 'assets/music', 'assets/thumbnails', 'raw_ref', 'renders']) fs.mkdirSync(path.join(dest, d), { recursive: true });
+  const schemaRel = path.relative(dest, path.join(P.ROOT, '_workflows', 'schemas')).split(path.sep).join('/');
+  for (const f of fs.readdirSync(dest).filter((x) => /\.(md|json)$/.test(x))) {
+    const p = path.join(dest, f);
+    let t = fs.readFileSync(p, 'utf8').replaceAll('ep00_template', epId).replaceAll('{{CREATED}}', today());
+    t = t.replace(/"\$schema":\s*"[^"]*\/schemas\//, `"$schema": "${schemaRel}/`);
+    fs.writeFileSync(p, t, 'utf8');
+  }
+  const left = fs.readdirSync(dest).filter((x) => /\.(md|json)$/.test(x)).filter((x) => /ep00_template|\{\{CREATED\}\}/.test(fs.readFileSync(path.join(dest, x), 'utf8')));
+  if (left.length) bad(`còn sót chỗ giữ chỗ trong: ${left.join(', ')}`);
+  ok(`Đã tạo ${P.rel(dest)} (dự án ${project}${pj.name ? ' — ' + pj.name : ''})`);
+  out(`  STATUS của dự án: ${P.rel(P.statusFile(project))}`);
+}
+
+function cmdProjects() {
+  const cur = P.currentProject();
+  const ids = P.listProjects();
+  if (!ids.length) { out('Chưa có dự án nào trong projects/ — tạo bằng /new-project'); return; }
+  for (const id of ids) {
+    const pj = P.loadProject(id);
+    const n = P.listEpisodes(id).length;
+    out(`${id === cur ? '▶' : ' '} ${id.padEnd(24)} ${String(pj.name ?? '').padEnd(24)} ${n} tập · ${(pj.formats ?? []).join(', ') || '—'}`);
+  }
+  out(cur ? `Dự án đang chọn: ${cur}` : 'Chưa chọn dự án — chạy: studio.mjs project <mã_dự_án>');
+}
+
+function cmdProject(id) {
+  if (!id) {
+    const cur = P.currentProject();
+    out(cur ? `${cur}  →  ${P.rel(P.projectDir(cur))}` : 'Chưa chọn dự án (có nhiều dự án) — chạy: studio.mjs project <mã_dự_án>');
+    return;
+  }
+  try { P.setCurrentProject(id); } catch (e) { die(e.message); }
+  out(`✓ Dự án đang chọn: ${id}`);
+}
+
+const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy từ thư mục gốc dự án)
+<tập> = mã tập (vd ep08_nhu_nguyet_nam_quoc_son_ha) hoặc đường dẫn thư mục tập. Mã tập là duy nhất trong cả xưởng.
+
+  Dự án & đường dẫn
+  projects                                    Liệt kê dự án con (▶ = đang chọn)
+  project [mã_dự_án]                          Xem / chọn dự án đang làm (lưu .studio/current_project)
+  where <tập> [--project]                     In thư mục tập (hoặc thư mục dự án chứa tập)
+  new-ep <ep_id> [--project <mã>] [--dry]     Tạo tập từ khuôn _workflows/templates/episode (cần P0 đã duyệt, mã tập chưa dùng)
+
+  Kiểm tra & dựng
   validate <file.json> [...]                  Kiểm JSON theo "$schema" + kiểm ngữ nghĩa (storyboard/DNA/timing)
-  gate <thư_mục_tập> [--require G1,G2]        Xem trạng thái chốt duyệt G0–G5 (mã thoát 3 nếu chốt bắt buộc chưa duyệt)
-  estimate-timing <thư_mục_tập> [--rate N]    Ước lượng audio_timing.json từ kịch bản (khi chưa thu âm) [--dry] [--force]
-  scaffold-storyboard <thư_mục_tập>           Dựng khung 03_storyboard.json (1 cảnh/khối) khớp audio_timing.json [--outro-sec N] [--force]
-  retime <03_storyboard.json>                 Sau khi tách/gộp cảnh: khớp lại khung hình theo audio_timing.json, đánh số lại S001…
-  chapters <03_storyboard.json> [--json]      Tính chapters YouTube (00:00, ≥ 3 mốc, mỗi chương ≥ 10s)
-  export-prompts <03_storyboard.json>         Xuất 03_broll_prompts.md để copy vào Nano Banana 2 / Veo / Flow
-  merge-prompts <storyboard> <patch.json>     Gộp prompt đã tối ưu (từ agy) vào storyboard — chỉ 3 trường được phép
+  gate <tập> [--require G1,G2]                Xem trạng thái chốt duyệt G0–G5 (mã thoát 3 nếu chốt bắt buộc chưa duyệt)
+  estimate-timing <tập> [--rate N]            Ước lượng audio_timing.json từ kịch bản (khi chưa thu âm) [--dry] [--force]
+  scaffold-storyboard <tập>                   Dựng khung 03_storyboard.json (1 cảnh/khối) khớp audio_timing.json [--outro-sec N] [--force]
+  retime <storyboard|tập>                     Sau khi tách/gộp cảnh: khớp lại khung hình theo audio_timing.json, đánh số lại S001…
+  chapters <storyboard|tập> [--json]          Tính chapters YouTube (00:00, ≥ 3 mốc, mỗi chương ≥ 10s)
+  export-prompts <storyboard|tập>             Xuất 03_broll_prompts.md để copy vào Nano Banana 2 / Veo / Flow
+  merge-prompts <storyboard|tập> <patch.json> Gộp prompt đã tối ưu (từ agy) vào storyboard — chỉ 3 trường được phép
   overlap <kịch_bản.md> <transcript> [--n 8]  Tìm chuỗi ≥ n âm tiết trùng transcript video mẫu (chống đạo lời thoại)
-  seo-check <04_youtube_seo.md>               Đếm ký tự tiêu đề/mô tả/tags, kiểm chapters, hashtag, chữ thumbnail
+  seo-check <04_youtube_seo.md|tập>           Đếm ký tự tiêu đề/mô tả/tags, kiểm chapters, hashtag, chữ thumbnail
 `;
 
 // --------------------------------------------------------------- main ---
 const [cmd, ...rest] = process.argv.slice(2);
 const { pos, flags } = parseArgs(rest);
 switch (cmd) {
+  case 'projects': cmdProjects(); break;
+  case 'project': cmdProject(pos[0]); break;
+  case 'where': cmdWhere(pos[0], flags); break;
+  case 'new-ep': cmdNewEp(pos[0], flags); break;
   case 'validate': cmdValidate(pos); break;
-  case 'gate': cmdGate(pos[0], flags); break;
-  case 'estimate-timing': cmdEstimateTiming(pos[0], flags); break;
-  case 'scaffold-storyboard': cmdScaffold(pos[0], flags); break;
-  case 'retime': cmdRetime(pos[0]); break;
-  case 'chapters': cmdChapters(pos[0], flags); break;
-  case 'export-prompts': cmdExportPrompts(pos[0], flags); break;
-  case 'merge-prompts': cmdMergePrompts(pos[0], pos[1]); break;
+  case 'gate': cmdGate(epDirArg(pos[0]), flags); break;
+  case 'estimate-timing': cmdEstimateTiming(epDirArg(pos[0]), flags); break;
+  case 'scaffold-storyboard': cmdScaffold(epDirArg(pos[0]), flags); break;
+  case 'retime': cmdRetime(epFileArg(pos[0], '03_storyboard.json')); break;
+  case 'chapters': cmdChapters(epFileArg(pos[0], '03_storyboard.json'), flags); break;
+  case 'export-prompts': cmdExportPrompts(epFileArg(pos[0], '03_storyboard.json'), flags); break;
+  case 'merge-prompts': cmdMergePrompts(epFileArg(pos[0], '03_storyboard.json'), pos[1]); break;
   case 'overlap': cmdOverlap(pos[0], pos[1], flags); break;
-  case 'seo-check': cmdSeoCheck(pos[0], flags); break;
+  case 'seo-check': cmdSeoCheck(epFileArg(pos[0], '04_youtube_seo.md'), flags); break;
   case undefined: case 'help': case '--help': case '-h': out(HELP); break;
   default: die(`Lệnh không rõ: ${cmd}\n\n${HELP}`);
 }

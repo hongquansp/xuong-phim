@@ -20,7 +20,9 @@ $ARGUMENTS
    Không khớp → `MODEL` rỗng (`agy_run.sh` tự chọn model mạnh nhất hiện có: **Carbon high** nếu tài khoản gói Ultra, không thì **Hydrogen high**), `YÊU CẦU` = toàn bộ `<dau_vao>`.
 3. **Không tự đoán ID model.** Việc ánh xạ tên gọi tắt → ID thật do `_workflows/bin/agy_run.sh` làm, dựa trên kết quả `agy models`.
 
-## 2. Ghi STATUS.md trước khi giao (mục 9.3 `PROJECT_RULES.md`)
+## 2. Ghi STATUS.md trước khi giao (mục 9.3 `STUDIO_RULES.md`)
+
+Việc thuộc một tập/dự án → ghi vào `projects/<dự_án>/STATUS.md` (`node _workflows/bin/studio.mjs where <ep_id> --project`); việc chung của xưởng → `STATUS.md` ở gốc.
 
 - Câu hỏi nhanh, không tạo/sửa file → không cần ghi.
 - Tạo/sửa file → thêm một dòng tác vụ (ID `T-xxx` kế tiếp), Phụ trách `Antigravity`, `🔄 Đang làm`, ghi chú `giao qua /agy · model <MODEL hoặc mặc định>`.
@@ -54,5 +56,5 @@ AGY_PROMPT_EOF
   1. Tóm tắt câu trả lời của Antigravity (dòng `[agy_run] model=…` cho biết model thật đã dùng).
   2. Liệt kê file đã tạo/sửa — kiểm thực tế: `find . -type f -newer "<scratchpad>/agy_mark" -not -path './.git/*' -not -path '*/node_modules/*'`. Đọc lại các file đó.
   3. File JSON → `node _workflows/bin/studio.mjs validate <file>`.
-  4. Chỉ ra điểm nào trái `PROJECT_RULES.md` (file ngoài phạm vi được giao, `gate_status: approved` do agent tự đặt, URL/số liệu đáng ngờ…).
-  5. Cập nhật dòng `STATUS.md` ở bước 2 (`✅ Xong` hoặc `👀 Chờ duyệt`) và thêm Nhật ký: `- <ngày> · Claude (giao Antigravity, <model>) · <việc đã làm>`.
+  4. Chỉ ra điểm nào trái `STUDIO_RULES.md` hoặc `rules.md` của dự án (file ngoài phạm vi được giao, `gate_status: approved` do agent tự đặt, URL/số liệu đáng ngờ…).
+  5. Cập nhật dòng `STATUS.md` (đúng bảng đã chọn ở bước 2) (`✅ Xong` hoặc `👀 Chờ duyệt`) và thêm Nhật ký: `- <ngày> · Claude (giao Antigravity, <model>) · <việc đã làm>`.

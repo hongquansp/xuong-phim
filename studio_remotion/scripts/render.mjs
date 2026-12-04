@@ -2,18 +2,20 @@
 // =============================================================================
 // render.mjs — Xem trước / chụp ảnh kiểm / render một tập từ 03_storyboard.json
 //
-//   node scripts/render.mjs <ep_id>                 bản nháp → episodes/<ep_id>/renders/<ep_id>_draft_vN.mp4
+//   node scripts/render.mjs <ep_id>                 bản nháp → <thư mục tập>/renders/<ep_id>_draft_vN.mp4
 //   node scripts/render.mjs <ep_id> --final         bản cuối (đủ điều kiện mới chạy) → <ep_id>_vN.mp4 + _master.mp4 (-14 LUFS)
 //   node scripts/render.mjs <ep_id> --stills        ảnh kiểm: đầu mỗi chương + cảnh số liệu/so sánh/danh sách
 //   node scripts/render.mjs <ep_id> --still 120     ảnh kiểm tại một khung
 //   node scripts/render.mjs <ep_id> --studio        mở Remotion Studio để xem trước
 //
-// Asset đọc thẳng từ episodes/<ep_id>/assets/ (--public-dir), không sao chép.
+// Thư mục tập = projects/<dự_án>/episodes/<ep_id>/ (tìm qua _workflows/lib/paths.mjs).
+// Asset đọc thẳng từ <thư mục tập>/assets/ (--public-dir), không sao chép.
 // =============================================================================
 import {spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {resolveEpisode} from '../../_workflows/lib/paths.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const STUDIO = path.resolve(HERE, '..');
@@ -34,7 +36,12 @@ const opt = (k) => {
 const ep = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--still');
 if (!ep) die('Cách dùng: node scripts/render.mjs <ep_id> [--final | --stills | --still <khung> | --studio]', 2);
 
-const epDir = path.join(ROOT, 'episodes', ep);
+let epDir;
+try {
+  epDir = resolveEpisode(ep).dir;
+} catch (e) {
+  die(e.message);
+}
 const sbP = path.join(epDir, '03_storyboard.json');
 if (!fs.existsSync(sbP)) die(`Không thấy ${sbP}`);
 

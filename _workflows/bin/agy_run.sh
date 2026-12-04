@@ -84,9 +84,9 @@ resolve_model() {
 }
 
 HEADER='[ĐIỀU PHỐI] Tác vụ do Claude Code giao, chạy headless (agy -p).
-- Đọc PROJECT_RULES.md trước khi làm (GEMINI.md đã được nạp). Nếu được giao một skill, đọc TOÀN BỘ file skill trước khi làm.
-- KHÔNG sửa STATUS.md — Claude là người điều phối và sẽ cập nhật.
-- KHÔNG sửa PROJECT_RULES.md, CLAUDE.md, GEMINI.md, _workflows/, .claude/, episodes/_template/.
+- Đọc STUDIO_RULES.md trước khi làm (GEMINI.md đã được nạp). Tác vụ thuộc một tập (projects/<dự_án>/episodes/<ep_id>/) → đọc thêm project.json và rules.md của dự án đó; luật dự án chỉ thêm/siết, không nới luật chung. Nếu được giao một skill, đọc TOÀN BỘ file skill trước khi làm.
+- KHÔNG sửa bất kỳ STATUS.md nào (của xưởng hay của dự án) — Claude là người điều phối và sẽ cập nhật.
+- KHÔNG sửa STUDIO_RULES.md, CLAUDE.md, GEMINI.md, _workflows/, formats/, .claude/, project.json và rules.md của dự án.
 - KHÔNG đặt gate_status: approved. Chỉ ghi vào đúng các file đầu ra được chỉ định.
 - Không chạy được lệnh shell trong phiên này: bước nào cần lệnh (vd studio.mjs validate) thì ghi rõ "chưa chạy được" — Claude sẽ kiểm.
 - Không hỏi lại được: thiếu thông tin thì chọn giả định hợp lý và ghi rõ.
@@ -117,7 +117,7 @@ if [ "$DRY" -eq 1 ]; then printf '%s\n' "$FINAL"; exit 0; fi
 TMPD="${AGY_RUN_TMP:-$(mktemp -d)}"; mkdir -p "$TMPD"
 SNAP="$TMPD/protected_$(date +%Y%m%d_%H%M%S).tar"
 PROTECTED=()
-for p in STATUS.md PROJECT_RULES.md CLAUDE.md GEMINI.md .gitignore .gitattributes _workflows .claude episodes/_template; do
+for p in STATUS.md STUDIO_RULES.md CLAUDE.md GEMINI.md .gitignore .gitattributes studio.config.json _workflows formats .claude          projects/*/STATUS.md projects/*/project.json projects/*/rules.md; do
   [ -e "$p" ] && PROTECTED+=("$p")
 done
 [ "${#PROTECTED[@]}" -gt 0 ] && tar -cf "$SNAP" "${PROTECTED[@]}" 2>/dev/null

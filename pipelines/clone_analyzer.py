@@ -8,7 +8,7 @@
 """
 clone_analyzer.py — Bóc tách cơ học video mẫu (chế độ A, skill 01).
 
-    uv run pipelines/clone_analyzer.py --url <youtube_url> --out episodes/<ep_id>/raw_ref
+    uv run pipelines/clone_analyzer.py --url <youtube_url> --out projects/<dự_án>/episodes/<ep_id>/raw_ref
 
 Kết quả trong --out (thư mục raw_ref/ — không commit):
     source.mp4                video tải về (mặc định ≤ 720p — đủ cho phân tích)
@@ -213,7 +213,7 @@ def silence_ratio(video: Path, duration: float) -> float | None:
 def main() -> None:
     ap = argparse.ArgumentParser(description="Bóc tách cơ học video mẫu YouTube")
     ap.add_argument("--url", required=True)
-    ap.add_argument("--out", required=True, help="Thư mục raw_ref của tập, vd episodes/ep01_x/raw_ref")
+    ap.add_argument("--out", required=True, help="Thư mục raw_ref của tập — lấy bằng: node _workflows/bin/studio.mjs where <ep_id> → <thư mục>/raw_ref")
     ap.add_argument("--max-height", type=int, default=720)
     ap.add_argument("--threshold", type=float, default=27.0, help="Ngưỡng ContentDetector (thấp = nhạy hơn)")
     ap.add_argument("--keyframe-width", type=int, default=480)

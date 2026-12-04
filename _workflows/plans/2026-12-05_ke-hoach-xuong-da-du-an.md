@@ -1,16 +1,16 @@
 ---
 file: ke-hoach-xuong-da-du-an
-status: review            # review | approved | changes_requested — chỉ chủ kênh duyệt
+status: approved          # review | approved | changes_requested — chỉ chủ kênh duyệt
 author: Claude
 created: 2026-12-05
-approved_by: null
-approved_at: null
-notes: ""
+approved_by: Chủ kênh
+approved_at: 2026-12-05
+notes: "Chủ kênh duyệt bằng lời 2026-12-05 (Claude ghi): 'Duyệt hết theo đề xuất · ep01_mui_mua xoá đi nhé · Dự án thử thứ hai thì sau tôi tự quyết. Có thể sau build ra tool thì tôi qua tool làm nhiều hơn' → D4 đổi thành XÓA ep01_mui_mua; D6 hoãn, chủ kênh tự quyết."
 ---
 
 # Kế hoạch: Xưởng phim đa dự án → tool
 
-> **Chờ chủ kênh duyệt.** Chưa file nào trong dự án bị đổi theo kế hoạch này. Các điểm cần bạn quyết nằm ở **mục 10**. Bạn duyệt cả bản, duyệt từng điểm, hoặc ghi ý kiến vào `notes` ở đầu file.
+> **Đã duyệt 2026-12-05** (xem `notes` ở đầu file). Thực hiện: việc T-024 trong `STATUS.md`. Đoạn dưới giữ nguyên văn bản đã duyệt. Các điểm cần bạn quyết nằm ở **mục 10**. Bạn duyệt cả bản, duyệt từng điểm, hoặc ghi ý kiến vào `notes` ở đầu file.
 
 ## 0. Tóm tắt
 

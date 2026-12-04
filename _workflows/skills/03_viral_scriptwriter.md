@@ -1,10 +1,12 @@
 # Skill 03 — Biên kịch thu âm cuốn hút (Viral Scriptwriter)
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 | | |
 |---|---|
 | **Người thực thi** | Claude Code |
 | **Gọi bởi** | `/make-script <ep_id>` |
-| **Đầu ra** | `episodes/<ep_id>/02_script_voice.md` |
+| **Đầu ra** | `<thư_mục_tập>/02_script_voice.md` |
 | **Chốt sau đó** | **G2 — bắt buộc duyệt trước khi thu âm** |
 
 ## Mục tiêu
@@ -17,9 +19,9 @@ Viết một kịch bản **để nghe**, không phải để đọc: người x
 
 | # | Kiểm tra | Không đạt thì |
 |---|---|---|
-| 0.1 | `studio.mjs gate episodes/<ep_id> --require G0,G1` thoát mã 0 | Dừng, báo chủ kênh chốt nào chưa duyệt |
+| 0.1 | `studio.mjs gate <ep_id> --require G0,G1` thoát mã 0 | Dừng, báo chủ kênh chốt nào chưa duyệt |
 | 0.2 | Đọc đủ: brief (00), hồ sơ (01), DNA (`dna_file` trong 01 hoặc `dna_ref` trong brief) nếu có | Thiếu DNA không sao — dùng khung mặc định (Bước 3) |
-| 0.3 | Giọng điệu, xưng hô, CTA: lấy từ brief, rồi tới mục 1 `PROJECT_RULES.md` | Cả hai đều trống → **hỏi chủ kênh** trước khi viết (không tự bịa giọng kênh) |
+| 0.3 | Giọng điệu, xưng hô, CTA: lấy từ brief, rồi tới hồ sơ kênh `project.json` của dự án (`channel.*`) | Cả hai đều trống → **hỏi chủ kênh** trước khi viết (không tự bịa giọng kênh) |
 | 0.4 | `target_duration_sec` có trong brief | Không có → hỏi chủ kênh |
 | 0.5 | `02_script_voice.md` đã có nội dung thật (không còn `[VÍ DỤ]`) và `gate_status` ≠ `draft` | Hỏi chủ kênh: viết lại từ đầu hay sửa bản hiện có |
 
@@ -30,7 +32,7 @@ Viết ra (điền vào mục "Lời hứa & thông điệp"):
 - **Thông điệp cốt lõi:** 1 câu duy nhất.
 - **Hành trình cảm xúc:** vd *tò mò → bất ngờ → lo lắng → nhẹ nhõm → muốn hành động*.
 
-**Shorts tạo mới:** áp dụng mục 6.1 [PROJECT_RULES.md](../../PROJECT_RULES.md). Chỉ chọn **một lời hứa chính**; nếu tiêu đề dự kiến hỏi về tác giả bài thơ thì hook phải mở đúng câu hỏi đó, không dẫn sang một câu chuyện chiến thuật khác rồi đến cuối mới nhắc tác giả.
+**Shorts tạo mới:** áp dụng mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md). Chỉ chọn **một lời hứa chính**; nếu tiêu đề dự kiến hỏi về tác giả bài thơ thì hook phải mở đúng câu hỏi đó, không dẫn sang một câu chuyện chiến thuật khác rồi đến cuối mới nhắc tác giả.
 
 ## Bước 2 — Ngân sách lời
 
@@ -131,7 +133,7 @@ Luật hook:
 Nếu có `raw_ref/transcript.txt`:
 
 ```bash
-node _workflows/bin/studio.mjs overlap episodes/<ep_id>/02_script_voice.md episodes/<ep_id>/raw_ref/transcript.txt --n 8
+node _workflows/bin/studio.mjs overlap <thư_mục_tập>/02_script_voice.md <thư_mục_tập>/raw_ref/transcript.txt --n 8
 ```
 
 Phải **0 đoạn trùng**. Có trùng → viết lại khối đó bằng ý và lời của mình, chạy lại. Không có transcript → ghi rõ trong bàn giao rằng chưa kiểm được trùng lặp.
@@ -140,12 +142,12 @@ Phải **0 đoạn trùng**. Có trùng → viết lại khối đó bằng ý v
 
 - **Giữa video:** nhẹ, đặt ngay sau mini-payoff đầu tiên, gắn với giá trị ("nếu thấy phép thử này hữu ích…").
 - **Cuối video:** dẫn sang video kế tiếp với một lý do cụ thể; khối cuối dài đủ **5–20 giây** cho màn hình kết thúc.
-- Dùng CTA chuẩn của kênh (mục 1 `PROJECT_RULES.md`) nếu đã có.
+- Dùng CTA chuẩn của kênh (hồ sơ kênh `project.json` của dự án (`channel.*`)) nếu đã có.
 
 ## Bước 11 — Đo & tinh chỉnh
 
 ```bash
-node _workflows/bin/studio.mjs estimate-timing episodes/<ep_id> --dry
+node _workflows/bin/studio.mjs estimate-timing <ep_id> --dry
 ```
 
 - Lệch mục tiêu > ±10% → cắt/thêm nội dung (không chỉnh tốc độ đọc để ăn gian).
@@ -155,7 +157,7 @@ node _workflows/bin/studio.mjs estimate-timing episodes/<ep_id> --dry
 
 Ghi `02_script_voice.md` theo đúng khuôn (bảng cột: `ID | Chương | Thoại đọc | Gợi ý hình ảnh | Chữ trên màn hình | Ghi chú`; ID `B01…` liên tục; không ký tự `|` hay xuống dòng trong ô; xóa mọi `[VÍ DỤ]`). Frontmatter: `gate_status: review`, `produced_by: Claude (skill 03)`, `dna_ref`, `updated`.
 
-**Có phụ đề từng cụm** (brief `voice: tts`): ghi thêm `episodes/<ep_id>/subtitle_compounds.txt` — mỗi dòng một từ ghép / tên riêng / cụm cố định có trong cột Thoại đọc mà phụ đề **không được ngắt đôi** (vd `hạm đội`, `Trần Hưng Đạo`, `chìm nghỉm`; cụm dài nhất 4 âm tiết). `audio_sync.py` dùng file này để đánh dấu `join_next` (xem `pipelines/README.md`). Sửa lời kịch bản thì cập nhật file này.
+**Có phụ đề từng cụm** (brief `voice: tts`): ghi thêm `<thư_mục_tập>/subtitle_compounds.txt` — mỗi dòng một từ ghép / tên riêng / cụm cố định có trong cột Thoại đọc mà phụ đề **không được ngắt đôi** (vd `hạm đội`, `Trần Hưng Đạo`, `chìm nghỉm`; cụm dài nhất 4 âm tiết). `audio_sync.py` dùng file này để đánh dấu `join_next` (xem `pipelines/README.md`). Sửa lời kịch bản thì cập nhật file này.
 
 Đánh dấu **từng ô** của mục "Tự kiểm" sau khi thật sự kiểm — ô nào không đạt thì sửa, không được đánh dấu bừa.
 

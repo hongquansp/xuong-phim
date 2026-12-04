@@ -1,4 +1,4 @@
-# templates_dna/ — Thư viện DNA video
+# templates_dna/ — Thư viện DNA video (dùng chung mọi dự án)
 
 Mỗi file JSON ở đây là **công thức nhịp độ & bố cục** bóc tách từ một video thành công (skill 01). DNA ghi lại **cách làm**, không chứa lời thoại hay tài sản của video gốc, nên tái sử dụng được cho nhiều tập.
 
@@ -23,7 +23,9 @@ Mỗi file JSON ở đây là **công thức nhịp độ & bố cục** bóc t�
 
 | File | Ngách | Định dạng | Video nguồn | Tin cậy | Đã dùng ở tập |
 |---|---|---|---|---|---|
-| [dna_khampha_doi_goc_nhin_short.json](dna_khampha_doi_goc_nhin_short.json) | Khám phá / "đổi góc nhìn" | Short 54 s | [Hà Mã Nũng Nịu](https://www.youtube.com/shorts/_nM_kaAX28Q) · 19,8 triệu lượt xem | high | ep01_mui_mua *(✅ G1 duyệt 2026-11-26)* |
+| [dna_khampha_doi_goc_nhin_short.json](dna_khampha_doi_goc_nhin_short.json) | Khám phá / "đổi góc nhìn" | Short 54 s | [Hà Mã Nũng Nịu](https://www.youtube.com/shorts/_nM_kaAX28Q) · 19,8 triệu lượt xem | high | ep01_mui_mua *(✅ G1 duyệt 2026-11-26 — tập đã xóa 2026-12-05 theo yêu cầu chủ kênh; DNA vẫn dùng được)* |
 | [dna_kechuyen_nghichly_nhanvat_short.json](dna_kechuyen_nghichly_nhanvat_short.json) | Kể chuyện cơ chế qua nhân vật (lịch sử / khoa học) | Short 65 s | [Ricks Clips](https://www.youtube.com/shorts/7xS87iActkU) · 31,8 triệu lượt xem | medium | ep02_coc_bach_dang *(⏳ chờ G1)* |
 
-**Tài liệu kèm thư viện** (không phải DNA): [khảo sát kênh Ricks Clips](2026-11-27_khao-sat-ricks-clips.md) · [khảo sát giờ đăng Shorts kênh Việt](2026-11-28_khao-sat-gio-dang-shorts-vn.md) · [kinh thánh nhân vật `char_lichsu_dong_ho_2d`](char_lichsu_dong_ho_2d.md) *(chờ chủ kênh duyệt)*
+**Tài liệu chung kèm thư viện** (không phải DNA): [khảo sát giờ đăng Shorts kênh Việt](2026-11-28_khao-sat-gio-dang-shorts-vn.md).
+
+**Đã chuyển về dự án Mèo Ham Học (2026-12-05):** [khảo sát kênh Ricks Clips](../projects/meo_ham_hoc/research/2026-11-27_khao-sat-ricks-clips.md) · [kinh thánh nhân vật `char_lichsu_dong_ho_2d`](../projects/meo_ham_hoc/characters/char_lichsu_dong_ho_2d.md) *(chờ chủ kênh duyệt)* — tài sản riêng của kênh nằm trong `projects/<dự_án>/`, thư viện này chỉ giữ thứ dùng chung.

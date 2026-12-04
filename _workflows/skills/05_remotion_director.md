@@ -1,11 +1,13 @@
 # Skill 05 — Đạo diễn Remotion (Remotion Director)
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 | | |
 |---|---|
 | **Người thực thi** | Claude Code |
 | **Gọi bởi** | `/render <ep_id> [--final]` (sau G3 + asset đã tạo; bản nháp chạy được sớm hơn để xem trước) |
 | **Đầu vào** | `03_storyboard.json` (G3 đã duyệt, `timing_source: measured` cho bản cuối), `audio_timing.json`, `assets/` |
-| **Đầu ra** | Component trong `studio_remotion/src/`, bản render `episodes/<ep_id>/renders/<ep_id>_v<N>.mp4` |
+| **Đầu ra** | Component trong `studio_remotion/src/`, bản render `<thư_mục_tập>/renders/<ep_id>_v<N>.mp4` |
 | **Chốt sau đó** | G4 — chủ kênh duyệt bản dựng |
 
 ## Mục tiêu
@@ -18,7 +20,7 @@ Dựng video **hoàn toàn bằng code, từ storyboard**: mỗi `template_type`
 
 | # | Kiểm tra | Không đạt thì |
 |---|---|---|
-| 0.1 | `studio.mjs gate episodes/<ep_id> --require G3` thoát mã 0 | Dừng |
+| 0.1 | `studio.mjs gate <ep_id> --require G3` thoát mã 0 | Dừng |
 | 0.2 | `studio.mjs validate …/03_storyboard.json` ĐẠT | Dừng, sửa storyboard (skill 04) |
 | 0.3 | `timing_source: measured` | `estimated` → chỉ được render **bản nháp** (gắn chữ "NHÁP – TIMING ƯỚC LƯỢNG" ở góc) |
 | 0.4 | Mọi `asset.file` tồn tại trên đĩa, `asset.status` ∈ {generated, approved} | Thiếu → cảnh đó hiện `<Placeholder>`; **bản cuối phải 0 placeholder** |
@@ -42,7 +44,7 @@ studio_remotion/src/
 ```
 
 - `calculateMetadata`: `durationInFrames = props.audio.total_frames`, `width/height` lấy từ storyboard.
-- Storyboard truyền vào bằng `--props=../episodes/<ep_id>/03_storyboard.json`. **Không** sao chép số liệu timeline vào code.
+- Storyboard truyền vào bằng `--props=../<thư_mục_tập>/03_storyboard.json`. **Không** sao chép số liệu timeline vào code.
 - Asset được đồng bộ sang `public/ep/<ep_id>/` (không commit) bằng script `sync` trước khi xem/render.
 
 ## Bước 2 — Bảng ánh xạ `template_type` → Component
@@ -118,12 +120,12 @@ Luôn qua `scripts/render.mjs` (tự validate storyboard, nạp asset bằng `--
 ```bash
 cd studio_remotion
 npm run check                                   # tsc --noEmit
-node scripts/render.mjs <ep_id> --stills        # ảnh kiểm → episodes/<ep_id>/renders/stills/
+node scripts/render.mjs <ep_id> --stills        # ảnh kiểm → <thư_mục_tập>/renders/stills/
 node scripts/render.mjs <ep_id>                 # bản nháp
 node scripts/render.mjs <ep_id> --final         # bản cuối + master -14 LUFS (chặn nếu chưa đủ điều kiện)
 ```
 
-- **Chuẩn 3 giây đầu (Shorts tạo mới từ 2026-12-03):** áp dụng mục 6.1 [PROJECT_RULES.md](../../PROJECT_RULES.md), thay yêu cầu cũ bắt buộc cả câu hook và nhãn tên ở khung 0. Xem/nghe riêng đoạn 0–3 s có tiếng, rồi tắt tiếng: hành động rõ từ khung 0; ý gây tò mò nghe trọn mục tiêu ≤ 2 s, chậm nhất 3 s; một lớp chữ chính dễ đọc, khớp lời và không che chủ thể. Kiểm cả đoạn chuyển động, không chỉ ảnh đầu; ghi kết quả thực tế hoặc phần chưa kiểm trong báo cáo G4.
+- **Chuẩn 3 giây đầu (Shorts tạo mới từ 2026-12-03):** áp dụng mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md), thay yêu cầu cũ bắt buộc cả câu hook và nhãn tên ở khung 0. Xem/nghe riêng đoạn 0–3 s có tiếng, rồi tắt tiếng: hành động rõ từ khung 0; ý gây tò mò nghe trọn mục tiêu ≤ 2 s, chậm nhất 3 s; một lớp chữ chính dễ đọc, khớp lời và không che chủ thể. Kiểm cả đoạn chuyển động, không chỉ ảnh đầu; ghi kết quả thực tế hoặc phần chưa kiểm trong báo cáo G4.
 - **Cách dựng bằng template hiện có:** `broll_fullscreen` + phụ đề: `on_screen_text: null`, không thêm `caption` lặp lời, có `words[]` khớp âm thanh. Dùng caption riêng thì `subtitles: false`. Dùng `hook_title` thì giữ headline ngắn, `kicker` tùy chọn, bỏ `sub` nếu làm rối hình; headline vẫn đọc được từ khung 0. Không sửa component chung chỉ để ép các tập cũ theo chuẩn mới.
 - **Ảnh mở:** kiểm khung 0 của mọi bản cuối. Với Shorts mới, đối chiếu thêm hình/chữ ở các nhịp 1 s và 2 s trong đoạn xem trước; ảnh tĩnh chỉ kiểm bố cục, không thay kiểm giọng và chuyển động.
 - **Ảnh kiểm:** đầu mỗi chương + mọi cảnh `hook_title`/`stat_callout`/`split_compare`/`list_reveal`/`timeline` → Claude tự xem ảnh, kiểm chữ tràn, dấu tiếng Việt, safe-area, chữ đè lên mặt người.

@@ -9,15 +9,17 @@ Nghiên cứu chủ đề cho tập:
 $ARGUMENTS
 </dau_vao>
 
+> **Định vị tập** (làm trước mọi bước): `D=$(node _workflows/bin/studio.mjs where <EP>)` = thư mục tập · `P=$(node _workflows/bin/studio.mjs where <EP> --project)` = thư mục dự án chứa tập (có `STATUS.md`, `project.json` hồ sơ kênh, `rules.md` luật riêng). Lệnh báo không thấy tập → dừng, gợi ý `/new-ep`. Bên dưới, `<D>` và `<P>` là hai đường dẫn đó; luật của dự án (`<P>/rules.md`) áp dụng cùng `STUDIO_RULES.md`.
+
 ## 1. Kiểm tra đầu vào
 
 1. `EP` = từ đầu tiên; `MODEL` = từ thứ hai nếu có (tên gọi tắt như `/agy`), không có → model mặc định của agy. Trống → hỏi.
-2. `episodes/<EP>/` tồn tại; `node _workflows/bin/studio.mjs gate episodes/<EP> --require G0` thoát mã 0 — không thì dừng.
+2. `<D>/` tồn tại; `node _workflows/bin/studio.mjs gate <D> --require G0` thoát mã 0 — không thì dừng.
 3. Brief có `topic` hoặc mục "Ý tưởng / câu hỏi trung tâm" — trống → dừng, nhờ chủ kênh bổ sung.
 4. Brief `mode: A` → hỏi xác nhận: chế độ A thường đi `/analyze-sample`; nghiên cứu bổ sung sẽ **ghi đè** `01_research_or_dna.md` nếu file đó đã có PHẦN A. Nếu chủ kênh muốn giữ cả hai → yêu cầu agy ghi PHẦN B vào cuối file, giữ nguyên PHẦN A.
 5. `01_research_or_dna.md` đã `approved` → hỏi có làm lại không (G1 sẽ về `review`).
 
-## 2. Nhận việc trong STATUS.md
+## 2. Nhận việc trong `<P>/STATUS.md`
 
 Dòng `<EP>`: Giai đoạn `Ý tưởng` · Phụ trách `Antigravity` · `🔄 Đang làm` · ghi chú `Nghiên cứu (skill 02) — Claude giao`.
 
@@ -30,11 +32,11 @@ bash _workflows/bin/agy_run.sh -m "<MODEL>" <<'AGY_PROMPT_EOF'
 Thực hiện skill `_workflows/skills/02_deep_topic_research.md` cho tập dưới đây. Đọc TOÀN BỘ file skill trước khi làm, làm đủ mọi bước, kể cả kiểm tra đầu vào (Bước 0) và tự kiểm đầu ra (Bước 12).
 
 - EP_ID: <EP>
-- Brief: episodes/<EP>/00_input_brief.md (đã duyệt G0)
+- Brief: <D>/00_input_brief.md (đã duyệt G0)
 - DNA tham chiếu: <dna_ref trong brief | không có>
 - Hôm nay: <YYYY-MM-DD>
 
-Chỉ tạo/sửa đúng 1 file: episodes/<EP>/01_research_or_dna.md — điền PHẦN B, xóa PHẦN A, gate_status: review.
+Chỉ tạo/sửa đúng 1 file: <D>/01_research_or_dna.md — điền PHẦN B, xóa PHẦN A, gate_status: review.
 AGY_PROMPT_EOF
 ```
 
@@ -48,7 +50,7 @@ AGY_PROMPT_EOF
 4. **Kiểm ngẫu nhiên 2–3 URL** trong B2 (nếu Claude có công cụ đọc web): link sống và nội dung khớp số liệu. URL chết/không khớp → ghi rõ trong báo cáo.
 5. Thiếu nghiêm trọng (vd < 50% số liệu tối thiểu, không có phản biện) → giao agy bổ sung **một lần** với danh sách thiếu.
 
-## 5. STATUS.md & báo cáo
+## 5. `<P>/STATUS.md` & báo cáo
 
 - Dòng `<EP>` → Phụ trách `Chủ kênh` · `👀 Chờ duyệt` · ghi chú `G1: duyệt hồ sơ nghiên cứu → /approve <EP> G1`.
 - Nhật ký: `- <ngày> · Claude (giao Antigravity, <model thật>) · Nghiên cứu chủ đề cho <EP>.`

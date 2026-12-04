@@ -1,12 +1,14 @@
 # pipelines/ — Công cụ Python tự động hóa
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 > **Trạng thái (2026-11-26):** đã cài `uv` 0.13 (Python 3.12 do uv quản lý), `ffmpeg`/`ffprobe` 9.1, `yt-dlp` (kèm bộ giải JS, dùng Node). Hai script dưới đây đã chạy thử đạt.
 > Mỗi script khai báo thư viện ngay trong file (PEP 723) — `uv run` tự cài lần đầu, không cần venv dùng chung.
 
 ## 1. `clone_analyzer.py` — bóc tách cơ học video mẫu (dùng bởi `/analyze-sample`, skill 01)
 
 ```bash
-uv run pipelines/clone_analyzer.py --url <youtube_url> --out episodes/<ep_id>/raw_ref
+uv run pipelines/clone_analyzer.py --url <youtube_url> --out <thư_mục_tập>/raw_ref
 # tùy chọn: --max-height 720 · --threshold 27 (thấp = nhạy cắt cảnh hơn) · --reuse (không tải lại)
 ```
 
@@ -22,12 +24,12 @@ uv run pipelines/clone_analyzer.py --url <youtube_url> --out episodes/<ep_id>/ra
 `mechanical_summary.json` gồm: thông tin video, `chapters` của video mẫu, `shots` (số cảnh, độ dài TB/trung vị, cắt/phút toàn bài và 15 s đầu, `by_segment` theo 0–5–25–50–75–95–100%), `cuts_sec`, `speech` (tốc độ nói, tỉ lệ im lặng), `loudness`, `keyframes[]`, `transcript_file`, `transcript_source`, phiên bản công cụ.
 
 Chưa có: tự chép lời bằng Whisper khi video không có phụ đề (khi đó `transcript_file: null`, skill 01 ghi giới hạn).
-Video mẫu chỉ dùng để phân tích; xóa `raw_ref/` khi tập đã đăng (mục 7 `PROJECT_RULES.md`).
+Video mẫu chỉ dùng để phân tích; xóa `raw_ref/` khi tập đã đăng (mục 7 `STUDIO_RULES.md`).
 
 ## 2. `audio_sync.py` — đo thời lượng giọng đọc thật (dùng bởi `/build-storyboard`, skill 04)
 
 ```bash
-uv run pipelines/audio_sync.py --ep episodes/<ep_id>
+uv run pipelines/audio_sync.py --ep <ep_id>
 # tùy chọn: --gap 0.25 (nghỉ giữa hai khối, giây) · --no-trim · --threshold -45dB
 ```
 
@@ -35,16 +37,16 @@ uv run pipelines/audio_sync.py --ep episodes/<ep_id>
 - Script cắt khoảng lặng đầu/cuối mỗi file, chuẩn hóa 48 kHz mono, nối thành `assets/voice/voice_full.wav` (chèn `--gap` giữa các khối), ghi `audio_timing.json` (`source: "measured"`), đo loudness và **tốc độ đọc thật** (âm tiết/giây — đặt vào `speech_rate_sps` của brief tập sau), rồi tự kiểm schema.
 - Sau đó: `node _workflows/bin/studio.mjs scaffold-storyboard …` (storyboard mới) hoặc `retime …` (storyboard đã có).
 - **Mốc từng từ (phụ đề):** khi có `assets/voice/B01.align.json`… (giọng TTS tạo bằng `elevenlabs_tts.py synth`), script ghi thêm `words[]` cho từng khối — đã dời theo phần cắt lặng đầu, `--tempo` và vị trí khối. Remotion tự hiện phụ đề từng cụm khi có `words[]`. Giọng thu tay chưa có mốc từng từ (cần forced alignment — xem mục 4).
-- **Từ ghép trong phụ đề:** tiếng Việt viết tách âm tiết nên máy không biết "hạm đội" là một từ. Đặt `episodes/<ep_id>/subtitle_compounds.txt` (mỗi dòng một từ ghép/tên riêng, `#` là chú thích — Claude soạn theo kịch bản) → script đánh dấu `join_next` để phụ đề không ngắt đôi từ. Không có file thì phụ đề vẫn chạy, chỉ có thể tách đôi vài từ.
+- **Từ ghép trong phụ đề:** tiếng Việt viết tách âm tiết nên máy không biết "hạm đội" là một từ. Đặt `<thư_mục_tập>/subtitle_compounds.txt` (mỗi dòng một từ ghép/tên riêng, `#` là chú thích — Claude soạn theo kịch bản) → script đánh dấu `join_next` để phụ đề không ngắt đôi từ. Không có file thì phụ đề vẫn chạy, chỉ có thể tách đôi vài từ.
 - **Chưa hỗ trợ:** tự căn một file thu liền với kịch bản — hãy cắt thành từng khối (Audacity/CapCut: đánh dấu rồi xuất từng đoạn).
 
 ## 3. `elevenlabs_tts.py` — giọng đọc AI (khi brief đặt `voice: tts`)
 
 ```bash
 uv run pipelines/elevenlabs_tts.py account | models | voices --lang vi [--gender female]
-uv run pipelines/elevenlabs_tts.py audition --ep episodes/<ep_id> --voices <id>,<owner_id:id>   # file thử → assets/voice/_audition/
-uv run pipelines/elevenlabs_tts.py synth --ep episodes/<ep_id>                                  # B01.mp3… theo tts_* trong brief
-uv run pipelines/audio_sync.py --ep episodes/<ep_id>                                            # rồi đo như giọng thu tay
+uv run pipelines/elevenlabs_tts.py audition --ep <ep_id> --voices <id>,<owner_id:id>   # file thử → assets/voice/_audition/
+uv run pipelines/elevenlabs_tts.py synth --ep <ep_id>                                  # B01.mp3… theo tts_* trong brief
+uv run pipelines/audio_sync.py --ep <ep_id>                                            # rồi đo như giọng thu tay
 ```
 
 - **Key:** biến môi trường `ELEVENLABS_API_KEY`, hoặc dòng `ELEVENLABS_API_KEY=...` trong file `.env` ở gốc dự án (đã gitignore). Script không in key.
@@ -66,17 +68,17 @@ uv run pipelines/audio_sync.py --ep episodes/<ep_id>                            
 
 ## yt_analytics.py — số liệu sau đăng (kết nối kênh, chỉ đọc)
 
-Đọc số liệu YouTube của kênh qua **YouTube Data API v3 + YouTube Analytics API** bằng OAuth, quyền **chỉ đọc** (`yt-analytics.readonly`, `youtube.readonly`). Chỉ dùng thư viện chuẩn Python — không cài thêm gói.
+**Mỗi dự án con là một kênh riêng** (bật `youtube.analytics` trong `project.json`). Đọc số liệu YouTube qua **YouTube Data API v3 + YouTube Analytics API** bằng OAuth, quyền **chỉ đọc** (`yt-analytics.readonly`, `youtube.readonly`). Chỉ dùng thư viện chuẩn Python — không cài thêm gói.
 
 | Lệnh | Việc |
 |---|---|
-| `uv run pipelines/yt_analytics.py auth` | Đăng nhập Google một lần (mở trình duyệt, chọn đúng kênh) |
-| `uv run pipelines/yt_analytics.py status` | Tên kênh, sub, 28 ngày gần nhất, tiến độ bật kiếm tiền (ước tính) → `.studio/analytics/channel.json` |
-| `uv run pipelines/yt_analytics.py pull [ep_id …]` | Tự gắn video ↔ tập theo tiêu đề trong `04_youtube_seo.md`, lấy số liệu → `episodes/<ep>/05_metrics.json` (lịch sử) + `05_metrics.md` (đọc nhanh) |
+| `uv run pipelines/yt_analytics.py [--project <id>] auth` | Đăng nhập Google cho kênh của dự án (mặc định: dự án đang chọn; mở trình duyệt, chọn đúng kênh) |
+| `uv run pipelines/yt_analytics.py [--project <id>] status` | Tên kênh, sub, 28 ngày gần nhất, tiến độ bật kiếm tiền (ước tính) → `.studio/analytics/<dự_án>/channel.json`; không ghi `--project` = mọi dự án bật analytics |
+| `uv run pipelines/yt_analytics.py [--project <id>] pull [ep_id …]` | Tự gắn video ↔ tập (trong cùng dự án) theo tiêu đề trong `04_youtube_seo.md`, lấy số liệu → `<thư_mục_tập>/05_metrics.json` (lịch sử) + `05_metrics.md` (đọc nhanh) |
 | `uv run pipelines/yt_analytics.py link <ep_id> <video_id|url>` | Gắn tay khi tiêu đề trên YouTube đã đổi |
 | `uv run pipelines/yt_analytics.py stayed <ep_id> <phần trăm>` | Ghi tay tỷ lệ **"Ở lại xem"** chụp từ YouTube Studio — API không có số này |
 
-- **Bí mật:** `.secrets/youtube/client_secret.json` (chủ kênh tải từ Google Cloud — OAuth client loại *Desktop app*) và `.secrets/youtube/token.json` (script tự ghi). Thư mục `.secrets/` nằm trong `.gitignore` và bị chặn đọc trong `.claude/settings.json` — agent chỉ chạy script, không mở file.
+- **Bí mật:** `.secrets/youtube/client_secret.json` (chủ kênh tải từ Google Cloud — OAuth client loại *Desktop app*, dùng chung mọi kênh) và khóa đăng nhập của từng kênh ở `project.json → youtube.token_file` (mặc định `.secrets/projects/<id>/youtube/token.json`; Mèo Ham Học giữ chỗ cũ `.secrets/youtube/token.json`) — script tự ghi. Thư mục `.secrets/` nằm trong `.gitignore` và bị chặn đọc trong `.claude/settings.json` — agent chỉ chạy script, không mở file.
 - **Độ trễ:** lượt xem/like/bình luận (Data API) trễ khoảng vài chục phút–1 giờ so với trang **Thời gian thực** của YouTube Studio (đo 2026-11-29: API 1.551 khi Studio đã ~2.000) — số mới nhất thì xem Studio; giờ xem, % xem TB, nguồn, giữ chân, sub (Analytics) thường trễ **1–3 ngày** và chia ngày theo giờ Thái Bình Dương.
 - **Nhịp lấy đề xuất:** 24 giờ, 48 giờ, 7 ngày sau khi đăng mỗi tập; mỗi lần `pull` thêm một dòng vào lịch sử.
 - Thu hồi quyền bất cứ lúc nào: https://myaccount.google.com/permissions → app của kênh → Xóa quyền.

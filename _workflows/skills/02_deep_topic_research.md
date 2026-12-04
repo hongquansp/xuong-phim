@@ -1,11 +1,13 @@
 # Skill 02 — Nghiên cứu chủ đề chuyên sâu (Deep Topic Research)
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 | | |
 |---|---|
 | **Người thực thi** | Gemini qua `agy` (model theo lệnh, mặc định của `agy`) |
 | **Gọi bởi** | `/research <ep_id> [model]` |
 | **Chế độ** | B — Chủ đề gốc (cũng dùng cho chế độ A khi tập cần số liệu mới) |
-| **Đầu ra** | `episodes/<ep_id>/01_research_or_dna.md` (PHẦN B) |
+| **Đầu ra** | `<thư_mục_tập>/01_research_or_dna.md` (PHẦN B) |
 | **Chốt sau đó** | G1 — chủ kênh duyệt hồ sơ |
 
 ## Mục tiêu
@@ -94,7 +96,7 @@ Từ khóa chính (khớp brief nếu đã có), 5–10 từ khóa phụ, các c
 
 ## Bước 11 — Ghi file
 
-`episodes/<ep_id>/01_research_or_dna.md`: điền **PHẦN B** (B0–B10), **xóa PHẦN A**. Frontmatter:
+`<thư_mục_tập>/01_research_or_dna.md`: điền **PHẦN B** (B0–B10), **xóa PHẦN A**. Frontmatter:
 `gate_status: review`, `produced_by: Antigravity (skill 02)`, `model: <id>`, `confidence: <low|medium|high>`, `updated: <hôm nay>`.
 
 ## Bước 12 — Tự kiểm đầu ra

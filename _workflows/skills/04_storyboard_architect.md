@@ -1,5 +1,7 @@
 # Skill 04 — Kiến trúc sư Storyboard (Storyboard Architect)
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 | | |
 |---|---|
 | **Người thực thi** | Claude Code (khung + timeline + prompt nháp) · Gemini qua `agy` (tối ưu prompt tạo ảnh/video) |
@@ -19,7 +21,7 @@ Biến kịch bản đã duyệt + mốc thời gian âm thanh thành một time
 
 | # | Kiểm tra | Không đạt thì |
 |---|---|---|
-| 0.1 | `studio.mjs gate episodes/<ep_id> --require G2` thoát mã 0 | Dừng — kịch bản chưa duyệt |
+| 0.1 | `studio.mjs gate <ep_id> --require G2` thoát mã 0 | Dừng — kịch bản chưa duyệt |
 | 0.2 | Có `audio_timing.json` (xem Bước 1) và khối thoại khớp 1–1 với kịch bản | `scaffold-storyboard` sẽ báo lệch → đo/ước lượng lại |
 | 0.3 | `03_storyboard.json` hiện tại: là file mẫu (`[VÍ DỤ]`) → dựng mới; đã có nội dung thật → hỏi chủ kênh dựng lại (`--force`) hay chỉ cập nhật timing (`retime`) | — |
 | 0.4 | Đọc brief: `format`, `style_anchor`, `dna_ref`; đọc DNA nếu có | Thiếu `style_anchor` → tự đề xuất 1 chuỗi, ghi rõ là giả định |
@@ -29,18 +31,18 @@ Biến kịch bản đã duyệt + mốc thời gian âm thanh thành một time
 | Ưu tiên | Nguồn | `timing_source` |
 |---|---|---|
 | 1 | `audio_timing.json` có sẵn với `source: measured` | measured |
-| 2 | `uv run pipelines/audio_sync.py --ep episodes/<ep_id>` (khi script tồn tại + có file giọng) | measured |
+| 2 | `uv run pipelines/audio_sync.py --ep <ep_id>` (khi script tồn tại + có file giọng) | measured |
 | 3 | File theo khối `assets/voice/B01.wav…` + `ffprobe` có sẵn → Claude tự đo độ dài từng file, nối liên tiếp với khoảng nghỉ 0,2 s, ghi `audio_timing.json` (`method: per_block_files+ffprobe`) | measured |
-| 4 | `node _workflows/bin/studio.mjs estimate-timing episodes/<ep_id>` | estimated |
+| 4 | `node _workflows/bin/studio.mjs estimate-timing <ep_id>` | estimated |
 
 Timing **ước lượng** dùng được để lên kế hoạch và tạo asset, **không** dùng để render bản cuối. Sau khi thu âm: đo lại → `studio.mjs retime` (giữ nguyên các cảnh, chỉ khớp lại khung).
 
-**Shorts tạo mới — kiểm hook trước khi tạo asset:** đọc kế hoạch 0–3 s trong file 02 và mục 6.1 [PROJECT_RULES.md](../../PROJECT_RULES.md). Đối chiếu cụm gây tò mò với `audio_timing.json`: có `words[]` thì lấy khung bắt đầu từ đầu tiên và kết thúc từ cuối của cụm; không lấy độ dài toàn B01 thay cho cụm. Ghi cụm, mốc bắt đầu/kết thúc, nguồn và độ chính xác vào `gate.notes` storyboard. Chỉ có timing từng khối thì ghi khoảng ước lượng, chưa coi là đã đo từng từ; kiểm lại bằng nghe giọng trước khi giao bản cuối. Nếu ý gây tò mò chưa nghe trọn trong 3 s, sửa lời/thu lại theo quy trình G2 thay vì tăng tốc đọc hoặc chỉ đổi zoom.
+**Shorts tạo mới — kiểm hook trước khi tạo asset:** đọc kế hoạch 0–3 s trong file 02 và mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md). Đối chiếu cụm gây tò mò với `audio_timing.json`: có `words[]` thì lấy khung bắt đầu từ đầu tiên và kết thúc từ cuối của cụm; không lấy độ dài toàn B01 thay cho cụm. Ghi cụm, mốc bắt đầu/kết thúc, nguồn và độ chính xác vào `gate.notes` storyboard. Chỉ có timing từng khối thì ghi khoảng ước lượng, chưa coi là đã đo từng từ; kiểm lại bằng nghe giọng trước khi giao bản cuối. Nếu ý gây tò mò chưa nghe trọn trong 3 s, sửa lời/thu lại theo quy trình G2 thay vì tăng tốc đọc hoặc chỉ đổi zoom.
 
 ## Bước 2 — Dựng khung
 
 ```bash
-node _workflows/bin/studio.mjs scaffold-storyboard episodes/<ep_id> --outro-sec <N>
+node _workflows/bin/studio.mjs scaffold-storyboard <ep_id> --outro-sec <N>
 ```
 
 - Mỗi khối thoại thành 1 cảnh, khung đã khớp âm thanh; khoảng lặng giữa các khối được nhập vào cảnh đứng trước.
@@ -65,7 +67,7 @@ Có DNA → dùng `pacing.hook_cuts_per_min`, `pacing.by_segment` thay bảng tr
 2. Chia `voice_text` theo cụm từ cho từng cảnh con.
 3. Đặt `duration_frames` cho các cảnh con **trừ cảnh cuối** ≈ `(số âm tiết của cảnh / tổng âm tiết khối) × độ dài khối` — chỉ cần gần đúng.
 4. `scene_id` tạm tùy ý (vd `S004a`); `asset.file` đặt theo mã tạm.
-5. Chạy `node _workflows/bin/studio.mjs retime episodes/<ep_id>/03_storyboard.json` — máy dồn phần chênh vào cảnh cuối của khối, đánh số lại `S001…`, đổi tên file asset tương ứng.
+5. Chạy `node _workflows/bin/studio.mjs retime <thư_mục_tập>/03_storyboard.json` — máy dồn phần chênh vào cảnh cuối của khối, đánh số lại `S001…`, đổi tên file asset tương ứng.
 
 Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa cảnh của khối sau**, máy tự nhập thời lượng vào cảnh trước.
 
@@ -119,8 +121,8 @@ Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa c�
 ## Bước 7 — Kiểm & khớp
 
 ```bash
-node _workflows/bin/studio.mjs retime    episodes/<ep_id>/03_storyboard.json
-node _workflows/bin/studio.mjs validate  episodes/<ep_id>/03_storyboard.json
+node _workflows/bin/studio.mjs retime    <thư_mục_tập>/03_storyboard.json
+node _workflows/bin/studio.mjs validate  <thư_mục_tập>/03_storyboard.json
 ```
 
 Sửa tới khi **ĐẠT** (0 lỗi ✗). Xem kỹ từng cảnh báo ⚠ — giữ lại cảnh báo nào thì phải có lý do.
@@ -128,9 +130,9 @@ Sửa tới khi **ĐẠT** (0 lỗi ✗). Xem kỹ từng cảnh báo ⚠ — gi
 ## Bước 8 — Tối ưu prompt bằng Gemini (bỏ qua nếu `--no-agy`)
 
 Claude giao cho `agy` (qua `agy_run.sh`) với yêu cầu:
-- Đọc `03_storyboard.json`, brief (`style_anchor`), DNA (nếu có), mục 7 `PROJECT_RULES.md`.
+- Đọc `03_storyboard.json`, brief (`style_anchor`), DNA (nếu có), mục 7 `STUDIO_RULES.md`.
 - Với mỗi cảnh có asset AI: viết lại `visual_asset_prompt` tối ưu cho đúng công cụ (Nano Banana 2: chi tiết bố cục, ánh sáng, chất liệu, nhất quán phong cách giữa các cảnh; Veo/Flow: một chuyển động camera liên tục, mô tả diễn biến theo thời gian, ≤ 8 s), `negative_prompt`, và có thể đổi `generator`.
-- **Chỉ ghi** file `episodes/<ep_id>/03_prompt_patch.json`:
+- **Chỉ ghi** file `<thư_mục_tập>/03_prompt_patch.json`:
   ```json
   { "episode_id": "<ep_id>", "scenes": { "S001": { "visual_asset_prompt": "…", "negative_prompt": "…", "generator": "nano_banana_2" } } }
   ```
@@ -139,13 +141,13 @@ Claude giao cho `agy` (qua `agy_run.sh`) với yêu cầu:
 Sau đó Claude gộp — máy từ chối mọi trường ngoài 3 trường được phép:
 
 ```bash
-node _workflows/bin/studio.mjs merge-prompts episodes/<ep_id>/03_storyboard.json episodes/<ep_id>/03_prompt_patch.json
+node _workflows/bin/studio.mjs merge-prompts <thư_mục_tập>/03_storyboard.json <thư_mục_tập>/03_prompt_patch.json
 ```
 
 ## Bước 9 — Xuất danh sách prompt & bàn giao
 
 ```bash
-node _workflows/bin/studio.mjs export-prompts episodes/<ep_id>/03_storyboard.json
+node _workflows/bin/studio.mjs export-prompts <thư_mục_tập>/03_storyboard.json
 ```
 
 → `03_broll_prompts.md` (gom theo file asset, sẵn sàng copy). Đặt `gate.status: "review"`, `gate.notes` tóm tắt quyết định chính.

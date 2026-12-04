@@ -1,10 +1,12 @@
 # Skill 06 — Đóng gói xuất bản & SEO YouTube (Packaging & SEO)
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 | | |
 |---|---|
 | **Người thực thi** | Gemini qua `agy` |
 | **Gọi bởi** | `/pack-seo <ep_id> [model]` — Claude tính sẵn chapters và dán vào yêu cầu |
-| **Đầu ra** | `episodes/<ep_id>/04_youtube_seo.md` |
+| **Đầu ra** | `<thư_mục_tập>/04_youtube_seo.md` |
 | **Chốt sau đó** | G5 — chủ kênh chọn tiêu đề/thumbnail và duyệt gói đăng |
 
 ## Mục tiêu
@@ -26,7 +28,7 @@ Tối đa **tỉ lệ bấm xem (CTR)** mà **không** đánh đổi lòng tin: 
 
 - **Từ khóa chính** (= `main_keyword` của brief nếu có) + 3–5 từ khóa phụ, ý định tìm kiếm.
 - **Lời hứa một câu** — trùng với lời hứa trong kịch bản.
-- **Shorts tạo mới:** đọc mục 6.1 [PROJECT_RULES.md](../../PROJECT_RULES.md), kế hoạch 0–3 s và lời mở thực tế. Tiêu đề phải hứa đúng vấn đề đã gợi ở phần mở; không đưa một chi tiết phụ chỉ được giới thiệu sát cuối thành lời hứa chính. Nếu lời dựng đang kể chiến thuật, chọn tiêu đề theo chiến thuật; muốn đổi sang tác giả bài thơ thì ghi đề xuất sửa kịch bản, không tự sửa file đã duyệt.
+- **Shorts tạo mới:** đọc mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md), kế hoạch 0–3 s và lời mở thực tế. Tiêu đề phải hứa đúng vấn đề đã gợi ở phần mở; không đưa một chi tiết phụ chỉ được giới thiệu sát cuối thành lời hứa chính. Nếu lời dựng đang kể chiến thuật, chọn tiêu đề theo chiến thuật; muốn đổi sang tác giả bài thơ thì ghi đề xuất sửa kịch bản, không tự sửa file đã duyệt.
 - **Cảm xúc kích hoạt chính:** tò mò, sợ bỏ lỡ, muốn hơn người, ngạc nhiên, đồng cảm…
 
 ## Bước 2 — 3 phương án tiêu đề (3 đòn bẩy khác nhau)
@@ -85,7 +87,7 @@ Phân cách bằng dấu phẩy, thứ tự: từ khóa chính chính xác → b
 
 Ghi `04_youtube_seo.md` theo đúng khuôn — **giữ nguyên tên các khối** `yt-title` (×3), `yt-thumb-text` (×3), `yt-description` (×1), `yt-tags` (×1), xóa mọi `[ĐIỀN…]`. Frontmatter: `gate_status: review`, `produced_by: Antigravity (skill 06)`, `model`, `updated`; **không** điền `chosen_title`/`chosen_thumbnail` (chủ kênh chọn).
 
-Nếu chạy được lệnh: `node _workflows/bin/studio.mjs seo-check episodes/<ep_id>/04_youtube_seo.md` tới khi **ĐẠT**. Không chạy được → tự đếm kỹ; Claude sẽ kiểm lại.
+Nếu chạy được lệnh: `node _workflows/bin/studio.mjs seo-check <thư_mục_tập>/04_youtube_seo.md` tới khi **ĐẠT**. Không chạy được → tự đếm kỹ; Claude sẽ kiểm lại.
 
 - [ ] 3 tiêu đề, 3 đòn bẩy khác nhau, đều ≤ 100 ký tự (khuyến nghị ≤ 60), từ khóa ở nửa đầu, có ghi rủi ro
 - [ ] 3 thumbnail, chữ ≤ 5 từ, không lặp tiêu đề, prompt không chứa chữ/người thật/logo

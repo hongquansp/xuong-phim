@@ -9,12 +9,14 @@ argument-hint: <ep_id> [model]
 $ARGUMENTS
 </dau_vao>
 
+> **Định vị tập** (làm trước mọi bước): `D=$(node _workflows/bin/studio.mjs where <EP>)` = thư mục tập · `P=$(node _workflows/bin/studio.mjs where <EP> --project)` = thư mục dự án chứa tập (có `STATUS.md`, `project.json` hồ sơ kênh, `rules.md` luật riêng). Lệnh báo không thấy tập → dừng, gợi ý `/new-ep`. Bên dưới, `<D>` và `<P>` là hai đường dẫn đó; luật của dự án (`<P>/rules.md`) áp dụng cùng `STUDIO_RULES.md`.
+
 ## 1. Kiểm tra đầu vào
 
 1. `EP` = từ đầu tiên; `MODEL` = từ thứ hai nếu có (tên gọi tắt như `/agy`). Trống → hỏi.
-2. `node _workflows/bin/studio.mjs gate episodes/<EP> --require G2` — mã 3 → dừng.
+2. `node _workflows/bin/studio.mjs gate <D> --require G2` — mã 3 → dừng.
 3. G3 chưa `approved` → cảnh báo (storyboard còn có thể đổi → chapters đổi) và hỏi có làm trước không.
-4. `node _workflows/bin/studio.mjs validate episodes/<EP>/03_storyboard.json` phải ĐẠT.
+4. `node _workflows/bin/studio.mjs validate <D>/03_storyboard.json` phải ĐẠT.
 5. `04_youtube_seo.md` đã `approved` → hỏi có làm lại không (G5 sẽ về `review`).
 
 ## 2. Chapters do máy tính
@@ -22,14 +24,14 @@ $ARGUMENTS
 **Shorts (`format: short` trong brief) → bỏ qua bước này** (YouTube không hiện chapters cho Shorts); trong yêu cầu giao agy ghi `CHAPTERS: không áp dụng (Shorts)`.
 
 ```bash
-node _workflows/bin/studio.mjs chapters episodes/<EP>/03_storyboard.json
+node _workflows/bin/studio.mjs chapters <D>/03_storyboard.json
 ```
 
 - Lấy stdout làm khối `CHAPTERS`; đọc các cảnh báo ở stderr.
 - Mã thoát 1 (< 3 chương sau khi gộp chương < 10 s) → dừng: cần sửa nhãn chương ở kịch bản/storyboard trước.
 - `timing_source: estimated` → ghi chú với chủ kênh: mốc giờ phải tính lại sau khi có âm thanh thật.
 
-## 3. Nhận việc trong STATUS.md
+## 3. Nhận việc trong `<P>/STATUS.md`
 
 Dòng `<EP>`: Giai đoạn `Thumbnail & SEO` · Phụ trách `Antigravity` · `🔄 Đang làm` · ghi chú `Gói SEO (skill 06) — Claude giao`.
 
@@ -48,7 +50,7 @@ Thực hiện skill `_workflows/skills/06_youtube_packaging_seo.md` cho tập d�
 CHAPTERS (máy tính — giữ NGUYÊN mốc giờ, chỉ viết lại tiêu đề chương):
 <dán nguyên văn stdout của lệnh chapters>
 
-Chỉ tạo/sửa đúng 1 file: episodes/<EP>/04_youtube_seo.md — giữ nguyên tên các khối yt-title (3), yt-thumb-text (3), yt-description (1), yt-tags (1); gate_status: review; không điền chosen_title/chosen_thumbnail.
+Chỉ tạo/sửa đúng 1 file: <D>/04_youtube_seo.md — giữ nguyên tên các khối yt-title (3), yt-thumb-text (3), yt-description (1), yt-tags (1); gate_status: review; không điền chosen_title/chosen_thumbnail.
 AGY_PROMPT_EOF
 ```
 
@@ -57,11 +59,11 @@ AGY_PROMPT_EOF
 ## 5. Kiểm kết quả (Claude)
 
 1. File đã đổi ngoài `04_youtube_seo.md` → báo vi phạm phạm vi.
-2. `node _workflows/bin/studio.mjs seo-check episodes/<EP>/04_youtube_seo.md` — CHƯA ĐẠT → giao agy sửa **một lần** (dán nguyên văn lỗi, chỉ sửa file đó); vẫn lỗi → báo chủ kênh từng lỗi.
+2. `node _workflows/bin/studio.mjs seo-check <D>/04_youtube_seo.md` — CHƯA ĐẠT → giao agy sửa **một lần** (dán nguyên văn lỗi, chỉ sửa file đó); vẫn lỗi → báo chủ kênh từng lỗi.
 3. Frontmatter: `gate_status: review`; `chosen_title`, `chosen_thumbnail` còn trống.
 4. Đối chiếu: mốc chapters trong mô tả trùng khít khối `CHAPTERS`; nguồn tham khảo khớp các `[F#]` kịch bản dùng; mục tuân thủ đúng dữ kiện (cảnh AI realistic, `voice: tts`).
 
-## 6. STATUS.md & báo cáo
+## 6. `<P>/STATUS.md` & báo cáo
 
 - Dòng `<EP>` → Phụ trách `Chủ kênh` · `👀 Chờ duyệt` · ghi chú `G5: chọn tiêu đề/thumbnail rồi /approve <EP> G5`.
 - Nhật ký: `- <ngày> · Claude (giao Antigravity, <model thật>) · Gói SEO <EP>.`

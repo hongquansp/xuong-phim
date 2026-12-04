@@ -1,11 +1,13 @@
 # Skill 01 — Bóc tách DNA video mẫu (Clone DNA Extractor)
 
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+
 | | |
 |---|---|
 | **Người thực thi** | Gemini qua `agy` — mặc định model mạnh nhất hiện có — **Carbon (high)** ở gói Ultra, **Hydrogen (high)** ở gói Pro (`/analyze-sample … [model]`) |
 | **Gọi bởi** | `/analyze-sample <youtube_url> <ep_id>` (Claude chạy bóc tách cơ học trước, rồi giao skill này) |
 | **Chế độ** | A — Remodel |
-| **Đầu ra** | `episodes/<ep_id>/01_research_or_dna.md` (PHẦN A) + `templates_dna/dna_<ngach>_<mo_ta>.json` |
+| **Đầu ra** | `<thư_mục_tập>/01_research_or_dna.md` (PHẦN A) + `templates_dna/dna_<ngach>_<mo_ta>.json` |
 | **Chốt sau đó** | G1 — chủ kênh duyệt DNA |
 
 ## Mục tiêu
@@ -20,9 +22,9 @@ Giải mã **vì sao video mẫu giữ được người xem** và đóng gói t
 
 | # | Kiểm tra | Không đạt thì |
 |---|---|---|
-| 0.1 | `episodes/<ep_id>/00_input_brief.md` tồn tại, `mode: A`, `gate_status: approved` | Dừng. Ghi lý do vào bản tóm tắt cuối, không tạo file nào |
+| 0.1 | `<thư_mục_tập>/00_input_brief.md` tồn tại, `mode: A`, `gate_status: approved` | Dừng. Ghi lý do vào bản tóm tắt cuối, không tạo file nào |
 | 0.2 | URL là YouTube (`youtube.com/watch`, `youtu.be/`, `youtube.com/shorts/`) | Dừng như trên |
-| 0.3 | `episodes/<ep_id>/raw_ref/mechanical_summary.json` tồn tại | **Không dừng.** Ghi `pacing.measured: false`, mức tin cậy tối đa `medium`, nêu rõ trong `confidence.limitations` |
+| 0.3 | `<thư_mục_tập>/raw_ref/mechanical_summary.json` tồn tại | **Không dừng.** Ghi `pacing.measured: false`, mức tin cậy tối đa `medium`, nêu rõ trong `confidence.limitations` |
 | 0.4 | `raw_ref/keyframes/` và `raw_ref/transcript.txt` | Không dừng — dùng nếu có, ghi lại đã dùng gì trong `analysis_inputs` |
 | 0.5 | Đọc `templates_dna/README.md` (mục lục) | Nếu đã có DNA cùng video nguồn → cập nhật bản cũ thay vì tạo trùng; nói rõ trong tóm tắt |
 
@@ -110,7 +112,7 @@ Những yếu tố **đặc trưng nhận diện** của video/kênh gốc: câu
    - Dòng đầu: `"$schema": "../_workflows/schemas/dna.schema.json"`, `"schema_version": "1.0"`
    - `dna_id` trùng tên file; `analyzed_at` = hôm nay (YYYY-MM-DD); `analysis_inputs.model` = model bạn đang chạy
    - **Không có lời thoại nguyên văn** của video mẫu ở bất kỳ trường nào
-2. **`episodes/<ep_id>/01_research_or_dna.md`** — điền **PHẦN A** (A0–A12), **xóa PHẦN B**. Frontmatter:
+2. **`<thư_mục_tập>/01_research_or_dna.md`** — điền **PHẦN A** (A0–A12), **xóa PHẦN B**. Frontmatter:
    `gate_status: review`, `produced_by: Antigravity (skill 01)`, `model: <id>`, `dna_file: templates_dna/<file>.json`, `confidence: <mức>`, `updated: <hôm nay>`
    - Được trích tối đa vài cụm **≤ 10 từ** để minh họa phân tích, đặt trong ngoặc kép và ghi *(trích để phân tích — không dùng lại)*.
 3. Nếu chạy được lệnh shell: `node _workflows/bin/studio.mjs validate templates_dna/<file>.json` và sửa tới khi **ĐẠT**. Nếu không chạy được, nói rõ — Claude sẽ kiểm.
