@@ -28,4 +28,4 @@ Mỗi file JSON ở đây là **công thức nhịp độ & bố cục** bóc t�
 
 **Tài liệu chung kèm thư viện** (không phải DNA): [khảo sát giờ đăng Shorts kênh Việt](2026-11-28_khao-sat-gio-dang-shorts-vn.md).
 
-**Đã chuyển về dự án Mèo Ham Học (2026-12-05):** [khảo sát kênh Ricks Clips](../projects/meo_ham_hoc/research/2026-11-27_khao-sat-ricks-clips.md) · [kinh thánh nhân vật `char_lichsu_dong_ho_2d`](../projects/meo_ham_hoc/characters/char_lichsu_dong_ho_2d.md) *(chờ chủ kênh duyệt)* — tài sản riêng của kênh nằm trong `projects/<dự_án>/`, thư viện này chỉ giữ thứ dùng chung.
+**Đã chuyển về dự án Mèo Ham Học (2026-12-05):** [khảo sát kênh Ricks Clips](../projects/meo_ham_hoc/research/2026-11-27_khao-sat-ricks-clips.md) · [kinh thánh nhân vật `char_lichsu_dong_ho_2d`](../projects/meo_ham_hoc/characters/char_lichsu_dong_ho_2d.md) *(chờ chủ kênh duyệt)* — tài sản riêng của kênh nằm trong `projects/<dự_án>/`, thư viện này chỉ giữ thứ dùng chung. <!-- lint-core: cho phép (ghi chú lịch sử) -->

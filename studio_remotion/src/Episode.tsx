@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Sequence, interpolate, useCurrentFrame} from 'remot
 import {DraftBadge, assetSrc} from './components';
 import {Subtitles} from './components/Subtitles';
 import {transitionStyle} from './lib/motion';
-import {OVERLAP_TRANSITIONS, TRANSITION_FRAMES, theme} from './lib/theme';
+import {OVERLAP_TRANSITIONS, TRANSITION_FRAMES, applyTheme, theme} from './lib/theme';
 import type {Storyboard, TemplateProps, TemplateType, TimingBlock} from './lib/types';
 import {BrollFullscreen} from './templates/BrollFullscreen';
 import {ChapterCard} from './templates/ChapterCard';
@@ -59,6 +59,7 @@ const musicVolume = (blocks: TimingBlock[], total: number) => (f: number) => {
 };
 
 export const Episode: React.FC<Storyboard> = (sb) => {
+  applyTheme(sb.theme); // theme của dự án/tập — đặt trước khi các cảnh đọc màu
   const avail = new Set(sb.render?.available_files ?? []);
   const blocks = sb.render?.timing_blocks ?? [];
   const has = (p: string | null): p is string => !!p && avail.has(p);

@@ -14,13 +14,13 @@
       "description": "Mã dự án = tên thư mục projects/<mã>. Không đổi sau khi đã có tập.",
       "x-wizard": { "step": 1, "title": "Định danh" },
       "x-hint": "Viết thường, không dấu, nối bằng gạch dưới; ngắn, dễ gõ.",
-      "examples": ["meo_ham_hoc", "vu_tru_bao_la"]
+      "examples": ["kenh_lich_su", "vu_tru_bao_la"]
     },
     "name": {
       "type": "string", "minLength": 1, "maxLength": 100,
       "description": "Tên hiển thị của dự án / kênh.",
       "x-wizard": { "step": 1, "title": "Định danh" },
-      "examples": ["Mèo Ham Học", "Vũ Trụ Bao La"]
+      "examples": ["Kênh Lịch Sử", "Vũ Trụ Bao La"]
     },
     "status": { "enum": ["active", "paused", "archived"], "description": "active = đang làm · paused = tạm dừng · archived = lưu trữ (không tạo tập mới)." },
     "created": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
@@ -44,7 +44,7 @@
       "required": ["niche", "language", "audience", "tone", "address", "cta", "schedule"],
       "additionalProperties": false,
       "properties": {
-        "niche": { "type": "string", "description": "Ngách / chủ đề chính.", "x-hint": "Một câu: chủ đề + cách kể khác biệt. AI có thể nháp từ một câu mô tả ý tưởng.", "examples": ["Lịch sử Việt Nam kể qua nhân vật 2D", "Vũ trụ và thiên văn cho người mới, có hình 3D"] },
+        "niche": { "type": "string", "description": "Ngách / chủ đề chính.", "x-hint": "Một câu: chủ đề + cách kể khác biệt. AI có thể nháp từ một câu mô tả ý tưởng.", "examples": ["Lịch sử thế giới kể bằng bản đồ động", "Vũ trụ và thiên văn cho người mới, có hình 3D"] },
         "language": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$", "description": "Mã ngôn ngữ chính.", "examples": ["vi", "en"] },
         "audience": { "type": "string", "description": "Ai xem: độ tuổi, mối quan tâm, trình độ.", "x-hint": "Càng cụ thể càng dễ viết hook đúng người.", "examples": ["18–35 tuổi, thích lịch sử nhưng ngại sách dày"] },
         "tone": { "type": "string", "description": "Giọng điệu.", "examples": ["kể chuyện tỉnh rụi, hơi hóm", "chuyên gia nhưng gần gũi"] },
@@ -81,7 +81,7 @@
       "description": "Kinh thánh nhân vật (đường dẫn tương đối từ thư mục dự án). Để trống nếu kênh không có nhân vật.",
       "x-wizard": { "step": 5, "title": "Nhân vật" },
       "x-hint": "Không mô tả giống người thật có thể nhận diện hay nhân vật có bản quyền.",
-      "examples": [["characters/char_lichsu_dong_ho_2d.md"]]
+      "examples": [["characters/char_nhan_vat_chinh_2d.md"]]
     },
     "voice": {
       "type": "object",
@@ -91,11 +91,11 @@
       "additionalProperties": false,
       "properties": {
         "mode": { "enum": ["tts", "human"], "description": "tts = giọng AI (phải khai báo nội dung tổng hợp nếu giả người thật) · human = tự thu." },
-        "provider": { "type": ["string", "null"], "examples": ["elevenlabs"] },
-        "voice_id": { "type": ["string", "null"] },
-        "voice_name": { "type": ["string", "null"], "examples": ["Tony Hoang"] },
-        "model": { "type": ["string", "null"], "examples": ["eleven_v4"] },
-        "speech_rate_sps": { "type": "number", "minimum": 2, "maximum": 7, "description": "Âm tiết/giây để ước lượng thời lượng; đo lại sau tập đầu.", "examples": [3.84] }
+        "provider": { "type": ["string", "null"], "description": "Nhà cung cấp giọng AI (null nếu tự thu).", "examples": ["elevenlabs"] },
+        "voice_id": { "type": ["string", "null"], "description": "Mã giọng trong thư viện của nhà cung cấp — chọn bằng lệnh nghe thử (pipelines/elevenlabs_tts.py audition)." },
+        "voice_name": { "type": ["string", "null"], "description": "Tên giọng trong thư viện của nhà cung cấp (để người đọc nhận ra)." },
+        "model": { "type": ["string", "null"], "description": "Model chuyển văn bản thành giọng.", "examples": ["eleven_v4"] },
+        "speech_rate_sps": { "type": "number", "minimum": 2, "maximum": 7, "description": "Âm tiết/giây để ước lượng thời lượng; đo lại sau tập đầu.", "examples": [3.8] }
       }
     },
     "dna_default": { "type": ["string", "null"], "description": "DNA mượn nhịp mặc định (đường dẫn từ gốc xưởng, trong templates_dna/).", "x-wizard": { "step": 7, "title": "Học từ video mẫu" } },

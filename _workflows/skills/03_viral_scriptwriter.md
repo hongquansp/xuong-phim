@@ -1,6 +1,6 @@
 # Skill 03 — Biên kịch thu âm cuốn hút (Viral Scriptwriter)
 
-> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`. Thông số và luật của kiểu phim: `formats/<format_id>/format.json`, `rules.md` (`format_id` trong brief; brief cũ: `short` = `short_giai_thich`, `long` = `video_dai`).
 
 | | |
 |---|---|
@@ -32,7 +32,7 @@ Viết ra (điền vào mục "Lời hứa & thông điệp"):
 - **Thông điệp cốt lõi:** 1 câu duy nhất.
 - **Hành trình cảm xúc:** vd *tò mò → bất ngờ → lo lắng → nhẹ nhõm → muốn hành động*.
 
-**Shorts tạo mới:** áp dụng mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md). Chỉ chọn **một lời hứa chính**; nếu tiêu đề dự kiến hỏi về tác giả bài thơ thì hook phải mở đúng câu hỏi đó, không dẫn sang một câu chuyện chiến thuật khác rồi đến cuối mới nhắc tác giả.
+**Shorts tạo mới:** áp dụng mục 1 [luật kiểu phim Short](../../formats/short_giai_thich/rules.md). Chỉ chọn **một lời hứa chính**; nếu tiêu đề dự kiến hỏi về tác giả bài thơ thì hook phải mở đúng câu hỏi đó, không dẫn sang một câu chuyện chiến thuật khác rồi đến cuối mới nhắc tác giả.
 
 ## Bước 2 — Ngân sách lời
 
@@ -66,7 +66,7 @@ Luật hook:
 - Hook phải **đúng** với nội dung — không hứa điều video không trả lời.
 - Hình ảnh của hook (cột Gợi ý hình ảnh) phải tự nó gây tò mò kể cả khi tắt tiếng.
 
-**Riêng Shorts tạo mới — kiểm 0–3 giây (mục 6.1):**
+**Riêng Shorts tạo mới — kiểm 0–3 giây (luật Short mục 1):**
 
 - Với cả 3 phương án, đọc thử ở nhịp giọng thật để chọn phương án đưa hành động/chi tiết bất thường lên sớm nhất. Mục tiêu nghe trọn ý gây tò mò ≤ 2 s, chậm nhất 3 s; không chỉ đếm độ dài cả khối B01. Tên/chức danh có thể đặt sau hành động, không kéo dài câu để giới thiệu đủ nhân vật.
 - Trong mục **"Kế hoạch 0–3 giây"** của file 02, ghi thoại, hình và chữ theo 0–1 / 1–2 / 2–3 s; nêu cụm gây tò mò và mốc kết thúc **ước lượng**. Sau thu âm, skill 04 kiểm lại bằng timing thật và ghi kết quả ở storyboard.

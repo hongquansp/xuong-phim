@@ -29,7 +29,7 @@ updated: {{CREATED}}
 - **Thông điệp cốt lõi (1 câu):**
 - **Khung cấu trúc:** (DNA `…` / khung mặc định skill 03)
 
-<!-- Shorts tạo mới: điền mục dưới theo STUDIO_RULES.md 6.1; video dài bỏ mục này. Thời gian tại G2 là ước lượng; skill 04 ghi kết quả đo/kiểm lại vào gate.notes của storyboard. -->
+<!-- Shorts tạo mới: điền mục dưới theo formats/short_giai_thich/rules.md mục 1; video dài bỏ mục này. Thời gian tại G2 là ước lượng; skill 04 ghi kết quả đo/kiểm lại vào gate.notes của storyboard. -->
 
 ## Kế hoạch 0–3 giây (Shorts tạo mới)
 
@@ -66,7 +66,7 @@ updated: {{CREATED}}
 2. **(loại …)**
 
 ## Tự kiểm (skill 03 — mọi ô phải ✅ trước khi nộp duyệt)
-- [ ] Hook: không chào hỏi trước hook; video dài nói rõ lời hứa trước giây 15; Shorts mới có kế hoạch 0–3 s theo mục 6.1, ý gây tò mò nghe trọn mục tiêu ≤ 2 s/chậm nhất 3 s ở nhịp đọc tự nhiên
+- [ ] Hook: không chào hỏi trước hook; video dài nói rõ lời hứa trước giây 15; Shorts mới có kế hoạch 0–3 s theo luật Short mục 1 (formats/short_giai_thich/rules.md), ý gây tò mò nghe trọn mục tiêu ≤ 2 s/chậm nhất 3 s ở nhịp đọc tự nhiên
 - [ ] Shorts mới: một lời hứa thống nhất với tiêu đề; hình mở có hành động rõ; chữ gọn một lớp chính; mốc tại G2 được ghi là ước lượng
 - [ ] ≥ 3 open loops, vòng lớn nhất đóng sau 70% thời lượng
 - [ ] Câu trung bình ≤ 20 âm tiết, không câu nào > 30 âm tiết

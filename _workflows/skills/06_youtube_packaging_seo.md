@@ -1,6 +1,6 @@
 # Skill 06 — Đóng gói xuất bản & SEO YouTube (Packaging & SEO)
 
-> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`. Thông số và luật của kiểu phim: `formats/<format_id>/format.json`, `rules.md` (`format_id` trong brief; brief cũ: `short` = `short_giai_thich`, `long` = `video_dai`).
 
 | | |
 |---|---|
@@ -28,7 +28,7 @@ Tối đa **tỉ lệ bấm xem (CTR)** mà **không** đánh đổi lòng tin: 
 
 - **Từ khóa chính** (= `main_keyword` của brief nếu có) + 3–5 từ khóa phụ, ý định tìm kiếm.
 - **Lời hứa một câu** — trùng với lời hứa trong kịch bản.
-- **Shorts tạo mới:** đọc mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md), kế hoạch 0–3 s và lời mở thực tế. Tiêu đề phải hứa đúng vấn đề đã gợi ở phần mở; không đưa một chi tiết phụ chỉ được giới thiệu sát cuối thành lời hứa chính. Nếu lời dựng đang kể chiến thuật, chọn tiêu đề theo chiến thuật; muốn đổi sang tác giả bài thơ thì ghi đề xuất sửa kịch bản, không tự sửa file đã duyệt.
+- **Shorts tạo mới:** đọc mục 1 [luật kiểu phim Short](../../formats/short_giai_thich/rules.md), kế hoạch 0–3 s và lời mở thực tế. Tiêu đề phải hứa đúng vấn đề đã gợi ở phần mở; không đưa một chi tiết phụ chỉ được giới thiệu sát cuối thành lời hứa chính. Nếu lời dựng đang kể chiến thuật, chọn tiêu đề theo chiến thuật; muốn đổi sang tác giả bài thơ thì ghi đề xuất sửa kịch bản, không tự sửa file đã duyệt.
 - **Cảm xúc kích hoạt chính:** tò mò, sợ bỏ lỡ, muốn hơn người, ngạc nhiên, đồng cảm…
 
 ## Bước 2 — 3 phương án tiêu đề (3 đòn bẩy khác nhau)
@@ -94,7 +94,7 @@ Nếu chạy được lệnh: `node _workflows/bin/studio.mjs seo-check <thư_m�
 - [ ] Mô tả: 150 ký tự đầu có từ khóa chính; ≤ 5.000 ký tự
 - [ ] Chapters: đúng nguyên các mốc máy tính, bắt đầu `00:00`, ≥ 3 mốc, mỗi chương ≥ 10 s
 - [ ] Nguồn tham khảo khớp `[F#]` thật sự dùng trong kịch bản
-- [ ] Shorts mới: tiêu đề, hình mở và hook cùng một lời hứa theo mục 6.1; không mặc định lấy khung 0 làm thumbnail nếu khung đó không phù hợp
+- [ ] Shorts mới: tiêu đề, hình mở và hook cùng một lời hứa theo luật Short mục 1; không mặc định lấy khung 0 làm thumbnail nếu khung đó không phù hợp
 - [ ] 3–5 hashtag; tags ≤ 500 ký tự
 - [ ] Mục tuân thủ đã điền dựa trên dữ kiện
 - [ ] `gate_status: review`; không sửa file nào khác

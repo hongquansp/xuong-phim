@@ -4,7 +4,7 @@ Quy chuẩn chung của xưởng (dùng chung với Antigravity qua `GEMINI.md`)
 
 @STUDIO_RULES.md
 
-Xưởng có nhiều **dự án con** (mỗi kênh một thư mục `projects/<id>/`). Khi làm việc của một dự án, đọc thêm `projects/<id>/project.json` (hồ sơ kênh) và `projects/<id>/rules.md` (luật riêng — chỉ thêm/siết luật chung). Tìm tập: `node _workflows/bin/studio.mjs where <ep_id>`.
+Xưởng có nhiều **dự án con** (mỗi kênh một thư mục `projects/<id>/`). Khi làm việc của một dự án, đọc thêm `projects/<id>/project.json` (hồ sơ kênh) và `projects/<id>/rules.md` (luật riêng — chỉ thêm/siết luật chung), cùng luật của kiểu phim `formats/<format_id>/rules.md` (`format_id` trong brief của tập). Tìm tập: `node _workflows/bin/studio.mjs where <ep_id>`.
 
 ## Vai trò của Claude Code trong xưởng phim
 
@@ -37,12 +37,14 @@ Bạn là **người điều phối pipeline, biên kịch và kỹ sư hậu k�
 
 | Lệnh | Việc |
 |---|---|
-| `/new-ep <ep_id> [tên tạm]` | Tạo tập mới trong dự án đang chọn (khuôn `_workflows/templates/episode/`), đăng ký vào `STATUS.md` của dự án |
+| `/new-project <mã> [tên]` | Trình hướng dẫn tạo dự án con (một kênh): hỏi từng bước kèm gợi ý/ví dụ → `projects/<mã>/`, chờ duyệt **P0** |
+| `/project [mã]` | Xem các dự án / chọn dự án đang làm |
+| `/new-ep <ep_id> [tên tạm] [--format <kiểu_phim>]` | Tạo tập mới trong dự án đang chọn (khuôn `_workflows/templates/episode/`, brief điền sẵn từ `project.json` + `formats/<id>/format.json`), đăng ký vào `STATUS.md` của dự án |
 | `/analyze-sample <url> <ep_id> [model]` | Chế độ A: bóc tách cơ học + `agy` chạy skill 01 → DNA |
 | `/research <ep_id> [model]` | Chế độ B: `agy` chạy skill 02 → hồ sơ nghiên cứu |
 | `/make-script <ep_id>` | Claude chạy skill 03 → kịch bản chờ duyệt |
 | `/build-storyboard <ep_id> [--no-agy] [model]` | Đồng bộ âm thanh + skill 04 → storyboard & prompt B-roll |
 | `/render <ep_id> [--final]` | Skill 05: ảnh kiểm → bản nháp, hoặc bản cuối + master -14 LUFS |
 | `/pack-seo <ep_id> [model]` | Chapters tự động + `agy` chạy skill 06 → gói đăng |
-| `/approve <ep_id> <G0–G5> [ghi chú]` | **Chỉ chủ kênh** — duyệt hoặc trả về một chốt |
+| `/approve <ep_id> <G0–G5> [ghi chú]` · `/approve <mã_dự_án> P0` | **Chỉ chủ kênh** — duyệt hoặc trả về một chốt |
 | `/agy [model] <yêu cầu>` | Giao việc tự do cho Antigravity |

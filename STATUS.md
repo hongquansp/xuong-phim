@@ -29,6 +29,22 @@
 ## Nhật ký
 
 > Mới nhất ở trên. Mẫu: `- YYYY-MM-DD · <Ai> · <Việc đã làm / quyết định / đề xuất>`. Từ 2026-12-05, việc của một dự án ghi vào nhật ký `STATUS.md` của dự án đó; nhật ký trước ngày này giữ nguyên ở đây.
+- 2026-12-05 · Claude · Giai đoạn 2 xong — **kiểu phim + trình hướng dẫn:**
+  - Thêm `formats/short_giai_thich/` và `formats/video_dai/`: mỗi kiểu có `format.json` (thông số, các bước, chốt; schema `format.schema.json`) và `rules.md`.
+  - Mục 6.1 `STUDIO_RULES.md` chuyển nguyên văn sang `formats/short_giai_thich/rules.md` mục 1 (D5); đoạn "Sau đăng" thành mục 6.2 chung cho mọi dự án. Skill 03–06 và khuôn kịch bản trỏ theo.
+  - Lệnh mới:
+    - `studio.mjs new-project` cùng `/new-project` (khuôn `_workflows/templates/project/`, có HƯỚNG DẪN · GỢI Ý · VÍ DỤ; P0 luôn tạo ở `draft`);
+    - `studio.mjs wizard [dự_án]`: các bước đọc từ schema, kèm danh sách kiểu phim, theme, DNA và các ô còn trống;
+    - `/project`;
+    - `studio.mjs lint-core`: dò dữ liệu kênh lọt vào lõi. Đã dọn 9 chỗ (ví dụ trong schema, ghi chú DNA); lõi sạch.
+  - `/new-ep --format`: brief điền sẵn từ `project.json` và `format.json`.
+  - Theme dựng theo dự án: `studio_remotion/src/lib/themes.json`; `default` giữ nguyên.
+  - **Sửa lỗi sót từ giai đoạn 1:** `estimate-timing`, `scaffold-storyboard` và `audio_sync.py` ghi `$schema` sai cấp thư mục cho tập mới; nay tính theo vị trí tập.
+  - **Kiểm:**
+    - ảnh kiểm ep08/ep09 sau khi đổi theme vẫn **trùng từng byte** với mốc;
+    - theme thử khác màu cho ảnh khác, tên theme lạ bị chặn;
+    - tạo thử dự án và tập rồi xóa: P0 `draft` chặn `/new-ep`, file trả lời không ghi đè được `gate`;
+    - 21/21 JSON có schema ĐẠT; gate của 8 tập đúng.
 - 2026-12-05 · Claude · Giai đoạn 1 xong — **tách lõi / dự án:** 8 tập + bảng vai + kinh thánh nhân vật + khảo sát riêng chuyển vào `projects/meo_ham_hoc/` (danh sách đường đi cũ → mới: `.studio/migration_moves.json`); `PROJECT_RULES.md` → `STUDIO_RULES.md`; thêm `projects/meo_ham_hoc/project.json` (P0 ghi theo lời duyệt kế hoạch), `rules.md`, `STATUS.md` riêng; module đường dẫn chung `_workflows/lib/paths.mjs` (+ bản Python `pipelines/studio_paths.py`); `studio.mjs` thêm `projects`, `project`, `where`, `new-ep`; mọi lệnh nhận mã tập, tự tìm dự án. **Kiểm:** 10 ảnh kiểm ep08/ep09 dựng lại **trùng từng byte** với mốc · 20/20 JSON có schema ĐẠT · `gate` đúng ở cả 8 tập · `yt_analytics pull` chạy theo dự án (số liệu chuyển sang `.studio/analytics/meo_ham_hoc/`) · bảng tiến độ hiện 1 dự án, 8 tập, chọn dự án được · `agy_run --dry-run` đúng tiêu đề mới · không file media/bí mật nào vào git.
 - 2026-12-05 · Claude · Giai đoạn 0: commit mốc an toàn `d85c3e6` (git đầu tiên — media và `.secrets/` không vào git) + ảnh kiểm mốc ep08 (5 khung) và ep09 (5 khung) để so sau khi chuyển. Xóa `episodes/ep01_mui_mua/` (510 MB) theo yêu cầu chủ kênh — file chữ của tập còn trong commit mốc; ghi chú nguồn trong `templates_dna/dna_khampha_doi_goc_nhin_short.json` đã sửa theo.
 - 2026-12-05 · Chủ kênh (Claude ghi) · **Duyệt kế hoạch xưởng đa dự án (T-023):** *"Duyệt hết theo đề xuất · ep01_mui_mua xoá đi nhé · Dự án thử thứ hai thì sau tôi tự quyết. Có thể sau build ra tool thì tôi qua tool làm nhiều hơn"* → D1–D3, D5, D7–D9 theo đề xuất; D4 = **xóa** ep01_mui_mua; D6 = chủ kênh tự quyết sau. Duyệt luôn đề xuất sửa bộ luật (D3).

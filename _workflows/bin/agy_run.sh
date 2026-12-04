@@ -84,7 +84,7 @@ resolve_model() {
 }
 
 HEADER='[ĐIỀU PHỐI] Tác vụ do Claude Code giao, chạy headless (agy -p).
-- Đọc STUDIO_RULES.md trước khi làm (GEMINI.md đã được nạp). Tác vụ thuộc một tập (projects/<dự_án>/episodes/<ep_id>/) → đọc thêm project.json và rules.md của dự án đó; luật dự án chỉ thêm/siết, không nới luật chung. Nếu được giao một skill, đọc TOÀN BỘ file skill trước khi làm.
+- Đọc STUDIO_RULES.md trước khi làm (GEMINI.md đã được nạp). Tác vụ thuộc một tập (projects/<dự_án>/episodes/<ep_id>/) → đọc thêm project.json và rules.md của dự án đó, cùng formats/<format_id>/rules.md (format_id trong brief; brief cũ: short = short_giai_thich, long = video_dai); luật kiểu phim và luật dự án chỉ thêm/siết, không nới luật chung. Nếu được giao một skill, đọc TOÀN BỘ file skill trước khi làm.
 - KHÔNG sửa bất kỳ STATUS.md nào (của xưởng hay của dự án) — Claude là người điều phối và sẽ cập nhật.
 - KHÔNG sửa STUDIO_RULES.md, CLAUDE.md, GEMINI.md, _workflows/, formats/, .claude/, project.json và rules.md của dự án.
 - KHÔNG đặt gate_status: approved. Chỉ ghi vào đúng các file đầu ra được chỉ định.

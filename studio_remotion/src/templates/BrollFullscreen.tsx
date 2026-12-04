@@ -11,7 +11,7 @@ import type {TemplateProps} from '../lib/types';
  *                    badge_tone? (legend = vàng · fact = chàm; mặc định legend)
  */
 const BADGE_TONES: Record<string, {bg: string; fg: string}> = {
-  legend: {bg: theme.accent, fg: '#1a1206'},
+  legend: {get bg() { return theme.accent; }, fg: '#1a1206'}, // đọc lúc dựng để theo theme đang dùng
   fact: {bg: '#1F4E5F', fg: '#F4EBD9'},
 };
 

@@ -318,7 +318,7 @@ function cmdEstimateTiming(epDir, flags) {
   const total = blocks[blocks.length - 1].end_frame + Math.round(TAIL_SEC * FPS);
   const ep = path.basename(path.resolve(epDir));
   const res = {
-    $schema: '../../_workflows/schemas/audio_timing.schema.json',
+    $schema: P.schemaRef(epDir, 'audio_timing.schema.json'),
     episode_id: ep, source: 'estimated', method: 'syllable_estimate', speech_rate_sps: rate, fps: FPS,
     generated_at: today(), voice_file: null, total_frames: total, total_duration_sec: r3(total / FPS), blocks,
   };
@@ -404,22 +404,29 @@ function cmdScaffold(epDir, flags) {
   const brief = frontmatter(readText(path.join(epDir, '00_input_brief.md'))) || {};
   const tIds = timing.blocks.map((b) => b.block_id), sIds = rows.map((r) => r.id);
   if (tIds.join() !== sIds.join()) die(`Khối thoại trong kịch bản (${sIds.length}) và audio_timing.json (${tIds.length}) không khớp — kịch bản đã đổi sau khi đo? Đo/ước lượng lại.\n  kịch bản: ${sIds.join(' ')}\n  timing:   ${tIds.join(' ')}`, 1);
-  const short = brief.format === 'short';
+  // Kiểu phim (formats/<id>/format.json) → khổ hình, LUFS; dự án (project.json) → theme dựng
+  let fj = null;
+  const fid = P.formatIdOfBrief(brief);
+  if (fid) { try { fj = P.loadFormat(fid); } catch (e) { warn(`${e.message} — dùng khổ mặc định theo format: ${brief.format}`); } }
+  if (fj && brief.format && brief.format !== fj.storyboard_format) die(`Brief ghi format: ${brief.format} nhưng kiểu phim ${fid} là ${fj.storyboard_format} — sửa brief cho khớp`);
+  const proj = P.projectOfDir(epDir);
+  const pj = proj ? P.loadProject(proj.project) : {};
+  const short = (fj?.storyboard_format ?? brief.format) === 'short';
   const ar = short ? '9:16' : '16:9';
   const outro = Math.round((Number(flags['outro-sec']) || 0) * FPS);
   const sb = {
-    $schema: '../../_workflows/schemas/storyboard.schema.json',
+    $schema: P.schemaRef(epDir, 'storyboard.schema.json'),
     schema_version: '1.0',
     episode_id: path.basename(path.resolve(epDir)),
     mode: brief.mode === 'A' ? 'A_remodel' : 'B_original',
     dna_ref: brief.dna_ref || null,
     format: short ? 'short' : 'long',
     fps: FPS,
-    width: short ? 1080 : 1920,
-    height: short ? 1920 : 1080,
-    theme: 'default',
+    width: fj?.width ?? (short ? 1080 : 1920),
+    height: fj?.height ?? (short ? 1920 : 1080),
+    theme: pj.style?.theme || 'default', // chép theme của dự án vào tập — dự án đổi theme sau thì tập cũ vẫn giữ hình cũ
     timing_source: timing.source,
-    audio: { voice_file: timing.voice_file || null, voice_frames: timing.total_frames, total_frames: timing.total_frames + outro, total_duration_sec: 0, music_file: null, lufs_target: -14 },
+    audio: { voice_file: timing.voice_file || null, voice_frames: timing.total_frames, total_frames: timing.total_frames + outro, total_duration_sec: 0, music_file: null, lufs_target: fj?.loudness_lufs ?? -14 },
     gate: { gate: 'G3', status: 'draft', approved_by: null, approved_at: null, notes: '' },
     scenes: rows.map((r, i) => {
       const sid = 'S' + String(i + 1).padStart(3, '0');
@@ -714,7 +721,7 @@ function cmdGate(epDir, flags) {
 }
 
 // ------------------------------------------------------ dự án & đường dẫn ---
-// <tập> ở mọi lệnh = mã tập (vd ep08_nhu_nguyet) HOẶC đường dẫn thư mục tập.
+// <tập> ở mọi lệnh = mã tập (vd ep10_tran_thu_do) HOẶC đường dẫn thư mục tập.
 function epDirArg(arg) {
   if (!arg) return arg; // để lệnh tự in cách dùng
   try { return P.rel(P.resolveEpisode(arg).dir); } catch (e) { die(e.message); }
@@ -734,9 +741,44 @@ function cmdWhere(arg, flags) {
   } else out(P.rel(hit.dir));
 }
 
+// Frontmatter brief: đổi giá trị một khóa (giữ chú thích sau "#"), hoặc chèn dòng mới sau một khóa
+const fmVal = (v) => (v === null || v === undefined ? 'null' : typeof v === 'number' || /^[\p{L}\p{N}_./:-]+$/u.test(String(v)) ? String(v) : JSON.stringify(String(v)));
+function fmSet(text, key, value) {
+  const re = new RegExp(`^(${key}:[ \\t]*)([^#\\n]*?)([ \\t]*#.*)?$`, 'm');
+  if (!re.test(text)) return text;
+  return text.replace(re, (_, k, old, c) => {
+    const v = fmVal(value);
+    if (!c) return k + v;
+    const width = old.length + (c.length - c.trimStart().length); // giữ cột chú thích như khuôn
+    return k + v + ' '.repeat(Math.max(1, width - v.length)) + c.trimStart();
+  });
+}
+function fmInsertAfter(text, afterKey, line) {
+  const re = new RegExp(`^${afterKey}:.*$`, 'm');
+  return re.test(text) ? text.replace(re, (m) => m + '\n' + line) : text;
+}
+
+// Điền sẵn brief từ hồ sơ dự án + kiểu phim (chủ kênh vẫn sửa được)
+function prefillBrief(t, project, pj, formatId, fj) {
+  t = fmSet(t, 'format', fj.storyboard_format);
+  t = /^format_id:/m.test(t) ? fmSet(t, 'format_id', formatId) : fmInsertAfter(t, 'format', `format_id: ${formatId}`);
+  if (fj.duration_sec?.default) t = fmSet(t, 'target_duration_sec', fj.duration_sec.default);
+  if (pj.dna_default) t = fmSet(t, 'dna_ref', pj.dna_default);
+  if (pj.characters?.length) t = fmInsertAfter(t, 'dna_ref', `char_ref: projects/${project}/${pj.characters[0]}`);
+  const v = pj.voice ?? {};
+  if (v.mode) t = fmSet(t, 'voice', v.mode);
+  if (v.mode === 'tts') {
+    const lines = [['tts_provider', v.provider], ['tts_voice_id', v.voice_id], ['tts_voice_name', v.voice_name], ['tts_model', v.model]]
+      .filter(([, x]) => x).map(([k, x]) => `${k}: ${fmVal(x)}`);
+    if (lines.length) t = fmInsertAfter(t, 'voice', lines.join('\n'));
+  }
+  if (v.speech_rate_sps) t = fmSet(t, 'speech_rate_sps', v.speech_rate_sps);
+  return t;
+}
+
 // Tạo tập: chép khuôn _workflows/templates/episode → projects/<dự_án>/episodes/<ep_id>
 function cmdNewEp(epId, flags) {
-  if (!epId) die('Cách dùng: new-ep <ep_id> [--project <mã_dự_án>] [--dry]');
+  if (!epId) die('Cách dùng: new-ep <ep_id> [--project <mã_dự_án>] [--format <kiểu_phim>] [--dry]');
   if (!P.EP_ID_RE.test(epId)) die(`Mã tập "${epId}" sai mẫu ^ep[0-9]{2,3}_[a-z0-9_]+$ (chữ thường, không dấu, gạch dưới — vd ep10_tran_thu_do)`);
   const project = flags.project || P.currentProject();
   if (!project) die('Có nhiều dự án mà chưa chọn — ghi --project <mã> hoặc chạy: studio.mjs project <mã>');
@@ -750,9 +792,16 @@ function cmdNewEp(epId, flags) {
   const num = epId.match(/^ep(\d+)_/)[1];
   const sameNum = P.listEpisodes(project).filter((e) => e.id.startsWith(`ep${num}_`));
   if (sameNum.length) warn(`Số ep${num} đã được dùng trong ${project}: ${sameNum.map((e) => e.id).join(', ')}`);
+  const fmts = pj.formats ?? [];
+  const formatId = flags.format || fmts[0];
+  if (!formatId) die(`Dự án ${project} chưa khai báo kiểu phim (project.json → formats)`);
+  if (!fmts.includes(formatId)) die(`Kiểu phim "${formatId}" không thuộc dự án ${project} — dự án làm: ${fmts.join(', ')} (thêm vào project.json → formats nếu muốn)`);
+  let fj;
+  try { fj = P.loadFormat(formatId); } catch (e) { die(e.message); }
+  if (fj.status === 'deprecated') die(`Kiểu phim ${formatId} đã ngừng dùng (status: deprecated)`);
   const tpl = path.join(P.ROOT, '_workflows', 'templates', 'episode');
   const dest = path.join(pdir, 'episodes', epId);
-  if (flags.dry) { out(`(thử) sẽ tạo ${P.rel(dest)} từ ${P.rel(tpl)}`); return; }
+  if (flags.dry) { out(`(thử) sẽ tạo ${P.rel(dest)} từ ${P.rel(tpl)} · kiểu phim ${formatId} (${fj.name}, ${fj.aspect_ratio})`); return; }
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.cpSync(tpl, dest, { recursive: true });
   for (const d of ['assets/voice', 'assets/broll', 'assets/sfx', 'assets/music', 'assets/thumbnails', 'raw_ref', 'renders']) fs.mkdirSync(path.join(dest, d), { recursive: true });
@@ -761,11 +810,18 @@ function cmdNewEp(epId, flags) {
     const p = path.join(dest, f);
     let t = fs.readFileSync(p, 'utf8').replaceAll('ep00_template', epId).replaceAll('{{CREATED}}', today());
     t = t.replace(/"\$schema":\s*"[^"]*\/schemas\//, `"$schema": "${schemaRel}/`);
+    if (f === '00_input_brief.md') t = prefillBrief(t, project, pj, formatId, fj);
+    if (f === '03_storyboard.json') {
+      const sb = JSON.parse(t);
+      Object.assign(sb, { format: fj.storyboard_format, width: fj.width, height: fj.height, theme: pj.style?.theme || 'default' });
+      t = JSON.stringify(sb, null, 2) + '\n';
+    }
     fs.writeFileSync(p, t, 'utf8');
   }
   const left = fs.readdirSync(dest).filter((x) => /\.(md|json)$/.test(x)).filter((x) => /ep00_template|\{\{CREATED\}\}/.test(fs.readFileSync(path.join(dest, x), 'utf8')));
   if (left.length) bad(`còn sót chỗ giữ chỗ trong: ${left.join(', ')}`);
-  ok(`Đã tạo ${P.rel(dest)} (dự án ${project}${pj.name ? ' — ' + pj.name : ''})`);
+  ok(`Đã tạo ${P.rel(dest)} (dự án ${project}${pj.name ? ' — ' + pj.name : ''} · kiểu phim ${formatId})`);
+  out(`  Brief đã điền sẵn từ project.json + formats/${formatId}/format.json · luật riêng: ${pj.rules_file ? P.rel(path.join(pdir, pj.rules_file)) : '(dự án không có)'}, formats/${formatId}/${fj.rules_file}`);
   out(`  STATUS của dự án: ${P.rel(P.statusFile(project))}`);
 }
 
@@ -781,6 +837,167 @@ function cmdProjects() {
   out(cur ? `Dự án đang chọn: ${cur}` : 'Chưa chọn dự án — chạy: studio.mjs project <mã_dự_án>');
 }
 
+// lint-core: lõi (và tầng kiểu phim) không được chứa dữ liệu riêng của một kênh — kế hoạch xưởng đa dự án, nguyên tắc 1.
+// Dấu vết lấy từ project.json của mọi dự án: tên, mã, mã/tên giọng, tên file nhân vật, link kênh.
+const CORE_SCAN = ['STUDIO_RULES.md', '_workflows', 'pipelines', 'studio_remotion/src', 'studio_remotion/scripts', 'formats', 'templates_dna'];
+const CORE_SKIP_DIRS = new Set(['node_modules', 'out', 'public', '.remotion', '__pycache__', '.venv', 'plans']); // plans/ = lịch sử quyết định, được nhắc tên kênh
+const CORE_EXT = /\.(md|mjs|js|ts|tsx|py|json|sh|ya?ml|txt)$/i;
+const LINT_ALLOW = 'lint-core: cho phép'; // ghi trên cùng dòng để bỏ qua có chủ đích (vd ghi chú lịch sử)
+const foldVi = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().replace(/[_\-]+/g, ' ');
+
+function cmdLintCore(flags) {
+  const marks = [];
+  for (const id of P.listProjects()) {
+    const pj = P.loadProject(id);
+    const add = (v, why) => { if (v && String(v).trim().length >= 4 && !/^\[ĐIỀN/.test(v)) marks.push({ project: id, raw: String(v).trim(), key: foldVi(String(v).trim()), why }); };
+    add(id, 'mã dự án');
+    add(pj.name, 'tên kênh');
+    add(pj.voice?.voice_id, 'mã giọng');
+    add(pj.voice?.voice_name, 'tên giọng');
+    add(pj.channel?.youtube_url, 'link kênh');
+    for (const c of pj.characters ?? []) add(path.basename(c).replace(/\.[^.]+$/, ''), 'file nhân vật');
+  }
+  if (!marks.length) { out('Chưa có dự án nào có dấu vết để dò.'); return; }
+  out(`Dò ${marks.length} dấu vết của ${new Set(marks.map((m) => m.project)).size} dự án trong: ${CORE_SCAN.join(', ')}`);
+  const files = [];
+  const walk = (p) => {
+    if (!fs.existsSync(p)) return;
+    const st = fs.statSync(p);
+    if (st.isDirectory()) { for (const e of fs.readdirSync(p)) if (!CORE_SKIP_DIRS.has(e)) walk(path.join(p, e)); }
+    else if (CORE_EXT.test(p) && !/package-lock\.json$/.test(p) && st.size < 2_000_000) files.push(p);
+  };
+  for (const s of CORE_SCAN) walk(path.join(P.ROOT, s));
+  let hits = 0;
+  for (const f of files) {
+    const lines = fs.readFileSync(f, 'utf8').split(/\r?\n/);
+    lines.forEach((line, i) => {
+      if (line.includes(LINT_ALLOW)) return;
+      const fl = foldVi(line);
+      for (const m of marks) if (fl.includes(m.key)) {
+        hits++;
+        if (hits <= Number(flags.max || 80)) out(`  ✗ ${P.rel(f)}:${i + 1}  ${m.why} "${m.raw}" (dự án ${m.project})`);
+        break;
+      }
+    });
+  }
+  if (hits > Number(flags.max || 80)) out(`  … và ${hits - Number(flags.max || 80)} chỗ khác`);
+  if (hits) { out(`→ ${hits} chỗ lõi chứa dữ liệu riêng của dự án — chuyển vào projects/<id>/ (hoặc thay bằng ví dụ chung). Ghi chú lịch sử có chủ đích: thêm "${LINT_ALLOW}" trên dòng đó.`); exitCode = flags.warn ? 0 : 1; }
+  else ok(`Lõi sạch (${files.length} file)`);
+}
+
+// ------------------------------------------------- dự án mới & trình hướng dẫn ---
+const PROJECT_SCHEMA = () => readJson(path.join(P.SCHEMAS_DIR, 'project.schema.json'));
+const isBlank = (v) => v === null || v === undefined || v === '' || (Array.isArray(v) && !v.length) || (typeof v === 'string' && /^\[ĐIỀN/.test(v));
+const getPath = (o, p) => p.split('.').reduce((a, k) => (a == null ? a : a[k]), o);
+const showVal = (v) => (typeof v === 'string' ? v : JSON.stringify(v));
+function deepMerge(base, add) {
+  for (const [k, v] of Object.entries(add)) {
+    if (v && typeof v === 'object' && !Array.isArray(v) && base[k] && typeof base[k] === 'object' && !Array.isArray(base[k])) deepMerge(base[k], v);
+    else base[k] = v;
+  }
+  return base;
+}
+
+/** Các trường của trình hướng dẫn, theo x-wizard trong project.schema.json: [{step, title, path, def, required}] */
+function wizardFields(schema) {
+  const rows = [];
+  for (const [k, def] of Object.entries(schema.properties)) {
+    if (!def['x-wizard']) continue;
+    const { step, title } = def['x-wizard'];
+    if (def.type === 'object' && def.properties) {
+      for (const [sk, sdef] of Object.entries(def.properties)) rows.push({ step, title, path: `${k}.${sk}`, def: sdef, required: (def.required ?? []).includes(sk), parent: def });
+    } else rows.push({ step, title, path: k, def, required: (schema.required ?? []).includes(k) });
+  }
+  return rows.sort((a, b) => a.step - b.step);
+}
+
+function cmdWizard(projectId) {
+  const schema = PROJECT_SCHEMA();
+  const target = projectId ? P.loadProject(projectId) : null;
+  const others = P.listProjects().filter((id) => id !== projectId).map((id) => ({ id, pj: P.loadProject(id) }));
+  out(projectId ? `# Hồ sơ dự án ${projectId} — các bước và ô còn trống` : '# Trình hướng dẫn tạo dự án');
+  out(`(đọc từ _workflows/schemas/project.schema.json — tool sau này đọc cùng nguồn này)\n`);
+  let step = -1;
+  const missing = [];
+  for (const r of wizardFields(schema)) {
+    if (r.step !== step) {
+      step = r.step;
+      out(`## Bước ${step} — ${r.title}`);
+      if (r.parent?.description) out(r.parent.description);
+      if (r.parent?.['x-hint']) out(`Gợi ý: ${r.parent['x-hint']}`);
+      if (step === 3) {
+        out('Kiểu phim có sẵn:');
+        for (const id of P.listFormats()) {
+          try { const f = P.loadFormat(id); out(`  - \`${id}\` — ${f.name} (${f.aspect_ratio}, ${f.duration_sec.min}–${f.duration_sec.max ?? '∞'} giây, ${f.status}): ${f.description}${f['x-suits'] ? ` Hợp với: ${f['x-suits']}` : ''}${f['x-effort'] ? ` Khối lượng: ${f['x-effort']}` : ''}`); } catch (e) { out(`  - ${id}: ${e.message}`); }
+        }
+      }
+      if (step === 4) {
+        const th = JSON.parse(fs.readFileSync(path.join(P.ROOT, 'studio_remotion', 'src', 'lib', 'themes.json'), 'utf8')).themes;
+        out(`Theme dựng có sẵn: ${Object.entries(th).map(([k, v]) => `\`${k}\` — ${v.description}`).join(' · ')}`);
+      }
+      if (step === 7) {
+        const dnas = fs.readdirSync(path.join(P.ROOT, 'templates_dna')).filter((f) => /^dna_.*\.json$/.test(f));
+        out('DNA có sẵn trong thư viện chung:');
+        for (const f of dnas) { const j = readJson(path.join(P.ROOT, 'templates_dna', f)); out(`  - \`templates_dna/${f}\` — ${j.niche ?? ''} (${j.format ?? '?'})`); }
+        out('  Hoặc dán link video mẫu để bóc DNA mới (/analyze-sample) — nhớ luật cấm chép lời, footage, nhận diện kênh gốc (STUDIO_RULES.md mục 2).');
+      }
+      if (step === 8) out('Vai trò AI: để {} = dùng cách gán mặc định của xưởng (studio.config.json, giai đoạn 3).');
+    }
+    const d = r.def;
+    out(`- \`${r.path}\`${r.required ? ' (bắt buộc)' : ''}: ${d.description ?? ''}`);
+    if (d['x-hint']) out(`    Gợi ý: ${d['x-hint']}`);
+    if (d.enum) out(`    Chọn một: ${d.enum.join(' | ')}`);
+    if (d.examples?.length) out(`    Ví dụ: ${d.examples.map(showVal).join(' · ')}`);
+    for (const o of others) { const v = getPath(o.pj, r.path); if (!isBlank(v)) out(`    Dự án ${o.id}: ${showVal(v).slice(0, 160)}`); }
+    if (target) {
+      const v = getPath(target, r.path);
+      out(`    → Hiện tại: ${isBlank(v) ? '(trống)' : showVal(v).slice(0, 160)}`);
+      if (r.required && isBlank(v) && !(Array.isArray(v) && r.path === 'characters')) missing.push(r.path);
+    }
+  }
+  if (target) {
+    out(`\nChốt P0: ${target.gate?.status ?? '—'}${target.gate?.approved_at ? ' ' + target.gate.approved_at : ''}`);
+    out(missing.length ? `Còn trống (bắt buộc): ${missing.join(', ')}` : '✓ Đủ các ô bắt buộc');
+  }
+}
+
+// Tạo dự án: chép khuôn _workflows/templates/project → projects/<id>
+function cmdNewProject(id, flags) {
+  if (!id) die('Cách dùng: new-project <mã_dự_án> --name "<Tên hiển thị>" [--formats a,b] [--from <câu_trả_lời.json>] [--dry]');
+  if (!P.PROJECT_ID_RE.test(id)) die(`Mã dự án "${id}" sai mẫu ^[a-z][a-z0-9_]{1,40}$ (chữ thường, không dấu, gạch dưới — vd vu_tru_bao_la)`);
+  const dest = path.join(P.PROJECTS_DIR, id);
+  if (fs.existsSync(dest)) die(`Đã có thư mục ${P.rel(dest)} — chọn mã khác`);
+  const answers = flags.from ? readJson(flags.from) : {};
+  const name = flags.name || answers.name;
+  if (!name || name === true) die('Thiếu tên hiển thị: --name "<Tên>" (hoặc "name" trong file --from)');
+  const formats = flags.formats ? String(flags.formats).split(',').map((x) => x.trim()).filter(Boolean) : answers.formats ?? ['short_giai_thich'];
+  const known = P.listFormats();
+  const badF = formats.filter((f) => !known.includes(f));
+  if (badF.length) die(`Kiểu phim không có: ${badF.join(', ')} — hiện có: ${known.join(', ')}`);
+  const tpl = path.join(P.ROOT, '_workflows', 'templates', 'project');
+  if (flags.dry) { out(`(thử) sẽ tạo ${P.rel(dest)} từ ${P.rel(tpl)} · "${name}" · kiểu phim ${formats.join(', ')}`); return; }
+  fs.cpSync(tpl, dest, { recursive: true });
+  fs.mkdirSync(path.join(dest, 'episodes'), { recursive: true });
+  const fill = (t) => t.replaceAll('{{PROJECT_ID}}', id).replaceAll('{{NAME}}', name).replaceAll('{{CREATED}}', today());
+  for (const f of ['rules.md', 'STATUS.md']) fs.writeFileSync(path.join(dest, f), fill(fs.readFileSync(path.join(dest, f), 'utf8')), 'utf8');
+  const pjP = path.join(dest, 'project.json');
+  const pj = JSON.parse(fill(fs.readFileSync(pjP, 'utf8')));
+  for (const k of ['$schema', 'schema_version', 'project_id', 'gate', 'created']) delete answers[k]; // không cho câu trả lời ghi đè phần do máy giữ
+  deepMerge(pj, answers);
+  Object.assign(pj, { $schema: P.schemaRef(dest, 'project.schema.json'), project_id: id, name, formats });
+  writeJson(pjP, pj);
+  const errs = [];
+  const schema = PROJECT_SCHEMA();
+  validateSchema(pj, schema, schema, '$', errs);
+  ok(`Đã tạo ${P.rel(dest)} — "${name}" · kiểu phim ${formats.join(', ')}`);
+  if (errs.length) { errs.slice(0, 20).forEach(bad); out('  → sửa project.json cho đạt schema rồi chạy: studio.mjs validate ' + P.rel(pjP)); }
+  else ok('project.json đạt schema');
+  const blanks = wizardFields(schema).filter((r) => r.required && isBlank(getPath(pj, r.path))).map((r) => r.path);
+  if (blanks.length) out(`  Ô bắt buộc còn trống: ${blanks.join(', ')} — xem: studio.mjs wizard ${id}`);
+  out(`  Chốt P0: draft — chủ kênh duyệt hồ sơ bằng /approve ${id} P0 trước khi tạo tập đầu tiên.`);
+  out(`  Chọn làm dự án đang làm: studio.mjs project ${id}`);
+}
+
 function cmdProject(id) {
   if (!id) {
     const cur = P.currentProject();
@@ -792,13 +1009,20 @@ function cmdProject(id) {
 }
 
 const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy từ thư mục gốc dự án)
-<tập> = mã tập (vd ep08_nhu_nguyet_nam_quoc_son_ha) hoặc đường dẫn thư mục tập. Mã tập là duy nhất trong cả xưởng.
+<tập> = mã tập (vd ep10_tran_thu_do) hoặc đường dẫn thư mục tập. Mã tập là duy nhất trong cả xưởng.
 
   Dự án & đường dẫn
   projects                                    Liệt kê dự án con (▶ = đang chọn)
   project [mã_dự_án]                          Xem / chọn dự án đang làm (lưu .studio/current_project)
   where <tập> [--project]                     In thư mục tập (hoặc thư mục dự án chứa tập)
-  new-ep <ep_id> [--project <mã>] [--dry]     Tạo tập từ khuôn _workflows/templates/episode (cần P0 đã duyệt, mã tập chưa dùng)
+  new-ep <ep_id> [--project <mã>] [--format <kiểu_phim>] [--dry]
+                                              Tạo tập từ khuôn _workflows/templates/episode, điền sẵn brief từ project.json + format.json
+                                              (cần P0 đã duyệt, mã tập chưa dùng; kiểu phim mặc định = kiểu đầu tiên của dự án)
+
+  new-project <mã> --name "<Tên>" [--formats a,b] [--from câu_trả_lời.json] [--dry]
+                                              Tạo dự án từ khuôn _workflows/templates/project (P0 = draft, chờ chủ kênh duyệt)
+  wizard [mã_dự_án]                           In các bước hồ sơ dự án kèm gợi ý, ví dụ, kiểu phim, theme, DNA (có mã: ô còn trống)
+  lint-core [--warn] [--max N]                Dò dữ liệu riêng của kênh (tên, mã giọng, nhân vật…) lọt vào lõi/kiểu phim
 
   Kiểm tra & dựng
   validate <file.json> [...]                  Kiểm JSON theo "$schema" + kiểm ngữ nghĩa (storyboard/DNA/timing)
@@ -821,6 +1045,9 @@ switch (cmd) {
   case 'project': cmdProject(pos[0]); break;
   case 'where': cmdWhere(pos[0], flags); break;
   case 'new-ep': cmdNewEp(pos[0], flags); break;
+  case 'lint-core': cmdLintCore(flags); break;
+  case 'new-project': cmdNewProject(pos[0], flags); break;
+  case 'wizard': cmdWizard(pos[0]); break;
   case 'validate': cmdValidate(pos); break;
   case 'gate': cmdGate(epDirArg(pos[0]), flags); break;
   case 'estimate-timing': cmdEstimateTiming(epDirArg(pos[0]), flags); break;

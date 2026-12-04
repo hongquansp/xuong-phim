@@ -1,6 +1,6 @@
 # Skill 05 — Đạo diễn Remotion (Remotion Director)
 
-> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`. Thông số và luật của kiểu phim: `formats/<format_id>/format.json`, `rules.md` (`format_id` trong brief; brief cũ: `short` = `short_giai_thich`, `long` = `video_dai`).
 
 | | |
 |---|---|
@@ -36,7 +36,8 @@ studio_remotion/src/
                       + 1 composition demo cho mỗi template: "T-HookTitle", "T-StatCallout"… (props mẫu)
   Episode.tsx         storyboard → <Sequence> mỗi cảnh + track giọng, nhạc, SFX
   lib/storyboard.ts   zod schema — bản sao 1-1 của _workflows/schemas/storyboard.schema.json
-  lib/theme.ts        màu, font, cỡ chữ, safe-area theo format
+  lib/theme.ts        màu, font, cỡ chữ, safe-area theo format; applyTheme(tên) — Episode gọi trước khi dựng cảnh
+  lib/themes.json     bộ theme của xưởng ("default" = theme gốc, không sửa)
   lib/motion.ts       cameraTransform(motion, frame, duration), transitionIn(type, frame)
   lib/assets.ts       assetUrl(ep_id, file) → staticFile(`ep/${ep_id}/${file bỏ "assets/"}`)
   templates/<Tên>.tsx một file cho mỗi template_type (bảng Bước 2)
@@ -44,6 +45,7 @@ studio_remotion/src/
 ```
 
 - `calculateMetadata`: `durationInFrames = props.audio.total_frames`, `width/height` lấy từ storyboard.
+- **Theme theo dự án:** `storyboard.theme` (scaffold chép từ `project.json → style.theme` của dự án lúc dựng khung) → không có thì theme của dự án → `default`. `render.mjs` chặn tên theme không có trong `lib/themes.json`. Thêm theme mới: thêm một mục vào `themes.json` (chỉ ghi màu khác `default`; font phải có trong `FONTS` của `theme.ts`). Không sửa `default` — mọi tập cũ dựng lại phải ra đúng như cũ.
 - Storyboard truyền vào bằng `--props=../<thư_mục_tập>/03_storyboard.json`. **Không** sao chép số liệu timeline vào code.
 - Asset được đồng bộ sang `public/ep/<ep_id>/` (không commit) bằng script `sync` trước khi xem/render.
 
@@ -51,7 +53,7 @@ studio_remotion/src/
 
 | template_type | Component | `template_props` | Chuyển động chuẩn |
 |---|---|---|---|
-| `hook_title` | `HookTitle` | `headline` (≤ 7 từ; Shorts mới ưu tiên 2–5 từ theo mục 6.1; `\n` = xuống dòng chủ động), `highlight_words[]`, `kicker?` (nhãn tên tùy chọn), `text_position?` (Shorts: `bottom` mặc định hoặc `top`), `sub?` | Nền: asset + camera_motion. Renderer hiện đủ headline ngay khung 0 (thu 106%→100% trong 8 khung), cỡ 104, dải tối sau vùng chữ. Shorts mới không bắt buộc dùng template này hoặc đưa cả câu thoại lên hình. Video dài giữ cách dựng riêng |
+| `hook_title` | `HookTitle` | `headline` (≤ 7 từ; Shorts mới ưu tiên 2–5 từ theo luật Short mục 1; `\n` = xuống dòng chủ động), `highlight_words[]`, `kicker?` (nhãn tên tùy chọn), `text_position?` (Shorts: `bottom` mặc định hoặc `top`), `sub?` | Nền: asset + camera_motion. Renderer hiện đủ headline ngay khung 0 (thu 106%→100% trong 8 khung), cỡ 104, dải tối sau vùng chữ. Shorts mới không bắt buộc dùng template này hoặc đưa cả câu thoại lên hình. Video dài giữ cách dựng riêng |
 | `broll_fullscreen` | `BrollFullscreen` | `caption?`, `caption_position?` (`bottom`\|`top`\|`center`), `badge?` (nhãn cố định ở đỉnh khung, vd `TRUYỀN THUYẾT` / `SỰ THẬT` — thêm từ ep07), `badge_tone?` (`legend` vàng \| `fact` chàm) | Media phủ kín (`objectFit: cover`) + camera_motion suốt cảnh; caption trượt lên 6 khung; badge hiện đủ ngay khung đầu cảnh, caption `top` xếp ngay dưới badge |
 | `talking_point` | `TalkingPoint` | `text` (≤ 12 từ), `emphasis[]`, `background?` (`asset`\|`solid`\|`blur`) | Hiện từng từ khớp `words[]` của audio_timing (nếu có), nếu không: so le 3 khung/từ |
 | `stat_callout` | `StatCallout` | `value`, `prefix?`, `suffix?`, `decimals?`, `label`, `source` (**bắt buộc**), `fact_id` | Đếm 0→value trong 24–36 khung, `Easing.out(Easing.cubic)`; nhãn hiện sau 6 khung; dòng nguồn nhỏ ở đáy |
@@ -125,7 +127,7 @@ node scripts/render.mjs <ep_id>                 # bản nháp
 node scripts/render.mjs <ep_id> --final         # bản cuối + master -14 LUFS (chặn nếu chưa đủ điều kiện)
 ```
 
-- **Chuẩn 3 giây đầu (Shorts tạo mới từ 2026-12-03):** áp dụng mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md), thay yêu cầu cũ bắt buộc cả câu hook và nhãn tên ở khung 0. Xem/nghe riêng đoạn 0–3 s có tiếng, rồi tắt tiếng: hành động rõ từ khung 0; ý gây tò mò nghe trọn mục tiêu ≤ 2 s, chậm nhất 3 s; một lớp chữ chính dễ đọc, khớp lời và không che chủ thể. Kiểm cả đoạn chuyển động, không chỉ ảnh đầu; ghi kết quả thực tế hoặc phần chưa kiểm trong báo cáo G4.
+- **Chuẩn 3 giây đầu (Shorts tạo mới từ 2026-12-03):** áp dụng mục 1 [luật kiểu phim Short](../../formats/short_giai_thich/rules.md), thay yêu cầu cũ bắt buộc cả câu hook và nhãn tên ở khung 0. Xem/nghe riêng đoạn 0–3 s có tiếng, rồi tắt tiếng: hành động rõ từ khung 0; ý gây tò mò nghe trọn mục tiêu ≤ 2 s, chậm nhất 3 s; một lớp chữ chính dễ đọc, khớp lời và không che chủ thể. Kiểm cả đoạn chuyển động, không chỉ ảnh đầu; ghi kết quả thực tế hoặc phần chưa kiểm trong báo cáo G4.
 - **Cách dựng bằng template hiện có:** `broll_fullscreen` + phụ đề: `on_screen_text: null`, không thêm `caption` lặp lời, có `words[]` khớp âm thanh. Dùng caption riêng thì `subtitles: false`. Dùng `hook_title` thì giữ headline ngắn, `kicker` tùy chọn, bỏ `sub` nếu làm rối hình; headline vẫn đọc được từ khung 0. Không sửa component chung chỉ để ép các tập cũ theo chuẩn mới.
 - **Ảnh mở:** kiểm khung 0 của mọi bản cuối. Với Shorts mới, đối chiếu thêm hình/chữ ở các nhịp 1 s và 2 s trong đoạn xem trước; ảnh tĩnh chỉ kiểm bố cục, không thay kiểm giọng và chuyển động.
 - **Ảnh kiểm:** đầu mỗi chương + mọi cảnh `hook_title`/`stat_callout`/`split_compare`/`list_reveal`/`timeline` → Claude tự xem ảnh, kiểm chữ tràn, dấu tiếng Việt, safe-area, chữ đè lên mặt người.
@@ -138,7 +140,7 @@ node scripts/render.mjs <ep_id> --final         # bản cuối + master -14 LUFS
 - [ ] Độ dài video = `audio.total_frames` khung (sai 0 khung)
 - [ ] 0 placeholder, 0 badge "NHÁP" ở bản cuối
 - [ ] Ảnh kiểm không có chữ tràn, sai dấu, chữ trong vùng giao diện YouTube
-- [ ] Shorts mới: đã kiểm đoạn 0–3 s có tiếng và tắt tiếng theo mục 6.1; cụm gây tò mò nghe trọn trong 3 s; không chồng nhiều lớp chữ; báo cáo nêu kết quả kiểm thực tế
+- [ ] Shorts mới: đã kiểm đoạn 0–3 s có tiếng và tắt tiếng theo luật Short mục 1; cụm gây tò mò nghe trọn trong 3 s; không chồng nhiều lớp chữ; báo cáo nêu kết quả kiểm thực tế
 - [ ] Giọng đọc rõ trên nhạc; SFX không át lời
 - [ ] Loudness ≈ -14 LUFS
 

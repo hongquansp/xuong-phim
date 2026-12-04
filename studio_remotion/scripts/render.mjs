@@ -15,7 +15,7 @@ import {spawnSync} from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {resolveEpisode} from '../../_workflows/lib/paths.mjs';
+import {loadProject, resolveEpisode} from '../../_workflows/lib/paths.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const STUDIO = path.resolve(HERE, '..');
@@ -36,9 +36,9 @@ const opt = (k) => {
 const ep = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--still');
 if (!ep) die('Cách dùng: node scripts/render.mjs <ep_id> [--final | --stills | --still <khung> | --studio]', 2);
 
-let epDir;
+let epDir, epProject;
 try {
-  epDir = resolveEpisode(ep).dir;
+  ({dir: epDir, project: epProject} = resolveEpisode(ep));
 } catch (e) {
   die(e.message);
 }
@@ -77,12 +77,17 @@ if (final && problems.length) die(`Chưa đủ điều kiện render bản cuố
 if (!final && problems.length) console.log(`⚠ Bản NHÁP:\n  - ${problems.join('\n  - ')}`);
 
 // 3. Props = storyboard + thông tin dựng
+// Theme: storyboard.theme (riêng tập) → project.json style.theme (của dự án) → default
+const themeName = sb.theme || (epProject ? loadProject(epProject).style?.theme : null) || 'default';
+const knownThemes = Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, 'studio_remotion', 'src', 'lib', 'themes.json'), 'utf8')).themes);
+if (!knownThemes.includes(themeName)) die(`Không có theme "${themeName}" — các theme hiện có: ${knownThemes.join(', ')} (studio_remotion/src/lib/themes.json)`);
+if (themeName !== 'default') console.log(`Theme: ${themeName}`);
 const rendersDir = path.join(epDir, 'renders');
 fs.mkdirSync(rendersDir, {recursive: true});
 const propsP = path.join(rendersDir, '_props.json');
 fs.writeFileSync(
   propsP,
-  JSON.stringify({...sb, render: {draft: !final, available_files: available, timing_blocks: timing?.blocks ?? [], missing_assets: missing.length}}),
+  JSON.stringify({...sb, theme: themeName, render: {draft: !final, available_files: available, timing_blocks: timing?.blocks ?? [], missing_assets: missing.length}}),
 );
 
 // Windows: npx là file .cmd nên phải chạy qua shell — ghép sẵn thành một chuỗi lệnh đã đặt nháy

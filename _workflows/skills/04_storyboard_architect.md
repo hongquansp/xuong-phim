@@ -1,6 +1,6 @@
 # Skill 04 — Kiến trúc sư Storyboard (Storyboard Architect)
 
-> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`. Thông số và luật của kiểu phim: `formats/<format_id>/format.json`, `rules.md` (`format_id` trong brief; brief cũ: `short` = `short_giai_thich`, `long` = `video_dai`).
 
 | | |
 |---|---|
@@ -37,7 +37,7 @@ Biến kịch bản đã duyệt + mốc thời gian âm thanh thành một time
 
 Timing **ước lượng** dùng được để lên kế hoạch và tạo asset, **không** dùng để render bản cuối. Sau khi thu âm: đo lại → `studio.mjs retime` (giữ nguyên các cảnh, chỉ khớp lại khung).
 
-**Shorts tạo mới — kiểm hook trước khi tạo asset:** đọc kế hoạch 0–3 s trong file 02 và mục 6.1 [STUDIO_RULES.md](../../STUDIO_RULES.md). Đối chiếu cụm gây tò mò với `audio_timing.json`: có `words[]` thì lấy khung bắt đầu từ đầu tiên và kết thúc từ cuối của cụm; không lấy độ dài toàn B01 thay cho cụm. Ghi cụm, mốc bắt đầu/kết thúc, nguồn và độ chính xác vào `gate.notes` storyboard. Chỉ có timing từng khối thì ghi khoảng ước lượng, chưa coi là đã đo từng từ; kiểm lại bằng nghe giọng trước khi giao bản cuối. Nếu ý gây tò mò chưa nghe trọn trong 3 s, sửa lời/thu lại theo quy trình G2 thay vì tăng tốc đọc hoặc chỉ đổi zoom.
+**Shorts tạo mới — kiểm hook trước khi tạo asset:** đọc kế hoạch 0–3 s trong file 02 và mục 1 [luật kiểu phim Short](../../formats/short_giai_thich/rules.md). Đối chiếu cụm gây tò mò với `audio_timing.json`: có `words[]` thì lấy khung bắt đầu từ đầu tiên và kết thúc từ cuối của cụm; không lấy độ dài toàn B01 thay cho cụm. Ghi cụm, mốc bắt đầu/kết thúc, nguồn và độ chính xác vào `gate.notes` storyboard. Chỉ có timing từng khối thì ghi khoảng ước lượng, chưa coi là đã đo từng từ; kiểm lại bằng nghe giọng trước khi giao bản cuối. Nếu ý gây tò mò chưa nghe trọn trong 3 s, sửa lời/thu lại theo quy trình G2 thay vì tăng tốc đọc hoặc chỉ đổi zoom.
 
 ## Bước 2 — Dựng khung
 
@@ -75,7 +75,7 @@ Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa c�
 
 | Nội dung lời đọc | Template |
 |---|---|
-| Câu hook đầu video | Shorts tạo mới: ưu tiên `broll_fullscreen` + phụ đề khi mở bằng hành động; dùng `hook_title` khi cần headline ngắn (mục 6.1). Video dài: `hook_title` |
+| Câu hook đầu video | Shorts tạo mới: ưu tiên `broll_fullscreen` + phụ đề khi mở bằng hành động; dùng `hook_title` khi cần headline ngắn (luật Short mục 1). Video dài: `hook_title` |
 | Mô tả, cảm xúc, bối cảnh — cần hình minh họa | `broll_fullscreen` |
 | Một ý then chốt cần khắc sâu bằng chữ | `talking_point` |
 | Con số / thống kê (có `[F#]`) | `stat_callout` (bắt buộc ghi nguồn trong props) |
@@ -91,7 +91,7 @@ Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa c�
 - Giữ tỉ lệ gần `template_type_mix` của DNA (nếu có).
 - **Không** để một template lặp > 3 cảnh liên tiếp — chèn pattern interrupt.
 - `template_props`: điền đúng bảng props trong skill 05.
-- Shorts mới: tỷ lệ template của DNA không buộc cảnh đầu dùng `hook_title`. Nếu dùng `broll_fullscreen` + phụ đề, đặt `on_screen_text: null` và không thêm `caption` lặp lời; nếu dùng caption riêng thì đặt `subtitles: false`. Nếu dùng `hook_title`, headline ngắn, `kicker` tùy chọn. Chốt bố cục 0–3 s theo mục 6.1 trước khi gửi prompt tạo ảnh.
+- Shorts mới: tỷ lệ template của DNA không buộc cảnh đầu dùng `hook_title`. Nếu dùng `broll_fullscreen` + phụ đề, đặt `on_screen_text: null` và không thêm `caption` lặp lời; nếu dùng caption riêng thì đặt `subtitles: false`. Nếu dùng `hook_title`, headline ngắn, `kicker` tùy chọn. Chốt bố cục 0–3 s theo luật Short mục 1 trước khi gửi prompt tạo ảnh.
 
 ## Bước 5 — Chữ, camera, chuyển cảnh, SFX
 

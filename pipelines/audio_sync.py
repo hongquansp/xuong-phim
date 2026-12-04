@@ -32,7 +32,7 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
-from studio_paths import StudioPathError, resolve_episode
+from studio_paths import StudioPathError, resolve_episode, schema_ref
 
 sys.stdout.reconfigure(encoding="utf-8")
 FPS = 30
@@ -172,7 +172,7 @@ def duration(path: Path) -> float:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Đo giọng đọc theo khối → audio_timing.json")
-    ap.add_argument("--ep", required=True, help="Mã tập (vd ep08_nhu_nguyet) hoặc thư mục tập (projects/<dự_án>/episodes/<ep_id>)")
+    ap.add_argument("--ep", required=True, help="Mã tập (vd ep10_tran_thu_do) hoặc thư mục tập (projects/<dự_án>/episodes/<ep_id>)")
     ap.add_argument("--gap", type=float, default=0.25, help="Khoảng nghỉ chèn giữa hai khối (giây)")
     ap.add_argument("--no-trim", action="store_true", help="Không cắt khoảng lặng đầu/cuối mỗi khối")
     ap.add_argument("--threshold", default="-45dB", help="Ngưỡng coi là im lặng khi cắt")
@@ -277,7 +277,7 @@ def main() -> None:
     rate = round(total_syl / speech, 2) if speech else None
 
     timing = {
-        "$schema": "../../_workflows/schemas/audio_timing.schema.json",
+        "$schema": schema_ref(ep, "audio_timing.schema.json"),
         "episode_id": ep.resolve().name,
         "source": "measured",
         "method": "per_block_files+ffmpeg" + ("" if a.no_trim else "_trim") + (f"+atempo{a.tempo}" if a.tempo != 1.0 else ""),

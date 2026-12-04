@@ -1,6 +1,6 @@
 # pipelines/ — Công cụ Python tự động hóa
 
-> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`.
+> **Đường dẫn:** `<thư_mục_tập>` = `projects/<dự_án>/episodes/<ep_id>/` (lấy bằng `node _workflows/bin/studio.mjs where <ep_id>`). Các lệnh `studio.mjs` và script trong `pipelines/` nhận thẳng mã tập. Hồ sơ kênh và luật riêng của dự án: `projects/<dự_án>/project.json`, `rules.md`. Thông số và luật của kiểu phim: `formats/<format_id>/format.json`, `rules.md` (`format_id` trong brief; brief cũ: `short` = `short_giai_thich`, `long` = `video_dai`).
 
 > **Trạng thái (2026-11-26):** đã cài `uv` 0.13 (Python 3.12 do uv quản lý), `ffmpeg`/`ffprobe` 9.1, `yt-dlp` (kèm bộ giải JS, dùng Node). Hai script dưới đây đã chạy thử đạt.
 > Mỗi script khai báo thư viện ngay trong file (PEP 723) — `uv run` tự cài lần đầu, không cần venv dùng chung.
@@ -78,7 +78,7 @@ uv run pipelines/audio_sync.py --ep <ep_id>                                     
 | `uv run pipelines/yt_analytics.py link <ep_id> <video_id|url>` | Gắn tay khi tiêu đề trên YouTube đã đổi |
 | `uv run pipelines/yt_analytics.py stayed <ep_id> <phần trăm>` | Ghi tay tỷ lệ **"Ở lại xem"** chụp từ YouTube Studio — API không có số này |
 
-- **Bí mật:** `.secrets/youtube/client_secret.json` (chủ kênh tải từ Google Cloud — OAuth client loại *Desktop app*, dùng chung mọi kênh) và khóa đăng nhập của từng kênh ở `project.json → youtube.token_file` (mặc định `.secrets/projects/<id>/youtube/token.json`; Mèo Ham Học giữ chỗ cũ `.secrets/youtube/token.json`) — script tự ghi. Thư mục `.secrets/` nằm trong `.gitignore` và bị chặn đọc trong `.claude/settings.json` — agent chỉ chạy script, không mở file.
+- **Bí mật:** `.secrets/youtube/client_secret.json` (chủ kênh tải từ Google Cloud — OAuth client loại *Desktop app*, dùng chung mọi kênh) và khóa đăng nhập của từng kênh ở `project.json → youtube.token_file` (mặc định `.secrets/projects/<id>/youtube/token.json`; dự án có từ trước khi tách đa dự án có thể trỏ chỗ cũ `.secrets/youtube/token.json`) — script tự ghi. Thư mục `.secrets/` nằm trong `.gitignore` và bị chặn đọc trong `.claude/settings.json` — agent chỉ chạy script, không mở file.
 - **Độ trễ:** lượt xem/like/bình luận (Data API) trễ khoảng vài chục phút–1 giờ so với trang **Thời gian thực** của YouTube Studio (đo 2026-11-29: API 1.551 khi Studio đã ~2.000) — số mới nhất thì xem Studio; giờ xem, % xem TB, nguồn, giữ chân, sub (Analytics) thường trễ **1–3 ngày** và chia ngày theo giờ Thái Bình Dương.
 - **Nhịp lấy đề xuất:** 24 giờ, 48 giờ, 7 ngày sau khi đăng mỗi tập; mỗi lần `pull` thêm một dòng vào lịch sử.
 - Thu hồi quyền bất cứ lúc nào: https://myaccount.google.com/permissions → app của kênh → Xóa quyền.

@@ -13,7 +13,7 @@
   },
   "analyzed_at": "2026-11-27",
   "analysis_inputs": {
-    "mechanical_summary": "projects/meo_ham_hoc/episodes/ep02_coc_bach_dang/raw_ref/mechanical_summary.json",
+    "mechanical_summary": "raw_ref/mechanical_summary.json của tập ep02_coc_bach_dang (media, không commit)",
     "watched_video_directly": false,
     "keyframes_used": true,
     "transcript_used": true,
@@ -252,9 +252,9 @@
     "Ở 20% cuối, cắt song song hai trạng thái tới hạn rồi kết thúc đột ngột bằng một hình ảnh hậu quả/chiến thắng đắt giá nhất, không chèn CTA bằng lời."
   ],
   "do_not_copy": [
-    "Ngoại hình khuôn nhân vật đặc trưng của kênh mẫu: đầu cầu tròn màu trắng tinh, mắt chấm/tròn đen, lông mày gạch thẳng, thân hình ống/viên nhộng và tay chân nét que mảnh — thay bằng khuôn 'Người Hạt Gạo' trong char_lichsu_dong_ho_2d.",
+    "Ngoại hình khuôn nhân vật đặc trưng của kênh mẫu: đầu cầu tròn màu trắng tinh, mắt chấm/tròn đen, lông mày gạch thẳng, thân hình ống/viên nhộng và tay chân nét que mảnh — thay bằng khuôn nhân vật riêng của dự án (kinh thánh nhân vật trong projects/<dự_án>/characters/).",
     "Bộ phục trang phương Tây thế kỷ 19 (mũ thợ kẻ sọc xanh trắng, mũ quả dưa gile vàng, mũ chóp cao áo đen) và câu chuyện đường ray hẻm núi cùng nguyên lý giãn nở nhiệt kim loại của video gốc.",
-    "Phong cách dựng hình 3D bão hòa kiểu game (hoặc 2D truyện tranh văn phòng) của kênh mẫu — tập của mình giữ nhất quán phong cách 2D tranh khắc gỗ Đông Hồ trên nền giấy điệp.",
+    "Phong cách dựng hình 3D bão hòa kiểu game (hoặc 2D truyện tranh văn phòng) của kênh mẫu — tập của mình giữ nhất quán phong cách riêng của dự án (project.json → style).",
     "Toàn bộ lời thoại tiếng Anh, câu nối đặc trưng ở giây thứ 3, chi tiết tờ báo/tên gọi hư cấu, tên kênh Ricks Clips và mọi asset hình ảnh/âm thanh gốc."
   ],
   "confidence": {

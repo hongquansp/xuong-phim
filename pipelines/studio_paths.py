@@ -82,6 +82,11 @@ def project_of(p: Path | str) -> str | None:
     return parts[0] if len(parts) >= 3 and parts[1] == 'episodes' else None
 
 
+def schema_ref(ep_dir: Path | str, schema_file: str) -> str:
+    """Giá trị "$schema" cho file JSON đặt trong ep_dir (đường dẫn tương đối, dấu "/")."""
+    return os.path.relpath(ROOT / '_workflows' / 'schemas' / schema_file, Path(ep_dir).resolve()).replace(os.sep, '/')
+
+
 def resolve_episode(arg: str | Path) -> Path:
     """Mã tập HOẶC đường dẫn thư mục tập → thư mục tập (tuyệt đối)."""
     p = Path(arg)

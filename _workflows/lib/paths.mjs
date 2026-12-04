@@ -113,3 +113,27 @@ export function resolveEpisodeFile(arg, defaultName) {
 }
 
 export const statusFile = (projectId) => path.join(projectDir(projectId), 'STATUS.md');
+
+export const SCHEMAS_DIR = path.join(ROOT, '_workflows', 'schemas');
+/** Giá trị "$schema" cho một file JSON đặt trong thư mục dir (đường dẫn tương đối, dấu "/"). */
+export const schemaRef = (dir, schemaFile) => path.relative(path.resolve(dir), path.join(SCHEMAS_DIR, schemaFile)).split(path.sep).join('/');
+
+/** Mã các kiểu phim trong formats/ (bỏ thư mục bắt đầu bằng "_" hoặc "."). */
+export const listFormats = () => subdirs(FORMATS_DIR);
+
+export function formatDir(id) {
+  if (!id) throw new StudioPathError('Thiếu mã kiểu phim');
+  const d = path.join(FORMATS_DIR, id);
+  if (!isDir(d)) throw new StudioPathError(`Không có kiểu phim "${id}" — các kiểu phim hiện có: ${listFormats().join(', ') || '(chưa có)'}`);
+  return d;
+}
+
+/** Thông số kiểu phim (formats/<id>/format.json). */
+export function loadFormat(id) {
+  const f = path.join(formatDir(id), 'format.json');
+  if (!fs.existsSync(f)) throw new StudioPathError(`Kiểu phim "${id}" thiếu format.json`);
+  return JSON.parse(fs.readFileSync(f, 'utf8').replace(/^﻿/, ''));
+}
+
+/** Kiểu phim của một tập: brief.format_id; brief cũ chỉ có format → short = short_giai_thich, long = video_dai. */
+export const formatIdOfBrief = (brief) => brief?.format_id || (brief?.format === 'short' ? 'short_giai_thich' : brief?.format === 'long' ? 'video_dai' : null);

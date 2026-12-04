@@ -4,7 +4,7 @@
 > `CLAUDE.md` và `GEMINI.md` đều trỏ về file này. Nếu có mâu thuẫn, file này thắng.
 > Chỉ sửa file này khi chủ kênh đồng ý.
 >
-> Cập nhật lần cuối: 2026-12-05 · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md` · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
+> Cập nhật lần cuối: 2026-12-05 · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
 
 ---
 
@@ -128,6 +128,8 @@ gate_notes: ""
 
 ## 6. Quy chuẩn kỹ thuật
 
+Bảng dưới là chuẩn nền tảng chung. Thông số cụ thể (khổ, thời lượng, các bước và chốt) và luật riêng của từng kiểu phim nằm ở `formats/<format_id>/format.json` + `rules.md`; tập ghi kiểu phim ở `format_id` trong brief (brief cũ chỉ có `format`: `short` = `short_giai_thich`, `long` = `video_dai`).
+
 | | Video dài | Shorts |
 |---|---|---|
 | Tỉ lệ | 16:9 | 9:16 (dọc) |
@@ -140,19 +142,13 @@ gate_notes: ""
 - Các cảnh phủ kín timeline: không hở, không chồng; tổng khung = `audio.total_frames`. Bản dựng cuối chỉ được làm từ storyboard có `timing_source: measured` (đo từ file thu âm thật).
 - Schema: `_workflows/schemas/`. Kiểm tra mọi file JSON bằng `node _workflows/bin/studio.mjs validate <file>` trước khi bàn giao.
 
-### 6.1. Ba giây đầu của Shorts tạo mới
+### 6.1. Ba giây đầu của Shorts tạo mới → `formats/short_giai_thich/rules.md` mục 1
 
-Áp dụng cho **Shorts bắt đầu sản xuất mới từ 2026-12-03**, theo yêu cầu chủ kênh sau khi phân tích kênh Mèo Ham Học; không tự sửa các tập đã làm hoặc đã lên lịch. Đây là tiêu chí sản xuất để thử và cải thiện, không phải ngưỡng thuật toán. Khi DNA hoặc hướng dẫn cũ khác mục này, dùng mục này cho phần mở đầu của Shorts mới. Video dài giữ quy trình riêng.
+Đã chuyển nguyên văn sang luật của kiểu phim Short ngày 2026-12-05 (quyết định D5 của kế hoạch xưởng đa dự án, chủ kênh duyệt). Mọi chỗ trước đây dẫn "mục 6.1" nay đọc ở file đó.
 
-1. **Một lời hứa chính:** hook, tiêu đề, hình mở và phần trả lời cùng một trọng tâm. Câu hỏi mà tiêu đề hứa giải đáp phải được gợi ngay ở phần mở; có thể giữ câu trả lời đến cuối nhưng không để đến cuối mới giới thiệu câu hỏi.
-2. **Vào hành động ngay:** nhịp lời đầu nêu hành động, kết quả hoặc chi tiết bất thường cụ thể. Mục tiêu nghe trọn ý gây tò mò trong **≤ 2 giây**, chậm nhất trong **3 giây**; tránh mất hai giây chỉ để dẫn nhập hoặc đọc tên/chức danh. Không chèn chào hỏi, logo hay khoảng chờ trước lời. Không tăng tốc giọng để chữa câu quá dài.
-3. **Hình kể chuyện từ khung 0:** có chủ thể và hành động rõ khi tắt tiếng; chuyển động/cắt cảnh phục vụ đúng ý lời. Zoom chỉ là công cụ, không thay cho chi tiết đáng xem. Không mở bằng một bảng tên và nhiều dòng chữ thay cho cảnh kể chuyện.
-4. **Chữ gọn, một lớp chính:** nếu dùng headline, ưu tiên **2–5 từ, một dòng; tối đa hai dòng ngắn**. Hoặc dùng phụ đề từng cụm khớp giọng. Không chồng cả headline dài, nhãn tên lớn và phụ đề lên nhau. Tên nhân vật có thể được nói/hiện sau nhịp hook; `kicker` là tùy chọn.
-5. **Chọn template theo nội dung:** ưu tiên `broll_fullscreen` + phụ đề từng cụm cho mở đầu bằng hành động; `hook_title` vẫn dùng được khi một headline ngắn có ích. Với `hook_title`, headline ngắn đọc được ngay khung 0; không bắt buộc đặt toàn bộ câu thoại lên hình. Dùng khả năng sẵn có của renderer, không đổi template chung làm thay đổi các tập cũ.
-6. **Kiểm từ G2 đến G4:** G2 ghi kế hoạch 0–1 / 1–2 / 2–3 giây trong kịch bản, đánh dấu thời gian ước lượng. G3 đối chiếu `audio_timing.json` và ghi mốc bắt đầu/kết thúc cụm gây tò mò vào `gate.notes` của storyboard, nói rõ measured hay estimated. G4 xem/nghe riêng 0–3 giây cả có tiếng và tắt tiếng, kiểm khung 0 và khớp chữ–hình–giọng; chưa đạt thì sửa theo các chốt hiện có. Không ghi đã kiểm thực tế khi mới có ước lượng/ảnh tĩnh.
-7. **Đúng dữ kiện:** chi tiết trong hook phải truy về hồ sơ nghiên cứu. Không thêm "duy nhất", quân số, kỷ lục hay bỏ bớt bối cảnh làm sai sự thật để gây sốc. Ví dụ cách rút gọn lời: "Đánh sang Tống trước, để giữ nước." — tên nhân vật có thể bổ sung ở nhịp sau.
+### 6.2. Đối chiếu số liệu sau đăng
 
-**Sau đăng:** đối chiếu các video ở cùng tuổi, ưu tiên mốc 24 giờ / 48 giờ / 7 ngày khi có dữ liệu; ghi riêng nguồn Studio/API, giờ chụp và ngày Analytics đã xử lý tới. Đọc cùng **Ở lại xem + thời lượng/tỷ lệ xem trung bình + đường giữ chân**, không lấy tổng giờ xem chia lượt xem để kết luận phần thân tốt. Không coi tỷ lệ lượt xem có tương tác/tổng lượt xem là "Ở lại xem", không khẳng định ngưỡng 60–65% hay trần 1.000–1.500 lượt là quy luật. Dùng các tập mới để kiểm giả thuyết mở đầu rồi điều chỉnh theo bằng chứng.
+Áp dụng cho mọi dự án và kiểu phim (trước đây là đoạn "Sau đăng" của mục 6.1). Đối chiếu các video ở cùng tuổi, ưu tiên mốc 24 giờ / 48 giờ / 7 ngày khi có dữ liệu; ghi riêng nguồn Studio/API, giờ chụp và ngày Analytics đã xử lý tới. Đọc cùng **Ở lại xem + thời lượng/tỷ lệ xem trung bình + đường giữ chân**, không lấy tổng giờ xem chia lượt xem để kết luận phần thân tốt. Không coi tỷ lệ lượt xem có tương tác/tổng lượt xem là "Ở lại xem", không khẳng định ngưỡng 60–65% hay trần 1.000–1.500 lượt là quy luật. Dùng các tập mới để kiểm giả thuyết mở đầu rồi điều chỉnh theo bằng chứng.
 
 ## 7. Tuân thủ
 
@@ -172,15 +168,15 @@ gate_notes: ""
 STUDIO_RULES.md  luật lõi (file này) · STATUS.md  bảng xưởng: việc chung + bảng các dự án + nhật ký chung
 _workflows/                         ── LÕI ──
   skills/        6 master prompt (SOP) cho từng công đoạn
-  schemas/       JSON Schema: storyboard, DNA, audio_timing, project
+  schemas/       JSON Schema: storyboard, DNA, audio_timing, project, format
   bin/           studio.mjs (kiểm tra/xuất/dự án), agy_run.sh (gọi agy), dashboard.mjs (bảng tiến độ)
   lib/           paths.mjs — nguồn sự thật về đường dẫn (bản Python: pipelines/studio_paths.py)
-  templates/     episode/ (khuôn tập — không sửa khi làm tập)
+  templates/     episode/ (khuôn tập) · project/ (khuôn dự án, có HƯỚNG DẪN · GỢI Ý · VÍ DỤ) — không sửa khi làm tập/dự án
   plans/         kế hoạch thay đổi xưởng
 templates_dna/   thư viện DNA nhịp độ & bố cục dùng chung mọi dự án
 pipelines/       công cụ Python: bóc băng, cắt cảnh, đồng bộ âm thanh, TTS, số liệu YouTube
-studio_remotion/ dựng video bằng React/Remotion
-formats/<id>/    ── KIỂU PHIM ── thông số, các bước, luật riêng của kiểu phim
+studio_remotion/ dựng video bằng React/Remotion — theme dựng theo dự án: src/lib/themes.json
+formats/<id>/    ── KIỂU PHIM ── format.json (thông số, các bước) · rules.md (luật riêng của kiểu phim)
 projects/<id>/                      ── DỰ ÁN CON (một kênh) ──
   project.json   hồ sơ kênh (chốt P0) · rules.md  luật riêng · STATUS.md  tiến độ các tập
   characters/    kinh thánh nhân vật + ảnh tham chiếu · research/  khảo sát riêng của kênh
@@ -192,7 +188,7 @@ projects/<id>/                      ── DỰ ÁN CON (một kênh) ──
 .secrets/        khóa đăng nhập (không commit, agent không mở)
 ```
 
-- **Mã dự án:** chữ thường, không dấu, gạch dưới (vd `meo_ham_hoc`). Tạo bằng `/new-project`.
+- **Mã dự án:** chữ thường, không dấu, gạch dưới (vd `kenh_lich_su`, `vu_tru_bao_la`). Tạo bằng `/new-project`.
 - **Mã tập (`ep_id`):** `epNN_ten_khong_dau` — chữ thường, số, gạch dưới (vd: `ep10_tran_thu_do`). **Duy nhất trong cả xưởng**; mỗi dự án tự đánh số. Tạo bằng `/new-ep`.
 - Các file khác do người đặt tên: `YYYY-MM-DD_ten-khong-dau`.
 - File DNA: `templates_dna/dna_<ngach>_<mo-ta-ngan>.json`, chữ thường, gạch dưới.
