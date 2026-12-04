@@ -1,0 +1,72 @@
+# Từ ghép giữ liền trong phụ đề (audio_sync.py đọc file này → words[].join_next).
+# Mỗi dòng một từ/cụm không được ngắt đôi. Không phân biệt hoa thường, bỏ qua dấu câu.
+# Soạn theo 02_script_voice.md — Claude, 2026-11-28.
+
+# Tên riêng
+Trần Hưng Đạo
+Ngô Quyền
+sông Bạch Đằng
+Bạch Đằng
+
+# Danh từ / cụm danh từ
+lòng sông
+hạm đội
+anh lính
+vị tướng
+mặt sông
+thuyền nhẹ
+bãi cọc
+tiếng cười
+đáy thuyền
+gang tay
+sải tay
+đầu cọc
+bụng thuyền
+thuyền lớn
+rừng cọc
+quân ta
+mấu chốt
+con nước
+vùng biển
+mỗi ngày
+một lần
+nước lên
+nước rút
+vài mét
+lối đi
+cái bẫy
+bốn trăm
+chiến thuyền
+ba trăm
+năm mươi
+năm trước
+chính dòng sông ấy
+dòng sông
+mẹo này
+mẹo đó
+lúc ấy
+từng hàng
+
+# Động từ / cụm động từ
+cắm cọc
+ra lệnh
+rút quân
+thắc mắc
+chìm nghỉm
+giải thích
+ra đánh
+quay đầu
+bỏ chạy
+hả hê
+đuổi theo
+lướt êm
+bắt đầu
+trồi lên
+kẹt cứng
+không được
+không xong
+quay lại
+biến thành
+bị bắt
+bị phá
+nghĩ ra

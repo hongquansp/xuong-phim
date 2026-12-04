@@ -1,0 +1,832 @@
+{
+  "$schema": "../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep01_mui_mua",
+  "mode": "A_remodel",
+  "dna_ref": null,
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1552,
+    "total_frames": 1567,
+    "total_duration_sec": 52.233,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "review",
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "2026-11-28: thêm SFX + nhạc (runbook v3 bước 1); sửa theo nghe kiểm Antigravity: giọt mưa trộn vào S001 ở 0,85 s (rain_drop_intro), pop/riser -14→-10 dB, S013 caption dưới, S021 xuống dòng. v3 (2026-11-26): bỏ cảnh CTA S027 (còn 26 cảnh S001–S026 để video tự lặp mượt từ B12 về B01); thêm nhạc nền assets/music/bed.mp3 và 10 sfx_cue (7 file SFX, gain_db từ -14 đến -8); đổi transition_in sang crossfade ở S015, S022, S026 (23 cảnh còn lại giữ cut); rà camera_motion không có 2 cảnh liền nhau cùng kiểu chuyển động. Chờ đo lại giọng B06/B11 và chạy studio.mjs retime."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Mở đầu",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 49,
+      "start_sec": 0,
+      "duration_sec": 1.633,
+      "template_type": "hook_title",
+      "template_props": {
+        "headline": "MÙI MƯA ≠\nNƯỚC MƯA",
+        "highlight_words": []
+      },
+      "voice_text": "Mùi mưa… không đến từ nước mưa.",
+      "on_screen_text": "MÙI MƯA ≠ NƯỚC MƯA",
+      "visual_asset_prompt": "5-second continuous ultra-slow-motion clip in a single unbroken low-angle push-in with a 14mm ultra-wide macro probe lens resting millimeters above parched, cracked dark-brown soil: at frame zero, a massive crystal-clear raindrop fills over half the upper-center frame hurtling straight toward the lens with dramatic wide-angle barrel distortion, refracting the brooding slate-blue storm sky inside its sphere; within the first second it slams onto a dry earth ridge right in front of the lens and bursts into a luminous crown of water sheets, flying dust crumbs, and suspended micro-droplets while dark moisture spreads across the clay; the lower third remains dark, softly out-of-focus cracked earth to leave clean negative space for title text, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_video",
+        "generator": "veo",
+        "file": "assets/broll/S001.mp4",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, camera cuts, jump cut, reverse motion, morphing, people, faces, hands, cartoon, CGI look, oversaturated",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "rain_drop_intro",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Mở đầu",
+      "script_ref": "B01",
+      "start_frame": 49,
+      "duration_frames": 30,
+      "start_sec": 1.633,
+      "duration_sec": 1,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Overhead 90-degree macro photograph of sun-baked, cracked brown clay soil with fine powdery dust grains and a tiny wisp of dry moss along a fissure, centered slightly above mid-frame on a single fresh dark-wet crater formed by the first raindrop impact with tiny glistening moisture beads clinging to the crater rim, shot on a 100mm f/2.8 macro lens, crisp micro-texture of mineral grains, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S002.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, people, hands, footprints, heavy mud puddle, harsh sunlight, cartoon, blurry, oversaturated",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Mở đầu",
+      "script_ref": "B02",
+      "start_frame": 79,
+      "duration_frames": 53,
+      "start_sec": 2.633,
+      "duration_sec": 1.767,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Biết nó là gì, lần tới trời mưa bạn sẽ ngửi khác hẳn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Atmospheric wide vertical photograph looking across weathered rooftops of narrow Vietnamese tube houses under heavy, low-hanging slate-blue cumulonimbus storm clouds at dusk, terracotta roof tiles and mossy concrete parapets in the middle ground while lush green potted plants on an empty upper balcony bend in a sudden pre-rain gust, shot on a 35mm f/2.0 cinema lens with natural filmic depth, cinematic urban-nature photography, moody soft overcast storm light, earthy brown, moss green and slate-blue palette, shallow foreground depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S003.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, billboards, shop signs, banners, license plates, people, human silhouettes, faces, bright sunny sky, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Mở đầu",
+      "script_ref": "B02",
+      "start_frame": 132,
+      "duration_frames": 53,
+      "start_sec": 4.4,
+      "duration_sec": 1.767,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Low-angle close-up photograph at floor level on an empty Vietnamese balcony as the first heavy raindrops splatter and darken dusty matte terracotta-brown ceramic floor tiles beside the mossy base of an unglazed clay flower pot, tiny crown splashes and scattered wet spots contrasting against dry dust, shot on an 85mm f/2.8 macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S004.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, people, feet, shoes, hands, plastic pots, modern brand labels, sunny glare, cartoon, oversaturated",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B03",
+      "start_frame": 185,
+      "duration_frames": 36,
+      "start_sec": 6.167,
+      "duration_sec": 1.2,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Mát lành, dễ chịu. Ai cũng tưởng đó là mùi nước mưa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Tight macro photograph of translucent rainwater beads rolling down the waxy ribbed surface of a lush moss-and-emerald banana leaf diagonal across the frame, spherical droplets magnifying the fine parallel leaf veins while misty slate-blue rain falls softly in the blurred background, shot on a 100mm f/2.8 macro lens, fresh cool atmosphere, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S005.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, insects, people, hands, artificial plastic leaf, neon green, harsh flash, blurry subject",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B03",
+      "start_frame": 221,
+      "duration_frames": 32,
+      "start_sec": 7.367,
+      "duration_sec": 1.067,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Low ground-level photograph across rain-darkened antique red-brown terracotta courtyard tiles with patches of damp green moss in the seams right after a summer shower, delicate translucent wisps of cool vapor rising gently into the air against soft silvery overcast backlight and slate-blue reflections on thin water film, shot on a 50mm f/1.8 lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S006.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, thick fire smoke, fog machine, people, feet, furniture, sunny blue sky, oversaturated",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B03",
+      "start_frame": 253,
+      "duration_frames": 38,
+      "start_sec": 8.433,
+      "duration_sec": 1.267,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "Mùi của nước mưa?"
+      },
+      "voice_text": "",
+      "on_screen_text": "Mùi của nước mưa?",
+      "visual_asset_prompt": "Close-up photograph of the weathered, moss-edged eaves of traditional dark clay roof tiles positioned in the upper third of the frame as slender, glistening silver threads and beads of rainwater stream downward, leaving the lower third filled with deep, dark out-of-focus slate-brown shadow bokeh as clean negative space for caption text, shot on an 85mm f/2.0 lens with subtle shutter-frozen water droplets, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S007.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, signs, people, faces, plastic gutter, bright sky in lower frame, cluttered bottom third, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B04",
+      "start_frame": 291,
+      "duration_frames": 62,
+      "start_sec": 9.7,
+      "duration_sec": 2.067,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "Nước mưa: gần như KHÔNG MÙI"
+      },
+      "voice_text": "Nhưng nước mưa gần như không có mùi. Cái mùi ấy bắn lên từ đất.",
+      "on_screen_text": "Nước mưa: gần như KHÔNG MÙI",
+      "visual_asset_prompt": "Close-up still-life macro of a plain, unbranded crystal-clear drinking glass filled with pure, colorless rainwater resting on a dark weathered wooden table in the upper-middle two-thirds of the frame beside a rain-streaked windowpane, fine condensation micro-droplets on the glass exterior and slate-blue rainy garden bokeh beyond, while dark softly blurred wood grain fills the entire lower third as uncluttered negative space for text, shot on an 85mm f/2.0 macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S008.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, glass etching, brand label, ice cubes, lemon, straw, tea, hands, people, cluttered foreground",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B04",
+      "start_frame": 353,
+      "duration_frames": 57,
+      "start_sec": 11.767,
+      "duration_sec": 1.9,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Overhead 90-degree macro photograph of sun-baked, cracked brown clay soil with fine powdery dust grains and a tiny wisp of dry moss along a fissure, centered slightly above mid-frame on a single fresh dark-wet crater formed by the first raindrop impact with tiny glistening moisture beads clinging to the crater rim, shot on a 100mm f/2.8 macro lens, crisp micro-texture of mineral grains, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S002.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, people, hands, footprints, heavy mud puddle, harsh sunlight, cartoon, blurry, oversaturated",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Dùng lại asset của B01#2"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B05",
+      "start_frame": 410,
+      "duration_frames": 80,
+      "start_sec": 13.667,
+      "duration_sec": 2.667,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "Bắn lên từ ĐẤT"
+      },
+      "voice_text": "Giọt mưa đập xuống đất khô, bắn tung hạt sương li ti, chở mùi đất lên mũi bạn.",
+      "on_screen_text": "Bắn lên từ ĐẤT",
+      "visual_asset_prompt": "5-second continuous ultra-slow-motion macro clip with a single steady low-angle push-in on a 24mm f/14 probe lens along dry porous soil: a plump translucent raindrop strikes the dusty brown earth in the upper-middle frame and flattens on impact, trapping tiny silver micro-bubbles inside the water dome that shoot upward and burst through the drop surface, launching a backlit glittering mist of microscopic aerosol droplets and fine dust specks drifting upward into the slate-blue air; dark out-of-focus foreground soil occupies the lower third as clean negative space for text, macro nature photography, cinematic, soft overcast backlight, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_video",
+        "generator": "veo",
+        "file": "assets/broll/S010.mp4",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, camera cuts, jump cut, fast timelapse, people, hands, mud geyser explosion, neon colors, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "splash_mist",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B05",
+      "start_frame": 490,
+      "duration_frames": 62,
+      "start_sec": 16.333,
+      "duration_sec": 2.067,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Dreamy extreme macro photograph just millimeters above rain-wet dark earth as hundreds of microscopic backlit aerosol droplets and luminous mist specks drift gently upward toward the lens, soft silver-slate and muted moss-green bokeh circles glowing behind the rising particles, shot on a 100mm f/2.8 macro lens wide open, tactile wet soil crumbs at the very bottom edge, macro nature photography, cinematic, soft overcast backlight, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S011.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, fire sparks, glitter confetti, snow, people, insects, neon purple, harsh contrast",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B06",
+      "start_frame": 552,
+      "duration_frames": 46,
+      "start_sec": 18.4,
+      "duration_sec": 1.533,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "Mùi đó là gì?"
+      },
+      "voice_text": "Mùi đó là gì? Phần lớn là geosmin, nghĩa là mùi của đất, do vi khuẩn dưới chân bạn làm ra.",
+      "on_screen_text": "Mùi đó là gì?",
+      "visual_asset_prompt": "Intimate macro photograph of rich, dark rain-soaked soil crumbs and a single tiny unfurling moss-green seedling framed in the upper two-thirds, minute dew-like water droplets clinging to organic humus grains under mysterious low side-lighting, while deep dark out-of-focus earth shadows fill the lower third to leave clean negative space for caption text, shot on a 100mm f/2.8 macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S012.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, worms, insects, people, hands, bright foreground objects in bottom third, cartoon, oversaturated",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B06",
+      "start_frame": 598,
+      "duration_frames": 73,
+      "start_sec": 19.933,
+      "duration_sec": 2.433,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "GEOSMIN = mùi đất",
+        "caption_position": "bottom"
+      },
+      "voice_text": "",
+      "on_screen_text": "GEOSMIN = mùi đất",
+      "visual_asset_prompt": "Photorealistic scientific macro visualization of a single compact bicyclic organic molecule (geosmin ball-and-stick 3D structure made of translucent matte slate-teal carbon spheres and a single warm amber oxygen sphere, zero labels) hovering in the upper-center frame with a subtle ethereal glow just above damp dark-brown soil crumbs and tiny moss flecks, leaving dark softly blurred soil and deep shadow across the lower third for text overlay, rendered with 100mm macro lens optics, cinematic, soft overcast rim light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S013.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, chemical formulas, numbers, arrows, watermark, logo, DNA helix, spiky virus, flat 2D diagram, neon cyberpunk, people",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "2026-11-28: talking_point → broll + caption dưới (chữ giữa khung đè phân tử geosmin — nghe kiểm Antigravity). AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Mùi từ đâu",
+      "script_ref": "B06",
+      "start_frame": 671,
+      "duration_frames": 46,
+      "start_sec": 22.367,
+      "duration_sec": 1.533,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Underground extreme macro cross-section of moist dark-brown soil grains and tiny air pores revealing a thriving Streptomyces bacteria network: ultra-fine, gossamer-white branching mycelial filaments weaving delicately like microscopic cotton threads between damp mineral granules and tiny glistening moisture droplets, subtle natural rim glow on the white filaments, shot with a 5x microscopic macro lens, macro nature photography, cinematic, soft overcast diffused light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S014.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, rod-shaped pill bacteria, spiky virus spheres, mushrooms, worms, insects, neon green slime, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B07",
+      "start_frame": 717,
+      "duration_frames": 50,
+      "start_sec": 23.9,
+      "duration_sec": 1.667,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Nghe thơ mộng. Nhưng vi khuẩn đâu rắc mùi cho bạn ngửi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Moody close-up photograph of a rain-streaked glass windowpane at twilight with silver rivulets and droplets in sharp focus on the glass, softly blurred warm amber indoor lamp bokeh mingling with cool slate-blue rainy foliage shadows outside, intimate poetic atmosphere with no people or silhouettes anywhere, shot on a 50mm f/1.4 cinema lens, macro nature photography aesthetic, cinematic, soft overcast dusk light, earthy brown, moss green and slate-blue palette with warm amber bokeh accents, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S015.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, people, faces, silhouettes, reflection of person, street signs, car headlights, harsh daylight",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B07",
+      "start_frame": 767,
+      "duration_frames": 60,
+      "start_sec": 25.567,
+      "duration_sec": 2,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Underground extreme macro cross-section of moist dark-brown soil grains and tiny air pores revealing a thriving Streptomyces bacteria network: ultra-fine, gossamer-white branching mycelial filaments weaving delicately like microscopic cotton threads between damp mineral granules and tiny glistening moisture droplets, subtle natural rim glow on the white filaments, shot with a 5x microscopic macro lens, macro nature photography, cinematic, soft overcast diffused light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S014.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, rod-shaped pill bacteria, spiky virus spheres, mushrooms, worms, insects, neon green slime, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Dùng lại asset của B06#3"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B08",
+      "start_frame": 827,
+      "duration_frames": 61,
+      "start_sec": 27.567,
+      "duration_sec": 2.033,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Chúng chỉ tỏa mùi đúng lúc tạo bào tử, để dụ một loài bọ nhảy tí hon tới… ăn chính mình.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Extreme microscopic macro photograph of a mature Streptomyces bacterial colony growing on dark damp soil crumbs: dense, ultra-fine white branching filaments rising into delicate aerial hyphae that curl into frosty, chalky-white powdery bead-like chains of spores, dusted with microscopic condensation droplets under soft directional side light, shot with a 5x super-macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S017.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, rod-shaped capsule bacteria, spiky virus, mushroom caps, insects, neon colors, plastic texture, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B08",
+      "start_frame": 888,
+      "duration_frames": 91,
+      "start_sec": 29.6,
+      "duration_sec": 3.033,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "Dụ bọ nhảy tới ăn"
+      },
+      "voice_text": "",
+      "on_screen_text": "Dụ bọ nhảy tới ăn",
+      "visual_asset_prompt": "Extreme macro photograph in the upper two-thirds of the frame showing a tiny 2mm wingless soil springtail (Collembola) with accurate anatomy—soft plump pale-ivory segmented body covered in fine sensory bristles, exactly six slender walking legs, two long four-segmented antennae angled forward, a tiny dark eye-spot cluster, and its forked furcula tucked under the abdomen—crawling across damp dark soil toward a frosty white branching Streptomyces colony covered in powdery spore chains; dark out-of-focus earth fills the lower third as clean negative space for text, 5x super-macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S018.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, wings, hard beetle shell, grasshopper hind legs, spider, eight legs, extra limbs, ant, cartoon bug, cluttered bottom third",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B09",
+      "start_frame": 979,
+      "duration_frames": 65,
+      "start_sec": 32.633,
+      "duration_sec": 2.167,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Bọ ăn xong, bào tử bám vào người, theo cả phân, tới đất mới. Mùi mưa là tấm vé đi nhờ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Extreme macro photograph of a tiny wingless soil springtail (Collembola) with accurate anatomy—soft pale-cream segmented body, exactly six short walking legs, two long segmented antennae, small dark ocelli eye patch, and tucked furcula—walking away across damp dark-brown soil crumbs and tiny green moss shoots while hundreds of microscopic chalky-white powdery Streptomyces spores cling visibly to its fine body bristles and legs, shot on a 5x super-macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S019.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, wings, beetle shell, grasshopper legs, spider, eight legs, extra legs, ant, glowing neon orbs, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B09",
+      "start_frame": 1044,
+      "duration_frames": 56,
+      "start_sec": 34.8,
+      "duration_sec": 1.867,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "High-speed flash-frozen extreme macro photograph of a tiny wingless soil springtail (Collembola) mid-leap in the upper-middle frame with accurate anatomy—soft pale-ivory segmented body, six slender legs, two long antennae, and its forked tail-like furcula snapped downward behind the abdomen—vaulting gracefully over mossy damp brown soil crumbs and leaving a faint microscopic trail of tiny dark organic pellets and white powdery spore specks on the soil, uncluttered dark soil bokeh in the lower third, 100mm f/2.8 macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S020.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, wings, flying insect, cricket, grasshopper, beetle, spider, eight legs, extra limbs, motion blur smear, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Vì sao có mùi",
+      "script_ref": "B09",
+      "start_frame": 1100,
+      "duration_frames": 66,
+      "start_sec": 36.667,
+      "duration_sec": 2.2,
+      "template_type": "talking_point",
+      "template_props": {
+        "text": "Mùi mưa =\ntấm vé đi nhờ",
+        "emphasis": [
+          "vé",
+          "nhờ"
+        ],
+        "background": "blur"
+      },
+      "voice_text": "",
+      "on_screen_text": "Tấm vé đi nhờ",
+      "visual_asset_prompt": "High-speed flash-frozen extreme macro photograph of a tiny wingless soil springtail (Collembola) mid-leap in the upper-middle frame with accurate anatomy—soft pale-ivory segmented body, six slender legs, two long antennae, and its forked tail-like furcula snapped downward behind the abdomen—vaulting gracefully over mossy damp brown soil crumbs and leaving a faint microscopic trail of tiny dark organic pellets and white powdery spore specks on the soil, uncluttered dark soil bokeh in the lower third, 100mm f/2.8 macro lens, macro nature photography, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S020.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, wings, flying insect, cricket, grasshopper, beetle, spider, eight legs, extra limbs, motion blur smear, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Dùng lại asset của B09#2"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Mũi của bạn",
+      "script_ref": "B10",
+      "start_frame": 1166,
+      "duration_frames": 56,
+      "start_sec": 38.867,
+      "duration_sec": 1.867,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Lạ nhất là mũi bạn: trong đó có hẳn một ăng-ten nhận ra đúng mùi này.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Cinematic 3D microscopic bio-visualization deep inside the upper olfactory epithelium cavity with zero external human face, head, or nostrils shown: velvety organic mucosal folds in muted warm terracotta-rose and soft ochre tones lined with thousands of delicate, translucent hair-like olfactory cilia swaying in a glistening thin mucus film as faint luminous slate-teal geosmin odorant specks drift gently toward the cilia, rendered with realistic macro lens depth of field, cinematic subsurface scattering light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S022.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, labels, watermark, logo, human face, external nose, eyes, mouth, skull, blood, surgical endoscope, horror, flat diagram",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Mũi của bạn",
+      "script_ref": "B10",
+      "start_frame": 1222,
+      "duration_frames": 69,
+      "start_sec": 40.733,
+      "duration_sec": 2.3,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "Mũi bạn có ăng-ten riêng"
+      },
+      "voice_text": "",
+      "on_screen_text": "Mũi bạn có ăng-ten riêng",
+      "visual_asset_prompt": "Photorealistic 3D molecular macro visualization framed in the upper two-thirds: a single glowing transmembrane olfactory receptor protein (sculpted seven-helix bundle embedded in the textured lipid bilayer membrane of an olfactory cilium) acting like a biological antenna as its binding pocket captures one small glowing bicyclic geosmin molecule, illuminated by soft slate-teal and warm amber rim light against a deep slate-blue backdrop, while dark out-of-focus cellular shadow fills the lower third as clean negative space for text, macro lens bokeh, cinematic, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S023.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, labels, chemical symbols, arrows, watermark, logo, metal radio antenna, spiky virus, human face, flat 2D chart, neon rainbow",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Mũi của bạn",
+      "script_ref": "B11",
+      "start_frame": 1291,
+      "duration_frames": 58,
+      "start_sec": 43.033,
+      "duration_sec": 1.933,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Một thìa cà phê geosmin hòa vào hai trăm bể bơi Olympic, mũi bạn vẫn ngửi ra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Tight macro photograph of only the bowl tip of a plain, unbranded matte-brushed silver teaspoon entering diagonally from the upper frame edge with no hands or fingers visible, tilting gently to release a single crystal-clear droplet suspended mid-air above still dark slate-blue water where delicate concentric ripples spread across the surface, shot on a 100mm f/2.8 macro lens, crisp specular rim highlights, macro nature photography aesthetic, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S024.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, spoon engraving, hallmark, watermark, logo, hands, fingers, human reflection, coffee, sugar, bright white studio, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "riser_soft",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Mũi của bạn",
+      "script_ref": "B11",
+      "start_frame": 1349,
+      "duration_frames": 82,
+      "start_sec": 44.967,
+      "duration_sec": 2.733,
+      "template_type": "stat_callout",
+      "template_props": {
+        "value": 200,
+        "suffix": "",
+        "decimals": 0,
+        "label": "bể bơi Olympic · chỉ 1 thìa geosmin",
+        "source": "ước tính từ ngưỡng ~10 phần nghìn tỷ (Jüttner & Watson 2007; Polak & Provasi 1992)",
+        "fact_id": "F6"
+      },
+      "voice_text": "",
+      "on_screen_text": "1 thìa / 200 bể bơi",
+      "visual_asset_prompt": "High-altitude 90-degree orthographic top-down aerial photograph of a vast, surreal architectural grid of two hundred identical Olympic-size swimming pools filled with calm slate-blue and muted turquoise water, separated by clean weathered earthy-concrete walkways and thin moss-green perimeter hedges with zero swimmers or people anywhere, subtle overcast cloud shadow naturally darkening the lower third of the vertical frame so stat callout numbers and text remain legible, shot on a 24mm rectilinear aerial lens, cinematic, soft overcast light, earthy brown, moss green and slate-blue palette, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S025.png",
+        "status": "todo",
+        "negative_prompt": "text, numbers, lane numbers, stadium banners, watermark, logo, swimmers, people, crowds, diving towers, beach umbrellas, tropical resort, tilt-shift blur",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Kết",
+      "script_ref": "B12",
+      "start_frame": 1431,
+      "duration_frames": 136,
+      "start_sec": 47.7,
+      "duration_sec": 4.533,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": null
+      },
+      "voice_text": "Lần tới trời mưa, thứ bạn hít hà là lời mời ăn tối vi khuẩn gửi bọ nhảy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Split-level ground-line macro cutaway photograph during a gentle rain: in the upper third, silver raindrops fall through slate-blue mist and splash softly onto dark mossy soil; in the middle third beneath the soil surface, a cross-section burrow reveals a cozy micro-world lit by warm golden-amber bioluminescent-like light where three tiny 6-legged, long-antennaed soft-bodied wingless springtails (Collembola) gather peacefully around a frosty white branching Streptomyces colony with powdery spore chains; transitioning into dark rich out-of-focus earth along the bottom quarter, shot on a 50mm macro lens, macro nature photography, cinematic, soft overcast sky with warm underground glow, earthy brown, moss green and slate-blue palette, shallow depth of field, vertical 9:16 composition, no text, no watermark, no logo",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/S026.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, watermark, logo, wings, beetles, ants, grasshoppers, spiders, eight legs, extra limbs, people, fairy-tale mushrooms, cartoon",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": {
+        "name": "rain_warm",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "AI realistic — cần khai báo nội dung tổng hợp · Kết mở nối vòng lặp về S001"
+    }
+  ]
+}

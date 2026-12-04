@@ -1,0 +1,61 @@
+# Từ ghép giữ liền trong phụ đề (audio_sync.py → words[].join_next). Claude soạn theo 02_script_voice.md, 2026-11-28.
+
+# Tên riêng / danh hiệu
+Ngô Quyền
+nhà Ngô
+Hoa Lư
+Bố Hải Khẩu
+Trần Lãm
+Vạn Thắng Vương
+Đại Cồ Việt
+sứ quân Trần Lãm
+
+# Danh từ / cụm danh từ
+làm chủ
+cả nước
+con nuôi
+sứ quân
+hai mươi
+mười hai
+đất nước
+hồi bé
+chăn trâu
+bông lau
+vùng núi
+một tháng
+con trai
+ngọn sào
+con tin
+góc núi
+cửa biển
+cha nuôi
+đạo quân
+giàu có
+lá cờ
+con cháu
+thiên hạ
+hai năm
+một người
+
+# Động từ / cụm động từ
+tương truyền
+sụp đổ
+lớn lên
+làm cờ
+không được
+không hàng
+chưa thể
+nương nhờ
+ở nhờ
+ngược đời
+khôi ngô
+coi quân
+cầm quân
+đánh đâu thắng đó
+đổi màu
+ngoan cố
+đánh bại
+thu phục
+lấy lòng
+ra đời
+không bao giờ

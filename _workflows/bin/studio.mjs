@@ -1,0 +1,745 @@
+#!/usr/bin/env node
+// =============================================================================
+// studio.mjs — Bộ công cụ dùng chung của xưởng phim (Node >= 18, không cần cài gì)
+// Chạy từ thư mục gốc dự án:   node _workflows/bin/studio.mjs help
+//
+// Nguyên tắc: việc cần chính xác tuyệt đối (khung hình, đếm ký tự, so trùng)
+// do máy làm ở đây — không để AI ước lượng.
+// Mã thoát: 0 = đạt · 1 = có lỗi nội dung · 2 = sai cách gọi · 3 = chốt chưa duyệt
+// =============================================================================
+import fs from 'node:fs';
+import path from 'node:path';
+
+const FPS = 30;
+const DEFAULT_RATE_SPS = 3.8; // âm tiết/giây — hiệu chỉnh bằng speech_rate_sps trong brief
+const PAUSE_MARK_SEC = 0.6; // mỗi [ngừng] trong lời thoại
+const SENTENCE_PAUSE_SEC = 0.25; // sau mỗi . ? ! …
+const BLOCK_GAP_SEC = 0.2; // nghỉ giữa hai khối thoại
+const TAIL_SEC = 0.5; // đuôi im lặng cuối file
+const GATE_FILES = {
+  G0: '00_input_brief.md',
+  G1: '01_research_or_dna.md',
+  G2: '02_script_voice.md',
+  G3: '03_storyboard.json',
+  G4: null, // bản dựng — theo dõi trong STATUS.md
+  G5: '04_youtube_seo.md',
+};
+
+// ---------------------------------------------------------------- tiện ích ---
+let exitCode = 0;
+const out = (s = '') => process.stdout.write(s + '\n');
+const bad = (msg) => { out('  ✗ ' + msg); exitCode = Math.max(exitCode, 1); };
+const warn = (msg) => out('  ⚠ ' + msg);
+const ok = (msg) => out('  ✓ ' + msg);
+function die(msg, code = 2) { process.stderr.write(msg + '\n'); process.exit(code); }
+
+function readText(p) {
+  if (!fs.existsSync(p)) die(`Không tìm thấy file: ${p}`);
+  return fs.readFileSync(p, 'utf8').replace(/^﻿/, '').replace(/\r\n/g, '\n');
+}
+function readJson(p) {
+  const t = readText(p);
+  try { return JSON.parse(t); } catch (e) { die(`JSON hỏng ở ${p}: ${e.message}`, 1); }
+}
+const writeJson = (p, obj) => fs.writeFileSync(p, JSON.stringify(obj, null, 2) + '\n', 'utf8');
+const r3 = (x) => Math.round(x * 1000) / 1000;
+const clen = (s) => [...String(s).normalize('NFC')].length; // số ký tự (code point)
+const norm = (s) => String(s).normalize('NFC').toLowerCase();
+const today = () => new Date().toISOString().slice(0, 10);
+
+function fmtTs(sec) {
+  const s = Math.floor(sec + 1e-9);
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = s % 60;
+  const p2 = (n) => String(n).padStart(2, '0');
+  return h > 0 ? `${h}:${p2(m)}:${p2(ss)}` : `${p2(m)}:${p2(ss)}`;
+}
+
+function parseArgs(argv) {
+  const pos = [], flags = {};
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (a.startsWith('--')) {
+      const k = a.slice(2);
+      const next = argv[i + 1];
+      if (next !== undefined && !next.startsWith('--')) { flags[k] = next; i++; } else flags[k] = true;
+    } else pos.push(a);
+  }
+  return { pos, flags };
+}
+
+// Frontmatter YAML phẳng (key: value) ở đầu file .md
+function frontmatter(md) {
+  const m = md.match(/^---\n([\s\S]*?)\n---/);
+  if (!m) return null;
+  const fm = {};
+  for (const raw of m[1].split('\n')) {
+    const kv = raw.trimEnd().match(/^([A-Za-z_][\w-]*):\s*(.*)$/);
+    if (!kv) continue;
+    let v = kv[2];
+    if (/^["']/.test(v)) {
+      const end = v.indexOf(v[0], 1);
+      v = end > 0 ? v.slice(1, end) : v.slice(1);
+    } else {
+      v = v.replace(/\s+#.*$/, '').trim();
+      if (v === '' || v === 'null' || v === '~') v = null;
+      else if (v === 'true') v = true;
+      else if (v === 'false') v = false;
+      else if (/^-?\d+(\.\d+)?$/.test(v)) v = Number(v);
+    }
+    fm[kv[1]] = v;
+  }
+  return fm;
+}
+
+// Bảng kịch bản trong 02_script_voice.md: chỉ đọc các bảng có cột "Thoại đọc"
+function parseScript(md) {
+  const rows = [];
+  let cols = null;
+  for (const line of md.split('\n')) {
+    const t = line.trim();
+    if (!t.startsWith('|')) { cols = null; continue; }
+    const cells = t.replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim());
+    if (cells.some((c) => /^thoại đọc/.test(norm(c)))) {
+      cols = {};
+      cells.forEach((c, i) => {
+        const k = norm(c);
+        if (k === 'id') cols.id = i;
+        else if (k.startsWith('chương')) cols.chapter = i;
+        else if (k.startsWith('thoại')) cols.voice = i;
+        else if (k.startsWith('gợi ý')) cols.visual = i;
+        else if (k.startsWith('chữ')) cols.onscreen = i;
+        else if (k.startsWith('ghi chú')) cols.notes = i;
+      });
+      continue;
+    }
+    if (!cols) continue;
+    const id = cells[cols.id ?? 0];
+    if (!/^B\d{2,3}$/.test(id)) continue;
+    const cell = (k) => (cols[k] === undefined ? '' : cells[cols[k]] ?? '');
+    rows.push({ id, chapter: cell('chapter'), voice: cell('voice'), visual: cell('visual'), onscreen: cell('onscreen'), notes: cell('notes') });
+  }
+  return rows;
+}
+
+const PAUSE_RE = /\[ngừng\]/giu;
+function speechTokens(text) {
+  return norm(text).replace(PAUSE_RE, ' ').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
+}
+// Số viết bằng chữ số đọc dài hơn 1 âm tiết: "2026" ≈ 7 âm tiết
+function syllableCount(text) {
+  return speechTokens(text).reduce((n, tok) => n + (/^\d+$/.test(tok) ? Math.max(1, 2 * tok.length - 1) : 1), 0);
+}
+
+// ------------------------------------------------- JSON Schema (tập con) ---
+function typeOk(v, t) {
+  switch (t) {
+    case 'null': return v === null;
+    case 'string': return typeof v === 'string';
+    case 'boolean': return typeof v === 'boolean';
+    case 'integer': return Number.isInteger(v);
+    case 'number': return typeof v === 'number' && Number.isFinite(v);
+    case 'array': return Array.isArray(v);
+    case 'object': return v !== null && typeof v === 'object' && !Array.isArray(v);
+    default: return false;
+  }
+}
+const typeName = (v) => (v === null ? 'null' : Array.isArray(v) ? 'array' : typeof v);
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+function validateSchema(v, s, root, p, errs) {
+  if (s.$ref) {
+    const target = s.$ref.replace(/^#\//, '').split('/').reduce((o, k) => o?.[k], root);
+    if (!target) { errs.push(`${p}: không giải được $ref ${s.$ref}`); return; }
+    return validateSchema(v, target, root, p, errs);
+  }
+  if ('const' in s && !same(v, s.const)) errs.push(`${p}: phải bằng ${JSON.stringify(s.const)}, đang là ${JSON.stringify(v)}`);
+  if (s.enum && !s.enum.some((e) => same(e, v))) errs.push(`${p}: ${JSON.stringify(v)} không thuộc [${s.enum.join(', ')}]`);
+  if (s.type) {
+    const types = Array.isArray(s.type) ? s.type : [s.type];
+    if (!types.some((t) => typeOk(v, t))) { errs.push(`${p}: sai kiểu — cần ${types.join('|')}, đang là ${typeName(v)}`); return; }
+  }
+  if (typeof v === 'string') {
+    if (s.minLength !== undefined && clen(v) < s.minLength) errs.push(`${p}: ngắn hơn ${s.minLength} ký tự`);
+    if (s.maxLength !== undefined && clen(v) > s.maxLength) errs.push(`${p}: dài ${clen(v)} > ${s.maxLength} ký tự`);
+    if (s.pattern && !new RegExp(s.pattern, 'u').test(v)) errs.push(`${p}: "${v}" không khớp mẫu ${s.pattern}`);
+  }
+  if (typeof v === 'number') {
+    if (s.minimum !== undefined && v < s.minimum) errs.push(`${p}: ${v} < tối thiểu ${s.minimum}`);
+    if (s.maximum !== undefined && v > s.maximum) errs.push(`${p}: ${v} > tối đa ${s.maximum}`);
+  }
+  if (Array.isArray(v)) {
+    if (s.minItems !== undefined && v.length < s.minItems) errs.push(`${p}: cần ít nhất ${s.minItems} phần tử, đang có ${v.length}`);
+    if (s.maxItems !== undefined && v.length > s.maxItems) errs.push(`${p}: tối đa ${s.maxItems} phần tử`);
+    if (s.items) v.forEach((x, i) => validateSchema(x, s.items, root, `${p}[${i}]`, errs));
+  }
+  if (typeOk(v, 'object')) {
+    for (const k of s.required || []) if (!(k in v)) errs.push(`${p}: thiếu trường bắt buộc "${k}"`);
+    for (const [k, x] of Object.entries(v)) {
+      if (s.properties && k in s.properties) validateSchema(x, s.properties[k], root, `${p}.${k}`, errs);
+      else if (s.additionalProperties === false) errs.push(`${p}: trường lạ "${k}" (schema không cho phép)`);
+    }
+  }
+}
+
+// ------------------------------------------------------ kiểm ngữ nghĩa ---
+function checkStoryboard(sb) {
+  const sc = sb.scenes;
+  const ids = new Set();
+  let cursor = 0, runTpl = null, runLen = 0, lastRef = '';
+  const expectAR = sb.format === 'short' ? '9:16' : '16:9';
+  if (sb.format === 'long' && sb.width * 9 !== sb.height * 16) bad(`format long cần tỉ lệ 16:9, đang là ${sb.width}×${sb.height}`);
+  if (sb.format === 'short' && sb.width * 16 !== sb.height * 9) bad(`format short cần tỉ lệ 9:16, đang là ${sb.width}×${sb.height}`);
+  sc.forEach((s, i) => {
+    const id = s.scene_id;
+    const want = 'S' + String(i + 1).padStart(3, '0');
+    if (ids.has(id)) bad(`${id}: trùng scene_id`);
+    ids.add(id);
+    if (id !== want) warn(`${id}: nên đánh số liên tục (vị trí này là ${want})`);
+    if (s.start_frame !== cursor) {
+      const d = s.start_frame - cursor;
+      bad(`${id}: start_frame=${s.start_frame} nhưng cảnh trước kết thúc ở khung ${cursor} → ${d > 0 ? 'hở' : 'chồng'} ${Math.abs(d)} khung`);
+    }
+    cursor = s.start_frame + s.duration_frames;
+    if (Math.abs(s.start_sec - s.start_frame / FPS) > 0.0015) bad(`${id}: start_sec=${s.start_sec} ≠ ${r3(s.start_frame / FPS)} (= start_frame/30)`);
+    if (Math.abs(s.duration_sec - s.duration_frames / FPS) > 0.0015) bad(`${id}: duration_sec=${s.duration_sec} ≠ ${r3(s.duration_frames / FPS)} (= duration_frames/30)`);
+    if (s.duration_frames < FPS) warn(`${id}: cảnh ${r3(s.duration_frames / FPS)}s (< 1s) — chỉ dùng cho flash cut có chủ đích`);
+    if (sb.format === 'long' && s.duration_frames > 12 * FPS && s.template_type !== 'outro_cta') warn(`${id}: cảnh dài ${r3(s.duration_frames / FPS)}s (> 12s) — cân nhắc tách cảnh`);
+    if (s.script_ref < lastRef) warn(`${id}: script_ref ${s.script_ref} đi lùi so với cảnh trước (${lastRef})`);
+    lastRef = s.script_ref;
+
+    const a = s.asset, kind = a.kind;
+    if (kind !== 'text_only' && !(s.visual_asset_prompt || '').trim()) bad(`${id}: thiếu visual_asset_prompt cho asset "${kind}"`);
+    if (kind === 'ai_video' && !['veo', 'flow', 'other'].includes(a.generator)) bad(`${id}: ai_video cần generator veo/flow (đang là ${a.generator})`);
+    if (kind === 'ai_image' && !['nano_banana_2', 'other'].includes(a.generator)) warn(`${id}: ai_image thường dùng nano_banana_2 (đang là ${a.generator})`);
+    if (['ai_image', 'ai_video'].includes(kind) && a.aspect_ratio !== expectAR) warn(`${id}: aspect_ratio ${a.aspect_ratio} khác khung hình tập (${expectAR})`);
+    if (kind === 'stock' && !a.source_license) warn(`${id}: asset stock chưa ghi source_license`);
+    if (kind === 'ai_image' && s.camera_motion === 'static' && s.duration_frames > 2 * FPS) warn(`${id}: ảnh tĩnh > 2s mà camera_motion = static`);
+    if (s.on_screen_text && s.on_screen_text.trim().split(/\s+/).length > 12) warn(`${id}: on_screen_text quá 12 từ`);
+    if (s.sfx_cue && s.sfx_cue.offset_frames >= s.duration_frames) bad(`${id}: sfx_cue.offset_frames vượt quá độ dài cảnh`);
+    if (JSON.stringify(s).includes('[VÍ DỤ]')) warn(`${id}: còn nội dung mẫu [VÍ DỤ]`);
+    if (s.template_type === runTpl) runLen++; else { runTpl = s.template_type; runLen = 1; }
+    if (runLen === 4) warn(`${id}: ${runTpl} lặp 4 cảnh liên tiếp — thêm pattern interrupt`);
+  });
+  if (cursor !== sb.audio.total_frames) bad(`Tổng khung các cảnh = ${cursor} ≠ audio.total_frames = ${sb.audio.total_frames}`);
+  if (sb.audio.total_frames < sb.audio.voice_frames) bad(`audio.total_frames (${sb.audio.total_frames}) < voice_frames (${sb.audio.voice_frames}) — timeline cắt mất giọng đọc`);
+  if (Math.abs(sb.audio.total_duration_sec - sb.audio.total_frames / FPS) > 0.0015) bad(`audio.total_duration_sec ≠ total_frames/30 (${r3(sb.audio.total_frames / FPS)})`);
+  if (sb.format === 'short' && sb.audio.total_frames > 180 * FPS) bad(`Shorts dài ${r3(sb.audio.total_frames / FPS)}s > 180s`);
+  if (sc[sc.length - 1].template_type !== 'outro_cta') warn('Cảnh cuối không phải outro_cta');
+  if (sb.timing_source === 'estimated') warn('timing_source = estimated → phải dựng lại storyboard từ âm thanh đo thật trước khi render bản cuối');
+  const groups = chapterGroups(sb);
+  if (sb.format === 'long' && groups.length < 3) warn(`Chỉ có ${groups.length} chương — YouTube cần ≥ 3 chương để hiện chapters`);
+  out(`  · ${sc.length} cảnh · ${fmtTs(cursor / FPS)} (${cursor} khung) · ${groups.length} chương · timing ${sb.timing_source} · gate ${sb.gate.status}`);
+}
+
+function checkTiming(tm) {
+  let prevEnd = 0;
+  const ids = new Set();
+  for (const b of tm.blocks) {
+    if (ids.has(b.block_id)) bad(`${b.block_id}: trùng block_id`);
+    ids.add(b.block_id);
+    if (b.end_frame <= b.start_frame) bad(`${b.block_id}: end_frame ≤ start_frame`);
+    if (b.start_frame < prevEnd) bad(`${b.block_id}: chồng lên khối trước (${b.start_frame} < ${prevEnd})`);
+    if (Math.abs(b.start_sec - b.start_frame / FPS) > 0.0015 || Math.abs(b.end_sec - b.end_frame / FPS) > 0.0015) bad(`${b.block_id}: giây và khung không khớp`);
+    prevEnd = b.end_frame;
+  }
+  if (tm.total_frames < prevEnd) bad(`total_frames (${tm.total_frames}) < khung kết thúc khối cuối (${prevEnd})`);
+  if (Math.abs(tm.total_duration_sec - tm.total_frames / FPS) > 0.0015) bad('total_duration_sec ≠ total_frames/30');
+  out(`  · ${tm.blocks.length} khối · ${fmtTs(tm.total_frames / FPS)} · nguồn: ${tm.source}`);
+}
+
+function checkDna(d, file) {
+  const base = path.basename(file, '.json');
+  if (d.dna_id !== base) bad(`dna_id "${d.dna_id}" phải trùng tên file "${base}"`);
+  let prev = -1;
+  for (const b of d.hook.beats) {
+    if (b.t_end <= b.t_start) bad(`hook beat ${b.t_start}–${b.t_end}: t_end ≤ t_start`);
+    if (b.t_start < prev) bad(`hook beats không theo thứ tự thời gian`);
+    prev = b.t_end;
+  }
+  if (prev < d.hook.window_sec * 0.8) warn(`hook beats chỉ phủ tới ${prev}s / cửa sổ ${d.hook.window_sec}s`);
+  const mix = Object.values(d.template_type_mix).reduce((a, b) => a + b, 0);
+  if (mix < 90 || mix > 110) warn(`template_type_mix cộng lại ${mix}% (nên ≈ 100%)`);
+  out(`  · DNA ${d.dna_id} · ${d.format} · hook ${d.hook.hook_type} · ${d.pacing.cuts_per_min} cắt/phút · tin cậy ${d.confidence.level}`);
+}
+
+// ------------------------------------------------------------- lệnh ---
+function cmdValidate(files) {
+  if (!files.length) die('Cách dùng: validate <file.json> [file2.json ...]');
+  for (const f of files) {
+    out(`▶ ${f}`);
+    const before = exitCode;
+    exitCode = 0;
+    const j = readJson(f);
+    if (!j.$schema) { bad('thiếu trường "$schema" (đường dẫn tương đối tới _workflows/schemas/…)'); exitCode = Math.max(exitCode, before); continue; }
+    const sp = path.resolve(path.dirname(f), j.$schema);
+    if (!fs.existsSync(sp)) { bad(`không tìm thấy schema: ${sp}`); exitCode = Math.max(exitCode, before); continue; }
+    const schema = readJson(sp);
+    const errs = [];
+    validateSchema(j, schema, schema, '$', errs);
+    errs.slice(0, 50).forEach(bad);
+    if (errs.length > 50) bad(`… và ${errs.length - 50} lỗi khác`);
+    if (!errs.length) {
+      if (schema.$id === 'storyboard.schema.json') checkStoryboard(j);
+      else if (schema.$id === 'audio_timing.schema.json') checkTiming(j);
+      else if (schema.$id === 'dna.schema.json') checkDna(j, f);
+    }
+    if (exitCode === 0) ok('ĐẠT');
+    exitCode = Math.max(exitCode, before);
+  }
+}
+
+function cmdEstimateTiming(epDir, flags) {
+  if (!epDir) die('Cách dùng: estimate-timing <thư_mục_tập> [--rate 3.8] [--force] [--dry]');
+  const rows = parseScript(readText(path.join(epDir, '02_script_voice.md')));
+  if (!rows.length) die('Không thấy bảng kịch bản (cần bảng có cột "Thoại đọc" và các dòng | B01 | …)', 1);
+  const briefP = path.join(epDir, '00_input_brief.md');
+  const brief = fs.existsSync(briefP) ? frontmatter(readText(briefP)) || {} : {};
+  const rate = Number(flags.rate) || Number(brief.speech_rate_sps) || DEFAULT_RATE_SPS;
+  const outP = path.join(epDir, 'audio_timing.json');
+  if (fs.existsSync(outP) && !flags.force && !flags.dry) {
+    const cur = readJson(outP);
+    if (cur.source === 'measured') die('audio_timing.json đang là số đo thật (measured) — không ghi đè bằng ước lượng. Dùng --force nếu thật sự muốn.', 1);
+  }
+  let t = 0;
+  const blocks = [];
+  const perChapter = new Map();
+  for (const r of rows) {
+    const syl = syllableCount(r.voice);
+    const pauses = (r.voice.match(PAUSE_RE) || []).length;
+    const ends = (r.voice.replace(PAUSE_RE, '').match(/[.!?…]+/g) || []).length;
+    const dur = syl / rate + pauses * PAUSE_MARK_SEC + ends * SENTENCE_PAUSE_SEC;
+    const sf = Math.round(t * FPS), ef = Math.max(sf + 1, Math.round((t + dur) * FPS));
+    blocks.push({ block_id: r.id, start_frame: sf, end_frame: ef, start_sec: r3(sf / FPS), end_sec: r3(ef / FPS), syllables: syl });
+    perChapter.set(r.chapter || '—', (perChapter.get(r.chapter || '—') || 0) + (ef - sf));
+    t += dur + BLOCK_GAP_SEC;
+  }
+  const total = blocks[blocks.length - 1].end_frame + Math.round(TAIL_SEC * FPS);
+  const ep = path.basename(path.resolve(epDir));
+  const res = {
+    $schema: '../../_workflows/schemas/audio_timing.schema.json',
+    episode_id: ep, source: 'estimated', method: 'syllable_estimate', speech_rate_sps: rate, fps: FPS,
+    generated_at: today(), voice_file: null, total_frames: total, total_duration_sec: r3(total / FPS), blocks,
+  };
+  out(`Ước lượng: ${blocks.length} khối · ${blocks.reduce((a, b) => a + b.syllables, 0)} âm tiết · ${rate} âm tiết/giây → ${fmtTs(total / FPS)} (${r3(total / FPS)}s)`);
+  for (const [c, f] of perChapter) out(`  · ${c}: ${r3(f / FPS)}s`);
+  const target = Number(brief.target_duration_sec);
+  if (target) {
+    const diff = ((total / FPS - target) / target) * 100;
+    out(`  Mục tiêu ${target}s → lệch ${diff >= 0 ? '+' : ''}${diff.toFixed(1)}%${Math.abs(diff) > 10 ? '  ⚠ vượt ±10%' : ''}`);
+  }
+  if (flags.dry) return;
+  writeJson(outP, res);
+  ok(`Đã ghi ${outP}`);
+}
+
+function chapterGroups(sb) {
+  const g = [];
+  for (const s of sb.scenes) {
+    const last = g[g.length - 1];
+    if (last && last.label === s.chapter) last.end = s.start_frame + s.duration_frames;
+    else g.push({ label: s.chapter, start: s.start_frame, end: s.start_frame + s.duration_frames });
+  }
+  return g;
+}
+
+// Khớp storyboard với audio_timing.json: mỗi nhóm cảnh cùng script_ref phủ đúng
+// khoảng [đầu khối này, đầu khối kế tiếp). Cảnh cuối của nhóm hấp thụ phần chênh.
+// Khối không có cảnh riêng được nhập vào nhóm đứng trước. Đánh số lại S001…
+function retimeStoryboard(sb, timing) {
+  const errs = [];
+  const order = new Map(timing.blocks.map((b, i) => [b.block_id, i]));
+  const groups = [];
+  for (const s of sb.scenes) {
+    const g = groups[groups.length - 1];
+    if (g && g.ref === s.script_ref) g.scenes.push(s);
+    else groups.push({ ref: s.script_ref, scenes: [s] });
+  }
+  groups.forEach((g, i) => {
+    if (!order.has(g.ref)) errs.push(`script_ref ${g.ref} không có trong audio_timing.json`);
+    else if (i > 0 && order.has(groups[i - 1].ref) && order.get(g.ref) <= order.get(groups[i - 1].ref)) errs.push(`script_ref ${g.ref} xuất hiện sai thứ tự hoặc bị tách rời (sau ${groups[i - 1].ref})`);
+  });
+  if (sb.audio.total_frames < timing.total_frames) errs.push(`audio.total_frames (${sb.audio.total_frames}) < độ dài giọng đọc (${timing.total_frames})`);
+  if (errs.length) return errs;
+  const startOf = (ref) => timing.blocks[order.get(ref)].start_frame;
+  groups.forEach((g, i) => {
+    const start = i === 0 ? 0 : startOf(g.ref);
+    const end = i === groups.length - 1 ? sb.audio.total_frames : startOf(groups[i + 1].ref);
+    const span = end - start;
+    const others = g.scenes.slice(0, -1).reduce((a, s) => a + (Number.isInteger(s.duration_frames) ? s.duration_frames : 0), 0);
+    const last = span - others;
+    if (last < 15) errs.push(`${g.ref}: khối dài ${span} khung nhưng các cảnh tách ra đã chiếm ${others} khung → cảnh cuối còn ${last} khung (< 15). Giảm số cảnh hoặc rút ngắn các cảnh trước.`);
+    else g.scenes[g.scenes.length - 1].duration_frames = last;
+  });
+  if (errs.length) return errs;
+  const idMap = new Map();
+  let cursor = 0;
+  sb.scenes.forEach((s, i) => {
+    const nid = 'S' + String(i + 1).padStart(3, '0');
+    if (s.scene_id !== nid) idMap.set(s.scene_id, nid);
+    s.scene_id = nid;
+    s.start_frame = cursor;
+    s.start_sec = r3(cursor / FPS);
+    s.duration_sec = r3(s.duration_frames / FPS);
+    cursor += s.duration_frames;
+  });
+  // Đổi tên file asset theo mã cảnh mới (chỉ asset chưa tạo — status todo)
+  for (const s of sb.scenes) {
+    const m = s.asset?.file?.match(/^(assets\/broll\/)(S\d{3}[a-z]?)(\.\w+)$/);
+    if (m && s.asset.status === 'todo' && idMap.has(m[2])) s.asset.file = m[1] + idMap.get(m[2]) + m[3];
+  }
+  sb.audio.voice_frames = timing.total_frames;
+  sb.audio.total_duration_sec = r3(sb.audio.total_frames / FPS);
+  sb.timing_source = timing.source;
+  return [];
+}
+
+function cmdScaffold(epDir, flags) {
+  if (!epDir) die('Cách dùng: scaffold-storyboard <thư_mục_tập> [--outro-sec 0] [--force]');
+  const sbP = path.join(epDir, '03_storyboard.json');
+  if (fs.existsSync(sbP) && !flags.force && !readText(sbP).includes('[VÍ DỤ]')) die('03_storyboard.json đã có nội dung thật — dùng --force nếu muốn dựng lại từ đầu (mất mọi chỉnh sửa).', 1);
+  const timing = readJson(path.join(epDir, 'audio_timing.json'));
+  const rows = parseScript(readText(path.join(epDir, '02_script_voice.md')));
+  const brief = frontmatter(readText(path.join(epDir, '00_input_brief.md'))) || {};
+  const tIds = timing.blocks.map((b) => b.block_id), sIds = rows.map((r) => r.id);
+  if (tIds.join() !== sIds.join()) die(`Khối thoại trong kịch bản (${sIds.length}) và audio_timing.json (${tIds.length}) không khớp — kịch bản đã đổi sau khi đo? Đo/ước lượng lại.\n  kịch bản: ${sIds.join(' ')}\n  timing:   ${tIds.join(' ')}`, 1);
+  const short = brief.format === 'short';
+  const ar = short ? '9:16' : '16:9';
+  const outro = Math.round((Number(flags['outro-sec']) || 0) * FPS);
+  const sb = {
+    $schema: '../../_workflows/schemas/storyboard.schema.json',
+    schema_version: '1.0',
+    episode_id: path.basename(path.resolve(epDir)),
+    mode: brief.mode === 'A' ? 'A_remodel' : 'B_original',
+    dna_ref: brief.dna_ref || null,
+    format: short ? 'short' : 'long',
+    fps: FPS,
+    width: short ? 1080 : 1920,
+    height: short ? 1920 : 1080,
+    theme: 'default',
+    timing_source: timing.source,
+    audio: { voice_file: timing.voice_file || null, voice_frames: timing.total_frames, total_frames: timing.total_frames + outro, total_duration_sec: 0, music_file: null, lufs_target: -14 },
+    gate: { gate: 'G3', status: 'draft', approved_by: null, approved_at: null, notes: '' },
+    scenes: rows.map((r, i) => {
+      const sid = 'S' + String(i + 1).padStart(3, '0');
+      const isLast = i === rows.length - 1;
+      const ost = ['', '—', '-'].includes(r.onscreen.trim()) ? null : r.onscreen.trim();
+      return {
+        scene_id: sid, chapter: r.chapter || 'Nội dung', script_ref: r.id,
+        start_frame: 0, duration_frames: 0, start_sec: 0, duration_sec: 0,
+        template_type: i === 0 ? 'hook_title' : isLast ? 'outro_cta' : 'broll_fullscreen',
+        template_props: {},
+        voice_text: r.voice.replace(PAUSE_RE, ' ').replace(/\s+/g, ' ').trim(),
+        on_screen_text: ost,
+        visual_asset_prompt: null,
+        asset: { kind: isLast ? 'text_only' : 'ai_image', generator: isLast ? 'none' : 'nano_banana_2', file: isLast ? null : `assets/broll/${sid}.png`, status: 'todo', negative_prompt: null, aspect_ratio: ar, source_license: null },
+        camera_motion: 'slow_zoom_in', sfx_cue: null, transition_in: 'cut',
+        notes: `Gợi ý hình ảnh (kịch bản): ${r.visual}`,
+      };
+    }),
+  };
+  const errs = retimeStoryboard(sb, timing);
+  if (errs.length) { errs.forEach(bad); return; }
+  writeJson(sbP, sb);
+  ok(`Đã dựng khung ${sb.scenes.length} cảnh (1 cảnh/khối) · ${fmtTs(sb.audio.total_frames / FPS)} · timing ${timing.source} → ${sbP}`);
+  out('  Tiếp theo: tách cảnh, chọn template, viết prompt (skill 04) rồi chạy: studio.mjs retime ' + sbP);
+}
+
+function cmdRetime(file) {
+  if (!file) die('Cách dùng: retime <03_storyboard.json>   (đọc audio_timing.json cùng thư mục)');
+  const sb = readJson(file);
+  if (sb.gate?.status === 'approved') die('Storyboard đã duyệt (G3) — trả về "review" trước khi sửa.', 1);
+  const timing = readJson(path.join(path.dirname(file), 'audio_timing.json'));
+  const errs = retimeStoryboard(sb, timing);
+  if (errs.length) { errs.forEach(bad); out('→ Không ghi gì.'); return; }
+  writeJson(file, sb);
+  ok(`Đã khớp ${sb.scenes.length} cảnh với audio_timing.json (${timing.source}) · tổng ${sb.audio.total_frames} khung = ${fmtTs(sb.audio.total_frames / FPS)}`);
+}
+
+function cmdChapters(file, flags) {
+  if (!file) die('Cách dùng: chapters <03_storyboard.json> [--json]');
+  const sb = readJson(file);
+  if (sb.format === 'short') {
+    process.stderr.write('ⓘ Shorts không hiển thị chapters trên YouTube — không cần tính (chỉ áp dụng cho video dài)\n');
+    if (flags.json) out('[]');
+    return;
+  }
+  const g = chapterGroups(sb);
+  // Gộp chương < 10 giây (tính theo mốc đã làm tròn xuống giây) vào chương liền trước
+  for (let i = 0; i < g.length; i++) {
+    const startS = Math.floor(g[i].start / FPS);
+    const endS = i + 1 < g.length ? Math.floor(g[i + 1].start / FPS) : Math.floor(g[i].end / FPS);
+    if (endS - startS < 10 && g.length > 1) {
+      const into = i === 0 ? 1 : i - 1;
+      process.stderr.write(`⚠ Chương "${g[i].label}" chỉ ${endS - startS}s → gộp vào "${g[into].label}"\n`);
+      if (i === 0) { g[1].start = g[0].start; g.splice(0, 1); } else { g[i - 1].end = g[i].end; g.splice(i, 1); }
+      i = -1;
+    }
+  }
+  if (g.length < 3) { process.stderr.write(`✗ Chỉ có ${g.length} chương sau khi gộp — YouTube cần ≥ 3 chương, mỗi chương ≥ 10s\n`); exitCode = 1; }
+  if (sb.timing_source === 'estimated') process.stderr.write('⚠ Mốc giờ dựa trên timing ƯỚC LƯỢNG — tính lại sau khi có âm thanh thật\n');
+  const list = g.map((c) => ({ ts: fmtTs(c.start / FPS), start_sec: Math.floor(c.start / FPS), label: c.label }));
+  if (flags.json) out(JSON.stringify(list, null, 2));
+  else list.forEach((c) => out(`${c.ts} ${c.label}`));
+}
+
+function cmdOverlap(scriptP, refP, flags) {
+  if (!scriptP || !refP) die('Cách dùng: overlap <kịch_bản.md|file_bất_kỳ> <transcript_video_mẫu> [--n 8]');
+  const n = Number(flags.n) || 8;
+  const ref = readText(refP)
+    .split('\n')
+    .filter((l) => !/^\s*\d+\s*$/.test(l) && !/-->/.test(l) && !/^WEBVTT/.test(l))
+    .join(' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\[?\b\d{1,2}:\d{2}(:\d{2})?([.,]\d+)?\]?/g, ' ');
+  const refTok = speechTokens(ref);
+  const grams = new Set();
+  for (let i = 0; i + n <= refTok.length; i++) grams.add(refTok.slice(i, i + n).join(' '));
+  const srcText = readText(scriptP);
+  const rows = parseScript(srcText);
+  const units = rows.length ? rows.map((r) => ({ id: r.id, text: r.voice })) : [{ id: path.basename(scriptP), text: srcText }];
+  let hits = 0;
+  for (const u of units) {
+    const tok = speechTokens(u.text);
+    let i = 0;
+    while (i + n <= tok.length) {
+      if (grams.has(tok.slice(i, i + n).join(' '))) {
+        let j = i;
+        while (j + 1 + n <= tok.length && grams.has(tok.slice(j + 1, j + 1 + n).join(' '))) j++;
+        hits++;
+        bad(`${u.id}: trùng ${j - i + n} âm tiết liên tiếp với video mẫu → "${tok.slice(i, j + n).join(' ')}"`);
+        i = j + n;
+      } else i++;
+    }
+  }
+  if (!hits) ok(`Không có chuỗi ≥ ${n} âm tiết trùng transcript (${units.length} đoạn, ${refTok.length} âm tiết tham chiếu)`);
+  else out(`→ ${hits} đoạn trùng. Viết lại bằng lời của mình rồi kiểm lại.`);
+}
+
+function cmdExportPrompts(file, flags) {
+  if (!file) die('Cách dùng: export-prompts <03_storyboard.json> [--out 03_broll_prompts.md]');
+  const sb = readJson(file);
+  const outP = flags.out || path.join(path.dirname(file), '03_broll_prompts.md');
+  const byFile = new Map();
+  for (const s of sb.scenes) {
+    if (s.asset.kind === 'text_only') continue;
+    const key = s.asset.file || `(${s.scene_id})`;
+    if (!byFile.has(key)) byFile.set(key, { first: s, scenes: [] });
+    byFile.get(key).scenes.push(s);
+  }
+  const counts = {};
+  for (const { first } of byFile.values()) counts[first.asset.kind] = (counts[first.asset.kind] || 0) + 1;
+  const L = [];
+  L.push(`# Prompt B-roll — ${sb.episode_id}`);
+  L.push('');
+  L.push(`> **File xuất tự động** từ \`03_storyboard.json\` bằng \`studio.mjs export-prompts\` — không sửa tay. Muốn đổi prompt: sửa storyboard rồi xuất lại.`);
+  L.push(`> Storyboard: gate **${sb.gate.status}** · timing ${sb.timing_source} · ${sb.width}×${sb.height}`);
+  L.push('');
+  L.push(`Tổng ${byFile.size} asset cần chuẩn bị: ${Object.entries(counts).map(([k, v]) => `${k} ×${v}`).join(' · ')}`);
+  L.push('');
+  if (sb.gate.status !== 'approved') { L.push('> ⚠ **Chưa qua chốt G3** — chưa tạo ảnh/video (tốn credit) cho tới khi chủ kênh duyệt storyboard.'); L.push(''); }
+  for (const [key, { first: s, scenes }] of byFile) {
+    const a = s.asset;
+    const span = scenes.map((x) => `${x.scene_id} (${fmtTs(x.start_sec)}, ${x.duration_sec}s)`).join(', ');
+    L.push(`## ${scenes.map((x) => x.scene_id).join(' + ')} · ${a.kind} · ${a.generator} · ${a.aspect_ratio}`);
+    L.push('');
+    L.push(`- **Cảnh:** ${span}`);
+    L.push(`- **File đích:** \`${a.file || '(chưa đặt)'}\` · **Trạng thái:** ${a.status}`);
+    L.push(`- **Chuyển động trong dựng:** ${s.camera_motion} · **Chữ trên hình (thêm trong Remotion):** ${s.on_screen_text || '—'}`);
+    L.push(`- **Lời đọc lúc này:** ${s.voice_text || '—'}`);
+    if (a.source_license) L.push(`- **Giấy phép:** ${a.source_license}`);
+    L.push('');
+    L.push('```text');
+    L.push(s.visual_asset_prompt || '');
+    L.push('```');
+    if (a.negative_prompt) { L.push(''); L.push(`Negative: \`${a.negative_prompt}\``); }
+    L.push('');
+  }
+  fs.writeFileSync(outP, L.join('\n'), 'utf8');
+  ok(`Đã xuất ${byFile.size} prompt → ${outP}`);
+}
+
+function cmdMergePrompts(file, patchP) {
+  if (!file || !patchP) die('Cách dùng: merge-prompts <03_storyboard.json> <03_prompt_patch.json>');
+  const sb = readJson(file);
+  const patch = readJson(patchP);
+  const ALLOWED = new Set(['visual_asset_prompt', 'negative_prompt', 'generator']);
+  const GEN = ['nano_banana_2', 'veo', 'flow', 'none', 'other'];
+  if (sb.gate.status === 'approved') die('Storyboard đã được duyệt (G3) — trả về "review" trước khi sửa prompt.', 1);
+  if (patch.episode_id !== sb.episode_id) bad(`patch.episode_id "${patch.episode_id}" ≠ storyboard "${sb.episode_id}"`);
+  if (!typeOk(patch.scenes, 'object')) die('patch.scenes phải là object { "S001": { … } }', 1);
+  const map = new Map(sb.scenes.map((s) => [s.scene_id, s]));
+  for (const [sid, f] of Object.entries(patch.scenes)) {
+    if (!map.has(sid)) bad(`${sid}: không có trong storyboard`);
+    for (const k of Object.keys(f)) if (!ALLOWED.has(k)) bad(`${sid}: không được sửa trường "${k}" (chỉ: ${[...ALLOWED].join(', ')})`);
+    if ('visual_asset_prompt' in f && !(typeof f.visual_asset_prompt === 'string' && f.visual_asset_prompt.trim())) bad(`${sid}: visual_asset_prompt rỗng`);
+    if ('generator' in f && !GEN.includes(f.generator)) bad(`${sid}: generator "${f.generator}" không hợp lệ`);
+  }
+  if (exitCode) { out('→ Không ghi gì. Sửa patch rồi chạy lại.'); return; }
+  let n = 0;
+  for (const [sid, f] of Object.entries(patch.scenes)) {
+    const s = map.get(sid);
+    if ('visual_asset_prompt' in f) s.visual_asset_prompt = f.visual_asset_prompt.trim();
+    if ('negative_prompt' in f) s.asset.negative_prompt = f.negative_prompt;
+    if ('generator' in f) s.asset.generator = f.generator;
+    n++;
+  }
+  const schemaP = path.resolve(path.dirname(file), sb.$schema);
+  const schema = readJson(schemaP);
+  const errs = [];
+  validateSchema(sb, schema, schema, '$', errs);
+  if (errs.length) { errs.forEach(bad); out('→ Kết quả gộp không đạt schema — không ghi.'); return; }
+  writeJson(file, sb);
+  ok(`Đã gộp prompt của ${n} cảnh vào ${file}`);
+}
+
+function cmdSeoCheck(file, flags) {
+  if (!file) die('Cách dùng: seo-check <04_youtube_seo.md> [--storyboard 03_storyboard.json] [--brief 00_input_brief.md]');
+  const md = readText(file);
+  const dir = path.dirname(file);
+  const briefP = flags.brief || path.join(dir, '00_input_brief.md');
+  const sbP = flags.storyboard || path.join(dir, '03_storyboard.json');
+  const brief = fs.existsSync(briefP) ? frontmatter(readText(briefP)) || {} : {};
+  const kw = brief.main_keyword ? norm(brief.main_keyword) : null;
+  const blocks = [...md.matchAll(/```(yt-[a-z-]+)[^\n]*\n([\s\S]*?)```/g)].map((m) => ({ kind: m[1], body: m[2].replace(/\n$/, '') }));
+  const of = (k) => blocks.filter((b) => b.kind === k);
+  if (/\[ĐIỀN/.test(blocks.map((b) => b.body).join('\n'))) bad('Còn ô [ĐIỀN…] chưa điền trong các khối yt-*');
+
+  out('▶ Tiêu đề');
+  const titles = of('yt-title');
+  if (titles.length < 3) bad(`Cần 3 phương án tiêu đề (khối \`\`\`yt-title), đang có ${titles.length}`);
+  titles.forEach((b, i) => {
+    const t = b.body.trim(), L = clen(t);
+    if (!L) bad(`Tiêu đề ${i + 1} rỗng`);
+    else if (L > 100) bad(`Tiêu đề ${i + 1}: ${L}/100 ký tự — vượt giới hạn YouTube`);
+    else if (L > 60) warn(`Tiêu đề ${i + 1}: ${L} ký tự (> 60, có thể bị cắt trên di động)`);
+    else ok(`Tiêu đề ${i + 1}: ${L} ký tự`);
+    if (kw && L) {
+      const pos = norm(t).indexOf(kw);
+      if (pos < 0) warn(`Tiêu đề ${i + 1}: không chứa từ khóa chính "${brief.main_keyword}"`);
+      else if (pos > clen(t) / 2) warn(`Tiêu đề ${i + 1}: từ khóa chính nằm ở nửa sau`);
+    }
+  });
+
+  out('▶ Mô tả');
+  const descs = of('yt-description');
+  if (descs.length !== 1) bad(`Cần đúng 1 khối \`\`\`yt-description, đang có ${descs.length}`);
+  let chaptersInDesc = [];
+  if (descs[0]) {
+    const d = descs[0].body, L = clen(d);
+    if (L > 5000) bad(`Mô tả ${L}/5000 ký tự`); else ok(`Mô tả ${L}/5000 ký tự`);
+    const head = [...d.normalize('NFC')].slice(0, 150).join('');
+    if (kw && !norm(head).includes(kw)) warn(`150 ký tự đầu không chứa từ khóa chính "${brief.main_keyword}"`);
+    for (const line of d.split('\n')) {
+      const m = line.match(/^\s*(?:(\d{1,2}):)?(\d{1,2}):(\d{2})\s+\S/);
+      if (m) chaptersInDesc.push((Number(m[1] || 0) * 3600) + Number(m[2]) * 60 + Number(m[3]));
+    }
+    if (brief.format === 'short') {
+      if (chaptersInDesc.length) warn('Shorts không hiển thị chapters — có thể bỏ các mốc giờ khỏi mô tả');
+      else ok('Shorts: không cần chapters');
+      chaptersInDesc = [];
+    } else if (!chaptersInDesc.length) bad('Mô tả chưa có chapters');
+    else {
+      const chErr = [];
+      if (chaptersInDesc[0] !== 0) chErr.push('Chapter đầu tiên phải là 00:00');
+      if (chaptersInDesc.length < 3) chErr.push(`Cần ≥ 3 chapters, đang có ${chaptersInDesc.length}`);
+      for (let i = 1; i < chaptersInDesc.length; i++) {
+        const gap = chaptersInDesc[i] - chaptersInDesc[i - 1];
+        if (gap < 10) chErr.push(`Chapter ${fmtTs(chaptersInDesc[i - 1])} chỉ dài ${gap}s (< 10s) hoặc sai thứ tự`);
+      }
+      chErr.forEach(bad);
+      if (!chErr.length) ok(`${chaptersInDesc.length} chapters hợp lệ`);
+    }
+    const tags = d.match(/(^|\s)#[\p{L}\p{N}_]+/gu) || [];
+    if (tags.length > 60) bad(`${tags.length} hashtag (> 60 → YouTube bỏ qua toàn bộ)`);
+    else if (tags.length > 15) warn(`${tags.length} hashtag — nên 3–5`);
+    else if (!tags.length) warn('Không có hashtag nào');
+    else ok(`${tags.length} hashtag · 3 cái đầu: ${tags.slice(0, 3).map((x) => x.trim()).join(' ')}`);
+  }
+  if (fs.existsSync(sbP) && chaptersInDesc.length) {
+    const sb = readJson(sbP);
+    const auto = chapterGroups(sb).map((c) => Math.floor(c.start / FPS));
+    const missing = chaptersInDesc.filter((s) => !auto.includes(s));
+    if (missing.length) warn(`Mốc chapters không khớp ranh giới chương của storyboard: ${missing.map(fmtTs).join(', ')} — dùng đúng kết quả \`studio.mjs chapters\``);
+  }
+
+  out('▶ Tags');
+  const tb = of('yt-tags');
+  if (tb.length !== 1) bad(`Cần đúng 1 khối \`\`\`yt-tags, đang có ${tb.length}`);
+  else {
+    const tags = tb[0].body.split(/[,\n]/).map((t) => t.trim()).filter(Boolean);
+    const total = tags.reduce((a, t) => a + clen(t) + (/\s/.test(t) ? 2 : 0), 0) + Math.max(0, tags.length - 1);
+    if (total > 500) bad(`Tags ${total}/500 ký tự (tính cả dấu phẩy và ngoặc kép cho tag có dấu cách)`);
+    else ok(`${tags.length} tag · ${total}/500 ký tự`);
+  }
+
+  out('▶ Chữ trên thumbnail');
+  const th = of('yt-thumb-text');
+  if (th.length < 3) warn(`Nên có 3 phương án chữ thumbnail (khối \`\`\`yt-thumb-text), đang có ${th.length}`);
+  th.forEach((b, i) => {
+    const w = b.body.trim().split(/\s+/).filter(Boolean).length;
+    if (w > 5) bad(`Thumbnail ${i + 1}: ${w} từ (> 5)`); else ok(`Thumbnail ${i + 1}: ${w} từ — "${b.body.trim()}"`);
+  });
+  out(exitCode ? '→ CHƯA ĐẠT' : '→ ĐẠT');
+}
+
+function gateOf(epDir, g) {
+  const f = GATE_FILES[g];
+  if (!f) return { file: '(STATUS.md)', status: '—' };
+  const p = path.join(epDir, f);
+  if (!fs.existsSync(p)) return { file: f, status: 'missing' };
+  if (f.endsWith('.json')) {
+    const j = readJson(p);
+    return { file: f, status: j.gate?.status ?? 'unknown', by: j.gate?.approved_by, at: j.gate?.approved_at };
+  }
+  const fm = frontmatter(readText(p)) || {};
+  return { file: f, status: fm.gate_status ?? 'unknown', by: fm.approved_by, at: fm.approved_at };
+}
+
+function cmdGate(epDir, flags) {
+  if (!epDir) die('Cách dùng: gate <thư_mục_tập> [--require G1,G2]');
+  if (!fs.existsSync(epDir)) die(`Không có thư mục tập: ${epDir}`);
+  for (const g of Object.keys(GATE_FILES)) {
+    const s = gateOf(epDir, g);
+    const icon = s.status === 'approved' ? '✅' : s.status === 'review' ? '👀' : s.status === 'changes_requested' ? '↩️' : s.status === 'missing' ? '·' : '⏳';
+    out(`${icon} ${g}  ${s.status.padEnd(18)} ${s.file}${s.by ? `  — ${s.by} ${s.at || ''}` : ''}`);
+  }
+  if (flags.require) {
+    const need = String(flags.require).split(',').map((x) => x.trim().toUpperCase());
+    const missing = need.filter((g) => gateOf(epDir, g).status !== 'approved');
+    if (missing.length) { out(`✗ Chốt chưa duyệt: ${missing.join(', ')}`); process.exit(3); }
+    out(`✓ Đã duyệt: ${need.join(', ')}`);
+  }
+}
+
+const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy từ thư mục gốc dự án)
+
+  validate <file.json> [...]                  Kiểm JSON theo "$schema" + kiểm ngữ nghĩa (storyboard/DNA/timing)
+  gate <thư_mục_tập> [--require G1,G2]        Xem trạng thái chốt duyệt G0–G5 (mã thoát 3 nếu chốt bắt buộc chưa duyệt)
+  estimate-timing <thư_mục_tập> [--rate N]    Ước lượng audio_timing.json từ kịch bản (khi chưa thu âm) [--dry] [--force]
+  scaffold-storyboard <thư_mục_tập>           Dựng khung 03_storyboard.json (1 cảnh/khối) khớp audio_timing.json [--outro-sec N] [--force]
+  retime <03_storyboard.json>                 Sau khi tách/gộp cảnh: khớp lại khung hình theo audio_timing.json, đánh số lại S001…
+  chapters <03_storyboard.json> [--json]      Tính chapters YouTube (00:00, ≥ 3 mốc, mỗi chương ≥ 10s)
+  export-prompts <03_storyboard.json>         Xuất 03_broll_prompts.md để copy vào Nano Banana 2 / Veo / Flow
+  merge-prompts <storyboard> <patch.json>     Gộp prompt đã tối ưu (từ agy) vào storyboard — chỉ 3 trường được phép
+  overlap <kịch_bản.md> <transcript> [--n 8]  Tìm chuỗi ≥ n âm tiết trùng transcript video mẫu (chống đạo lời thoại)
+  seo-check <04_youtube_seo.md>               Đếm ký tự tiêu đề/mô tả/tags, kiểm chapters, hashtag, chữ thumbnail
+`;
+
+// --------------------------------------------------------------- main ---
+const [cmd, ...rest] = process.argv.slice(2);
+const { pos, flags } = parseArgs(rest);
+switch (cmd) {
+  case 'validate': cmdValidate(pos); break;
+  case 'gate': cmdGate(pos[0], flags); break;
+  case 'estimate-timing': cmdEstimateTiming(pos[0], flags); break;
+  case 'scaffold-storyboard': cmdScaffold(pos[0], flags); break;
+  case 'retime': cmdRetime(pos[0]); break;
+  case 'chapters': cmdChapters(pos[0], flags); break;
+  case 'export-prompts': cmdExportPrompts(pos[0], flags); break;
+  case 'merge-prompts': cmdMergePrompts(pos[0], pos[1]); break;
+  case 'overlap': cmdOverlap(pos[0], pos[1], flags); break;
+  case 'seo-check': cmdSeoCheck(pos[0], flags); break;
+  case undefined: case 'help': case '--help': case '-h': out(HELP); break;
+  default: die(`Lệnh không rõ: ${cmd}\n\n${HELP}`);
+}
+process.exit(exitCode);

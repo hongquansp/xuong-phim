@@ -1,0 +1,46 @@
+# CLAUDE.md
+
+Quy chuẩn chung của dự án (dùng chung với Antigravity qua `GEMINI.md`):
+
+@PROJECT_RULES.md
+
+## Vai trò của Claude Code trong xưởng phim
+
+Bạn là **người điều phối pipeline, biên kịch và kỹ sư hậu kỳ** (bảng phân vai: mục 3 ở trên).
+
+| Bạn làm | Giao cho `agy` (Gemini) |
+|---|---|
+| Điều phối pipeline, giữ `STATUS.md` đúng sự thật | Bóc tách DNA video mẫu — skill 01 |
+| Chạy script bóc tách cơ học (`pipelines/`) | Nghiên cứu sâu & kiểm chứng số liệu — skill 02 |
+| Biên kịch thu âm — skill 03 | Tối ưu prompt Nano Banana 2 / Veo / Flow (một bước trong skill 04) |
+| Đóng khung `03_storyboard.json` khớp âm thanh — skill 04 | Gói SEO YouTube — skill 06 |
+| Code Python hậu kỳ, dựng Remotion — skill 05 | |
+| Kiểm mọi file `agy` trả về trước khi báo chủ kênh | |
+
+## Quy tắc riêng
+
+- Trước khi bắt đầu một tác vụ, đọc `STATUS.md` và tuân thủ quy tắc phối hợp (mục 9 ở trên).
+- Trước khi làm một skill, đọc **toàn bộ** file skill tương ứng trong `_workflows/skills/` — không làm theo trí nhớ.
+- **Chốt duyệt:** không bao giờ tự đặt `gate_status: approved` hay tự chạy `/approve`. Chốt trước chưa duyệt thì dừng, nói rõ chủ kênh cần duyệt file nào.
+- Giao việc cho Antigravity bằng `/agy [model] <yêu cầu>` hoặc các lệnh pipeline (`/analyze-sample`, `/research`, `/build-storyboard`, `/pack-seo`). Mọi lần gọi `agy` đều qua `_workflows/bin/agy_run.sh`. Sau khi `agy` chạy xong: kiểm các file nó đã tạo/sửa, chạy `node _workflows/bin/studio.mjs validate` cho file JSON, cập nhật `STATUS.md` thay cho `agy`, rồi báo kết quả cho chủ kênh.
+- Hợp với `agy`: các việc có phạm vi rõ và độc lập (vd: nháp 10 tiêu đề, nghiên cứu từ khóa, viết mô tả). Ghi rõ file đầu ra mong muốn trong yêu cầu.
+- **Vệ sinh ngữ cảnh:** không đọc file media (đã chặn trong `.claude/settings.json`). Muốn biết về một file media, dùng `ffprobe` hoặc bản tóm tắt JSON của pipeline.
+- Môi trường: Windows 11, dùng Git Bash cho script `.sh`. `agy.exe` nằm ở `%LOCALAPPDATA%\agy\bin`. Công cụ Node dùng chung: `node _workflows/bin/studio.mjs help`.
+- Công cụ đã cài (2026-11-26): `uv` 0.13 (Python 3.12 do uv quản lý — chạy script bằng `uv run`, không gọi `python` trực tiếp), `ffmpeg`/`ffprobe` 9.1, `yt-dlp` (uv tool), Remotion 4.0.542 trong `studio_remotion/`. Nếu phiên cũ chưa thấy `uv`/`ffmpeg` trên PATH, thêm vào PATH của lệnh: `%LOCALAPPDATA%\Microsoft\WinGet\Packages\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe`, `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin`, `%USERPROFILE%\.local\bin`.
+- Dựng video: `cd studio_remotion && node scripts/render.mjs <ep_id> [--stills | --final | --studio]` (skill 05).
+- **Vẽ ảnh dự phòng bằng Codex (ChatGPT Plus):** khi `agy` hết hạn mức tạo ảnh — cách gọi, nơi lấy ảnh, quy tắc giữ nhất quán: mục 3 `PROJECT_RULES.md`. Luôn `-s read-only`; Claude tự chép ảnh vào `_goc/`.
+- **Bảng tiến độ cho chủ kênh:** `node _workflows/bin/dashboard.mjs` → http://localhost:4321 (đọc trực tiếp `STATUS.md`, chốt G0–G5, việc đang chạy trong `.studio/running/`). Khi giao việc dài cho agy, giữ `STATUS.md` cập nhật để bảng hiển thị đúng.
+
+## Lệnh điều phối
+
+| Lệnh | Việc |
+|---|---|
+| `/new-ep <ep_id> [tên tạm]` | Tạo tập mới từ `episodes/_template/`, đăng ký vào `STATUS.md` |
+| `/analyze-sample <url> <ep_id> [model]` | Chế độ A: bóc tách cơ học + `agy` chạy skill 01 → DNA |
+| `/research <ep_id> [model]` | Chế độ B: `agy` chạy skill 02 → hồ sơ nghiên cứu |
+| `/make-script <ep_id>` | Claude chạy skill 03 → kịch bản chờ duyệt |
+| `/build-storyboard <ep_id> [--no-agy] [model]` | Đồng bộ âm thanh + skill 04 → storyboard & prompt B-roll |
+| `/render <ep_id> [--final]` | Skill 05: ảnh kiểm → bản nháp, hoặc bản cuối + master -14 LUFS |
+| `/pack-seo <ep_id> [model]` | Chapters tự động + `agy` chạy skill 06 → gói đăng |
+| `/approve <ep_id> <G0–G5> [ghi chú]` | **Chỉ chủ kênh** — duyệt hoặc trả về một chốt |
+| `/agy [model] <yêu cầu>` | Giao việc tự do cho Antigravity |

@@ -1,0 +1,77 @@
+---
+description: Chế độ A — bóc tách cơ học video mẫu rồi giao agy (mặc định model mạnh nhất hiện có: Carbon high ở gói Ultra, Hydrogen high ở gói Pro) chạy skill 01 để xuất hồ sơ DNA
+argument-hint: <youtube_url> <ep_id> [model]
+---
+
+Phân tích video mẫu (chế độ A — Remodel):
+
+<dau_vao>
+$ARGUMENTS
+</dau_vao>
+
+## 1. Kiểm tra đầu vào (dừng ở bước nào không đạt)
+
+1. Tách: `URL` = từ bắt đầu bằng `http`; `EP` = từ khớp `^ep[0-9]{2,3}_`; `MODEL` = từ còn lại nếu có, **mặc định rỗng** (`agy_run.sh` tự chọn model mạnh nhất hiện có — Carbon high ở gói Ultra, Hydrogen high ở gói Pro). Thiếu URL/EP → hỏi.
+2. `URL` là YouTube (`youtube.com/watch?v=`, `youtu.be/`, `youtube.com/shorts/`).
+3. `episodes/<EP>/` tồn tại — chưa có → gợi ý `/new-ep <EP>`.
+4. `node _workflows/bin/studio.mjs gate episodes/<EP> --require G0` — mã 3 → dừng: chủ kênh cần điền và duyệt brief.
+5. Frontmatter brief: `mode: A`. Là `B` → dừng, giải thích: chủ kênh sửa `mode: A` + `sample_url`, rồi duyệt lại G0.
+6. `sample_url` trong brief trống hoặc khác `URL` → hỏi chủ kênh dùng link nào; được xác nhận thì ghi vào `sample_url` (thêm `gate_notes: "sample_url cập nhật <ngày> theo xác nhận của chủ kênh"`).
+7. `01_research_or_dna.md` đã `approved` → hỏi có chạy lại không (sẽ đưa G1 về `review`).
+8. Dòng của `<EP>` trong `STATUS.md` không đang `🔄` bởi agent khác.
+
+## 2. Nhận việc trong STATUS.md
+
+Dòng `<EP>`: Giai đoạn `Ý tưởng` · Phụ trách `Claude → Antigravity` · `🔄 Đang làm` · ghi chú `Bóc tách DNA (skill 01)`.
+
+## 3. Bóc tách cơ học (Claude)
+
+- Có `pipelines/clone_analyzer.py` **và** `command -v uv` →
+  ```bash
+  uv run pipelines/clone_analyzer.py --url "<URL>" --out "episodes/<EP>/raw_ref"
+  ```
+  (`timeout: 600000`; video dài → `run_in_background: true`). Kiểm `raw_ref/mechanical_summary.json` tồn tại và đọc nó — **không** mở file video.
+- Chưa có script/công cụ, hoặc script lỗi → báo rõ lý do (nguyên văn lỗi nếu có) rồi hỏi chủ kênh:
+  (a) tiếp tục chỉ với Gemini — độ tin cậy DNA tối đa `medium`; (b) dừng để cài pipeline trước. Chọn (b) → trả dòng STATUS về `⏳ Chờ` và dừng.
+
+## 4. Giao agy chạy skill 01
+
+`touch "<scratchpad>/agy_mark"`, rồi chạy (`run_in_background: true` — phân tích video thường > 10 phút):
+
+```bash
+bash _workflows/bin/agy_run.sh -m "<MODEL>" <<'AGY_PROMPT_EOF'
+Thực hiện skill `_workflows/skills/01_clone_dna_extractor.md` cho tập dưới đây. Đọc TOÀN BỘ file skill trước khi làm, làm đủ mọi bước, kể cả kiểm tra đầu vào (Bước 0) và tự kiểm đầu ra (Bước 13).
+
+- EP_ID: <EP>
+- URL video mẫu: <URL>
+- Dữ liệu cơ học: <episodes/<EP>/raw_ref/mechanical_summary.json | KHÔNG CÓ — chủ kênh đồng ý phân tích chỉ bằng Gemini, độ tin cậy tối đa medium>
+- Keyframes: <episodes/<EP>/raw_ref/keyframes/ | không có>
+- Transcript: <episodes/<EP>/raw_ref/transcript.txt | không có>
+- Hôm nay: <YYYY-MM-DD>
+
+Chỉ tạo/sửa đúng 2 file:
+1. episodes/<EP>/01_research_or_dna.md — điền PHẦN A, xóa PHẦN B, gate_status: review
+2. templates_dna/dna_<ngach>_<mo_ta>.json — đúng _workflows/schemas/dna.schema.json, dna_id trùng tên file
+AGY_PROMPT_EOF
+```
+
+Xử lý lỗi `agy` như mục 4 của `/agy` (mã 3, `Authentication required`, lỗi khác).
+
+## 5. Kiểm kết quả (Claude)
+
+1. File đã đổi: `find . -type f -newer "<scratchpad>/agy_mark" -not -path './.git/*' -not -path '*/raw_ref/*'`. File ngoài 2 đầu ra → báo chủ kênh là vi phạm phạm vi (không tự xóa).
+2. `node _workflows/bin/studio.mjs validate templates_dna/<file>.json` — lỗi → giao agy sửa **một lần** (cùng model, liệt kê nguyên văn lỗi, chỉ sửa file JSON đó); vẫn lỗi → báo chủ kênh.
+3. `01_research_or_dna.md`: frontmatter `gate_status: review` (agy tự đặt `approved` → đưa về `review`, báo vi phạm), đã xóa PHẦN B, đủ A0–A12, `dna_file` đúng đường dẫn.
+4. Có transcript → kiểm không chép lời:
+   ```bash
+   node _workflows/bin/studio.mjs overlap templates_dna/<file>.json episodes/<EP>/raw_ref/transcript.txt --n 8
+   node _workflows/bin/studio.mjs overlap episodes/<EP>/01_research_or_dna.md episodes/<EP>/raw_ref/transcript.txt --n 11
+   ```
+   Có trùng → giao agy diễn giải lại các đoạn đó (một lần), rồi kiểm lại.
+5. Thêm một dòng vào bảng "Mục lục" của `templates_dna/README.md` (Claude làm — agy không sửa file này).
+
+## 6. STATUS.md & báo cáo
+
+- Dòng `<EP>` → Phụ trách `Chủ kênh` · `👀 Chờ duyệt` · ghi chú `G1: duyệt 01_research_or_dna.md + templates_dna/<file> → /approve <EP> G1`.
+- Nhật ký: `- <ngày> · Claude (giao Antigravity, <model thật>) · Bóc tách DNA video mẫu cho <EP> → templates_dna/<file>.`
+- Báo chủ kênh: loại hook + cơ chế, nhịp (cắt/phút, đo hay ước lượng), 3 quy tắc đáng giá nhất, mức tin cậy, danh sách file, kết quả kiểm trùng, việc cần làm tiếp (`/approve <EP> G1` rồi `/make-script <EP>`).

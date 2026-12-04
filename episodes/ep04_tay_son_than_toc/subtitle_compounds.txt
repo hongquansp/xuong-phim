@@ -1,0 +1,64 @@
+# Từ ghép giữ liền trong phụ đề (audio_sync.py → words[].join_next). Claude soạn theo 02_script_voice.md, 2026-11-28.
+
+# Tên riêng
+Quang Trung
+Thăng Long
+Phú Xuân
+Nghệ An
+Tây Sơn
+quân Thanh
+tướng Thanh
+quân Tây Sơn
+Hà Hồi
+Ngọc Hồi
+đồn Ngọc Hồi
+đồn Hà Hồi
+
+# Thời gian
+mồng bảy
+mồng ba
+mồng năm
+ba mươi
+đêm ba mươi
+giao thừa
+ngày Tết
+ăn Tết
+nghỉ Tết
+hết năm
+sang năm
+một ngày
+hai ngày
+
+# Danh từ / cụm danh từ
+lớn nhất đời
+nhà nhà
+tin tức
+đối phương
+cầu phao
+yên ngựa
+rơm ướt
+tấm ván
+hàng ván
+hai chục
+gươm giáo
+lời hẹn
+
+# Động từ / cụm động từ
+vào trận
+đánh trận
+ra Bắc
+kéo quân
+lên ngôi
+tuyển thêm
+lên đường
+lặng lẽ
+xin hàng
+bắt lửa
+đỡ đạn
+cưỡi voi
+xông lên
+đóng yên
+chen nhau
+chạy theo
+không ai đánh
+thắng nhanh
