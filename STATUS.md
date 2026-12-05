@@ -1,7 +1,7 @@
 # STATUS.md — Bảng xưởng
 
 > Bảng điều phối **cấp xưởng** giữa chủ kênh, Claude Code và Antigravity (`agy`): việc chung của xưởng, danh sách dự án con và nhật ký chung. Quy tắc cập nhật: mục 9 `STUDIO_RULES.md`.
-> **Tiến độ từng tập nằm trong `projects/<dự_án>/STATUS.md`.** Mã việc `T-xxx` đánh số liên tục trên toàn xưởng. Bảng trực quan: `node _workflows/bin/dashboard.mjs` → http://localhost:4321.
+> **Tiến độ từng tập nằm trong `projects/<dự_án>/STATUS.md`.** Mã việc `T-xxx` đánh số liên tục trên toàn xưởng. Ứng dụng Xưởng Phim: bấm đúp `Xuong-Phim.cmd` → http://localhost:4321 (hướng dẫn: `HUONG_DAN.md`).
 
 **Trạng thái:** `⏳ Chờ` · `🔄 Đang làm` · `👀 Chờ duyệt` · `✅ Xong` · `⛔ Bị chặn`
 **Phụ trách:** `Chủ kênh` · `Claude` · `Antigravity`
@@ -25,10 +25,20 @@
 | T-022 | Chuẩn hóa 3 giây đầu cho Shorts tạo mới từ phân tích số liệu kênh | — | Codex | ✅ Xong | 2026-12-03 | Đã cập nhật mục 6.1 `PROJECT_RULES.md`, skill 03/04/05/06, khuôn kịch bản và nhật ký bằng chứng; rà mâu thuẫn/đường dẫn, chạy `estimate-timing …/_template --dry` xác nhận vẫn đọc đúng 3 khối mẫu; áp dụng cho Shorts tạo mới |
 | T-023 | Kế hoạch xưởng đa dự án → tool (tách lõi / kiểu phim / dự án con, trình hướng dẫn tạo dự án, vai trò AI) | — | Claude | ✅ Xong | 2026-12-05 | **Chủ kênh duyệt 2026-12-05** ("Duyệt hết theo đề xuất"), riêng D4: **xóa** `ep01_mui_mua`; D6 (dự án thử thứ hai): chủ kênh tự quyết sau. Kế hoạch: `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md` · thực hiện ở T-024 |
 | T-024 | Thực hiện kế hoạch xưởng đa dự án — giai đoạn 0–3 (mốc git, tách lõi/dự án, kiểu phim + trình hướng dẫn, vai trò AI) | — | Claude | ✅ Xong | 2026-12-05 | Commit `d85c3e6` (mốc) → `fd72b41` (GĐ1) → `96537b6` (GĐ2) → GĐ3. Giai đoạn 4 (phim truyện) chờ chủ kênh chọn dự án phim; giai đoạn 5 (đóng gói tool) khi chủ kênh quyết định |
+| T-025 | Giai đoạn 5 — "Thành tool": ứng dụng Xưởng Phim bản dùng thử 0.1.0 | — | Claude | ✅ Xong | 2026-12-05 | Chủ kênh: "OK hoàn thiện tool đi, làm đến khi nào đóng gói thành sản phẩm để tôi dùng thử nhé". Ứng dụng web chạy trên máy (`_workflows/app/`, `Xuong-Phim.cmd`), kết nối API chính thức (Gemini/OpenAI/Anthropic — `api_run.mjs`), kho khóa DPAPI, việc nền (`job_run.mjs`), `setup.mjs`, gói phát hành `build_release.mjs [--protect]` (cách A). Website, chính sách riêng tư, thanh toán, cách B (lõi trên máy chủ): chưa làm — chờ chủ kênh quyết |
+| T-026 | Dùng thử ứng dụng Xưởng Phim (đọc `HUONG_DAN.md`): lưu khóa, gán vai trò, thử duyệt/trả về một chốt, chạy một nút 🤖 và một nút ⚙️ | — | Chủ kênh | ⏳ Chờ | 2026-12-05 | Claude **không bấm thử** nút Duyệt/Trả về (chữ ký của chủ kênh) — chủ kênh thử lần đầu; báo lỗi để Claude sửa |
 
 ## Nhật ký
 
 > Mới nhất ở trên. Mẫu: `- YYYY-MM-DD · <Ai> · <Việc đã làm / quyết định / đề xuất>`. Từ 2026-12-05, việc của một dự án ghi vào nhật ký `STATUS.md` của dự án đó; nhật ký trước ngày này giữ nguyên ở đây.
+- 2026-12-05 · Claude · **Giai đoạn 5 xong — ứng dụng Xưởng Phim 0.1.0 (dùng thử)** (T-025):
+  - Ứng dụng: `_workflows/app/server.mjs` + `public/` (chỉ nghe 127.0.0.1, kiểm Host, mã phiên cho mọi thao tác ghi; máy chủ tự chặn bước khi chốt trước chưa duyệt). Trình hướng dẫn 10 bước tạo dự án, trang tập với nút theo từng bước, duyệt/trả về P0 và G0–G5 (logic giống `/approve`: `_workflows/lib/gates.mjs`), sửa brief/kịch bản (sửa file đã duyệt → về `review` + chốt sau), xem bản dựng ngay trong trang, vai trò AI, khóa API, việc nền, kiểm tra máy. `dashboard.mjs` nay mở ứng dụng; `Xuong-Phim.cmd` + `setup.mjs [--install] [--shortcut]`; hướng dẫn `HUONG_DAN.md`.
+  - Việc nền `job_run.mjs`: nút 🤖 chạy Claude Code headless đúng lệnh xưởng (quyền ở `studio.config.json → connections.claude_code.headless`), nút ⚙️ chạy Remotion / ElevenLabs / đồng bộ âm thanh. Đã thử thật một lần gọi Claude headless.
+  - API chính thức (`_workflows/lib/connectors.mjs`, `_workflows/bin/api_run.mjs`, runner `api` trong `role_run.mjs`): Gemini, OpenAI, Anthropic — agent nhỏ chỉ ghi được thư mục tập/`research/`/`templates_dna/`, chặn file được bảo vệ và `approved`, 429 → mã 6 (chuyển dự phòng). Ba kết nối `*_api` thêm vào `studio.config.json`, **mặc định tắt**. Đã thử với máy chủ giả lập; **chưa thử bằng khóa thật**.
+  - Kho khóa `.secrets/vault.json` (DPAPI theo tài khoản Windows, `_workflows/lib/vault.mjs`); khóa không bao giờ gửi về trình duyệt. ElevenLabs đọc kho khóa, `.env` cũ vẫn dùng được.
+  - Gói phát hành `build_release.mjs [--protect]` → `dist/xuong-phim-0.1.0.zip` (0,4 MB, 109 file, chỉ lõi; dò dấu vân tay dự án trước khi nén; `--protect` = esbuild rút gọn mã Node — cách A). Đã chạy thử gói: lệnh CLI, server, kiểm máy.
+  - Sửa nhỏ (chủ kênh đã duyệt kế hoạch): cây thư mục mục 8 `STUDIO_RULES.md` (thêm `app/`, các file `bin/`/`lib/` mới, kho khóa, `.studio/jobs/`); `CLAUDE.md`; `/roles`.
+  - Chưa làm (cần chủ kênh quyết): website + chính sách riêng tư (cũng cần để đưa ứng dụng Google ra khỏi chế độ thử), thanh toán/giấy phép, cách B (lõi trên máy chủ). Giai đoạn 4 (phim truyện) vẫn chờ chủ kênh chọn dự án phim.
 - 2026-12-05 · Claude · Giai đoạn 3 xong — **lớp vai trò AI** (D1, D7):
   - `_workflows/roles.json`: 14 vai trò AI (khả năng bắt buộc) + 3 vai trò người, schema `roles.schema.json`.
   - `studio.config.json`: 6 kết nối (claude_code, agy, codex, elevenlabs, veo_flow, chủ kênh) — không chứa khóa; cách gán mặc định đúng như xưởng đang chạy. Dự án ghi đè trong `project.json → roles`.

@@ -10,6 +10,8 @@
 // Tra cách gán (project.json → roles, rồi studio.config.json) → giao cho kết nối CHÍNH;
 // kết nối chính hết hạn mức / lỗi kết nối → tự chuyển sang DỰ PHÒNG.
 //   runner agy    → chạy _workflows/bin/agy_run.sh (prompt qua stdin), ghi vai trò vào lịch sử
+//   runner api    → chạy _workflows/bin/api_run.mjs: API chính thức (Gemini/OpenAI/Anthropic) bằng
+//                   khóa của người dùng trong kho khóa .secrets/vault.json — agent nhỏ chỉ ghi được thư mục tập
 //   runner self   → Claude Code tự làm (mã 10) — in skill cần đọc
 //   runner codex  → Claude gọi Codex chỉ đọc theo STUDIO_RULES.md mục 3 (mã 12)
 //   runner script → in lệnh script cần chạy (mã 13)
@@ -17,7 +19,8 @@
 //
 // Mã thoát: 0 xong · 2 sai cách gọi / cấu hình vai trò lỗi · 3 lỗi kết nối (hết dự phòng)
 //   · 4, 5 như agy_run.sh (bị từ chối thao tác / sửa file được bảo vệ — không chuyển dự phòng)
-//   · 6 hết hạn mức (hết dự phòng) · 10 Claude tự làm · 11 người làm tay · 12 Claude gọi Codex · 13 chạy script
+//   · 6 hết hạn mức (hết dự phòng) · 8 model API từ chối yêu cầu (không chuyển dự phòng)
+//   · 10 Claude tự làm · 11 người làm tay · 12 Claude gọi Codex · 13 chạy script
 // =============================================================================
 import fs from 'node:fs';
 import path from 'node:path';
@@ -39,7 +42,7 @@ for (let i = 0; i < argv.length; i++) {
   else if (a === '--title') opts.title = argv[++i];
   else if (a === '--read-only') opts.readOnly = true;
   else if (a === '--dry-run') opts.dry = true;
-  else if (a === '-h' || a === '--help') { process.stdout.write(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(2, 21).map((l) => l.replace(/^\/\/ ?/, '')).join('\n') + '\n'); process.exit(0); }
+  else if (a === '-h' || a === '--help') { process.stdout.write(fs.readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(2, 23).map((l) => l.replace(/^\/\/ ?/, '')).join('\n') + '\n'); process.exit(0); }
   else if (!a.startsWith('-') && !roleId) roleId = a;
   else die(`Tham số lạ: ${a}`);
 }
@@ -77,6 +80,23 @@ for (let i = 0; i < candidates.length; i++) {
       say(`→ giao ${c.id}${tag}${model ? ` · model ${model}` : ''}`);
       const env = { ...process.env, STUDIO_ROLE: roleId, ...(project ? { STUDIO_PROJECT: project } : {}), ...(opts.title ? { AGY_TASK_TITLE: opts.title } : {}) };
       const res = spawnSync('bash', args, { input: prompt, stdio: ['pipe', 'inherit', 'inherit'], env, cwd: P.ROOT });
+      const rc = res.status ?? 3;
+      if (rc === 0) process.exit(0);
+      if ((rc === 3 || rc === 6) && hasNext) { say(`${c.id} ${rc === 6 ? 'hết hạn mức' : 'lỗi kết nối'} (mã ${rc}) → chuyển sang dự phòng ${candidates[i + 1].id}`); continue; }
+      process.exit(rc);
+    }
+    case 'api': {
+      const args = [path.join(P.ROOT, '_workflows', 'bin', 'api_run.mjs'), '--conn', c.id];
+      const model = (i === 0 && opts.model) || c.model || null;
+      if (model && model !== 'auto') args.push('-m', model);
+      if (opts.ep) args.push('--ep', opts.ep);
+      if (project) args.push('--project', project);
+      if (opts.readOnly) args.push('--read-only');
+      if (opts.dry) args.push('--dry-run');
+      if (opts.title) args.push('--title', opts.title);
+      say(`→ giao ${c.id}${tag} (API chính thức)${model ? ` · model ${model}` : ''}`);
+      const env = { ...process.env, STUDIO_ROLE: roleId, ...(project ? { STUDIO_PROJECT: project } : {}) };
+      const res = spawnSync(process.execPath, args, { input: prompt, stdio: ['pipe', 'inherit', 'inherit'], env, cwd: P.ROOT });
       const rc = res.status ?? 3;
       if (rc === 0) process.exit(0);
       if ((rc === 3 || rc === 6) && hasNext) { say(`${c.id} ${rc === 6 ? 'hết hạn mức' : 'lỗi kết nối'} (mã ${rc}) → chuyển sang dự phòng ${candidates[i + 1].id}`); continue; }

@@ -177,8 +177,9 @@ _workflows/                         ── LÕI ──
   skills/        6 master prompt (SOP) cho từng công đoạn
   schemas/       JSON Schema: storyboard, DNA, audio_timing, project, format
   roles.json     danh mục vai trò AI/người + khả năng bắt buộc
-  bin/           studio.mjs (kiểm tra/xuất/dự án/vai trò), role_run.mjs (giao việc theo vai trò), agy_run.sh (gọi agy), dashboard.mjs (bảng tiến độ)
-  lib/           paths.mjs — nguồn sự thật về đường dẫn (bản Python: pipelines/studio_paths.py) · roles.mjs — phân giải vai trò → kết nối
+  bin/           studio.mjs (kiểm tra/xuất/dự án/vai trò), role_run.mjs (giao việc theo vai trò), agy_run.sh (gọi agy), api_run.mjs (gọi API chính thức), job_run.mjs (việc nền của ứng dụng), setup.mjs (kiểm máy), build_release.mjs (đóng gói), dashboard.mjs (mở ứng dụng)
+  app/           ứng dụng Xưởng Phim chạy trên máy (server.mjs + public/) — mở bằng Xuong-Phim.cmd, hướng dẫn: HUONG_DAN.md
+  lib/           paths.mjs — nguồn sự thật về đường dẫn (bản Python: pipelines/studio_paths.py) · roles.mjs — phân giải vai trò → kết nối · gates.mjs (chốt duyệt) · vault.mjs (kho khóa) · connectors.mjs (API chính thức) · tools.mjs · schema.mjs
   templates/     episode/ (khuôn tập) · project/ (khuôn dự án, có HƯỚNG DẪN · GỢI Ý · VÍ DỤ) — không sửa khi làm tập/dự án
   plans/         kế hoạch thay đổi xưởng
 templates_dna/   thư viện DNA nhịp độ & bố cục dùng chung mọi dự án
@@ -192,8 +193,8 @@ projects/<id>/                      ── DỰ ÁN CON (một kênh) ──
                  → 03_storyboard.json (+ audio_timing.json, 03_broll_prompts.md)
                  → 04_youtube_seo.md → 05_metrics.md (số liệu sau đăng)
                  assets/ raw_ref/ renders/   (media — không commit)
-.studio/         trạng thái chạy (không commit): current_project, running/, history.jsonl, analytics/<dự án>/
-.secrets/        khóa đăng nhập (không commit, agent không mở)
+.studio/         trạng thái chạy (không commit): current_project, running/, jobs/ (việc nền của ứng dụng), history.jsonl, analytics/<dự án>/
+.secrets/        khóa đăng nhập + kho khóa API vault.json mã hóa DPAPI (không commit, agent không mở)
 ```
 
 - **Mã dự án:** chữ thường, không dấu, gạch dưới (vd `kenh_lich_su`, `vu_tru_bao_la`). Tạo bằng `/new-project`.

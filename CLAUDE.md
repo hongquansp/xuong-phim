@@ -33,7 +33,13 @@ Bảng trên là **cách gán mặc định hiện nay**; nguồn sự thật l�
 - Công cụ đã cài (2026-11-26): `uv` 0.13 (Python 3.12 do uv quản lý — chạy script bằng `uv run`, không gọi `python` trực tiếp), `ffmpeg`/`ffprobe` 9.1, `yt-dlp` (uv tool), Remotion 4.0.542 trong `studio_remotion/`. Nếu phiên cũ chưa thấy `uv`/`ffmpeg` trên PATH, thêm vào PATH của lệnh: `%LOCALAPPDATA%\Microsoft\WinGet\Packages\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe`, `%LOCALAPPDATA%\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin`, `%USERPROFILE%\.local\bin`.
 - Dựng video: `cd studio_remotion && node scripts/render.mjs <ep_id> [--stills | --final | --studio]` (skill 05).
 - **Vẽ ảnh dự phòng bằng Codex (ChatGPT Plus):** khi `agy` hết hạn mức tạo ảnh — cách gọi, nơi lấy ảnh, quy tắc giữ nhất quán: mục 3 `STUDIO_RULES.md`. Luôn `-s read-only`; Claude tự chép ảnh vào `_goc/`.
-- **Bảng tiến độ cho chủ kênh:** `node _workflows/bin/dashboard.mjs` → http://localhost:4321 (đọc trực tiếp `STATUS.md` của xưởng và của từng dự án, chốt P0 và G0–G5, có thanh chọn dự án, việc đang chạy trong `.studio/running/`). Khi giao việc dài cho agy, giữ `STATUS.md` cập nhật để bảng hiển thị đúng.
+- **Ứng dụng Xưởng Phim (giai đoạn 5, bản dùng thử):** chủ kênh bấm đúp `Xuong-Phim.cmd` (hoặc `node _workflows/bin/dashboard.mjs`, `node _workflows/app/server.mjs --open`) → http://localhost:4321. Hướng dẫn cho chủ kênh: `HUONG_DAN.md`. Ứng dụng đọc/ghi **cùng các file** với bạn (`STATUS.md` hai cấp, frontmatter chốt, `project.json`, `studio.config.json`):
+  - tạo dự án bằng trình hướng dẫn, tạo tập, sửa brief, duyệt/trả về P0 và G0–G5 (nút của **chủ kênh** — agent không gọi `/api/project/p0`, `/api/episode/gate`);
+  - nút 🤖 chạy Claude Code headless (`claude -p "/research <ep>"`… quyền ở `studio.config.json → connections.claude_code.headless`), nút ⚙️ chạy script; việc nền qua `_workflows/bin/job_run.mjs` → `.studio/jobs/` + thẻ trong `.studio/running/`.
+  - Khi được gọi headless từ ứng dụng: làm đúng lệnh, cập nhật `STATUS.md`, dừng ở chốt — không hỏi lại được.
+  - Giữ `STATUS.md` cập nhật để ứng dụng hiển thị đúng.
+- **Kho khóa & API chính thức:** khóa của người dùng lưu mã hóa (DPAPI) ở `.secrets/vault.json` qua ứng dụng (*Khóa API*) — bạn **không mở**; script lấy khóa qua `_workflows/lib/vault.mjs` (biến môi trường cùng tên được ưu tiên). Kết nối `gemini_api`/`openai_api`/`anthropic_api` (runner `api` → `_workflows/bin/api_run.mjs`) mặc định tắt.
+- **Đóng gói:** `node _workflows/bin/build_release.mjs [--protect]` → `dist/xuong-phim-<phiên bản>/` + `.zip` chỉ chứa lõi (dò dấu vân tay dự án trước khi nén). Kiểm máy: `node _workflows/bin/setup.mjs [--install] [--shortcut]`.
 
 ## Lệnh điều phối
 
