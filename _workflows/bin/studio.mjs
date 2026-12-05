@@ -12,6 +12,7 @@ import path from 'node:path';
 import * as P from '../lib/paths.mjs';
 import * as R from '../lib/roles.mjs';
 import { validateSchema, clen, typeOk } from '../lib/schema.mjs';
+import { consentFor, assetCheck } from '../lib/autopilot.mjs';
 
 const FPS = 30;
 const DEFAULT_RATE_SPS = 3.8; // âm tiết/giây — hiệu chỉnh bằng speech_rate_sps trong brief
@@ -665,10 +666,30 @@ function cmdGate(epDir, flags) {
   }
   if (flags.require) {
     const need = String(flags.require).split(',').map((x) => x.trim().toUpperCase());
-    const missing = need.filter((g) => gateOf(epDir, g).status !== 'approved');
+    // Chế độ đơn giản (STUDIO_RULES.md mục 4.1): chốt đã nộp (review) mà chủ kênh đã ủy quyền trước trong
+    // autopilot.json thì coi là đạt — sẽ được chủ kênh duyệt gộp ở bước sau. Không áp cho chốt trả về / chưa có.
+    const consented = [];
+    const missing = need.filter((g) => {
+      const s = gateOf(epDir, g);
+      if (s.status === 'approved') return false;
+      const c = s.status === 'review' ? consentFor(path.resolve(P.ROOT, epDir), g) : null;
+      if (c) { consented.push(`${g} (chủ kênh ủy quyền trước ${c.at} — ${c.id})`); return false; }
+      return true;
+    });
     if (missing.length) { out(`✗ Chốt chưa duyệt: ${missing.join(', ')}`); process.exit(3); }
-    out(`✓ Đã duyệt: ${need.join(', ')}`);
+    for (const c of consented) out(`✓ Ủy quyền trước: ${c}`);
+    out(`✓ Đạt: ${need.join(', ')}`);
   }
+}
+
+function cmdAssets(epDir, flags) {
+  if (!epDir) die('Cách dùng: assets <tập> [--json]');
+  const r = assetCheck(path.resolve(P.ROOT, epDir));
+  if (!r.storyboard) die('Chưa có 03_storyboard.json');
+  if (flags.json) { out(JSON.stringify({ need: r.need, missing: r.missing }, null, 2)); return; }
+  out(`Asset storyboard cần: ${r.need.length} · có: ${r.need.length - r.missing.length} · thiếu: ${r.missing.length}`);
+  for (const m of r.missing) out(`  ✗ ${m}`);
+  if (r.missing.length) process.exitCode = 1; else out('✓ Đủ asset');
 }
 
 // ------------------------------------------------------ dự án & đường dẫn ---
@@ -1074,7 +1095,8 @@ const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy 
 
   Kiểm tra & dựng
   validate <file.json> [...]                  Kiểm JSON theo "$schema" + kiểm ngữ nghĩa (storyboard/DNA/timing)
-  gate <tập> [--require G1,G2]                Xem trạng thái chốt duyệt G0–G5 (mã thoát 3 nếu chốt bắt buộc chưa duyệt)
+  gate <tập> [--require G1,G2]                Xem trạng thái chốt duyệt G0–G5 (mã thoát 3 nếu chốt bắt buộc chưa duyệt) — chế độ đơn giản: chốt đang review có ủy quyền trước (autopilot.json) được tính là đạt
+  assets <tập> [--json]                       Asset storyboard cần / còn thiếu trên đĩa (mã thoát 1 nếu thiếu)
   estimate-timing <tập> [--rate N]            Ước lượng audio_timing.json từ kịch bản (khi chưa thu âm) [--dry] [--force]
   scaffold-storyboard <tập>                   Dựng khung 03_storyboard.json (1 cảnh/khối) khớp audio_timing.json [--outro-sec N] [--force]
   retime <storyboard|tập>                     Sau khi tách/gộp cảnh: khớp lại khung hình theo audio_timing.json, đánh số lại S001…
@@ -1101,6 +1123,7 @@ switch (cmd) {
   case 'usage': cmdUsage(flags); break;
   case 'validate': cmdValidate(pos); break;
   case 'gate': cmdGate(epDirArg(pos[0]), flags); break;
+  case 'assets': cmdAssets(epDirArg(pos[0]), flags); break;
   case 'estimate-timing': cmdEstimateTiming(epDirArg(pos[0]), flags); break;
   case 'scaffold-storyboard': cmdScaffold(epDirArg(pos[0]), flags); break;
   case 'retime': cmdRetime(epFileArg(pos[0], '03_storyboard.json')); break;

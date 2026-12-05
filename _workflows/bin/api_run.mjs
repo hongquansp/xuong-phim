@@ -61,7 +61,7 @@ if (!prompt.trim()) die('Prompt rỗng — truyền yêu cầu qua stdin');
 
 // ------------------------------------------------------------- phạm vi file ---
 const DENY_READ = /(^|\/)(\.secrets|\.git|node_modules|\.venv|__pycache__|\.studio)(\/|$)|(^|\/)\.env(\.|$)|\.(mp4|mov|mkv|webm|avi|wav|mp3|aac|m4a|flac|ogg|opus|zip|7z|rar|psd|exe|dll)$/i;
-const PROTECTED = /^(STATUS\.md|STUDIO_RULES\.md|CLAUDE\.md|GEMINI\.md|studio\.config\.json|\.gitignore|\.gitattributes)$|^(_workflows|formats|\.claude|pipelines|studio_remotion)\/|^projects\/[^/]+\/(STATUS\.md|project\.json|rules\.md)$/;
+const PROTECTED = /^(STATUS\.md|STUDIO_RULES\.md|CLAUDE\.md|GEMINI\.md|studio\.config\.json|\.gitignore|\.gitattributes)$|^(_workflows|formats|\.claude|pipelines|studio_remotion)\/|^projects\/[^/]+\/(STATUS\.md|project\.json|rules\.md)$|^projects\/[^/]+\/episodes\/[^/]+\/autopilot\.json$/;
 const writeRoots = [
   ...(ep ? [P.rel(ep.dir) + '/'] : []),
   ...(project ? [`projects/${project}/research/`] : []),

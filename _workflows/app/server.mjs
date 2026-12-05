@@ -26,6 +26,8 @@ import * as V from '../lib/vault.mjs';
 import * as C from '../lib/connectors.mjs';
 import * as T from '../lib/tools.mjs';
 import { validate } from '../lib/schema.mjs';
+import * as J from '../lib/jobs.mjs';
+import * as A from '../lib/autopilot.mjs';
 
 const APP_DIR = path.join(P.ROOT, '_workflows', 'app'); // theo gốc xưởng, không theo vị trí file (bản rút gọn mã gộp file)
 const PUB = path.join(APP_DIR, 'public');
@@ -34,7 +36,6 @@ const readJ = (p) => JSON.parse(read(p));
 const writeJ = (p, o) => fs.writeFileSync(p, JSON.stringify(o, null, 2) + '\n', 'utf8');
 const APP = readJ(path.join(APP_DIR, 'app.json'));
 const TOKEN = crypto.randomBytes(18).toString('hex');
-const JOBS = path.join(P.ROOT, '.studio', 'jobs');
 const STUDIO_JS = path.join(P.ROOT, '_workflows', 'bin', 'studio.mjs');
 const today = G.today;
 
@@ -123,7 +124,8 @@ function wizardMeta() {
   const dnaDir = path.join(P.ROOT, 'templates_dna');
   const dnas = (fs.existsSync(dnaDir) ? fs.readdirSync(dnaDir) : []).filter((f) => /^dna_.*\.json$/.test(f)).map((f) => { try { const j = readJ(path.join(dnaDir, f)); return { file: `templates_dna/${f}`, niche: j.niche ?? '', format: j.format ?? '' }; } catch { return { file: `templates_dna/${f}` }; } });
   const examples = P.listProjects().map((id) => ({ id, pj: safeProject(id) }));
-  return { schema, formats, themes: Object.entries(themes).map(([id, t]) => ({ id, description: t.description })), dnas, projects: P.listProjects(), examples: examples.map((e) => ({ id: e.id, name: e.pj.name, channel: e.pj.channel, style: e.pj.style, voice: e.pj.voice })) };
+  const base = { bg: '#0b0f14', bg2: '#16202b', fg: '#f5f7fa', accent: '#ffcc00' }; // = DEFAULT_THEME của studio_remotion/src/lib/theme.ts
+  return { schema, formats, themes: Object.entries(themes).map(([id, t]) => ({ id, name: t.name ?? id, description: t.description, colors: { ...base, ...(t.colors ?? {}) } })), dnas, projects: P.listProjects(), examples: examples.map((e) => ({ id: e.id, name: e.pj.name, channel: e.pj.channel, style: e.pj.style, voice: e.pj.voice })) };
 }
 function projectDetail(id) {
   const dir = P.projectDir(id);
@@ -268,21 +270,8 @@ function episodeFile(epArg, name) {
 }
 
 // --------------------------------------------------------------- việc nền ---
-function listJobs(n = 40) {
-  if (!fs.existsSync(JOBS)) return [];
-  return fs.readdirSync(JOBS).filter((f) => f.endsWith('.json')).map((f) => { try { return readJ(path.join(JOBS, f)); } catch { return null; } }).filter(Boolean)
-    .sort((a, b) => (b.created ?? 0) - (a.created ?? 0)).slice(0, n)
-    .map((j) => ({ id: j.id, title: j.title, kind: j.kind, ep: j.ep, project: j.project, action: j.action, status: j.status, rc: j.rc ?? null, created: j.created, started: j.started ?? null, ended: j.ended ?? null, cost_usd: j.cost_usd ?? null }));
-}
-function claudeCommand(prompt, cfg) {
-  const bin = T.findTool('claude');
-  if (!bin) bad('Không tìm thấy Claude Code trên máy — mở trang Kiểm tra máy');
-  if (/\.cmd$/i.test(bin)) bad('Claude Code cài qua npm (claude.cmd) chưa chạy nền được từ ứng dụng — đặt biến STUDIO_CLAUDE_BIN trỏ tới claude.exe');
-  const h = cfg.connections?.claude_code?.headless ?? {};
-  if (h.enabled === false) bad('Chạy nền Claude Code đang tắt (studio.config.json → connections.claude_code.headless.enabled)');
-  const append = 'Phiên này do ỨNG DỤNG XƯỞNG PHIM chạy nền thay chủ kênh: không hỏi lại được. Câu nào cần chủ kênh quyết thì DỪNG ở đó, ghi rõ câu hỏi vào kết quả và STATUS.md. Không bao giờ tự duyệt chốt (gate_status: approved) và không chạy /approve. Kết thúc bằng tóm tắt ngắn: đã làm gì, file nào, chủ kênh cần duyệt gì tiếp.';
-  return { cmd: bin, args: ['-p', prompt, '--output-format', 'stream-json', '--verbose', '--permission-mode', h.permission_mode || 'acceptEdits', '--append-system-prompt', append, ...(h.allowed_tools?.length ? ['--allowedTools', ...h.allowed_tools] : [])], format: 'claude-stream' };
-}
+const listJobs = (n) => J.listJobs(n);
+const claudeCommand = (prompt, cfg) => J.claudeCommand(prompt, cfg);
 function jobSpec(req) {
   const hit = P.resolveEpisode(req.ep);
   const ep = hit.id, project = hit.project;
@@ -324,47 +313,11 @@ function startJob(req) {
     if (act.blocked) bad(`Chưa chạy được: ${act.blocked}`);
   }
   const spec = jobSpec(req);
-  const busy = listJobs(60).find((j) => j.ep === hit.id && j.action === req.action && (j.status === 'running' || j.status === 'queued'));
-  if (busy) bad(`Việc này đang chạy (${busy.title}) — xem ở trang Việc nền`);
-  const id = `${Date.now().toString(36)}${crypto.randomBytes(3).toString('hex')}`;
-  fs.mkdirSync(JOBS, { recursive: true });
-  writeJ(path.join(JOBS, `${id}.json`), { id, action: req.action, ep: hit.id, project: hit.project, status: 'queued', created: Math.floor(Date.now() / 1000), ...spec });
-  const child = spawn(process.execPath, [path.join(P.ROOT, '_workflows', 'bin', 'job_run.mjs'), id], { cwd: P.ROOT, detached: true, stdio: 'ignore', windowsHide: true });
-  child.unref();
-  return { ok: true, id, title: spec.title };
+  const busy = J.busyFor(hit.id);
+  if (busy) bad(`Video này đang có việc chạy (${busy.title}) — chờ xong hoặc dừng ở trang Việc nền`);
+  const r = J.launch({ action: req.action, ep: hit.id, project: hit.project, ...spec });
+  return { ok: true, id: r.id, title: spec.title };
 }
-function jobLog(id, from = 0) {
-  if (!/^[a-z0-9]+$/i.test(id)) bad('mã việc sai');
-  const f = path.join(JOBS, `${id}.log`);
-  const spec = fs.existsSync(path.join(JOBS, `${id}.json`)) ? readJ(path.join(JOBS, `${id}.json`)) : null;
-  if (!spec) throw new HttpError(404, 'Không có việc này');
-  let text = '', size = 0;
-  if (fs.existsSync(f)) {
-    size = fs.statSync(f).size;
-    const start = Math.max(0, Math.min(Number(from) || 0, size));
-    const fd = fs.openSync(f, 'r');
-    const len = Math.min(size - start, 512 * 1024);
-    const buf = Buffer.alloc(len);
-    fs.readSync(fd, buf, 0, len, start);
-    fs.closeSync(fd);
-    text = buf.toString('utf8');
-  }
-  return { id, status: spec.status, rc: spec.rc ?? null, title: spec.title, size, text };
-}
-function stopJob(id) {
-  if (!/^[a-z0-9]+$/i.test(id)) bad('mã việc sai');
-  const f = path.join(JOBS, `${id}.json`);
-  const spec = readJ(f);
-  if (spec.status !== 'running' || !spec.pid) bad('Việc không còn chạy');
-  if (process.platform === 'win32') spawnSync('taskkill', ['/PID', String(spec.pid), '/T', '/F'], { windowsHide: true });
-  else try { process.kill(-spec.pid); } catch { process.kill(spec.pid); }
-  Object.assign(spec, { status: 'failed', rc: 130, ended: Math.floor(Date.now() / 1000) });
-  writeJ(f, spec);
-  fs.rmSync(path.join(P.ROOT, '.studio', 'running', `job_${id}.json`), { force: true });
-  fs.appendFileSync(path.join(JOBS, `${id}.log`), `\n[đã dừng theo yêu cầu]\n`);
-  return { ok: true };
-}
-
 // ------------------------------------------------------------- vai trò & khóa ---
 function rolesView(project) {
   const { cat, cfg, rows, problems } = R.checkAll(project || null);
@@ -451,6 +404,179 @@ async function testConnection({ id }) {
   return { ok: true, message: c.kind === 'human' || c.kind === 'manual' ? 'Việc của người — không cần kiểm' : 'Chạy bằng script; kiểm bằng cách chạy thử bước tương ứng' };
 }
 
+// ---------------------------------------------------------- CHẾ ĐỘ ĐƠN GIẢN ---
+// Người dùng thường chỉ thấy: kênh → video (ý tưởng → kịch bản → bản nháp → xuất bản) → tài khoản AI.
+// Logic chặng + duyệt gộp: _workflows/lib/autopilot.mjs (STUDIO_RULES.md mục 4.1).
+const TEAM = [
+  { id: 'viet', name: 'Viết kịch bản', desc: 'Tìm hiểu chủ đề, kiểm chứng số liệu, viết kịch bản', roles: ['bien_kich', 'nghien_cuu', 'phan_tich_mau'], lead: 'bien_kich' },
+  { id: 'anh', name: 'Vẽ ảnh minh họa', desc: 'Tạo ảnh cho từng cảnh theo phong cách kênh', roles: ['tao_anh', 'prompt_hinh'], lead: 'tao_anh' },
+  { id: 'giong', name: 'Giọng đọc', desc: 'Đọc kịch bản thành giọng nói', roles: ['giong_doc'], lead: 'giong_doc' },
+  { id: 'xuat_ban', name: 'Tiêu đề, mô tả & quản trị', desc: 'Gói đăng YouTube, đọc số liệu sau khi đăng', roles: ['seo', 'phan_tich_so_lieu'], lead: 'seo' },
+];
+const FRIENDLY = { claude_code: 'Claude (Claude Code trên máy)', agy: 'Gemini (Antigravity trên máy)', codex: 'ChatGPT (Codex trên máy)', gemini_api: 'Gemini API (khóa của bạn)', openai_api: 'OpenAI API (khóa của bạn)', anthropic_api: 'Claude API (khóa của bạn)', elevenlabs: 'ElevenLabs (giọng AI)', chu_kenh: 'Tôi tự làm', veo_flow: 'Veo / Flow (làm tay)' };
+const hasKey = (name) => { const k = V.listKeys().find((x) => x.key === name); if (k?.saved || k?.env) return true; return name === 'ELEVENLABS_API_KEY' && /^\s*ELEVENLABS_API_KEY\s*=\s*\S/m.test(read(path.join(P.ROOT, '.env'))); };
+function connReady(id, c) {
+  if (!c) return { ready: false, why: 'chưa khai báo' };
+  if (c.enabled === false) return { ready: false, why: 'đang tắt' };
+  const tool = { self: 'claude', agy: 'agy', codex: 'codex' }[c.runner];
+  if (tool) return T.findTool(tool) ? { ready: true } : { ready: false, why: 'chưa cài trên máy' };
+  const kn = V.keyNameOf(c.secret_ref) || (c.provider ? C.PROVIDERS[c.provider]?.key : null);
+  if (kn && !hasKey(kn)) return { ready: false, why: 'chưa có khóa' };
+  return { ready: true };
+}
+function setupStatus() {
+  const cfg = R.loadConfig();
+  const lead = (role) => { try { const r = R.resolveRole(role, null); return r.primary ? { id: r.primary.id, name: FRIENDLY[r.primary.id] ?? r.primary.name, ...connReady(r.primary.id, cfg.connections?.[r.primary.id]) } : null; } catch { return null; } };
+  const items = [
+    { id: 'claude', label: 'Claude Code — điều phối quy trình', ok: !!T.findTool('claude'), hint: 'Cài Claude Code (extension VS Code/Cursor) và đăng nhập' },
+    ...TEAM.map((t) => { const l = lead(t.lead); return { id: t.id, label: `${t.name}: ${l?.name ?? 'chưa chọn'}`, ok: !!l?.ready, hint: l?.why ? `${l.name} ${l.why}` : 'Chọn ở trang Tài khoản AI' }; }),
+    { id: 'render', label: 'Thư viện dựng video', ok: fs.existsSync(path.join(P.ROOT, 'studio_remotion', 'node_modules', 'remotion')), hint: 'Chạy: node _workflows/bin/setup.mjs --install' },
+  ];
+  return { items, ready: items.every((x) => x.ok) };
+}
+const fmtInfo = (f) => { try { const x = P.loadFormat(f); return { id: f, name: x.name, aspect: x.aspect_ratio, duration: x.duration_sec, kind: x.storyboard_format, status: x.status }; } catch { return { id: f, name: f, missing: true }; } };
+function simpleHome() {
+  const projects = P.listProjects().map((id) => {
+    const pj = safeProject(id);
+    const eps = P.listEpisodes(id).map((e) => { try { return A.simpleState(e.id, { light: true }); } catch { return null; } }).filter(Boolean).sort((a, b) => (b.updated ?? 0) - (a.updated ?? 0));
+    return { id, name: pj.name || id, niche: pj.channel?.niche ?? '', p0: pj.gate?.status ?? 'missing', formats: (pj.formats ?? []).map(fmtInfo), cover: eps.find((e) => e.cover) ? { ep: eps.find((e) => e.cover).id, path: eps.find((e) => e.cover).cover } : null,
+      counts: { total: eps.length, running: eps.filter((e) => e.status === 'running').length, waiting: eps.filter((e) => ['review', 'need_voice'].includes(e.status)).length, failed: eps.filter((e) => e.status === 'failed').length, done: eps.filter((e) => e.stage === 'done').length },
+      recent: eps.slice(0, 8).map(({ id: ep, title, stage, stage_name, status, cover, updated, duration_sec, published }) => ({ id: ep, title, stage, stage_name, status, cover, updated, duration_sec, published })),
+      active: eps.filter((e) => ['running', 'review', 'need_voice', 'failed', 'ready'].includes(e.status)).map(({ id: ep, title, stage, stage_name, status, cover, steps, running }) => ({ id: ep, title, stage, stage_name, status, cover, step: steps.find((s) => s.running)?.label ?? null, started: running?.started ?? null })) };
+  });
+  return { app: APP, projects, setup: setupStatus(), current: (() => { try { return P.currentProject(); } catch { return null; } })() };
+}
+function simpleProject(id) {
+  const pj = P.loadProject(id);
+  const order = { review: 0, need_voice: 0, failed: 1, running: 2, ready: 3, idea: 4, done: 5 };
+  const episodes = P.listEpisodes(id).map((e) => { try { return A.simpleState(e.id, { light: true }); } catch (x) { return { id: e.id, title: e.id, stage: 'idea', status: 'failed', error: x.message }; } })
+    .sort((a, b) => (order[a.status] ?? 9) - (order[b.status] ?? 9) || (b.updated ?? 0) - (a.updated ?? 0));
+  return { id, name: pj.name || id, niche: pj.channel?.niche ?? '', p0: pj.gate?.status ?? 'missing', formats: (pj.formats ?? []).map(fmtInfo), voice_mode: pj.voice?.mode ?? 'tts', voice_name: pj.voice?.voice_name ?? null, theme: pj.style?.theme ?? 'default', profile: { channel: pj.channel, style: pj.style, voice: pj.voice }, episodes };
+}
+function simpleTeam() {
+  const cfg = R.loadConfig();
+  const cat = R.loadCatalog();
+  const groups = TEAM.map((t) => {
+    const role = { id: t.lead, ...cat.roles[t.lead] };
+    let r = null; try { r = R.resolveRole(t.lead, null); } catch { /* chưa gán */ }
+    const options = Object.entries(cfg.connections ?? {}).filter(([cid, c]) => c.kind !== 'human' && R.connErrors(role, { id: cid, ...c, enabled: true }, cat).length === 0).map(([cid, c]) => ({ id: cid, name: FRIENDLY[cid] ?? c.name, ...connReady(cid, c) }));
+    return { ...t, primary: r?.primary?.id ?? null, backup: r?.backup?.id ?? null, options };
+  });
+  const conns = ['claude_code', 'agy', 'codex', 'gemini_api', 'openai_api', 'anthropic_api', 'elevenlabs'].filter((id) => cfg.connections?.[id]).map((id) => {
+    const c = cfg.connections[id];
+    const kn = V.keyNameOf(c.secret_ref) || (c.provider ? C.PROVIDERS[c.provider]?.key : null);
+    return { id, name: FRIENDLY[id] ?? c.name, kind: c.runner === 'api' || c.provider ? 'api' : 'tool', enabled: c.enabled !== false, key: kn, key_saved: kn ? hasKey(kn) : null, model: c.default_model ?? null, image_model: c.image_model ?? null, ...connReady(id, c), note: { claude_code: 'Bắt buộc — điều phối mọi bước, dùng gói Claude của bạn.', agy: 'Dùng gói Google Gemini của bạn (nghiên cứu, vẽ ảnh, SEO).', codex: 'Dùng gói ChatGPT của bạn — vẽ ảnh dự phòng.', elevenlabs: 'Giọng đọc AI tiếng Việt.' }[id] ?? 'Trả tiền theo lượt dùng trên tài khoản API của bạn.' };
+  });
+  return { groups, conns, fixed: [{ name: 'Lên phân cảnh & dựng video', who: 'Claude Code + Remotion trên máy (cố định)' }] };
+}
+function assignTeam({ group, primary, backup }) {
+  const t = TEAM.find((x) => x.id === group);
+  if (!t) bad('Nhóm việc không hợp lệ');
+  const cfg = R.loadConfig();
+  const cat = R.loadCatalog();
+  const ok = (role, id) => id && cfg.connections?.[id] && R.connErrors({ id: role, ...cat.roles[role] }, { id, ...cfg.connections[id] }, cat).length === 0;
+  if (!ok(t.lead, primary)) bad('Kết nối này không làm được việc đó, hoặc đang tắt / chưa có khóa');
+  const done = [];
+  for (const role of t.roles) {
+    if (!ok(role, primary)) continue;
+    const b = backup && backup !== primary && ok(role, backup) ? backup : null;
+    assignRole({ project: null, role, primary, backup: b, model: null });
+    done.push(role);
+  }
+  addLogLine(P.STUDIO_STATUS, `- ${today()} · Chủ kênh (ứng dụng Xưởng Phim) · Giao "${t.name}" cho ${FRIENDLY[primary] ?? primary}${backup ? ` (dự phòng: ${FRIENDLY[backup] ?? backup})` : ''} — vai trò: ${done.join(', ')}.`);
+  return { ok: true, roles: done };
+}
+function pickModels(provider, models) {
+  const ids = models.map((m) => m.id ?? m.name ?? String(m));
+  const ver = (s) => Number((s.match(/(\d+(?:\.\d+)?)/) ?? [0, 0])[1]);
+  const best = (re, not) => ids.filter((x) => re.test(x) && !(not && not.test(x))).sort((a, b) => ver(b) - ver(a))[0] ?? null;
+  if (provider === 'gemini') return { text: best(/gemini-[\d.]+-pro/i, /image|tts|vision|embed|live|audio/i) ?? best(/gemini/i, /image|tts|embed/i), image: best(/image/i) };
+  if (provider === 'openai') return { text: best(/^gpt-\d+(\.\d+)?$/i) ?? best(/^gpt-/i, /image|audio|realtime|mini|nano|search/i), image: best(/gpt-image/i) ?? best(/dall-e/i) };
+  return { text: C.PROVIDERS[provider]?.defaultModel ?? ids[0] ?? null, image: null };
+}
+async function connectSimple({ id, key }) {
+  const cfg = R.loadConfig();
+  const c = cfg.connections?.[id];
+  if (!c?.provider) bad('Kết nối này không dùng khóa API');
+  const kn = V.keyNameOf(c.secret_ref) || C.PROVIDERS[c.provider].key;
+  if (key && String(key).trim()) V.setKey(kn, String(key).trim());
+  const k = V.getKey(kn);
+  if (!k) bad('Dán khóa API vào ô trước');
+  let models;
+  try { models = await C.listModels(c.provider, k); } catch (e) { return { ok: false, message: `Khóa chưa dùng được: ${e.message}` }; }
+  if (c.provider === 'elevenlabs') return { ok: true, message: 'Khóa ElevenLabs hợp lệ' };
+  const pick = pickModels(c.provider, models);
+  updateConnection({ id, enabled: true, default_model: c.default_model || pick.text, ...(c.capabilities?.includes('sinh_anh') ? { image_model: c.image_model || pick.image } : {}) });
+  return { ok: true, message: `Đã kết nối · model ${c.default_model || pick.text}${pick.image && c.capabilities?.includes('sinh_anh') ? ` · ảnh ${c.image_model || pick.image}` : ''}` };
+}
+async function voices() {
+  const key = V.getKey('ELEVENLABS_API_KEY') || (read(path.join(P.ROOT, '.env')).match(/^\s*ELEVENLABS_API_KEY\s*=\s*['"]?([^'"\s#]+)/m)?.[1] ?? null);
+  if (!key) return { ok: false, need_key: true, voices: [] };
+  try {
+    const r = await fetch((process.env.STUDIO_API_BASE_ELEVENLABS || 'https://api.elevenlabs.io') + '/v1/voices', { headers: { 'xi-api-key': key } });
+    if (!r.ok) return { ok: false, message: `ElevenLabs báo lỗi ${r.status}`, voices: [] };
+    const j = await r.json();
+    // giọng riêng của tài khoản (nhân bản/thư viện) và giọng tiếng Việt lên đầu
+    const rank = (v) => (v.category && v.category !== 'premade' ? 0 : 2) + (/viet/i.test(JSON.stringify(v.labels ?? {}) + (v.name ?? '')) ? 0 : 1);
+    return { ok: true, voices: (j.voices ?? []).map((v) => ({ id: v.voice_id, name: v.name, preview: v.preview_url ?? null, category: v.category ?? null, labels: v.labels ?? {}, description: v.description ?? v.labels?.description ?? '' })).sort((a, b) => rank(a) - rank(b)) };
+  } catch (e) { return { ok: false, message: e.message, voices: [] }; }
+}
+function createChannel(b) {
+  const name = String(b.name ?? '').trim();
+  if (name.length < 2) bad('Đặt tên kênh');
+  let id = String(b.id ?? '').trim() || (name.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 36) || 'kenh');
+  if (!/^[a-z]/.test(id)) id = `kenh_${id}`;
+  const base = id; let k = 2;
+  while (P.listProjects().includes(id)) id = `${base}_${k++}`;
+  const formats = (Array.isArray(b.formats) ? b.formats : []).filter((f) => P.listFormats().includes(f));
+  if (!formats.length) bad('Chọn ít nhất một kiểu video');
+  const v = b.voice ?? {};
+  const tts = v.mode !== 'human';
+  const answers = {
+    name,
+    channel: { niche: String(b.niche ?? '').trim() || '[ĐIỀN]', language: 'vi', audience: String(b.audience ?? '').trim() || '[ĐIỀN]', tone: String(b.tone ?? '').trim() || '[ĐIỀN]', address: String(b.address ?? '').trim() || 'mình – bạn', cta: String(b.cta ?? '').trim() || 'Theo dõi kênh để xem tập tiếp theo', schedule: String(b.schedule ?? '').trim() || 'Linh hoạt — đăng khi video xong', youtube_url: null },
+    formats,
+    style: { visual: String(b.visual ?? '').trim() || '[ĐIỀN]', style_anchor: String(b.style_anchor ?? '').trim() || null, style_anchor_ref: null, theme: wizardMeta().themes.some((t) => t.id === b.theme) ? String(b.theme) : 'default', reference_images: [] },
+    characters: [],
+    voice: tts ? { mode: 'tts', provider: 'elevenlabs', voice_id: v.voice_id || null, voice_name: v.voice_name || null, model: null, speech_rate_sps: 3.8 } : { mode: 'human', provider: null, voice_id: null, voice_name: null, model: null, speech_rate_sps: 3.8 },
+    dna_default: null, youtube: { analytics: false, token_file: null }, roles: {},
+  };
+  if (tts && !answers.voice.voice_id) bad('Chọn một giọng đọc (hoặc chọn "Tôi tự thu âm")');
+  createProject({ id, name, formats, answers });
+  const r = G.decideP0({ project: id, action: 'approve', confirm: true, note: 'Chủ kênh tạo kênh bằng trình hướng dẫn đơn giản và bấm "Tạo kênh" sau khi xem lại hồ sơ (ứng dụng Xưởng Phim).' });
+  if (!r.ok) return { ok: true, id, p0: false, warning: r.error };
+  try { P.setCurrentProject(id); } catch { /* bỏ qua */ }
+  return { ok: true, id, p0: true };
+}
+function openFolder({ ep, sub }) {
+  const hit = P.resolveEpisode(ep);
+  const s = String(sub ?? 'renders');
+  if (!['renders', 'renders/thumbs', 'assets/voice', 'assets/broll'].includes(s)) bad('Thư mục không hợp lệ');
+  const d = path.join(hit.dir, ...s.split('/'));
+  fs.mkdirSync(d, { recursive: true });
+  if (process.platform === 'win32') spawn('explorer.exe', [d], { detached: true, stdio: 'ignore' }).unref();
+  else spawn(process.platform === 'darwin' ? 'open' : 'xdg-open', [d], { detached: true, stdio: 'ignore' }).unref();
+  return { ok: true };
+}
+// Tải file thu âm (thân yêu cầu là dữ liệu thô) — ghi thẳng xuống đĩa, giới hạn 600 MB
+async function uploadVoice(req, url) {
+  const ep = url.searchParams.get('ep'), name = url.searchParams.get('name');
+  const hit = P.resolveEpisode(ep ?? '');
+  const n = path.basename(String(name ?? ''));
+  if (!/^[\w .()-]+\.(wav|mp3|m4a|flac)$/i.test(n)) bad('Chỉ nhận file âm thanh .wav, .mp3, .m4a, .flac (tên không dấu)');
+  const d = path.join(hit.dir, 'assets', 'voice');
+  fs.mkdirSync(d, { recursive: true });
+  const tmp = path.join(d, `.${n}.part`);
+  let size = 0;
+  const ws = fs.createWriteStream(tmp);
+  try {
+    for await (const c of req) { size += c.length; if (size > 600 * 1024 * 1024) throw new HttpError(413, 'File quá lớn (tối đa 600 MB)'); if (!ws.write(c)) await new Promise((r) => ws.once('drain', r)); }
+    await new Promise((r, j) => ws.end((e) => (e ? j(e) : r())));
+    fs.renameSync(tmp, path.join(d, n));
+  } catch (e) { ws.destroy(); fs.rmSync(tmp, { force: true }); throw e; }
+  return { ok: true, name: n, size };
+}
+
 // ---------------------------------------------------------------- HTTP ---
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
 function sendJson(res, code, obj) { res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }); res.end(JSON.stringify(obj)); }
@@ -499,8 +625,8 @@ const routes = {
   'POST /api/episode/validate': (b) => { const hit = P.resolveEpisode(b.ep); const files = ['03_storyboard.json', 'audio_timing.json'].map((f) => path.join(hit.dir, f)).filter((f) => fs.existsSync(f)); return files.length ? runStudio(['validate', ...files]) : { ok: true, out: 'Chưa có file JSON nào để kiểm' }; },
   'GET /api/jobs': () => listJobs(60),
   'POST /api/jobs': (b) => startJob(b),
-  'GET /api/jobs/log': (q) => jobLog(q.get('id'), q.get('from')),
-  'POST /api/jobs/stop': (b) => stopJob(b.id),
+  'GET /api/jobs/log': (q) => J.jobLog(q.get('id'), q.get('from')),
+  'POST /api/jobs/stop': (b) => J.stopJob(b.id),
   'GET /api/roles': (q) => rolesView(q.get('project')),
   'POST /api/roles/assign': (b) => assignRole(b),
   'POST /api/connections/update': (b) => updateConnection(b),
@@ -510,6 +636,26 @@ const routes = {
   'POST /api/keys/delete': (b) => ({ ok: V.deleteKey(String(b.key ?? '')) }),
   'GET /api/doctor': () => ({ rows: T.doctor(), app: APP, root: P.ROOT, platform: process.platform }),
   'GET /api/usage': () => usageSummary(),
+  // chế độ đơn giản
+  'GET /api/simple/home': () => simpleHome(),
+  'GET /api/simple/project': (q) => simpleProject(q.get('id')),
+  'GET /api/simple/episode': (q) => A.simpleState(q.get('ep')),
+  'GET /api/simple/team': () => simpleTeam(),
+  'GET /api/simple/voices': () => voices(),
+  'POST /api/simple/channel': (b) => createChannel(b),
+  'POST /api/simple/idea': (b) => A.submitIdea(b, { createEpisode }),
+  'POST /api/simple/approve_script': (b) => A.approveScript(b.ep),
+  'POST /api/simple/revise': (b) => A.revise(b.ep, b),
+  'POST /api/simple/publish': (b) => A.publish(b.ep),
+  'POST /api/simple/finalize': (b) => A.finalize(b.ep, b),
+  'POST /api/simple/resume': (b) => A.resume(b.ep),
+  'POST /api/simple/stop': (b) => { const j = J.busyFor(P.resolveEpisode(b.ep).id); if (!j) bad('Không có việc đang chạy'); return J.stopJob(j.id); },
+  'POST /api/simple/thumb_bg': (b) => A.setThumbBg(b.ep, b),
+  'POST /api/simple/published': (b) => A.markPublished(b.ep, b),
+  'POST /api/simple/open': (b) => openFolder(b),
+  'POST /api/simple/team': (b) => assignTeam(b),
+  'POST /api/simple/connect': (b) => connectSimple(b),
+  'POST /api/simple/upload': () => null, // xử lý riêng (dữ liệu thô) trong startServer
 };
 function usageSummary() {
   const h = R.readHistory();
@@ -535,6 +681,7 @@ function startServer(port, open) {
         const fn = routes[key];
         if (!fn) throw new HttpError(404, `Không có API ${key}`);
         if (req.method !== 'GET' && req.headers['x-studio-token'] !== TOKEN) throw new HttpError(403, 'Thiếu mã phiên — tải lại trang');
+        if (key === 'POST /api/simple/upload') return sendJson(res, 200, await uploadVoice(req, url));
         const out = await fn(req.method === 'GET' ? url.searchParams : await body(req));
         return sendJson(res, 200, out ?? { ok: true });
       }
@@ -550,7 +697,7 @@ function startServer(port, open) {
       res.writeHead(200, { 'Content-Type': MIME[path.extname(p)] ?? 'application/octet-stream', 'Cache-Control': 'no-cache' });
       fs.createReadStream(p).pipe(res);
     } catch (e) {
-      const code = e instanceof HttpError ? e.code : e instanceof P.StudioPathError ? 404 : 500;
+      const code = e instanceof HttpError ? e.code : e.status ? e.status : e instanceof P.StudioPathError ? 404 : 500;
       if (code === 500) console.error(e);
       if (!res.headersSent) sendJson(res, code, { ok: false, error: e.message, ...(e.extra ?? {}) });
       else res.end();

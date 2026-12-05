@@ -5,7 +5,7 @@
 //
 //   node _workflows/bin/job_run.mjs <job_id>
 //
-// Đọc .studio/jobs/<job_id>.json {id, kind, title, ep, project, cmd, args, cwd, env_keys, format}
+// Đọc .studio/jobs/<job_id>.json {id, kind, title, ep, project, cmd, args, cwd, env_keys, format} hoặc steps[]
 //   → ghi thẻ .studio/running/job_<id>.json (bảng tiến độ hiện "Đang chạy")
 //   → chạy lệnh, ghi nhật ký vào .studio/jobs/<id>.log (format "claude-stream": đổi sự kiện
 //     stream-json của Claude Code thành dòng dễ đọc)
@@ -37,22 +37,32 @@ spec.status = 'running'; spec.started = started; spec.pid = process.pid;
 fs.writeFileSync(specFile, JSON.stringify(spec, null, 2));
 log.write(`[${stamp()}] ▶ ${spec.title}\n`);
 
-const env = { ...process.env, ...V.envWithKeys(spec.env_keys ?? []), STUDIO_JOB: id, ...(spec.project ? { STUDIO_PROJECT: spec.project } : {}), PATH: `${extraPath()}${path.delimiter}${process.env.PATH ?? ''}` };
-// Một lệnh (cmd/args) hoặc nhiều bước chạy nối tiếp (steps: [{cmd, args, cwd, title}]) — bước lỗi thì dừng
-const steps = spec.steps ?? [{ cmd: spec.cmd, args: spec.args, cwd: spec.cwd, stdin: spec.stdin }];
-let child;
+const baseEnv = { ...process.env, STUDIO_JOB: id, ...(spec.project ? { STUDIO_PROJECT: spec.project } : {}), PATH: `${extraPath()}${path.delimiter}${process.env.PATH ?? ''}` };
+// Một lệnh (cmd/args) hoặc nhiều bước chạy nối tiếp (steps: [{id, title, cmd, args, cwd, format, env_keys}]) — bước lỗi thì dừng.
+// Trạng thái từng bước ghi lại vào <id>.json (status/started/ended/rc) cho màn "Theo dõi tiến trình".
+const multi = Array.isArray(spec.steps);
+const steps = multi ? spec.steps : [{ cmd: spec.cmd, args: spec.args, cwd: spec.cwd, stdin: spec.stdin }];
+let child, curFormat = spec.format;
+const now = () => Math.floor(Date.now() / 1000);
+function saveSpec() { try { fs.writeFileSync(specFile, JSON.stringify(spec, null, 2)); } catch { /* bỏ qua */ } }
 function runStep(i) {
   const st = steps[i];
+  curFormat = st.format ?? spec.format;
+  if (multi) { spec.step = i; Object.assign(st, { status: 'running', started: now() }); saveSpec(); }
   if (steps.length > 1) log.write(`[${stamp()}] — bước ${i + 1}/${steps.length}: ${st.title ?? st.cmd}
 `);
+  const env = { ...baseEnv, ...V.envWithKeys([...(spec.env_keys ?? []), ...(st.env_keys ?? [])]) };
   try {
     child = spawn(st.cmd, st.args ?? [], { cwd: st.cwd ? path.join(P.ROOT, st.cwd) : P.ROOT, env, windowsHide: true, stdio: [st.stdin != null ? 'pipe' : 'ignore', 'pipe', 'pipe'] });
-  } catch (e) { return done(127, `không chạy được: ${e.message}`); }
+  } catch (e) { if (multi) Object.assign(st, { status: 'failed', rc: 127, ended: now() }); return done(127, `không chạy được: ${e.message}`); }
   if (st.stdin != null) { child.stdin.write(st.stdin); child.stdin.end(); }
   pipe(child.stdout, false);
   pipe(child.stderr, true);
   child.on('error', (e) => done(127, `không chạy được ${st.cmd}: ${e.message}`));
-  child.on('close', (code) => { if (code === 0 && i + 1 < steps.length) runStep(i + 1); else done(code ?? 1); });
+  child.on('close', (code) => {
+    if (multi) { Object.assign(st, { status: code === 0 ? 'done' : 'failed', ended: now(), rc: code ?? 1 }); saveSpec(); }
+    if (code === 0 && i + 1 < steps.length) runStep(i + 1); else done(code ?? 1);
+  });
 }
 
 // ---- Claude Code --output-format stream-json → dòng dễ đọc ----
@@ -77,7 +87,7 @@ function claudeLine(line) {
     return denied.length ? `  ✗ bị chặn quyền: ${JSON.stringify(denied[0].content).slice(0, 200)}` : null;
   }
   if (e.type === 'result') {
-    cost = e.total_cost_usd ?? null; resultText = e.result ?? null;
+    cost = (cost ?? 0) + (e.total_cost_usd ?? 0); resultText = e.result ?? null;
     return `■ Kết thúc (${e.subtype}${e.is_error ? ', lỗi' : ''}) sau ${e.num_turns ?? '?'} lượt${e.permission_denials?.length ? ` · ${e.permission_denials.length} thao tác bị chặn quyền` : ''}\n${e.result ?? ''}`;
   }
   return null;
@@ -90,11 +100,11 @@ function pipe(stream, isErr) {
     let i;
     while ((i = buf.indexOf('\n')) >= 0) {
       const line = buf.slice(0, i).replace(/\r$/, ''); buf = buf.slice(i + 1);
-      const out = spec.format === 'claude-stream' && !isErr ? claudeLine(line) : line;
+      const out = curFormat === 'claude-stream' && !isErr ? claudeLine(line) : line;
       if (out) log.write(`${out}\n`);
     }
   });
-  stream.on('end', () => { if (buf) log.write(`${spec.format === 'claude-stream' && !isErr ? claudeLine(buf) ?? '' : buf}\n`); });
+  stream.on('end', () => { if (buf) log.write(`${curFormat === 'claude-stream' && !isErr ? claudeLine(buf) ?? '' : buf}\n`); });
 }
 runStep(0);
 
@@ -104,6 +114,7 @@ function done(rc, msg) {
   log.write(`${msg ? msg + '\n' : ''}[${stamp()}] ${rc === 0 ? '✓ Xong' : `✗ Kết thúc với mã ${rc}`}\n`);
   const ended = Math.floor(Date.now() / 1000);
   try {
+    for (const s of multi ? steps : []) if (s.status === 'running') Object.assign(s, { status: 'failed', rc, ended });
     Object.assign(spec, { status: rc === 0 ? 'done' : 'failed', rc, ended, cost_usd: cost ?? undefined });
     fs.writeFileSync(specFile, JSON.stringify(spec, null, 2));
     fs.appendFileSync(path.join(P.ROOT, '.studio', 'history.jsonl'), JSON.stringify({ kind: spec.kind, title: spec.title, ep: spec.ep ?? null, project: spec.project ?? null, role: spec.role ?? null, job: id, started, ended, rc, ...(cost != null ? { cost_usd: cost } : {}) }) + '\n');

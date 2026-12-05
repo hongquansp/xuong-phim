@@ -4,7 +4,7 @@
 > `CLAUDE.md` và `GEMINI.md` đều trỏ về file này. Nếu có mâu thuẫn, file này thắng.
 > Chỉ sửa file này khi chủ kênh đồng ý.
 >
-> Cập nhật lần cuối: 2026-12-05 · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2); lớp vai trò AI (mục 3) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
+> Cập nhật lần cuối: 2026-12-05 · v4 — **chế độ đơn giản của ứng dụng: duyệt gộp & ủy quyền trước** (mục 4.1; chủ kênh giao toàn quyền quyết định các chỗ cần duyệt khi hoàn thiện ứng dụng) · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2); lớp vai trò AI (mục 3) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
 
 ---
 
@@ -110,6 +110,25 @@ gate_notes: ""
 2. Agent làm xong một file thì đặt `gate_status: review` và đổi trạng thái tập trong `STATUS.md` của dự án sang `👀 Chờ duyệt`.
 3. Lệnh của bước sau **từ chối chạy** khi chốt của bước trước chưa `approved`.
 4. Sửa lại một file đã duyệt → trả về `review`, mọi bước phía sau phải duyệt lại.
+
+### 4.1. Chế độ đơn giản — duyệt gộp & ủy quyền trước
+
+Ứng dụng Xưởng Phim có **chế độ đơn giản** cho người dùng thường: chỉ thấy 4 bước *Ý tưởng → Kịch bản → Bản nháp → Xuất bản* (logic: `_workflows/lib/autopilot.mjs`). Mỗi nút của chủ kênh là một **quyết định duyệt gộp** nhiều chốt, kèm **ủy quyền trước** cho chặng tự động ngay sau đó:
+
+| Nút của chủ kênh | Duyệt | Ủy quyền trước (chặng tự chạy) |
+|---|---|---|
+| **Tạo kênh** (sau khi xem lại hồ sơ) | P0 | — |
+| **Gửi ý tưởng** | G0 (brief điền từ ý tưởng + hồ sơ kênh) | `kich_ban`: nghiên cứu (hoặc bóc DNA video mẫu) → viết kịch bản; G1 chờ duyệt gộp |
+| **Duyệt kịch bản** | G1 + G2 | `ban_nhap`: giọng → storyboard → vẽ ảnh (tốn hạn mức) → bản nháp; G3 chờ duyệt gộp |
+| **Xuất bản** (sau khi xem bản nháp) | G1–G3 còn lại + G4 (bản nháp mới nhất) | bản cuối + master, gói SEO, 3 ảnh bìa |
+| **Chốt gói đăng** | G5 (tiêu đề + ảnh bìa đã chọn) | — |
+
+1. Ủy quyền ghi trong `<tập>/autopilot.json` (ai, lúc nào, nội dung, chốt được phủ) — **chỉ ứng dụng ghi khi chủ kênh bấm**. Agent không sửa file này (`api_run.mjs` chặn ghi; lời giao việc của `agy_run.sh` cấm).
+2. Ủy quyền trước **không phải là duyệt**: chốt được phủ vẫn ở `review`; `studio.mjs gate --require` coi chốt `review` có ủy quyền là đạt (in "Ủy quyền trước: …") để chặng chạy tiếp. Chốt chỉ thành `approved` khi chủ kênh bấm nút duyệt gộp ở bước sau. Chốt `draft`/`changes_requested` không được ủy quyền phủ.
+3. Agent vẫn **không bao giờ** tự đặt `approved`. Mọi lần duyệt gộp đi qua `_workflows/lib/gates.mjs` (ghi `approved_by`, `gate_notes` nói rõ nút nào, lúc nào).
+4. Yêu cầu sửa bằng lời (kịch bản / bản nháp / gói đăng) ghi vào `autopilot.json → requests`; sửa kịch bản thì G2 trả về `changes_requested` rồi agent sửa và đặt lại `review`. Luật 4 ở trên vẫn áp dụng.
+5. Chạy nền ở chế độ đơn giản: agent không hỏi lại được — chỗ cần quyết thì chọn theo hồ sơ kênh và ghi rõ giả định. Mọi luật khác (mục 2, 5–7, luật kiểu phim, luật dự án) giữ nguyên.
+6. Video làm dở ở chế độ chuyên gia mở bằng chế độ đơn giản: nút **Tiếp tục** = chủ kênh ủy quyền chặng đang dở (đúng nội dung bảng trên).
 
 ## 5. Quy chuẩn metadata
 

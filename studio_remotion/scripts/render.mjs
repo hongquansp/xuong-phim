@@ -7,6 +7,7 @@
 //   node scripts/render.mjs <ep_id> --stills        ảnh kiểm: đầu mỗi chương + cảnh số liệu/so sánh/danh sách
 //   node scripts/render.mjs <ep_id> --still 120     ảnh kiểm tại một khung
 //   node scripts/render.mjs <ep_id> --studio        mở Remotion Studio để xem trước
+//   node scripts/render.mjs <ep_id> --thumbs [--only N]  3 ảnh bìa 1280×720 từ 04_youtube_seo.md → renders/thumbs/thumb_N.jpg
 //
 // Thư mục tập = projects/<dự_án>/episodes/<ep_id>/ (tìm qua _workflows/lib/paths.mjs).
 // Asset đọc thẳng từ <thư mục tập>/assets/ (--public-dir), không sao chép.
@@ -84,11 +85,6 @@ if (!knownThemes.includes(themeName)) die(`Không có theme "${themeName}" — c
 if (themeName !== 'default') console.log(`Theme: ${themeName}`);
 const rendersDir = path.join(epDir, 'renders');
 fs.mkdirSync(rendersDir, {recursive: true});
-const propsP = path.join(rendersDir, '_props.json');
-fs.writeFileSync(
-  propsP,
-  JSON.stringify({...sb, theme: themeName, render: {draft: !final, available_files: available, timing_blocks: timing?.blocks ?? [], missing_assets: missing.length}}),
-);
 
 // Windows: npx là file .cmd nên phải chạy qua shell — ghép sẵn thành một chuỗi lệnh đã đặt nháy
 const q = (a) => (/[\s&()^"]/.test(a) ? `"${a.replace(/"/g, '\\"')}"` : a);
@@ -98,6 +94,40 @@ const remotion = (cliArgs) => {
     : spawnSync('npx', ['remotion', ...cliArgs], {cwd: STUDIO, stdio: 'inherit'});
   if (r.status !== 0) die(`Remotion lỗi (mã ${r.status}).`);
 };
+
+// 3b. Ảnh bìa: 3 ảnh 1280×720 từ chữ trong 04_youtube_seo.md (khối yt-thumb-text) → renders/thumbs/thumb_N.jpg
+if (flag('thumbs')) {
+  const seoP = path.join(epDir, '04_youtube_seo.md');
+  if (!fs.existsSync(seoP)) die('Chưa có 04_youtube_seo.md — làm gói SEO trước.');
+  const texts = [...fs.readFileSync(seoP, 'utf8').replace(/\r\n/g, '\n').matchAll(/```yt-thumb-text\n([\s\S]*?)```/g)].map((m) => m[1].trim());
+  if (!texts.length) die('04_youtube_seo.md chưa có khối yt-thumb-text.');
+  // Ảnh nền: chọn trong ứng dụng (autopilot.json → thumbs_bg) hoặc tự lấy ảnh ở đầu / 40% / 75% video
+  let chosen = {};
+  try { chosen = JSON.parse(fs.readFileSync(path.join(epDir, 'autopilot.json'), 'utf8')).thumbs_bg ?? {}; } catch { /* chưa chọn */ }
+  const imgs = [...new Set(sb.scenes.map((s) => s.asset?.file).filter((f) => f && /\.(png|jpe?g|webp)$/i.test(f) && avail.has(f)))];
+  const auto = [imgs[0], imgs[Math.floor(imgs.length * 0.4)], imgs[Math.floor(imgs.length * 0.75)]];
+  const only = opt('only') ? [Number(opt('only'))] : [1, 2, 3];
+  const tdir = path.join(rendersDir, 'thumbs');
+  fs.mkdirSync(tdir, {recursive: true});
+  for (const n of only) {
+    const text = texts[n - 1] ?? texts[0];
+    const bg = chosen[n] && avail.has(chosen[n]) ? chosen[n] : auto[n - 1] ?? imgs[0] ?? null;
+    const p = path.join(tdir, `_props_${n}.json`);
+    fs.writeFileSync(p, JSON.stringify({bg, text, theme: themeName, side: n === 2 ? 'right' : 'left'}));
+    const outP = path.join(tdir, `thumb_${n}.jpg`);
+    remotion(['still', 'src/index.ts', 'Thumbnail', outP, `--props=${p}`, `--public-dir=${assetsDir}`, '--image-format=jpeg', '--jpeg-quality=90', '--log=error']);
+    fs.rmSync(p, {force: true});
+    console.log(`✓ Ảnh bìa ${n}: ${outP} — "${text}"${bg ? ` trên nền ${bg}` : ''} · ${Math.round(fs.statSync(outP).size / 1024)} KB`);
+  }
+  process.exit(0);
+}
+
+const propsP = path.join(rendersDir, '_props.json');
+fs.writeFileSync(
+  propsP,
+  JSON.stringify({...sb, theme: themeName, render: {draft: !final, available_files: available, timing_blocks: timing?.blocks ?? [], missing_assets: missing.length}}),
+);
+
 const common = [`--props=${propsP}`, `--public-dir=${assetsDir}`];
 const has = (tool) => spawnSync(tool, ['-version'], {stdio: 'ignore'}).status === 0;
 

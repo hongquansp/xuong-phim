@@ -1,6 +1,7 @@
 import React from 'react';
-import {Composition} from 'remotion';
+import {Composition, Still} from 'remotion';
 import {Episode} from './Episode';
+import {Thumbnail} from './Thumbnail';
 import {GALLERY} from './fixtures';
 import type {Storyboard} from './lib/types';
 
@@ -17,5 +18,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Episode" component={Episode} fps={30} width={1920} height={1080} durationInFrames={GALLERY.audio.total_frames} defaultProps={GALLERY} calculateMetadata={meta} />
     {/* Mỗi template một cảnh, dữ liệu mẫu — để soát giao diện */}
     <Composition id="Gallery" component={Episode} fps={30} width={1920} height={1080} durationInFrames={GALLERY.audio.total_frames} defaultProps={GALLERY} calculateMetadata={meta} />
+    {/* Ảnh bìa YouTube 1280×720 — props do scripts/render.mjs --thumbs tạo từ 04_youtube_seo.md */}
+    <Still id="Thumbnail" component={Thumbnail} width={1280} height={720} defaultProps={{bg: null, text: 'MƯU KẾ KHÔNG NGỜ', theme: 'default', side: 'left' as const}} />
   </>
 );
