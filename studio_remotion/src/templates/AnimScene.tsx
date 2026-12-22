@@ -39,9 +39,10 @@ import {SnakeStage} from './AnimSnake';
  *     drop?             true: bóng đổ theo hình dáng (đồ vật đặt trên mặt bàn — ep28), dùng cùng shadow: false
  *     glow?             màu hào quang (vd "#FFD54A") · opacity?
  *   bg_scroll?          tốc độ cuộn nền ngang (phần chiều rộng khung / giây; âm = cuộn sang phải) — cảnh chạy/phi ngựa
+ *   bg_pan?             nền trượt theo mốc [[khung, vị trí tính bằng chiều rộng khung]…] thay cho bg_scroll — xe phanh lại thì nền chậm dần (ep49)
  *   bg_blur?            xóa phông nền (px, vd 6–14) — cận cảnh nhân vật kiểu kênh mẫu; nền phóng nhẹ cho khỏi lộ mép mờ
  *   bg_zoom?, bg_focus? phóng nền (vd 1.6) quanh điểm [x,y] (0–1) — một ảnh nền cho nhiều góc máy khác nhau
- *   fx[]                {kind: "speed_lines" | "dust" | "flash" | "shake" | "rays" | "straw" | "burst" (chớp sao nhỏ tại at, size?) | "rewind" (tua băng, icon_y?), from?, dur?, at?, color?}
+ *   fx[]                {kind: "speed_lines" | "dust" | "flash" | "shake" | "rays" | "straw" | "burst" (chớp sao nhỏ tại at, size?) | "rewind" (tua băng, icon_y?), from?, dur?, at?, color?, op? (flash: độ đậm, mặc định 0,85)}
  *   screen, tv, tags[], receipt, night, layers[].hue — màn hình giao diện tự vẽ, tivi, chữ máy dựng, hóa đơn, trời tối, đổi màu lớp: xem AnimDesk.tsx
  *   swarm[], rope, scent, multi, source_note, taps[] — đàn ong, sợi dây, làn hương, nhiều bản một ảnh, dòng nguồn nhỏ, vòng tiếng gõ: xem AnimExtras.tsx
  *   labels[], order, phieu, fleet, mist, cam… — nhãn dán theo phối cảnh, thanh đơn hàng, phiếu, bảng ảnh lặp, sương, máy quay theo điểm: xem AnimSigns.tsx
@@ -266,7 +267,7 @@ const Fx: React.FC<{fx: Bag; sb: Storyboard; seed: string}> = ({fx, sb, seed}) =
   const color = pStr(fx, 'color', '#ffffff') ?? '#ffffff';
   switch (pStr(fx, 'kind')) {
     case 'flash':
-      return <AbsoluteFill style={{background: color, opacity: interpolate(t, [0, 2, dur], [0, 0.85, 0], clamp), zIndex: 900}} />;
+      return <AbsoluteFill style={{background: color, opacity: interpolate(t, [0, 2, dur], [0, num(fx.op, 0.85), 0], clamp), zIndex: 900}} />;
     case 'speed_lines':
       return (
         <AbsoluteFill style={{zIndex: 800, overflow: 'hidden', opacity: interpolate(t, [0, 4, dur - 4, dur], [0, 0.7, 0.7, 0], clamp)}}>
@@ -402,6 +403,7 @@ const LayeredScene: React.FC<TemplateProps> = ({scene, sb}) => {
   const deep = isBag(p.depth) && isAvailable(sb, motionFile);
   const cam = follow ? follow.transform : deep ? 'scale(1.02)' : cameraTransform(scene.camera_motion, f, scene.duration_frames, scene.scene_id);
   const scroll = pNum(p, 'bg_scroll', 0) ?? 0;
+  const pan = keys(p.bg_pan, 2);
   const staticScene = {...scene, camera_motion: 'static' as const};
 
   let bg: React.ReactNode;
@@ -411,9 +413,9 @@ const LayeredScene: React.FC<TemplateProps> = ({scene, sb}) => {
         <OffthreadVideo src={assetSrc(motionFile)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
     );
-  } else if (scroll && isAvailable(sb, scene.asset.file)) {
+  } else if ((scroll || pan.length) && isAvailable(sb, scene.asset.file)) {
     // nền cuộn: các ô lặp lật gương xen kẽ để mép nối liền
-    const off = (((f / fps) * scroll * W) % (2 * W) + 2 * W) % (2 * W);
+    const off = (((pan.length ? track(pan, f, 1, true) : (f / fps) * scroll) * W) % (2 * W) + 2 * W) % (2 * W);
     bg = (
       <AbsoluteFill style={{overflow: 'hidden'}}>
         {[-1, 0, 1, 2].map((i) => (

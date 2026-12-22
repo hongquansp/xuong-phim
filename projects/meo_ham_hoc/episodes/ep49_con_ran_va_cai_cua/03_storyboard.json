@@ -15,8 +15,9 @@
     "voice_frames": 1658,
     "total_frames": 1697,
     "total_duration_sec": 56.567,
-    "music_file": null,
-    "lufs_target": -14
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
   },
   "gate": {
     "gate": "G3",
@@ -213,16 +214,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "metal_scrape",
+        "name": "saw_shing",
         "offset_frames": 0,
-        "gain_db": -8
+        "gain_db": -6
       },
       "transition_in": "cut",
       "notes": "N01 · G-VAT · KHUNG 0: cận con rắn xanh nằm vắt trên hàng răng cưa, mặt đau, nhìn xuống bụng; trên bụng có một vết xước mảnh như sợi chỉ, cây thước gỗ đo ngay dưới vết, chữ đỏ \"2 cm\" có sẵn từ khung đầu"
@@ -886,7 +887,7 @@
           {
             "name": "low_boom",
             "offset_frames": 11,
-            "gain_db": -6
+            "gain_db": -17
           }
         ]
       },
@@ -897,16 +898,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "rope_strain",
+        "name": "rope_strain2",
         "offset_frames": 0,
-        "gain_db": -10
+        "gain_db": -23
       },
       "transition_in": "cut",
       "notes": "N01 · G-NGUOC · Trên tường chỉ còn cái bóng: bóng con rắn há miệng như quái vật, quấn siết cái cưa; đúng chữ \"chết\" thì bóng rũ xuống, đầu gục"
@@ -956,8 +957,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -1086,6 +1087,11 @@
             "name": "night_crickets",
             "offset_frames": 10,
             "gain_db": -16
+          },
+          {
+            "name": "snake_slither",
+            "offset_frames": 14,
+            "gain_db": -14
           }
         ]
       },
@@ -1096,7 +1102,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1105,7 +1111,7 @@
       "sfx_cue": {
         "name": "tape_rewind",
         "offset_frames": 0,
-        "gain_db": -8
+        "gain_db": -13
       },
       "transition_in": "cut",
       "notes": "N01 · G-TOAN · Tua ngược thời gian: đêm trong xưởng mộc nhỏ, ngọn đèn dầu trên sàn, cái cưa ai đó để quên. Con rắn bò vào, trườn lên cưa. Bóng nó trên tường lúc này còn nhỏ và hiền"
@@ -1312,9 +1318,9 @@
         },
         "sfx_extra": [
           {
-            "name": "metal_ting",
-            "offset_frames": 17,
-            "gain_db": -6
+            "name": "saw_shing",
+            "offset_frames": 12,
+            "gain_db": -8
           }
         ]
       },
@@ -1325,16 +1331,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "metal_scrape",
-        "offset_frames": 17,
-        "gain_db": -8
+        "name": "snake_slither",
+        "offset_frames": 0,
+        "gain_db": -10
       },
       "transition_in": "cut",
       "notes": "N01 · G-VAT · Cận bụng rắn trườn trên hàng răng cưa: \"xoẹt\" — đúng chữ \"cứa\" một vết mảnh như sợi chỉ hiện ra, con rắn khựng lại, liếc về sau"
@@ -1522,19 +1528,31 @@
               "pts": [
                 [
                   0.6,
-                  0.61
+                  0.578
                 ],
                 [
-                  0.68,
-                  0.635
+                  0.66,
+                  0.588
                 ],
                 [
-                  0.76,
-                  0.63
+                  0.728,
+                  0.566
                 ],
                 [
-                  0.83,
-                  0.6
+                  0.784,
+                  0.53
+                ],
+                [
+                  0.774,
+                  0.503
+                ],
+                [
+                  0.734,
+                  0.479
+                ],
+                [
+                  0.692,
+                  0.467
                 ]
               ],
               "run": [
@@ -1543,19 +1561,26 @@
                   0
                 ],
                 [
-                  52,
-                  3
+                  62,
+                  6
                 ]
               ],
               "stops": false,
               "ghost": false,
-              "color": "#BFE6FF",
-              "w": 0.012,
+              "color": "#D8F1FF",
+              "w": 0.0085,
               "from": 37,
               "z": 8
             }
           ]
-        }
+        },
+        "sfx_extra": [
+          {
+            "name": "snake_slither",
+            "offset_frames": 4,
+            "gain_db": -10
+          }
+        ]
       },
       "voice_text": "Hơi rát thôi, bò tiếp là xong.",
       "on_screen_text": null,
@@ -1564,7 +1589,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_cua_mo_ra_vuon.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1616,8 +1641,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -1845,6 +1870,11 @@
             "name": "low_boom",
             "offset_frames": 23,
             "gain_db": -8
+          },
+          {
+            "name": "snake_hiss",
+            "offset_frames": 25,
+            "gain_db": -12
           }
         ]
       },
@@ -1855,7 +1885,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1913,8 +1943,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -2160,9 +2190,14 @@
         ],
         "sfx_extra": [
           {
-            "name": "metal_scrape",
+            "name": "metal_ting",
             "offset_frames": 16,
-            "gain_db": -4
+            "gain_db": -9
+          },
+          {
+            "name": "saw_shing",
+            "offset_frames": 24,
+            "gain_db": -13
           }
         ]
       },
@@ -2173,7 +2208,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -2182,7 +2217,7 @@
       "sfx_cue": {
         "name": "whoosh_fast",
         "offset_frames": 10,
-        "gain_db": -8
+        "gain_db": -11
       },
       "transition_in": "cut",
       "notes": "N01 · G-CAN · Cận: nó há miệng lao tới, cắn phập vào lưỡi cưa — tia lửa bắn ra, máy rung"
@@ -2225,8 +2260,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -2457,16 +2492,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "metal_ting",
+        "name": "saw_shing",
         "offset_frames": 6,
-        "gain_db": -6
+        "gain_db": -10
       },
       "transition_in": "cut",
       "notes": "N01 · G-TOAN · Toàn cảnh: nó giật bắn ra, miệng mím chặt, nước mắt ứa; cái bóng trên tường cũng giật lùi (không máu, không vết thương)"
@@ -2637,13 +2672,17 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
-      "sfx_cue": null,
+      "sfx_cue": {
+        "name": "snake_hiss",
+        "offset_frames": 13,
+        "gain_db": -12
+      },
       "transition_in": "cut",
       "notes": "N01 · G-CAN · Rất cận mặt rắn: đau hơn vết xước lúc nãy, nước mắt chảy — rồi mắt liếc xuống cái cưa, căm tức"
     },
@@ -2820,10 +2859,16 @@
             "kind": "flash",
             "color": "#D8392C",
             "from": 12,
-            "dur": 9
+            "dur": 8,
+            "op": 0.42
           }
         ],
         "sfx_extra": [
+          {
+            "name": "snake_hiss",
+            "offset_frames": 12,
+            "gain_db": -9
+          },
           {
             "name": "heartbeat",
             "offset_frames": 16,
@@ -2838,7 +2883,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -2890,8 +2935,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -3123,12 +3168,17 @@
           {
             "name": "whoosh_fast",
             "offset_frames": 20,
-            "gain_db": -10
+            "gain_db": -18
           },
           {
             "name": "whoosh_fast",
             "offset_frames": 32,
-            "gain_db": -9
+            "gain_db": -17
+          },
+          {
+            "name": "rope_strain2",
+            "offset_frames": 32,
+            "gain_db": -17
           }
         ]
       },
@@ -3139,16 +3189,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "rope_strain",
+        "name": "snake_slither",
         "offset_frames": 0,
-        "gain_db": -9
+        "gain_db": -12
       },
       "transition_in": "cut",
       "notes": "N01 · G-TOAN · Nó phóng cả thân mình quấn quanh cái cưa: một vòng, hai vòng, ba vòng; cái bóng trên tường cứ lớn dần"
@@ -3197,8 +3247,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -3635,7 +3685,7 @@
           {
             "name": "wood_creak",
             "offset_frames": 23,
-            "gain_db": -9
+            "gain_db": -14
           }
         ]
       },
@@ -3646,16 +3696,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "rope_strain",
+        "name": "squeeze_steel",
         "offset_frames": 0,
-        "gain_db": -7
+        "gain_db": -13
       },
       "transition_in": "cut",
       "notes": "N01 · G-THAP · Nó nhắm nghiền mắt, nghiến răng, dồn hết sức siết; ba vòng thân thắt lại, bụi gỗ rung lên, bóng quái vật trùm kín tường"
@@ -3905,7 +3955,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -3914,7 +3964,7 @@
       "sfx_cue": {
         "name": "heartbeat",
         "offset_frames": 0,
-        "gain_db": -4
+        "gain_db": -12
       },
       "transition_in": "cut",
       "notes": "N01 · G-CAN · Chớp nhanh: cận mặt nhăn nhúm vì đau"
@@ -4362,16 +4412,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "rope_strain",
+        "name": "rope_strain2",
         "offset_frames": 0,
-        "gain_db": -6
+        "gain_db": -15
       },
       "transition_in": "cut",
       "notes": "N01 · G-VAT · Cận ba vòng thân đang thắt lại quanh lưỡi cưa"
@@ -4631,7 +4681,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -4640,7 +4690,7 @@
       "sfx_cue": {
         "name": "heartbeat",
         "offset_frames": 0,
-        "gain_db": -3
+        "gain_db": -11
       },
       "transition_in": "cut",
       "notes": "N01 · G-NGUOC · Trên tường, cái bóng gầm lên, siết chặt hơn nữa"
@@ -5096,7 +5146,12 @@
           {
             "name": "heartbeat",
             "offset_frames": 13,
-            "gain_db": -2
+            "gain_db": -11
+          },
+          {
+            "name": "strain_rise",
+            "offset_frames": 35,
+            "gain_db": -16
           }
         ]
       },
@@ -5107,7 +5162,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -5116,7 +5171,7 @@
       "sfx_cue": {
         "name": "wood_creak",
         "offset_frames": 0,
-        "gain_db": -6
+        "gain_db": -15
       },
       "transition_in": "cut",
       "notes": "N01 · G-VAT · Sát vòng thân đè lên răng cưa: mỗi lần siết, hàng răng lút sâu thêm một chút, khung hình tối dần (không thấy da thịt bị cắt, không máu)"
@@ -5407,9 +5462,9 @@
         },
         "sfx_extra": [
           {
-            "name": "metal_snap",
+            "name": "low_boom",
             "offset_frames": 30,
-            "gain_db": -4
+            "gain_db": -14
           }
         ]
       },
@@ -5420,16 +5475,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "rope_strain",
-        "offset_frames": 0,
-        "gain_db": -5
+        "name": "rope_snap_em",
+        "offset_frames": 30,
+        "gain_db": -8
       },
       "transition_in": "cut",
       "notes": "N01 · G-NGUOC · KHOẢNH KHẮC NẶNG NHẤT: vẫn chỉ là cái bóng trên tường. Những vạch sáng xé ngang thân bóng, đúng chữ \"đứt\" bóng con rắn vỡ thành nhiều khúc, bay chậm lên rồi rơi xuống; bóng cái cưa không hề nhúc nhích. Nhạc tắt hẳn từ chữ \"đứt\""
@@ -5482,8 +5537,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -5553,13 +5608,17 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
-      "sfx_cue": null,
+      "sfx_cue": {
+        "name": "scales_fall",
+        "offset_frames": 25,
+        "gain_db": -12
+      },
       "transition_in": "cut",
       "notes": "N01 · G-TOAN · Toàn cảnh lặng ngắt: chỉ còn cái cưa. Ba chiếc vảy xanh lả tả rơi xuống. Ngọn đèn dầu chao rồi tắt, tối hẳn — giữ im lặng hơn một giây"
     },
@@ -5611,8 +5670,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -5670,7 +5729,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N03_xuong_moc_sang.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -5732,8 +5791,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -5790,7 +5849,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N03_xuong_moc_sang.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -5836,10 +5895,10 @@
           {
             "file": "assets/cast/ngua_dung.png",
             "at": [
-              0.62,
-              0.71
+              0.55,
+              0.69
             ],
-            "h": 0.24,
+            "h": 0.2,
             "bob": "idle",
             "z": 3
           }
@@ -5852,7 +5911,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_dong_co_chieu.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -5895,19 +5954,19 @@
           ],
           [
             32,
-            1.15,
-            0.5,
-            0.56
+            1.08,
+            0.56,
+            0.45
           ]
         ],
         "layers": [
           {
             "file": "assets/cast/chan_ngua_doi.png",
             "at": [
-              0.5,
-              0.745
+              0.52,
+              0.78
             ],
-            "h": 0.56,
+            "h": 0.8,
             "bob": "none",
             "shadow": false,
             "z": 3
@@ -5921,16 +5980,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_dong_co_chieu.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "flutter",
+        "name": "bat_wings",
         "offset_frames": 0,
-        "gain_db": -10
+        "gain_db": -8
       },
       "transition_in": "cut",
       "notes": "N04 · G-VAT · Cận cái chân ngựa to như cột nhà, một con dơi bé tí bám gần móng (không máu)"
@@ -6010,6 +6069,13 @@
             }
           ]
         },
+        "sfx_extra": [
+          {
+            "name": "metal_ting",
+            "offset_frames": 0,
+            "gain_db": -16
+          }
+        ],
         "caption_hidden": true
       },
       "voice_text": "mất chừng một thìa máu.",
@@ -6019,7 +6085,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_dong_co_chieu.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6090,19 +6156,26 @@
             "path": [
               [
                 0,
-                0.5,
-                0.62
+                0.46,
+                0.6
               ],
               [
                 32,
-                -0.15,
-                0.14
+                -0.12,
+                0.16
               ]
             ],
-            "h": 0.06,
+            "h": 0.08,
             "bob": "none",
             "shadow": false,
             "z": 6
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "horse_snort",
+            "offset_frames": 8,
+            "gain_db": -9
           }
         ]
       },
@@ -6113,16 +6186,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_dong_co_chieu.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "flutter",
+        "name": "bat_wings",
         "offset_frames": 0,
-        "gain_db": -8
+        "gain_db": -5
       },
       "transition_in": "cut",
       "notes": "N04 · G-THAP · Con dơi bay vút đi mất; con ngựa giật mình, trừng mắt nhìn xuống chân"
@@ -6184,24 +6257,6 @@
             "kind": "speed_lines",
             "from": 0,
             "dur": 44
-          },
-          {
-            "kind": "dust",
-            "at": [
-              0.3,
-              0.71
-            ],
-            "from": 4,
-            "dur": 18
-          },
-          {
-            "kind": "dust",
-            "at": [
-              0.3,
-              0.71
-            ],
-            "from": 22,
-            "dur": 18
           }
         ]
       },
@@ -6212,7 +6267,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N05_dong_co_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6221,7 +6276,7 @@
       "sfx_cue": {
         "name": "horse_gallop",
         "offset_frames": 0,
-        "gain_db": -5
+        "gain_db": -9
       },
       "transition_in": "cut",
       "notes": "N05 · G-THAP · Đêm: con ngựa phi điên cuồng. Phía sau nó không có ai đuổi, trên lưng cũng không còn gì"
@@ -6245,6 +6300,16 @@
           0.72,
           0.72
         ],
+        "night": [
+          [
+            0,
+            0.5
+          ],
+          [
+            37,
+            0.4
+          ]
+        ],
         "cam": [
           [
             0,
@@ -6263,22 +6328,12 @@
           {
             "file": "assets/cast/ngua_kiet.png",
             "at": [
-              0.52,
+              0.5,
               0.69
             ],
             "h": 0.24,
             "bob": "idle",
             "z": 3,
-            "dark": [
-              [
-                0,
-                0.35
-              ],
-              [
-                37,
-                0.55
-              ]
-            ],
             "rotate": [
               [
                 0,
@@ -6295,35 +6350,14 @@
           {
             "file": "assets/cast/ngua_nam.png",
             "at": [
-              0.52,
+              0.51,
               0.7
             ],
-            "h": 0.13,
+            "h": 0.184,
             "bob": "none",
             "z": 3,
-            "dark": [
-              [
-                0,
-                0.35
-              ],
-              [
-                37,
-                0.55
-              ]
-            ],
             "enter": "none",
             "enter_at": 17
-          }
-        ],
-        "fx": [
-          {
-            "kind": "dust",
-            "at": [
-              0.52,
-              0.7
-            ],
-            "from": 17,
-            "dur": 22
           }
         ]
       },
@@ -6334,16 +6368,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N06_binh_minh_canh_cay.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "soft_thud",
+        "name": "horse_down",
         "offset_frames": 15,
-        "gain_db": -7
+        "gain_db": -8
       },
       "transition_in": "cut",
       "notes": "N06 · G-CAO · Trời rạng: con ngựa lảo đảo rồi từ từ nằm xuống cỏ, nhắm mắt; chỉ còn dáng tối trên nền nắng sớm"
@@ -6362,6 +6396,16 @@
         "source_note": "Chuyện kể trên mạng",
         "source_note_y": 0.075,
         "source_note_size": 26,
+        "night": [
+          [
+            0,
+            0.4
+          ],
+          [
+            67,
+            0.18
+          ]
+        ],
         "cam": [
           [
             0,
@@ -6380,20 +6424,19 @@
           {
             "file": "assets/cast/ngua_nam.png",
             "at": [
-              0.66,
-              0.635
+              0.62,
+              0.61
             ],
-            "h": 0.045,
+            "h": 0.05,
             "bob": "none",
             "shadow": false,
-            "z": 3,
-            "dark": 0.35
+            "z": 3
           },
           {
             "file": "assets/cast/doi_ngu.png",
             "at": [
-              0.33,
-              0.42
+              0.3,
+              0.358
             ],
             "h": 0.15,
             "bob": "none",
@@ -6431,7 +6474,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N06_binh_minh_canh_cay.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6957,7 +7000,7 @@
           {
             "name": "low_boom",
             "offset_frames": 35,
-            "gain_db": -7
+            "gain_db": -11
           }
         ],
         "caption_hidden": true
@@ -6969,16 +7012,16 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_dong_co_chieu.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": {
-        "name": "horse_gallop",
+        "name": "gallop_far",
         "offset_frames": 0,
-        "gain_db": -16
+        "gain_db": -19
       },
       "transition_in": "cut",
       "notes": "N04 · G-NGUOC · Hai cái bóng đen trên nền trời cam: phía trên con ngựa phi không ngừng, phía dưới con rắn siết cái cưa — cùng một kiểu tự hại mình. Chữ lớn \"HIỆU ỨNG NGỰA HOANG\" bật lên giữa hai bóng"
@@ -7054,7 +7097,7 @@
             },
             {
               "at": [
-                0.5161,
+                0.5157,
                 0.4196
               ],
               "w": 0.08,
@@ -7224,9 +7267,9 @@
         },
         "sfx_extra": [
           {
-            "name": "metal_ting",
+            "name": "saw_shing",
             "offset_frames": 19,
-            "gain_db": -10
+            "gain_db": -12
           }
         ]
       },
@@ -7246,7 +7289,7 @@
       "sfx_cue": {
         "name": "notify_ting",
         "offset_frames": 0,
-        "gain_db": -8
+        "gain_db": -10
       },
       "transition_in": "cut",
       "notes": "P03 · G-CAN · Người đàn ông mở điện thoại: một tin nhắn bật ra — khung thoại bằng thép, mép dưới là răng cưa — bay sượt qua ngực anh"
@@ -7267,7 +7310,32 @@
           0.5,
           1
         ],
-        "bg_scroll": 0.7,
+        "bg_pan": [
+          [
+            0,
+            -0.187
+          ],
+          [
+            9,
+            0.05
+          ],
+          [
+            13,
+            0.105
+          ],
+          [
+            17,
+            0.142
+          ],
+          [
+            22,
+            0.168
+          ],
+          [
+            40,
+            0.187
+          ]
+        ],
         "cam": [
           [
             0,
@@ -7369,9 +7437,14 @@
         ],
         "sfx_extra": [
           {
+            "name": "bike_cut",
+            "offset_frames": 0,
+            "gain_db": -17
+          },
+          {
             "name": "car_brake",
             "offset_frames": 10,
-            "gain_db": -8
+            "gain_db": -20
           }
         ]
       },
@@ -7388,11 +7461,7 @@
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại ep20)"
       },
       "camera_motion": "static",
-      "sfx_cue": {
-        "name": "engine_loop",
-        "offset_frames": 0,
-        "gain_db": -10
-      },
+      "sfx_cue": null,
       "transition_in": "cut",
       "notes": "P20 · G-THAP · Trên đường, một chiếc xe máy vọt từ sau lên, tạt ngang trước đầu xe anh; anh phanh gấp, giật mình"
     },
@@ -7442,16 +7511,16 @@
             "path": [
               [
                 0,
-                0.82,
-                0.47
+                0.62,
+                0.478
               ],
               [
-                18,
-                1.2,
-                0.465
+                28,
+                1.08,
+                0.47
               ]
             ],
-            "h": 0.075,
+            "h": 0.085,
             "bob": "none",
             "ease": "linear",
             "shadow": false,
@@ -7475,7 +7544,7 @@
       "sfx_cue": {
         "name": "engine_away",
         "offset_frames": 0,
-        "gain_db": -12
+        "gain_db": -14
       },
       "transition_in": "cut",
       "notes": "P20 · G-TOAN · Chiếc xe kia đã đi xa tít, mất hút. Chỉ còn anh đứng lại giữa đường, giơ nắm tay"
@@ -7966,7 +8035,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N07_phong_ngu_tuong_trong.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -8166,6 +8235,7 @@
             }
           ]
         },
+        "music": "low",
         "sfx_extra": [
           {
             "name": "pop_soft",
@@ -8181,7 +8251,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -8242,8 +8312,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -8664,9 +8734,10 @@
             ]
           }
         },
+        "music": "low",
         "sfx_extra": [
           {
-            "name": "rope_strain",
+            "name": "strain_rise",
             "offset_frames": 29,
             "gain_db": -8
           }
@@ -8679,7 +8750,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -8788,6 +8859,13 @@
             "bob": "walk",
             "z": 4
           }
+        ],
+        "sfx_extra": [
+          {
+            "name": "iron_drop",
+            "offset_frames": 25,
+            "gain_db": -9
+          }
         ]
       },
       "voice_text": "Xước rồi thì đi tiếp.",
@@ -8852,8 +8930,8 @@
           },
           "lamp": {
             "at": [
-              0.8,
-              0.735
+              0.84,
+              0.772
             ],
             "h": 0.115,
             "r": 0.8,
@@ -9015,6 +9093,11 @@
         },
         "sfx_extra": [
           {
+            "name": "snake_slither",
+            "offset_frames": 0,
+            "gain_db": -12
+          },
+          {
             "name": "soft_chime",
             "offset_frames": 23,
             "gain_db": -12
@@ -9029,7 +9112,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_xuong_moc_dem.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"

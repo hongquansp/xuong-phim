@@ -1,16 +1,14 @@
 # Prompt B-roll — ep49_con_ran_va_cai_cua
 
 > **File xuất tự động** từ `03_storyboard.json` bằng `studio.mjs export-prompts` — không sửa tay. Muốn đổi prompt: sửa storyboard rồi xuất lại.
-> Storyboard: gate **review** · timing measured · 1080×1920
+> Storyboard: gate **approved** · timing measured · 1080×1920
 
 Tổng 10 asset cần chuẩn bị: ai_image ×10
-
-> ⚠ **Chưa qua chốt G3** — chưa tạo ảnh/video (tốn credit) cho tới khi chủ kênh duyệt storyboard.
 
 ## S001 + S002 + S003 + S004 + S006 + S007 + S008 + S009 + S010 + S011 + S012 + S013 + S014 + S015 + S016 + S017 + S018 + S034 + S035 + S037 · ai_image · other · 9:16
 
 - **Cảnh:** S001 (00:00, 1.9s), S002 (00:01, 0.833s), S003 (00:02, 1.5s), S004 (00:04, 1.933s), S006 (00:08, 1.567s), S007 (00:10, 1.3s), S008 (00:11, 0.8s), S009 (00:12, 1.1s), S010 (00:13, 0.9s), S011 (00:14, 1.6s), S012 (00:15, 1.233s), S013 (00:17, 0.5s), S014 (00:17, 0.867s), S015 (00:18, 0.733s), S016 (00:19, 1.333s), S017 (00:20, 2.433s), S018 (00:22, 1.633s), S034 (00:48, 1.967s), S035 (00:49, 2s), S037 (00:53, 2.733s)
-- **File đích:** `assets/broll/N01_xuong_moc_dem.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N01_xuong_moc_dem.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** 2 cm
 - **Lời đọc lúc này:** Con rắn này chỉ bị xước hai phân,
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu
@@ -24,7 +22,7 @@ Negative: `people, human characters, animals, text, letters, numbers, digits, la
 ## S005 · ai_image · other · 9:16
 
 - **Cảnh:** S005 (00:06, 2.333s)
-- **File đích:** `assets/broll/N02_cua_mo_ra_vuon.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N02_cua_mo_ra_vuon.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** —
 - **Lời đọc lúc này:** Hơi rát thôi, bò tiếp là xong.
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu
@@ -38,7 +36,7 @@ Negative: `people, human characters, animals, text, letters, numbers, digits, la
 ## S019 + S020 · ai_image · other · 9:16
 
 - **Cảnh:** S019 (00:24, 2.367s), S020 (00:26, 1.767s)
-- **File đích:** `assets/broll/N03_xuong_moc_sang.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N03_xuong_moc_sang.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** —
 - **Lời đọc lúc này:** Còn cái cưa, từ đầu tới cuối,
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu
@@ -52,7 +50,7 @@ Negative: `people, human characters, animals, text, letters, numbers, digits, la
 ## S021 + S022 + S023 + S024 + S028 · ai_image · other · 9:16
 
 - **Cảnh:** S021 (00:28, 2.2s), S022 (00:30, 1.067s), S023 (00:31, 1.3s), S024 (00:33, 1.067s), S028 (00:39, 1.9s)
-- **File đích:** `assets/broll/N04_dong_co_chieu.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N04_dong_co_chieu.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** —
 - **Lời đọc lúc này:** Người ta kể, có con ngựa hoang cũng vậy:
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu
@@ -66,7 +64,7 @@ Negative: `people, human characters, animals, text, letters, numbers, digits, la
 ## S025 · ai_image · other · 9:16
 
 - **Cảnh:** S025 (00:34, 1.467s)
-- **File đích:** `assets/broll/N05_dong_co_dem.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N05_dong_co_dem.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** —
 - **Lời đọc lúc này:** con ngựa vẫn điên cuồng chạy mãi,
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu
@@ -80,7 +78,7 @@ Negative: `people, human characters, animals, text, letters, numbers, digits, la
 ## S026 + S027 · ai_image · other · 9:16
 
 - **Cảnh:** S026 (00:35, 1.233s), S027 (00:36, 2.233s)
-- **File đích:** `assets/broll/N06_binh_minh_canh_cay.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N06_binh_minh_canh_cay.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** —
 - **Lời đọc lúc này:** tới khi kiệt sức mà chết.
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu
@@ -136,7 +134,7 @@ Negative: `people, human characters, animals, text, letters, numbers, digits, la
 ## S033 · ai_image · other · 9:16
 
 - **Cảnh:** S033 (00:46, 1.267s)
-- **File đích:** `assets/broll/N07_phong_ngu_tuong_trong.png` · **Trạng thái:** todo
+- **File đích:** `assets/broll/N07_phong_ngu_tuong_trong.png` · **Trạng thái:** generated
 - **Chuyển động trong dựng:** static · **Chữ trên hình (thêm trong Remotion):** —
 - **Lời đọc lúc này:** mà mình vẫn bực cả ngày.
 - **Giấy phép:** Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu

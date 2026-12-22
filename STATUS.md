@@ -37,6 +37,7 @@
 ## Nhật ký
 
 > Mới nhất ở trên. Mẫu: `- YYYY-MM-DD · <Ai> · <Việc đã làm / quyết định / đề xuất>`. Từ 2026-12-05, việc của một dự án ghi vào nhật ký `STATUS.md` của dự án đó; nhật ký trước ngày này giữ nguyên ở đây.
+- 2026-12-22 · Claude (khi làm ep49 của Mèo Ham Học) · `studio_remotion/src/templates/`: thêm `AnimSnake.tsx` (`template_props.ran`: con vật thân dài trườn, quấn, siết theo đường cong; bóng trên tường vẽ lại đúng dáng; đèn dầu, cưa, thước, vảy rơi) và hai tùy chọn dùng chung ở `AnimScene.tsx`: `bg_pan` (nền trượt theo mốc thay `bg_scroll`), `op` cho `fx` `flash` (độ đậm, mặc định 0,85 như cũ). Cảnh cũ không khai báo thì không đổi; `tsc` sạch. Ghi ở skill 05.
 - 2026-12-22 · Claude · Bản chia sẻ 0.2.1 (chủ kênh: *"Vậy viéte 1 file hướng dẫn sử dụng vào giúp tôi nhé"*, sau câu hỏi bạn của chủ kênh dùng Codex có làm được video không):
   - `HUONG_DAN_SU_DUNG.md`: hướng dẫn cho người nhận, từ lúc cài xong tới video đầu tiên. Có cách dùng Claude Code và Codex (mục 4C: tin nhắn mẫu cho từng bước), cách duyệt chốt, đăng YouTube, chi phí, lỗi thường gặp.
   - `AGENTS.md`: luật cho Codex khi Codex lái xưởng. Đã thử: Codex tự nạp file này, nhận vai điều phối, và nêu đúng thứ tự cho `/make-script` (luật → file lệnh → kiểm chốt).

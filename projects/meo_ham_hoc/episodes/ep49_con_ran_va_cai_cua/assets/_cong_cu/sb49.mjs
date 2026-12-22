@@ -115,21 +115,21 @@ const T = [
     cam: [[0, ...CAM0], [S.dur, 1.95, 0.68, 0.53]],
     ran: {saw: SAW, lamp: glow(), snake: {paths: [LIE], len: 1.6, face: -1, head_rot: 12, mood: 'ouch', look: [[0, 0.75, 0.85]], scratch: {...SCR, at: -20}}, ruler: RUL},
     math: {items: [CM()]},
-  }), ['metal_scrape', 0, -8], '2 cm', 'KHUNG 0: cận con rắn xanh nằm vắt trên hàng răng cưa, mặt đau, nhìn xuống bụng; trên bụng có một vết xước mảnh như sợi chỉ, cây thước gỗ đo ngay dưới vết, chữ đỏ "2 cm" có sẵn từ khung đầu'],
+  }), ['saw_shing', 0, -6], '2 cm', 'KHUNG 0: cận con rắn xanh nằm vắt trên hàng răng cưa, mặt đau, nhìn xuống bụng; trên bụng có một vết xước mảnh như sợi chỉ, cây thước gỗ đo ngay dưới vết, chữ đỏ "2 cm" có sẵn từ khung đầu'],
   ['B01', 8, 'N01_xuong_moc_dem', 'G-NGUOC', (R) => ({
     ...NGU, ...WALL,
     cam: [[0, 1.0, 0.5, 0.42], [R(REO), 1.12, 0.52, 0.42]],
     ran: {saw: HID, snake: {paths: [LOOSE, TIGHT, LIMP], pose: [[0, 0.3], [R(REO) - 3, 1], [R(REO), 1], [R(REO) + 7, 2]], len: 2.9, face: -1, hide: true, tremble: [[0, 0.002], [R(REO) - 1, 0.004], [R(REO), 0]]}, shadow: shw({monster: [[0, 1], [R(REO) - 1, 1], [R(REO) + 2, 0]]})},
-    sfx_extra: [sx('low_boom', R(REO), -6)],
-  }), ['rope_strain', 0, -10], null, 'Trên tường chỉ còn cái bóng: bóng con rắn há miệng như quái vật, quấn siết cái cưa; đúng chữ "chết" thì bóng rũ xuống, đầu gục'],
+    sfx_extra: [sx('low_boom', R(REO), -17)],
+  }), ['rope_strain2', 0, -23], null, 'Trên tường chỉ còn cái bóng: bóng con rắn há miệng như quái vật, quấn siết cái cưa; đúng chữ "chết" thì bóng rũ xuống, đầu gục'],
   // ── B02 · tua lại: nó bò lên cái cưa
   ['B02', 0, 'N01_xuong_moc_dem', 'G-TOAN', (R, S) => ({
     ...NGU,
     cam: [[0, 1.12, 0.5, 0.5], [S.dur, 1.0, 0.5, 0.5]],
     fx: [{kind: 'rewind', from: 0, dur: 13}],
     ran: {saw: SAW, lamp: lamp(), snake: {paths: [GOON], go: [[0, goX(0.302) * 0.45], [S.dur, goX(0.5)]], len: 1.6, mood: 'calm'}, shadow: sh({k: 1.5, op: 0.4})},
-    sfx_extra: [sx('night_crickets', 10, -16)],
-  }), ['tape_rewind', 0, -8], null, 'Tua ngược thời gian: đêm trong xưởng mộc nhỏ, ngọn đèn dầu trên sàn, cái cưa ai đó để quên. Con rắn bò vào, trườn lên cưa. Bóng nó trên tường lúc này còn nhỏ và hiền'],
+    sfx_extra: [sx('night_crickets', 10, -16), sx('snake_slither', 14, -14)],
+  }), ['tape_rewind', 0, -13], null, 'Tua ngược thời gian: đêm trong xưởng mộc nhỏ, ngọn đèn dầu trên sàn, cái cưa ai đó để quên. Con rắn bò vào, trườn lên cưa. Bóng nó trên tường lúc này còn nhỏ và hiền'],
   ['B02', 6, 'N01_xuong_moc_dem', 'G-VAT', (R, S) => {
     const c = R(W('B02', 8)); // "cứa"
     const xuoc = VT(GOON, 0.24, goX(0.68));
@@ -137,9 +137,9 @@ const T = [
       ...NGU,
       cam: [[0, 2.2, 0.6, 0.54], [S.dur, 2.4, 0.585, 0.545]],
       ran: {saw: SAW, lamp: glow(), snake: {paths: [GOON], go: [[0, goX(0.56)], [c, goX(0.68)], [c + 5, goX(0.69)], [S.dur, goX(0.692)]], len: 1.6, mood: [[0, 'calm'], [c + 1, 'ouch']], look: [[c, 0.45, 0.1], [c + 6, -0.9, 0.6]], scratch: {d: 0.24, w: 0.08, at: c, side: -6.4}}, sparks: [{at: [xuoc[0], +(xuoc[1] + 0.016).toFixed(4)], from: c, n: 8, r: 0.07}]},
-      sfx_extra: [sx('metal_ting', c, -6)],
+      sfx_extra: [sx('saw_shing', c - 5, -8)], // to nhất ở khung thứ 5 → trúng "cứa", dứt trước "vết nhỏ"
     };
-  }, ['metal_scrape', ['B02', 8], -8], null, 'Cận bụng rắn trườn trên hàng răng cưa: "xoẹt" — đúng chữ "cứa" một vết mảnh như sợi chỉ hiện ra, con rắn khựng lại, liếc về sau'],
+  }, ['snake_slither', 0, -10], null, 'Cận bụng rắn trườn trên hàng răng cưa: "xoẹt" — đúng chữ "cứa" một vết mảnh như sợi chỉ hiện ra, con rắn khựng lại, liếc về sau'],
   // ── B03 · lối ra ở ngay kia — nhưng nó ngoái lại
   ['B03', 0, 'N02_cua_mo_ra_vuon', 'G-TOAN', (R, S) => {
     const G = dx(GOON, -0.42);
@@ -147,14 +147,15 @@ const T = [
       ...NGU,
       cam: [[0, 1.12, 0.4, 0.52], [S.dur, 1.0, 0.5, 0.5]],
       ran: {saw: {...SAW, at: [0.16, 0.64]}, lamp: lamp({at: [0.36, 0.735]}), snake: {paths: [G], go: [[0, goX(0.8)], [S.dur, goX(0.88)]], len: 1.6, mood: 'calm', look: [[0, 0.7, 0]], scratch: {d: 0.3, w: 0.08, side: -6.4, at: -20}}, shadow: sh({pivot: [0.36, 0.664], k: 1.35, op: 0.32})},
-      math: {items: [{type: 'trail', pts: [[0.6, 0.61], [0.68, 0.635], [0.76, 0.63], [0.83, 0.6]], run: [[R(W('B03', 3)), 0], [R(W('B03', 6)), 3]], stops: false, ghost: false, color: '#BFE6FF', w: 0.012, from: R(W('B03', 3)), z: 8}]},
+      math: {items: [{type: 'trail', pts: [[0.6, 0.578], [0.66, 0.588], [0.728, 0.566], [0.784, 0.53], [0.774, 0.503], [0.734, 0.479], [0.692, 0.467]], run: [[R(W('B03', 3)), 0], [S.dur - 8, 6]], stops: false, ghost: false, color: '#D8F1FF', w: 0.0085, from: R(W('B03', 3)), z: 8}]},
+      sfx_extra: [sx('snake_slither', 4, -10)],
     };
   }, ['night_crickets', 0, -14], null, 'Ngay trước mặt là cánh cửa mở ra vườn trăng: một vệt sáng chạy từ con rắn tới cửa — lối ra chỉ cách vài bước, vết xước bé tí'],
   ['B03', 7, 'N01_xuong_moc_dem', 'G-THAP', (R, S) => ({
     ...NGU,
     cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.1, 0.52, 0.42]],
     ran: {saw: SAW, lamp: lamp(), snake: {paths: [OVER, BACK], pose: [[0, 0], [12, 1]], len: 1.6, face: -1, mood: [[0, 'doubt'], [R(W('B03', 12)), 'angry']], look: [[0, 0.5, 0.6], [14, 0.5, -0.7]], scratch: {d: 0.6, w: 0.07, side: -6.4, at: -20}}, shadow: sh({k: [[0, 1.4], [R(W('B03', 13)), 1.72]], monster: [[R(W('B03', 9)), 0], [R(W('B03', 12)) + 4, 1]]})},
-    sfx_extra: [sx('low_boom', R(W('B03', 12)), -8)],
+    sfx_extra: [sx('low_boom', R(W('B03', 12)), -8), sx('snake_hiss', R(W('B03', 12)) + 2, -12)],
   }), ['tension_hold', 0, -12], null, 'Nó ngoái đầu lại. Trên tường, một cái bóng khổng lồ dựng lên, há miệng đầy răng — nó tưởng cái cưa đang tấn công mình'],
   // ── B04 · cắn
   ['B04', 0, 'N01_xuong_moc_dem', 'G-CAN', (R, S) => {
@@ -164,64 +165,64 @@ const T = [
       cam: [[0, 1.55, 0.7, 0.5], [c, 1.75, 0.68, 0.5], [S.dur, 1.85, 0.68, 0.5]],
       ran: {saw: SAW, lamp: lamp(), snake: {paths: [BACK, BITE], pose: [[0, 0], [c - 3, 0], [c + 2, 1]], pose_ease: 'out', len: 1.6, face: -1, mood: [[0, 'angry'], [c - 5, 'bite']], head_rot: [[0, 4], [c - 6, 12], [c + 1, -32]], tremble: [[c + 2, 0.003], [S.dur, 0.004]]}, shadow: sh({k: 1.72, monster: 1}), sparks: [{at: [0.605, 0.556], from: c + 1, n: 13, r: 0.17, dur: 13}, {at: [0.62, 0.556], from: c + 9, n: 9, r: 0.12}]},
       fx: [{kind: 'shake', from: c + 1, dur: 10}],
-      sfx_extra: [sx('metal_scrape', c + 1, -4)],
+      sfx_extra: [sx('metal_ting', c + 1, -9), sx('saw_shing', c + 9, -13)],
     };
-  }, ['whoosh_fast', ['B04', 2], -8], null, 'Cận: nó há miệng lao tới, cắn phập vào lưỡi cưa — tia lửa bắn ra, máy rung'],
+  }, ['whoosh_fast', ['B04', 2], -11], null, 'Cận: nó há miệng lao tới, cắn phập vào lưỡi cưa — tia lửa bắn ra, máy rung'],
   ['B04', 6, 'N01_xuong_moc_dem', 'G-TOAN', (R, S) => ({
     ...NGU,
     cam: [[0, 1.3, 0.62, 0.45], [S.dur, 1.12, 0.55, 0.46]],
     ran: {saw: SAW, lamp: lamp(), snake: {paths: [BITE, HURT], pose: [[0, 0], [R(W('B04', 8)), 1]], pose_ease: 'out', len: 1.6, face: -1, mood: [[0, 'bite'], [R(W('B04', 7)), 'clamp']], head_rot: [[0, -32], [R(W('B04', 8)), 14]]}, shadow: sh({k: [[0, 1.72], [S.dur, 1.55]], monster: [[0, 1], [10, 0.4]]})},
     fx: [{kind: 'shake', from: R(W('B04', 7)), dur: 9}],
-  }), ['metal_ting', ['B04', 7], -6], null, 'Toàn cảnh: nó giật bắn ra, miệng mím chặt, nước mắt ứa; cái bóng trên tường cũng giật lùi (không máu, không vết thương)'],
+  }), ['saw_shing', ['B04', 7], -10], null, 'Toàn cảnh: nó giật bắn ra, miệng mím chặt, nước mắt ứa; cái bóng trên tường cũng giật lùi (không máu, không vết thương)'],
   ['B04', 9, 'N01_xuong_moc_dem', 'G-CAN', (R, S) => ({
     ...NGU, bg_blur: 6,
     cam: [[0, 2.7, 0.77, 0.4], [S.dur, 3.0, 0.77, 0.4]],
     ran: {saw: SAW, lamp: glow(), snake: {paths: [HURT], len: 1.6, face: -1, mood: [[0, 'clamp'], [R(W('B04', 12)), 'angry']], head_rot: [[0, 12], [R(W('B04', 12)), 2]], look: [[0, 0.4, 0.4], [R(W('B04', 12)), 0.6, 0.9]], tremble: 0.0015}},
-  }), null, null, 'Rất cận mặt rắn: đau hơn vết xước lúc nãy, nước mắt chảy — rồi mắt liếc xuống cái cưa, căm tức'],
+  }), ['snake_hiss', ['B04', 12], -12], null, 'Rất cận mặt rắn: đau hơn vết xước lúc nãy, nước mắt chảy — rồi mắt liếc xuống cái cưa, căm tức'],
   // ── B05 · quấn, siết
   ['B05', 0, 'N01_xuong_moc_dem', 'G-CAN', (R, S) => ({
     ...NGU, bg_blur: 6,
     cam: [[0, 4.4, 0.615, 0.425], [R(W('B05', 2)), 5.2, 0.613, 0.421], [S.dur, 5.6, 0.613, 0.421]],
     ran: {saw: SAW, lamp: glow(), snake: {paths: [BACK], len: 1.6, face: -1, mood: [[0, 'angry'], [R(W('B05', 2)), 'rage']], head_rot: [[0, 4], [R(W('B05', 2)), -4]], look: [[0, 0.6, 0.6]], tremble: [[0, 0], [R(W('B05', 2)), 0.004]]}},
-    fx: [{kind: 'flash', color: RED, from: R(W('B05', 2)), dur: 9}],
-    sfx_extra: [sx('heartbeat', R(W('B05', 2)) + 4, -6)],
+    fx: [{kind: 'flash', color: RED, from: R(W('B05', 2)), dur: 8, op: 0.42}],
+    sfx_extra: [sx('snake_hiss', R(W('B05', 2)), -9), sx('heartbeat', R(W('B05', 2)) + 4, -6)],
   }), ['low_boom', ['B05', 2], -5], null, 'Cận đôi mắt: đúng chữ "điên" hai mắt đỏ rực, khung hình lóe đỏ'],
   ['B05', 3, 'N01_xuong_moc_dem', 'G-TOAN', (R, S) => ({
     ...NGU,
     cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.08, 0.52, 0.46]],
     ran: {saw: SAW, lamp: lamp(), snake: {paths: [LOOSE], go: [[0, 0.36], [R(W('B05', 10)), 0.97], [S.dur, 1]], len: 2.9, mood: 'rage'}, shadow: sh({k: [[0, 1.45], [S.dur, 1.72]], monster: 1})},
-    sfx_extra: [sx('whoosh_fast', R(W('B05', 7)), -10), sx('whoosh_fast', R(W('B05', 9)), -9)],
-  }), ['rope_strain', 0, -9], null, 'Nó phóng cả thân mình quấn quanh cái cưa: một vòng, hai vòng, ba vòng; cái bóng trên tường cứ lớn dần'],
+    sfx_extra: [sx('whoosh_fast', R(W('B05', 7)), -18), sx('whoosh_fast', R(W('B05', 9)), -17), sx('rope_strain2', R(W('B05', 10)) - 4, -17)],
+  }), ['snake_slither', 0, -12], null, 'Nó phóng cả thân mình quấn quanh cái cưa: một vòng, hai vòng, ba vòng; cái bóng trên tường cứ lớn dần'],
   ['B05', 11, 'N01_xuong_moc_dem', 'G-THAP', (R, S) => ({
     ...NGU,
     cam: [[0, 1.05, 0.5, 0.47], [R(W('B05', 15)), 1.28, 0.58, 0.46], [S.dur, 1.32, 0.58, 0.46]],
     ran: {saw: SAW, lamp: lamp(), snake: {paths: [LOOSE, TIGHT], pose: [[0, 0], [R(W('B05', 15)) + 3, 1]], len: 2.9, face: -1, mood: [[0, 'rage'], [R(W('B05', 12)), 'strain']], tremble: [[0, 0.001], [R(W('B05', 15)), 0.004]]}, shadow: sh({k: 1.72, monster: 1})},
     fx: [{kind: 'shake', from: R(W('B05', 15)), dur: 12}, {kind: 'dust', at: [0.5, 0.71], from: R(W('B05', 15)), dur: 18}],
-    sfx_extra: [sx('wood_creak', R(W('B05', 15)), -9)],
-  }), ['rope_strain', 0, -7], null, 'Nó nhắm nghiền mắt, nghiến răng, dồn hết sức siết; ba vòng thân thắt lại, bụi gỗ rung lên, bóng quái vật trùm kín tường'],
+    sfx_extra: [sx('wood_creak', R(W('B05', 15)), -14)],
+  }), ['squeeze_steel', 0, -13], null, 'Nó nhắm nghiền mắt, nghiến răng, dồn hết sức siết; ba vòng thân thắt lại, bụi gỗ rung lên, bóng quái vật trùm kín tường'],
   // ── B06 · càng đau càng siết (nhịp cắt nhanh nhất phim)
   ['B06', 0, 'N01_xuong_moc_dem', 'G-CAN', (R, S) => ({
     ...NGU, bg_blur: 6,
     cam: [[0, 2.9, 0.7, 0.42], [S.dur, 3.1, 0.7, 0.42]],
     ran: {saw: SAW, lamp: glow(), snake: {paths: [TIGHT], len: 2.9, face: -1, mood: 'strain', tremble: 0.005}},
-  }), ['heartbeat', 0, -4], null, 'Chớp nhanh: cận mặt nhăn nhúm vì đau'],
+  }), ['heartbeat', 0, -12], null, 'Chớp nhanh: cận mặt nhăn nhúm vì đau'],
   ['B06', 2, 'N01_xuong_moc_dem', 'G-VAT', (R, S) => ({
     ...NGU,
     cam: [[0, 2.0, 0.58, 0.56], [S.dur, 2.2, 0.58, 0.56]],
     ran: {saw: SAW, lamp: glow(), snake: {paths: [LOOSE, TIGHT], pose: [[0, 0.3], [R(W('B06', 3)) + 6, 1]], len: 2.9, face: -1, mood: 'strain', tremble: 0.004}},
     fx: [{kind: 'shake', from: R(W('B06', 3)), dur: 9}],
-  }), ['rope_strain', 0, -6], null, 'Cận ba vòng thân đang thắt lại quanh lưỡi cưa'],
+  }), ['rope_strain2', 0, -15], null, 'Cận ba vòng thân đang thắt lại quanh lưỡi cưa'],
   ['B06', 4, 'N01_xuong_moc_dem', 'G-NGUOC', (R, S) => ({
     ...NGU, ...WALL,
     cam: [[0, 1.0, 0.5, 0.42], [S.dur, 1.18, 0.52, 0.4]],
     ran: {saw: HID, snake: {paths: [TIGHT], len: 2.9, face: -1, hide: true, tremble: 0.004}, shadow: shw({monster: 1})},
-  }), ['heartbeat', 0, -3], null, 'Trên tường, cái bóng gầm lên, siết chặt hơn nữa'],
+  }), ['heartbeat', 0, -11], null, 'Trên tường, cái bóng gầm lên, siết chặt hơn nữa'],
   ['B06', 6, 'N01_xuong_moc_dem', 'G-VAT', (R, S) => ({
     ...NGU,
     cam: [[0, 2.8, 0.455, 0.585], [S.dur, 3.3, 0.45, 0.575]],
     ran: {saw: SAW, lamp: glow({op: 0.22}), dim: [[0, 0], [S.dur, 0.35]], snake: {paths: [TIGHT, SINK], pose: [[0, 0], [R(W('B06', 10)), 1]], len: 2.9, face: -1, mood: 'strain', tremble: [[0, 0.003], [R(W('B06', 10)), 0.005]]}},
-    sfx_extra: [sx('heartbeat', R(W('B06', 8)), -2)],
-  }), ['wood_creak', 0, -6], null, 'Sát vòng thân đè lên răng cưa: mỗi lần siết, hàng răng lút sâu thêm một chút, khung hình tối dần (không thấy da thịt bị cắt, không máu)'],
+    sfx_extra: [sx('heartbeat', R(W('B06', 8)), -11), sx('strain_rise', S.dur - 5, -16)], // tiếng căng dứt ngay TRƯỚC chữ "đứt", không che nó
+  }), ['wood_creak', 0, -15], null, 'Sát vòng thân đè lên răng cưa: mỗi lần siết, hàng răng lút sâu thêm một chút, khung hình tối dần (không thấy da thịt bị cắt, không máu)'],
   // ── B07 · khoảnh khắc nặng nhất phim
   ['B07', 0, 'N01_xuong_moc_dem', 'G-NGUOC', (R, S) => {
     const c = R(DUT);
@@ -229,9 +230,9 @@ const T = [
       ...NGU, ...WALL,
       cam: [[0, 1.1, 0.5, 0.42], [c, 1.0, 0.5, 0.44], [S.dur, 1.04, 0.5, 0.44]],
       ran: {saw: HID, snake: {paths: [TIGHT], len: 2.9, r: 0.032, face: -1, hide: true, tremble: [[0, 0.004], [c - 2, 0.005], [c - 1, 0]]}, shadow: shw({monster: 1, pieces: {at: c, every: 1.5, cuts: [0.16, ...CAT(TIGHT)], up: 0.25, slow: 1.9, crack: 9}})},
-      sfx_extra: [sx('metal_snap', c, -4)],
+      sfx_extra: [sx('low_boom', c, -14)],
     };
-  }, ['rope_strain', 0, -5], null, 'KHOẢNH KHẮC NẶNG NHẤT: vẫn chỉ là cái bóng trên tường. Những vạch sáng xé ngang thân bóng, đúng chữ "đứt" bóng con rắn vỡ thành nhiều khúc, bay chậm lên rồi rơi xuống; bóng cái cưa không hề nhúc nhích. Nhạc tắt hẳn từ chữ "đứt"'],
+  }, ['rope_snap_em', ['B07', 3], -8], null, 'KHOẢNH KHẮC NẶNG NHẤT: vẫn chỉ là cái bóng trên tường. Những vạch sáng xé ngang thân bóng, đúng chữ "đứt" bóng con rắn vỡ thành nhiều khúc, bay chậm lên rồi rơi xuống; bóng cái cưa không hề nhúc nhích. Nhạc tắt hẳn từ chữ "đứt"'],
   ['B07', 7, 'N01_xuong_moc_dem', 'G-TOAN', (R, S) => {
     const off = R(WE('B07', 8)) + 7;
     return {
@@ -241,7 +242,7 @@ const T = [
       ran: {saw: SAW, lamp: lamp({on: [[0, 1], [off, 1], [off + 6, 0]]}), shadow: sh({snake: false}), scales: {size: 0.03, from: [0.6, 0.33], land: [[0.62, 0.553], [0.47, 0.705], [0.7, 0.72]], at: -14, every: 5, dur: 40}},
       sfx_extra: [sx('whoosh_soft', off, -18)],
     };
-  }, null, null, 'Toàn cảnh lặng ngắt: chỉ còn cái cưa. Ba chiếc vảy xanh lả tả rơi xuống. Ngọn đèn dầu chao rồi tắt, tối hẳn — giữ im lặng hơn một giây'],
+  }, ['scales_fall', 25, -12], null, 'Toàn cảnh lặng ngắt: chỉ còn cái cưa. Ba chiếc vảy xanh lả tả rơi xuống. Ngọn đèn dầu chao rồi tắt, tối hẳn — giữ im lặng hơn một giây'],
   // ── B08 · cái cưa vẫn nằm im
   ['B08', 0, 'N03_xuong_moc_sang', 'G-TOAN', (R, S) => ({
     ...NGU,
@@ -259,52 +260,53 @@ const T = [
   ['B09', 0, 'N04_dong_co_chieu', 'G-TOAN', (R, S) => ({
     ...MANG,
     cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.18, 0.58, 0.58]],
-    layers: [{file: F('ngua_dung'), at: [0.62, 0.71], h: 0.24, bob: 'idle', z: 3}],
+    layers: [{file: F('ngua_dung'), at: [0.55, 0.69], h: 0.2, bob: 'idle', z: 3}],
   }), ['wind_soft', 0, -14], null, 'Đồng cỏ mênh mông lúc hoàng hôn, một con ngựa hoang đứng gặm cỏ. Chữ nhỏ trên đỉnh: "Chuyện kể trên mạng"'],
   ['B09', 9, 'N04_dong_co_chieu', 'G-VAT', (R, S) => ({
     ...MANG, bg_zoom: 1.6, bg_focus: [0.5, 0.8], bg_blur: 8,
-    cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.15, 0.5, 0.56]],
-    layers: [{file: F('chan_ngua_doi'), at: [0.5, 0.745], h: 0.56, bob: 'none', shadow: false, z: 3}],
-  }), ['flutter', 0, -10], null, 'Cận cái chân ngựa to như cột nhà, một con dơi bé tí bám gần móng (không máu)'],
+    cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.08, 0.56, 0.45]],
+    layers: [{file: F('chan_ngua_doi'), at: [0.52, 0.78], h: 0.8, bob: 'none', shadow: false, z: 3}],
+  }), ['bat_wings', 0, -8], null, 'Cận cái chân ngựa to như cột nhà, một con dơi bé tí bám gần móng (không máu)'],
   ['B09', 14, 'N04_dong_co_chieu', 'G-VAT', (R, S) => ({
     ...MANG, bg_zoom: 1.6, bg_focus: [0.5, 0.2], bg_blur: 12,
     cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.08, 0.5, 0.45]],
     layers: [{file: F('cai_thia'), at: [0.5, 0.5], h: 0.13, bob: 'float', shadow: false, z: 3, enter: 'pop', rotate: [[0, -8], [S.dur, 4]]}],
     math: {items: [{type: 'label', text: '1 thìa', at: [0.5, 0.6], size: 0.06, color: '#FFFFFF', bg: RED, from: R(W('B09', 16)), z: 40}]},
+    sfx_extra: [sx('metal_ting', 0, -16)],
   }), ['pop_soft', ['B09', 16], -8], '1 thìa', 'Một chiếc thìa sạch xoay giữa khung hình, chữ "1 thìa" — mất có chừng ấy'],
   ['B09', 19, 'N04_dong_co_chieu', 'G-THAP', (R, S) => ({
     ...MANG, bg_zoom: 1.25, bg_focus: [0.5, 0.7],
     cam: [[0, 1.05, 0.5, 0.5], [S.dur, 1.0, 0.5, 0.48]],
     layers: [
       {file: F('ngua_giat'), at: [0.58, 0.72], h: 0.36, bob: 'idle', z: 3},
-      {file: F('doi_len'), file_talk: F('doi_xuong'), alt_at: [2, 9, 16, 23, 30], path: [[0, 0.5, 0.62], [S.dur, -0.15, 0.14]], h: 0.06, bob: 'none', shadow: false, z: 6},
+      {file: F('doi_len'), file_talk: F('doi_xuong'), alt_at: [2, 9, 16, 23, 30], path: [[0, 0.46, 0.6], [S.dur, -0.12, 0.16]], h: 0.08, bob: 'none', shadow: false, z: 6},
     ],
-  }), ['flutter', 0, -8], null, 'Con dơi bay vút đi mất; con ngựa giật mình, trừng mắt nhìn xuống chân'],
+    sfx_extra: [sx('horse_snort', 8, -9)],
+  }), ['bat_wings', 0, -5], null, 'Con dơi bay vút đi mất; con ngựa giật mình, trừng mắt nhìn xuống chân'],
   ['B09', 24, 'N05_dong_co_dem', 'G-THAP', (R, S) => ({
     ...MANG, bg_scroll: 1.25,
     cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.08, 0.5, 0.52]],
     layers: [{file: F('ngua_phi_a'), file_talk: F('ngua_phi_b'), alt_at: Array.from({length: 8}, (_, i) => 4 + i * 8), at: [0.54, 0.715], h: 0.3, bob: 'gallop', z: 3}],
-    fx: [{kind: 'speed_lines', from: 0, dur: S.dur}, {kind: 'dust', at: [0.3, 0.71], from: 4, dur: 18}, {kind: 'dust', at: [0.3, 0.71], from: 22, dur: 18}],
-  }), ['horse_gallop', 0, -5], null, 'Đêm: con ngựa phi điên cuồng. Phía sau nó không có ai đuổi, trên lưng cũng không còn gì'],
+    fx: [{kind: 'speed_lines', from: 0, dur: S.dur}],
+  }), ['horse_gallop', 0, -9], null, 'Đêm: con ngựa phi điên cuồng. Phía sau nó không có ai đuổi, trên lưng cũng không còn gì'],
   ['B09', 31, 'N06_binh_minh_canh_cay', 'G-CAO', (R, S) => {
     const c = R(W('B09', 34)); // "sức"
     return {
-      ...MANG, bg_zoom: 1.75, bg_focus: [0.72, 0.72],
+      ...MANG, bg_zoom: 1.75, bg_focus: [0.72, 0.72], night: [[0, 0.5], [S.dur, 0.4]],
       cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.06, 0.5, 0.55]],
       layers: [
-        {file: F('ngua_kiet'), at: [0.52, 0.69], h: 0.24, bob: 'idle', z: 3, dark: [[0, 0.35], [S.dur, 0.55]], rotate: [[0, 0], [c, 4]], exit: 'none', exit_at: c + 2},
-        {file: F('ngua_nam'), at: [0.52, 0.7], h: 0.13, bob: 'none', z: 3, dark: [[0, 0.35], [S.dur, 0.55]], enter: 'none', enter_at: c + 2},
+        {file: F('ngua_kiet'), at: [0.5, 0.69], h: 0.24, bob: 'idle', z: 3, rotate: [[0, 0], [c, 4]], exit: 'none', exit_at: c + 2},
+        {file: F('ngua_nam'), at: [0.51, 0.7], h: 0.184, bob: 'none', z: 3, enter: 'none', enter_at: c + 2},
       ],
-      fx: [{kind: 'dust', at: [0.52, 0.7], from: c + 2, dur: 22}],
     };
-  }, ['soft_thud', ['B09', 34], -7], null, 'Trời rạng: con ngựa lảo đảo rồi từ từ nằm xuống cỏ, nhắm mắt; chỉ còn dáng tối trên nền nắng sớm'],
+  }, ['horse_down', ['B09', 34], -8], null, 'Trời rạng: con ngựa lảo đảo rồi từ từ nằm xuống cỏ, nhắm mắt; chỉ còn dáng tối trên nền nắng sớm'],
   // ── B10 · tên của hiệu ứng
   ['B10', 0, 'N06_binh_minh_canh_cay', 'G-CAO', (R, S) => ({
-    ...MANG,
+    ...MANG, night: [[0, 0.4], [S.dur, 0.18]],
     cam: [[0, 1.3, 0.6, 0.56], [S.dur, 1.0, 0.5, 0.5]],
     layers: [
-      {file: F('ngua_nam'), at: [0.66, 0.635], h: 0.045, bob: 'none', shadow: false, z: 3, dark: 0.35},
-      {file: F('doi_ngu'), at: [0.33, 0.42], h: 0.15, bob: 'none', shadow: false, z: 6, pivot: [0.5, 0], rotate: [[0, -3], [22, 3], [44, -3], [S.dur, 2]]},
+      {file: F('ngua_nam'), at: [0.62, 0.61], h: 0.05, bob: 'none', shadow: false, z: 3},
+      {file: F('doi_ngu'), at: [0.3, 0.358], h: 0.15, bob: 'none', shadow: false, z: 6, pivot: [0.5, 0], rotate: [[0, -3], [22, 3], [44, -3], [S.dur, 2]]},
     ],
   }), ['wind_soft', 0, -12], null, 'Máy lùi ra từ trên cao: đồng cỏ trống trơn, con ngựa bé xíu nằm giữa; ngay gần máy, con dơi treo ngược trên cành ngủ ngon — nó chẳng hề biết gì'],
   ['B10', 9, 'N04_dong_co_chieu', 'G-NGUOC', (R, S) => ({
@@ -316,8 +318,8 @@ const T = [
       {type: 'label', text: 'HIỆU ỨNG', at: [0.5, 0.344], size: 0.038, color: '#FFFFFF', bg: '#1B1410', from: R(W('B10', 13)), z: 40},
       {type: 'label', text: 'NGỰA HOANG', at: [0.5, 0.416], size: 0.052, color: '#FFFFFF', bg: RED, from: R(W('B10', 15)), z: 41},
     ]},
-    sfx_extra: [sx('low_boom', R(W('B10', 15)), -7)],
-  }), ['horse_gallop', 0, -16], 'HIỆU ỨNG NGỰA HOANG', 'Hai cái bóng đen trên nền trời cam: phía trên con ngựa phi không ngừng, phía dưới con rắn siết cái cưa — cùng một kiểu tự hại mình. Chữ lớn "HIỆU ỨNG NGỰA HOANG" bật lên giữa hai bóng'],
+    sfx_extra: [sx('low_boom', R(W('B10', 15)), -11)],
+  }), ['gallop_far', 0, -19], 'HIỆU ỨNG NGỰA HOANG', 'Hai cái bóng đen trên nền trời cam: phía trên con ngựa phi không ngừng, phía dưới con rắn siết cái cưa — cùng một kiểu tự hại mình. Chữ lớn "HIỆU ỨNG NGỰA HOANG" bật lên giữa hai bóng'],
   // ── B11 · ngoài đời
   ['B11', 0, 'P27_hem_sang_som', 'G-TOAN', (R, S) => {
     const A = [[0.2, 0.73], [0.5, 0.71], [0.81, 0.73]], H = [0.25, 0.33, 0.29];
@@ -344,29 +346,29 @@ const T = [
       {file: F('khung_thoai_cua'), path: [[0, 0.3, 0.56], [R(W('B11', 9)) + 4, 0.22, 0.38], [R(W('B11', 11)), 0.24, 0.4], [R(W('B11', 12)), 0.64, 0.66], [S.dur, 1.35, 0.62]], h: 0.14, scale: [[0, 0.2], [R(W('B11', 9)) + 4, 1]], rotate: [[0, 0], [R(W('B11', 11)), -6], [R(W('B11', 12)), 14]], bob: 'none', shadow: false, z: 6},
     ],
     ran: {z: 60, sparks: [{at: [0.6, 0.64], from: R(W('B11', 12)), n: 7, r: 0.08, color: '#DCE6EE'}]},
-    sfx_extra: [sx('metal_ting', R(W('B11', 12)), -10)],
-  }), ['notify_ting', 0, -8], null, 'Người đàn ông mở điện thoại: một tin nhắn bật ra — khung thoại bằng thép, mép dưới là răng cưa — bay sượt qua ngực anh'],
+    sfx_extra: [sx('saw_shing', R(W('B11', 12)), -12)],
+  }), ['notify_ting', 0, -10], null, 'Người đàn ông mở điện thoại: một tin nhắn bật ra — khung thoại bằng thép, mép dưới là răng cưa — bay sượt qua ngực anh'],
   ['B11', 13, 'P20_pho_hom_nay', 'G-THAP', (R, S) => {
     const c = R(W('B11', 15)); // "tạt"
     return {
-      bg_zoom: 1.6, bg_focus: [0.5, 1], bg_scroll: 0.7,
+      bg_zoom: 1.6, bg_focus: [0.5, 1], bg_pan: [[0, -0.187], [c, 0.05], [c + 4, 0.105], [c + 8, 0.142], [c + 13, 0.168], [S.dur, 0.187]],
       cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.08, 0.5, 0.52]],
       layers: [
         {file: F('xe_minh'), at: [0.34, 0.71], h: 0.29, bob: 'run', z: 3, rotate: [[0, 0], [c + 4, -9], [S.dur, -3]], pivot: [0.2, 1]},
         {file: F('xe_kia'), path: [[0, -0.4, 0.735], [c, 0.42, 0.74], [c + 9, 0.82, 0.725], [S.dur, 1.45, 0.7]], h: 0.29, bob: 'run', ease: 'linear', z: 6, rotate: [[c - 4, 0], [c + 3, 7], [c + 12, 0]]},
       ],
       fx: [{kind: 'shake', from: c + 3, dur: 10}, {kind: 'speed_lines', from: 0, dur: c + 8}],
-      sfx_extra: [sx('car_brake', c + 1, -8)],
+      sfx_extra: [sx('bike_cut', c - 9, -17), sx('car_brake', c + 1, -20)],
     };
-  }, ['engine_loop', 0, -10], null, 'Trên đường, một chiếc xe máy vọt từ sau lên, tạt ngang trước đầu xe anh; anh phanh gấp, giật mình'],
+  }, null, null, 'Trên đường, một chiếc xe máy vọt từ sau lên, tạt ngang trước đầu xe anh; anh phanh gấp, giật mình'],
   ['B11', 18, 'P20_pho_hom_nay', 'G-TOAN', (R, S) => ({
     bg_zoom: 1.6, bg_focus: [0.8, 1],
     cam: [[0, 1.06, 0.45, 0.5], [S.dur, 1.0, 0.5, 0.5]],
     layers: [
       {file: F('xe_minh_gian'), at: [0.3, 0.71], h: 0.29, bob: 'idle', z: 4},
-      {file: F('xe_kia'), path: [[0, 0.82, 0.47], [18, 1.2, 0.465]], h: 0.075, bob: 'none', ease: 'linear', shadow: false, z: 2},
+      {file: F('xe_kia'), path: [[0, 0.62, 0.478], [S.dur, 1.08, 0.47]], h: 0.085, bob: 'none', ease: 'linear', shadow: false, z: 2},
     ],
-  }), ['engine_away', 0, -12], null, 'Chiếc xe kia đã đi xa tít, mất hút. Chỉ còn anh đứng lại giữa đường, giơ nắm tay'],
+  }), ['engine_away', 0, -14], null, 'Chiếc xe kia đã đi xa tít, mất hút. Chỉ còn anh đứng lại giữa đường, giơ nắm tay'],
   ['B11', 21, 'N07_phong_ngu_tuong_trong', 'G-CAN', (R, S) => ({
     cam: [[0, 1.0, 0.5, 0.5], [S.dur, 1.12, 0.5, 0.44]],
     night: [[0, 0], [S.dur, 0.25]],
@@ -378,12 +380,14 @@ const T = [
     cam: [[0, 2.0, 0.68, 0.545], [S.dur, 2.3, vx[0], 0.565]],
     ran: {saw: SAW, lamp: glow(), snake: {paths: [LIE], len: 1.6, face: -1, head_rot: 12, mood: 'ouch', look: [[0, 0.75, 0.85]], scratch: {...SCR, at: -20}}, ruler: RUL},
     math: {items: [CM(), {type: 'check', wrong: true, at: [+(vx[0] + 0.1).toFixed(4), +(vx[1] + 0.05).toFixed(4)], size: 0.075, from: R(W('B12', 6)), z: 50}]},
+    music: 'low',
     sfx_extra: [sx('pop_soft', R(W('B12', 6)), -10)],
   }), ['night_crickets', 0, -18], null, 'Trở lại vết xước 2 cm và cây thước; đúng chữ "vết xước" một dấu ✗ đỏ hiện lên — không phải vì nó'],
   ['B12', 7, 'N01_xuong_moc_dem', 'G-THAP', (R, S) => ({
     cam: [[0, 2.95, 0.56, 0.235], [R(W('B12', 9)), 2.75, 0.56, 0.235], [R(W('B12', 12)), 1.0, 0.5, 0.5], [S.dur, 1.0, 0.5, 0.5]],
     ran: {saw: SAW, lamp: lamp(), snake: {paths: [LOOSE, TIGHT], pose: [[0, 0.5], [R(W('B12', 12)) + 4, 1]], len: 2.9, face: -1, mood: [[0, 'rage'], [R(W('B12', 12)), 'strain']], tremble: 0.003}, shadow: sh({monster: [[0, 1], [R(W('B12', 13)), 1], [R(W('B12', 14)) + 4, 0]]})},
-    sfx_extra: [sx('rope_strain', R(W('B12', 11)), -8)],
+    music: 'low',
+    sfx_extra: [sx('strain_rise', R(W('B12', 11)), -8)],
   }), ['low_boom', 0, -6], null, 'CÂU ĐÁNG KỂ LẠI, hình rõ nhất phim: bắt đầu từ cái đầu quái vật trên tường, rồi máy lùi ra — thấy ngọn đèn, thấy con rắn đang tự siết mình. Con quái vật chính là cái bóng của nó; nanh và mắt sáng tan đi, còn bóng cái cưa từ đầu tới cuối vẫn nằm im'],
   // ── B13 · đi tiếp → nối về khung 0
   ['B13', 0, 'P27_hem_sang_som', 'G-CAN', (R, S) => ({
@@ -392,6 +396,7 @@ const T = [
       {file: F('khung_thoai_cua'), path: [[0, 0.33, 0.6], [R(W('B13', 2)) - 6, 0.33, 0.6], [R(W('B13', 2)), 0.25, 0.74]], h: 0.09, rotate: [[R(W('B13', 2)) - 6, 0], [R(W('B13', 2)), 28]], bob: 'none', shadow: false, z: 2, exit: 'fade', exit_at: S.dur - 12},
       {file: F('nguoi_di'), path: [[0, 0.4, 0.75], [R(W('B13', 2)), 0.42, 0.745], [S.dur, 0.55, 0.66]], h: 0.36, scale: [[R(W('B13', 2)), 1], [S.dur, 0.72]], bob: 'walk', z: 4},
     ],
+    sfx_extra: [sx('iron_drop', R(W('B13', 2)), -9)],
   }), ['morning_street', 0, -14], null, 'Sáng hôm sau, vẫn con hẻm ấy: anh buông cái khung thoại răng cưa rơi lại phía sau, tay dán miếng băng nhỏ, mỉm cười đi tiếp về phía có nắng'],
   ['B13', 5, 'N01_xuong_moc_dem', 'G-VAT', (R, S) => {
     const t = R(W('B13', 8)); // "siết"
@@ -403,7 +408,7 @@ const T = [
         {type: 'label', text: 'ĐỪNG SIẾT', at: SC(c, 0.5, 0.185), size: +(0.052 / CAM0[0]).toFixed(4), color: '#FFFFFF', bg: '#1B1410', from: t, z: 40},
         {type: 'label', text: 'CÁI CƯA', at: SC(c, 0.5, 0.283), size: +(0.068 / CAM0[0]).toFixed(4), color: '#FFFFFF', bg: RED, from: R(W('B13', 9)), z: 41},
       ]},
-      sfx_extra: [sx('soft_chime', t, -12)],
+      sfx_extra: [sx('snake_slither', 0, -12), sx('soft_chime', t, -12)],
     };
   }, ['night_crickets', 0, -14], 'ĐỪNG SIẾT CÁI CƯA', 'Đúng góc máy của khung 0: vẫn vết xước nhỏ ấy, nhưng lần này con rắn không ngoái lại, mặt nhẹ nhõm trườn đi về phía cửa. Chữ lớn "ĐỪNG SIẾT CÁI CƯA". Cái cưa nằm lại một mình — xem lại thì nối thẳng vào khung 0'],
 ];

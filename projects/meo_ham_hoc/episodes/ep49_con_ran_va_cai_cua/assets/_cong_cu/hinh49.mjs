@@ -3,7 +3,7 @@
 // Mỗi điểm: [x, y, z] theo thứ tự ĐUÔI → ĐẦU; z = đoạn ngay sau điểm đó nằm trước (1) hay sau (0) lưỡi cưa.
 export const SAW = {at: [0.58, 0.64], w: 0.68};          // giữa cạnh dưới lưỡi cưa; cưa đứng yên một chỗ suốt phim
 export const FLOOR = 0.585;                               // vạch chân tường trên nền N01/N03 (đo lại trên ảnh thật)
-export const LAMP = {at: [0.8, 0.735], h: 0.115};         // đèn dầu đặt dưới sàn, trước cưa
+export const LAMP = {at: [0.84, 0.772], h: 0.115};        // đèn dầu đặt dưới sàn, trước cưa (lệch phải và gần máy hơn điểm chiếu để khỏi chạm phụ đề, khỏi trông như đang đỡ cưa)
 export const LIGHT = [0.8, 0.735 - 0.071];                // ngọn lửa = điểm chiếu bóng lên tường
 const X0 = 0.24, X1 = 0.92, W = 1080, H = 1920;
 export const top = (x) => 0.64 - (0.0861 + ((0.0478 - 0.0861) * (x - X0)) / (X1 - X0)); // chân răng cưa
