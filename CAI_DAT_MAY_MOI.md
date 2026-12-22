@@ -9,7 +9,7 @@
 >
 > File này chỉ chứa phần dùng chung của cả xưởng: công cụ, quy trình, skill, git. Luật riêng từng kênh nằm sẵn trong kho git (`projects/<mã>/rules.md`, `project.json`); không chép vào đây.
 >
-> Soạn ngày 2026-12-22, theo máy đang chạy tốt: Windows 11 Pro, Node 24.19, Git 2.55, uv 0.13.10, ffmpeg 9.1, yt-dlp 2026.11.23, Claude Code 2.1.349, Remotion 4.0.542.
+> Soạn ngày 2026-12-22, theo máy đang chạy tốt: Windows 11 Pro, Node 24.19, Git 2.55, uv 0.13.10, ffmpeg 9.1, yt-dlp 2026.11.23, Claude Code 2.1.355 (cần ≥ 2.1.354 để có Opus 5.6), Remotion 4.0.542.
 
 **Kho git của xưởng (riêng tư):** `https://github.com/hongquansp/xuong-phim.git`
 
