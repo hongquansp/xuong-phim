@@ -4,13 +4,13 @@ file: 04_youtube_seo
 gate: G5
 gate_status: approved       # draft | review | approved | changes_requested
 approved_by: Chủ kênh
-approved_at: 2026-11-29
-gate_notes: "Duyệt theo ủy quyền toàn tập của chủ kênh (2026-11-29): \"Làm video dài 12 ngày đêm 1972, ủy quyền toàn bộ (do tôi nhầm lẫn, ý tôii chính là trận Điện biên phủ trên không đó)\" — Claude ghi. Chọn tiêu đề 1 + thumbnail 1 theo đề xuất; Claude đã sửa câu dẫn lời Hồ Chí Minh (ghi rõ nguồn hồi ức Phùng Thế Tài) và cụm 'nhiều sử gia nhận xét'. Chapters khớp bản cuối v2."
+approved_at: 2026-12-17
+gate_notes: "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-17): \"Duyệt G5, chọn ảnh 1\" — trả lời câu hỏi \"Anh/chị có duyệt G5 ảnh bìa mới của ep06 (file 04_youtube_seo.md, 3 ảnh thumb_1–3) không, và chọn ảnh nào làm ảnh chính (tôi đề xuất ảnh 1, hoặc đưa cả 3 vào Thử nghiệm và so sánh)?\" → ảnh bìa chính: renders/thumbs/thumb_1.jpg (HẠ GỤC / PHÁO ĐÀI BAY). Trả về review 2026-12-17: làm lại 3 ảnh bìa theo rules.md 6.6 (ảnh cũ 1,3% bấm trên 2.001 lần hiện), theo yêu cầu chủ kênh 17/12: \"Làm ảnh bìa ep06 và Short 12 ngày đêm trước\". Tiêu đề, mô tả, tags không đổi. Lần duyệt trước (2026-11-29): Duyệt theo ủy quyền toàn tập của chủ kênh (2026-11-29): \"Làm video dài 12 ngày đêm 1972, ủy quyền toàn bộ (do tôi nhầm lẫn, ý tôii chính là trận Điện biên phủ trên không đó)\" — Claude ghi. Chọn tiêu đề 1 + thumbnail 1 theo đề xuất; Claude đã sửa câu dẫn lời Hồ Chí Minh (ghi rõ nguồn hồi ức Phùng Thế Tài) và cụm 'nhiều sử gia nhận xét'. Chapters khớp bản cuối v2."
 produced_by: Antigravity (skill 06)
 model: Gemini 4 Carbon (High)
 chosen_title: 1             # 1 | 2 | 3 — chủ kênh chọn khi duyệt
-chosen_thumbnail: 1         # 1 | 2 | 3
-updated: 2026-11-29
+chosen_thumbnail: 1         # 1 | 2 | 3 — chủ kênh chọn 2026-12-17
+updated: 2026-12-17
 ---
 
 # Gói xuất bản YouTube — ep06_dien_bien_phu_tren_khong
@@ -45,70 +45,43 @@ updated: 2026-11-29
 ```
 - Số ký tự: **54** · Từ khóa ở nửa đầu: **có** (ký tự 1–24/54) · Rủi ro: Trung bình nhẹ — cực kỳ hút nhóm khán giả tò mò kỹ thuật quân sự và đúng nguyên văn kịch bản (`B24`: vệt nhiễu dày đặc tố cáo vị trí B-52), nhưng phạm vi tiêu đề hẹp hơn toàn bộ câu chuyện ngoại giao Paris và mất mát của Hà Nội.
 
-**Đề xuất:** **Phương án 1** đi cặp với **Thumbnail 1** vì đây là video dài 16:9 đầu tiên của kênh, đăng trước dịp kỷ niệm 18–29/12: tiêu đề đánh trúng nghịch lý chiến lược lớn nhất của toàn tập (vừa chứa từ khóa chính `Điện Biên Phủ trên không` ở đầu câu, vừa có `B-52`), còn Thumbnail 1 trả lời nửa câu hỏi bằng góc nhìn "6 NĂM CHUẨN BỊ" mà không lặp bất kỳ từ nào. · **Kế hoạch thử A/B:** Nếu kênh bật tính năng *Thử nghiệm & so sánh*, chạy thử **Cặp A (Tiêu đề 1 + Thumbnail 1)** đối đầu **Cặp B (Tiêu đề 3 + Thumbnail 3)** trong 48–72 giờ đầu để đo xem khán giả trang chủ phản hồi mạnh hơn với nghịch lý chiến lược hay nghịch lý kỹ thuật radar; nếu lưu lượng tìm kiếm dịp 18–29/12 chiếm ưu thế, có thể thử thêm **Tiêu đề 2 + Thumbnail 2**.
+**Đề xuất:** **Phương án 1** (đã đăng, giữ nguyên; ảnh bìa làm lại ngày 17/12, xem mục 3). Lý do chọn lúc đầu: đây là video dài 16:9 đầu tiên của kênh, đăng trước dịp kỷ niệm 18–29/12: tiêu đề đánh trúng nghịch lý chiến lược lớn nhất của toàn tập (vừa chứa từ khóa chính `Điện Biên Phủ trên không` ở đầu câu, vừa có `B-52`), còn Thumbnail 1 trả lời nửa câu hỏi bằng góc nhìn "6 NĂM CHUẨN BỊ" mà không lặp bất kỳ từ nào. · **Kế hoạch thử A/B:** Nếu kênh bật tính năng *Thử nghiệm & so sánh*, chạy thử **Cặp A (Tiêu đề 1 + Thumbnail 1)** đối đầu **Cặp B (Tiêu đề 3 + Thumbnail 3)** trong 48–72 giờ đầu để đo xem khán giả trang chủ phản hồi mạnh hơn với nghịch lý chiến lược hay nghịch lý kỹ thuật radar; nếu lưu lượng tìm kiếm dịp 18–29/12 chiếm ưu thế, có thể thử thêm **Tiêu đề 2 + Thumbnail 2**.
 
-## 3. Ba ý tưởng thumbnail
+## 3. Ba ý tưởng thumbnail (làm lại 2026-12-17)
 
-### Thumbnail 1 (đi cặp với tiêu đề 1 — Đề xuất chính)
+> **Vì sao làm lại:** ảnh bìa cũ ("6 NĂM CHUẨN BỊ" trên nền đêm xanh đậm, nhiều máy bay nhỏ, chữ giữa khung) được YouTube đưa ra 2.001 lần mà chỉ 1,3% bấm (báo cáo 14/12). Ba ảnh mới theo `rules.md` mục 6.6: **một chủ thể lớn, sáng**, chữ to ≤ 5 từ đặt một bên, không lặp chữ của tiêu đề. Đúng dịp 18–29/12 (54 năm 12 ngày đêm) YouTube sẽ đưa video ra nhiều hơn. Nền vẽ mới bằng Codex (ChatGPT), cùng phong cách tranh Đông Hồ của video, máy bay không phù hiệu, không cờ, không người thật. Ảnh dựng: `renders/thumbs/thumb_1.jpg` … `thumb_3.jpg` (1280×720).
+>
+> **Cách dùng đề xuất:** đưa cả 3 ảnh vào *Thử nghiệm & so sánh* của YouTube Studio (video → Ảnh thu nhỏ → Thử nghiệm), để YouTube tự chọn ảnh được bấm nhiều nhất. Không dùng được thì chọn ảnh 1.
+
+### Thumbnail 1 (đề xuất chính)
 ```yt-thumb-text
-6 NĂM CHUẨN BỊ
+HẠ GỤC
+PHÁO ĐÀI BAY
 ```
-- **Chủ thể & cảm xúc:** Một chiếc máy bay ném bom chiến lược B-52 tám động cơ khổng lồ màu xám thép – bụng tím than (chiếm ~45–50% khung hình, không cờ, không ký hiệu, không người thật) bay nghiêng trên bầu trời đêm Hà Nội giữa những chùm đèn pha và vệt đạn phòng không chấm hoa văn dân gian vút lên từ dưới mái ngói phố cổ — gợi cảm giác áp lực nghẹt thở nhưng Hà Nội đã sẵn sàng đón đánh.
-- **Bố cục** (vị trí chữ, chủ thể; tránh góc dưới phải — nơi hiện thời lượng): Khổ ngang 16:9 (`1280×720`). Cụm chữ `6 NĂM CHUẨN BỊ` (4 từ, chia 2 dòng `6 NĂM` / `CHUẨN BỊ`) đặt ở góc 1/3 trên bên trái trên vùng trời xanh chàm thoáng; thân máy bay B-52 chiếm vùng 1/3 phải – giữa khung hướng từ phải sang trái; dải mái ngói Hà Nội và chùm đèn pha nằm ở 1/3 dưới trái – giữa; góc dưới phải để trống trên nền trời/mái tối cho nhãn thời lượng `6:16`.
-- **Màu & tương phản:** Ba màu chủ đạo tương phản mạnh ở cỡ nhỏ `168×94 px`: nền trời đêm **xanh chàm thẫm**, chủ thể B-52 **xám thép sáng viền nâu đen** cắt qua luồng đèn pha **vàng hòe**, chữ tiếng Việt màu **vàng hòe / trắng ngà** bọc viền nâu đen dày và đổ bóng cứng, điểm vệt lửa phòng không **đỏ son trầm**.
-- **Phác thảo:**
-  ```
-  +--------------------------------------------------+
-  |  [ 6 NĂM      ]            _.-==-._              |
-  |  [ CHUẨN BỊ   ]       _.-~  B-52   ~-._          |
-  |                      <=====(xám thép)===>        |
-  |      \   |   /          (không phù hiệu)         |
-  |    đèn pha & đạn chấm hoa văn                    |
-  |  /\_/\_/\_ mái ngói phố cổ Hà Nội đêm   [06:16]  |
-  +--------------------------------------------------+
-  ```
-- **Prompt nền/chủ thể (Nano Banana 2 — không có chữ):**
-  `Wide 16:9 composition over night Hanoi: a single large stylized eight-engine strategic bomber in steel-grey with dark-purple underside occupying the upper-right half of the frame, completely unmarked with no insignia, no flags, and no tail numbers, flying high through crossing pagoda-yellow searchlight beams and muted vermilion dotted folk-art anti-aircraft tracer arcs rising from dark old Hanoi tiled rooftops along the lower-left horizon; keep the upper-left sky area open and calm dark indigo for later title placement, and keep the bottom-right corner dark and uncluttered. Flat 2D vector illustration inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with one cel-shade layer, subtle speckled paper grain, solemn dramatic contrast, no real people, no flags, no text, no letters, no numbers, no watermark, no logo.`
+- **Chủ thể & cảm xúc:** một chiếc B-52 tám động cơ khổng lồ (không phù hiệu) vỡ đôi trong quả cầu lửa vàng cam, vệt tên lửa trắng từ dưới bắn lên trúng cánh; cả bầu trời cam rực, dải mái ngói Hà Nội ở mép dưới. Cảm xúc: choáng, hả hê.
+- **Khớp với video:** chương "Pháo đài bay" (B11–B13) và các cảnh bắn rơi B-52 (B22, B29). Tiêu đề hỏi "đưa B-52 đi ép, sao Mỹ rút quân?"; ảnh trả lời một nửa: B-52 bị hạ.
+- **Bố cục:** chữ bên trái, máy bay chiếm 60% bên phải; góc dưới phải là mái nhà thấp, nhãn thời lượng không che gì.
+- **Nền:** `assets/thumbnails/bg_b52_chay.png`.
 
-### Thumbnail 2 (đi cặp với tiêu đề 2)
+### Thumbnail 2
 ```yt-thumb-text
-SỐ LIỆU HAI PHÍA
+VẠCH NHIỄU
+TÌM THÙ
 ```
-- **Chủ thể & cảm xúc:** Chiếc máy bay B-52 tám động cơ xám thép (chiếm ~45% khung, không cờ, không ký hiệu, không người thật) bay ngang bầu trời đêm Hà Nội được chia hai mảng sáng – tối đối xứng tinh tế (nửa dưới là bóng mái ngói Hà Nội trầm mặc dưới ánh đèn pha, nửa trên là đội hình B-52 giữa mây cuộn Đông Hồ), gợi sắc thái phim tài liệu lịch sử khách quan, minh bạch.
-- **Bố cục** (vị trí chữ, chủ thể; tránh góc dưới phải — nơi hiện thời lượng): Khổ ngang 16:9 (`1280×720`). Chữ `SỐ LIỆU HAI PHÍA` (4 từ, ngắt 2 dòng `SỐ LIỆU` / `HAI PHÍA`) đặt gọn ở 1/3 trên bên trái; chủ thể chiếc B-52 lớn đặt ở 1/3 phải – trung tâm hướng chéo lên; chân trời mái ngói phố cổ Hà Nội và vệt đèn pha đặt thấp ở đáy trái – giữa; chừa trống hoàn toàn góc dưới phải.
-- **Màu & tương phản:** Nền trời **xanh chàm sẫm**, thân B-52 **xám thép sáng** nổi rõ trước vầng sáng đèn pha **vàng hòe** và mây xoắn **đỏ son trầm**; chữ trắng ngà – vàng hòe viền đen đậm đọc rõ trên điện thoại.
-- **Phác thảo:**
-  ```
-  +--------------------------------------------------+
-  |  [ SỐ LIỆU  ]               _.-==-._             |
-  |  [ HAI PHÍA ]          _.-~   B-52  ~-._         |
-  |                       <===(xám thép)====>        |
-  |         /      /       mây cuộn Đông Hồ          |
-  |  /\_/\_/\_ mái ngói Hà Nội đêm          [06:16]  |
-  +--------------------------------------------------+
-  ```
-- **Prompt nền/chủ thể (Nano Banana 2 — không có chữ):**
-  `Wide 16:9 documentary-style folk-art scene over Hanoi at night: one prominent stylized eight-engine long-winged bomber in matte steel-grey and dark purple positioned on the center-right against a deep indigo sky with stylized spiral clouds and warm pagoda-yellow searchlight beams rising from quiet dark tiled rooftops of old Hanoi below; leave clean dark indigo negative space in the upper-left third and keep the bottom-right corner dark and empty. Flat 2D vector art inspired by Vietnamese Dong Ho woodblock prints, bold uneven dark-brown ink outlines, flat matte colors with single cel-shading, warm paper grain texture, solemn balanced mood, no aircraft markings, no roundels, no flags, no people, no text, no letters, no numbers, no watermark, no logo.`
+- **Chủ thể & cảm xúc:** quả tên lửa trắng lớn rời bệ, lửa vàng trắng và khói cuộn chiếm nửa trái; phía xa, chiếc B-52 bị hai luồng đèn pha bắt giữa các vệt nhiễu. Cảm xúc: hồi hộp, tò mò "làm sao bắn trúng trong nhiễu?".
+- **Khớp với video:** B24 "chính vệt nhiễu dày đặc ấy lại tố cáo vị trí B-52 … vạch nhiễu tìm thù".
+- **Bố cục:** chữ bên phải, dưới chiếc B-52; tên lửa bên trái.
+- **Nền:** `assets/thumbnails/bg_ten_lua.png`.
 
-### Thumbnail 3 (đi cặp với tiêu đề 3)
+### Thumbnail 3
 ```yt-thumb-text
-KHÓA MỤC TIÊU
+VẪN NẰM
+GIỮA PHỐ
 ```
-- **Chủ thể & cảm xúc:** Hình bóng chiếc máy bay B-52 xám thép trên bầu trời đêm Hà Nội nằm gọn trong vòng tròn tâm ngắm đỏ son giữa những dải nhiễu trắng ngà chằng chịt trên nền đêm xanh chàm, phía dưới thấp thoáng bóng mái ngói Hà Nội (chiếm ~50% khung, không cờ, không ký hiệu, không người thật) — kích hoạt trực diện câu hỏi "làm sao khóa trúng mục tiêu khi màn nhiễu phủ trắng?".
-- **Bố cục** (vị trí chữ, chủ thể; tránh góc dưới phải — nơi hiện thời lượng): Khổ ngang 16:9 (`1280×720`). Chữ `KHÓA MỤC TIÊU` (3 từ, 2 dòng `KHÓA` / `MỤC TIÊU`) đặt ở 1/3 trên bên trái; vòng tâm ngắm đỏ son bao quanh bóng B-52 nằm ở giao điểm 1/3 bên phải; dải mái ngói Hà Nội đêm neo ở cạnh dưới trái – giữa; góc dưới phải giữ tối và trống.
-- **Màu & tương phản:** Ba màu chính: nền **xanh chàm đen**, dải nhiễu **trắng ngà** cắt ngang thân B-52 **xám thép**, vòng ngắm **đỏ son** tạo điểm hút mắt tức thì; chữ **vàng hòe** viền đen dày.
-- **Phác thảo:**
-  ```
-  +--------------------------------------------------+
-  |  [ KHÓA     ]              .---.                 |
-  |  [ MỤC TIÊU ]         ~~~ ( B-52 ) ~~~ vệt nhiễu |
-  |                            '---'  tâm ngắm đỏ    |
-  |                                                  |
-  |  /\_/\_/\_ mái ngói Hà Nội đêm          [06:16]  |
-  +--------------------------------------------------+
-  ```
-- **Prompt nền/chủ thể (Nano Banana 2 — không có chữ):**
-  `Wide 16:9 high-contrast night sky over Hanoi rooftops: on the right side, a stylized unmarked steel-grey eight-engine bomber flying through dense white-ivory horizontal jamming streaks, framed by a clean geometric vermilion-red circular crosshair reticle (pure lines only, no numbers or letters); dark silhouettes of old Hanoi tiled roofs along the lower-left edge; deep indigo sky with open dark space in the upper-left third and an uncluttered dark bottom-right corner. Flat 2D vector illustration inspired by Vietnamese Dong Ho woodblock folk prints, thick dark-brown brush outlines, flat matte palette of deep indigo, vermilion red, shell-white and pagoda-yellow, speckled paper grain, no aircraft insignia, no flags, no people, no text, no letters, no numbers, no watermark, no logo.`
+- **Chủ thể & cảm xúc:** cụm khung và bánh đáp gỉ sét của chiếc B-52 nhô lên giữa một cái hồ nhỏ, quanh là nhà ống, cây hoa, trời xanh, giữa ban ngày. Cảm xúc: lạ, "cái này có thật à?".
+- **Khớp với video:** B29 "một chiếc B-52 bị bắn rơi giữa nội thành, xuống hồ Hữu Tiệp … Xác nó vẫn nằm đó đến hôm nay"; B48. Vẽ đúng thứ còn trong hồ (khung, bánh đáp), không vẽ cả chiếc máy bay nguyên vẹn.
+- **Bố cục:** chữ bên trái trên nền trời và nước; xác máy bay chiếm 55% bên phải.
+- **Nền:** `assets/thumbnails/bg_xac_ho.png`.
 
 ## 4. Mô tả (dán nguyên khối lên YouTube)
 

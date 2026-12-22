@@ -274,6 +274,480 @@
         "NO_LINK_OTHER": 0
       },
       "retention": []
+    },
+    {
+      "taken_at": "2026-12-05T14:16+07:00",
+      "age_hours": 139.3,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-04"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-07T14:11+07:00",
+      "age_hours": 187.2,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-06"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-07T19:33+07:00",
+      "age_hours": 192.5,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-07"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-09T22:15+07:00",
+      "age_hours": 243.2,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-09"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-11T18:33+07:00",
+      "age_hours": 287.6,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-11"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T01:44+07:00",
+      "age_hours": 294.7,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-11"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T11:34+07:00",
+      "age_hours": 304.6,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-11"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T11:38+07:00",
+      "age_hours": 304.6,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-11"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T16:13+07:00",
+      "age_hours": 309.2,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-12"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-14T13:15+07:00",
+      "age_hours": 354.3,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-13"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-17T09:53+07:00",
+      "age_hours": 422.9,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-16"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-17T14:59+07:00",
+      "age_hours": 428.0,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-16"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    }
+  ],
+  "stayed": [
+    {
+      "at": "2026-12-14T19:07+07:00",
+      "percent": 71.4
     }
   ]
 }

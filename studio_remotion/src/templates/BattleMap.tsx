@@ -1,7 +1,8 @@
 import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Backdrop, assetSrc, isAvailable} from '../components';
-import {pArr, pBool, pStr} from '../lib/props';
+import {tr} from '../lib/i18n';
+import {pArr, pBool, pNum, pStr} from '../lib/props';
 import {theme, unit} from '../lib/theme';
 import type {TemplateProps} from '../lib/types';
 
@@ -16,11 +17,21 @@ import type {TemplateProps} from '../lib/types';
  *   places[]: {text, at: [x,y], from?}  — nhãn địa danh (chữ do Remotion vẽ, đúng dấu tiếng Việt)
  *   title?: chú thích trên cùng · legend? (mặc định true) · legend_ta?, legend_dich? (vd "Quân Lý", "Quân Tống")
  *   note? (mặc định "Sơ đồ minh họa, không theo tỉ lệ") · legend_pos? (tl | tr | bl | br — mặc định tl, đổi khi góc đó có địa danh)
+ *   safe_top? (0–0,3, tỉ lệ chiều cao khung — mép trên của tiêu đề và chú giải góc trên; Shorts mới đặt 0,09 để tránh dải giao diện 8% trên.
+ *     Không đặt = như cũ, 40 đơn vị — thêm từ ep13 Mèo Ham Học, tập cũ dựng lại không đổi)
  * Màu theo quy ước sách giáo khoa: quân ta đỏ, quân địch xanh.
+ * Thêm 2026-12-16 (ep34 Mèo Ham Học — đoàn giải người lên biên giới), tập cũ không dùng nên không đổi:
+ *   arrows[].dash? true → thân mũi tên nét đứt (đường dự định đi) · arrows[].fade? [khung, số khung, độ mờ cuối = 0,3] mờ dần
+ *   dots[]:    {side, path: [[khung, x, y], …] (trượt mượt giữa các mốc), r? (px ở cạnh ngắn 1080, mặc định 22), pulse? (mặc định true:
+ *               vòng sáng lan ra), from? (khung hiện), fade? [khung, số khung] (tắt dần)} — một đoàn quân di chuyển như chấm trên bản đồ
+ *   borders[]: {pts: [[x,y],…] (≥ 2 điểm, nối mượt), color? 'ta' | 'dich' | mã màu (mặc định 'ta'), dash? (mặc định true),
+ *               blink? (chu kỳ nháy, khung; 0 = không nháy), blink_until? (khung thôi nháy, đứng yên), from?, width?} — vạch biên giới
  */
 const COLORS = {ta: '#D7261E', dich: '#1F5FBF', ink: '#2B1A0E', paper: 'rgba(244,235,217,0.94)', star: '#FFD23F'};
 type Pt = [number, number];
-type Arrow = {side?: string; pts?: Pt[]; from?: number; dur?: number; width?: number; label?: string; label_at?: Pt};
+type Arrow = {side?: string; pts?: Pt[]; from?: number; dur?: number; width?: number; label?: string; label_at?: Pt; dash?: boolean; fade?: number[]};
+type Dot = {side?: string; path?: number[][]; r?: number; pulse?: boolean; from?: number; fade?: number[]};
+type Border = {pts?: Pt[]; color?: string; dash?: boolean; blink?: number; blink_until?: number; from?: number; width?: number};
 type Mark = {kind?: string; at?: Pt; from?: number; label?: string; r?: number; angle?: number};
 type Place = {text?: string; at?: Pt; from?: number};
 
@@ -80,11 +91,36 @@ export const BattleMap: React.FC<TemplateProps> = ({scene, sb}) => {
   const arrows = pArr<Arrow>(p, 'arrows').filter((a) => Array.isArray(a.pts) && a.pts.length >= 2 && a.pts.every(okPt));
   const marks = pArr<Mark>(p, 'marks').filter((m) => okPt(m.at));
   const places = pArr<Place>(p, 'places').filter((m) => okPt(m.at) && m.text);
+  const dots = pArr<Dot>(p, 'dots').filter((d) => Array.isArray(d.path) && d.path.length >= 1 && d.path.every((k) => Array.isArray(k) && k.length >= 3 && k.every((v) => typeof v === 'number')));
+  const borders = pArr<Border>(p, 'borders').filter((b) => Array.isArray(b.pts) && b.pts.length >= 2 && b.pts.every(okPt));
+  const fadeOut = (fd: number[] | undefined, end = 0) =>
+    Array.isArray(fd) && fd.length >= 2 ? interpolate(f, [fd[0], fd[0] + Math.max(1, fd[1])], [1, fd.length >= 3 ? fd[2] : end], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
+  const sideCol = (c?: string) => (c === 'dich' ? COLORS.dich : !c || c === 'ta' ? COLORS.ta : c);
+  /** Vị trí chấm theo các mốc [khung, x, y] */
+  const dotAt = (path: number[][]): Pt => {
+    const ks = [...path].sort((a, b) => a[0] - b[0]);
+    if (f <= ks[0][0]) return [ks[0][1], ks[0][2]];
+    const last = ks[ks.length - 1];
+    if (f >= last[0]) return [last[1], last[2]];
+    for (let k = 0; k < ks.length - 1; k++) {
+      const a = ks[k], b = ks[k + 1];
+      if (f >= a[0] && f <= b[0]) {
+        const t = interpolate(f, [a[0], Math.max(a[0] + 1, b[0])], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)});
+        return [a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+      }
+    }
+    return [last[1], last[2]];
+  };
   const title = pStr(p, 'title');
-  const note = pStr(p, 'note', 'Sơ đồ minh họa, không theo tỉ lệ');
+  const note = pStr(p, 'note', tr(sb, 'map_note'));
   const legend = pBool(p, 'legend', true);
+  // Chú giải chỉ liệt kê phe có mũi tên trên sơ đồ (sơ đồ không mũi tên → hộp chỉ còn dòng ghi chú) — thêm từ ep11
+  const legendRows = ([['ta', pStr(p, 'legend_ta', tr(sb, 'legend_ta'))], ['dich', pStr(p, 'legend_dich', tr(sb, 'legend_dich'))]] as const)
+    .filter(([side]) => arrows.some((a) => (a.side === 'dich' ? 'dich' : 'ta') === side));
   const lp = pStr(p, 'legend_pos', 'tl') ?? 'tl';
-  const legendPos: React.CSSProperties = {[lp.includes('b') ? 'bottom' : 'top']: (lp.includes('b') ? 60 : 40) * u, [lp.includes('r') ? 'right' : 'left']: 44 * u};
+  const safeTop = Math.min(0.3, Math.max(0, pNum(p, 'safe_top', 0) ?? 0));
+  const topPx = safeTop > 0 ? safeTop * sb.height : 40 * u;
+  const legendPos: React.CSSProperties = {[lp.includes('b') ? 'bottom' : 'top']: lp.includes('b') ? 60 * u : topPx, [lp.includes('r') ? 'right' : 'left']: 44 * u};
 
   const pill = (text: string, at: Pt, s: number, key: string, size = 30) => (
     <div
@@ -104,6 +140,22 @@ export const BattleMap: React.FC<TemplateProps> = ({scene, sb}) => {
       <AbsoluteFill style={{transform: `scale(${zoom})`}}>
         {isAvailable(sb, scene.asset.file) ? <Img src={assetSrc(scene.asset.file)} style={{width: '100%', height: '100%', objectFit: 'cover'}} /> : <Backdrop />}
         <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>
+          {borders.map((b, i) => {
+            if (f < (b.from ?? 0)) return null;
+            const poly = smooth(b.pts as Pt[]).map(X);
+            const d = poly.map((v, k) => `${k ? 'L' : 'M'}${v[0].toFixed(1)},${v[1].toFixed(1)}`).join(' ');
+            const w = (b.width ?? 12) * u;
+            const period = Math.max(0, b.blink ?? 0);
+            const blinking = period > 0 && (b.blink_until === undefined || f < b.blink_until);
+            const op = blinking ? 0.3 + 0.7 * (0.5 + 0.5 * Math.cos((2 * Math.PI * (f - (b.from ?? 0))) / period)) : 1;
+            const dash = b.dash === false ? undefined : `${w * 1.6} ${w * 2.2}`;
+            return (
+              <g key={`bd${i}`} opacity={op}>
+                <path d={d} fill="none" stroke={COLORS.ink} strokeWidth={w + 8 * u} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
+                <path d={d} fill="none" stroke={sideCol(b.color)} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
+              </g>
+            );
+          })}
           {marks.filter((m) => m.kind === 'siege').map((m, i) => {
             const s = interpolate(f, [m.from ?? 0, (m.from ?? 0) + 36], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
             const [cx, cy] = X(m.at as Pt), r = (m.r ?? 0.08) * W, c = 2 * Math.PI * r;
@@ -127,11 +179,29 @@ export const BattleMap: React.FC<TemplateProps> = ({scene, sb}) => {
             const d = (q: Pt[]) => q.map((v, k) => `${k ? 'L' : 'M'}${v[0].toFixed(1)},${v[1].toFixed(1)}`).join(' ');
             const hx = (dx: number, dy: number) => [tip[0] + dx * Math.cos(ang) - dy * Math.sin(ang), tip[1] + dx * Math.sin(ang) + dy * Math.cos(ang)].map((v) => v.toFixed(1)).join(',');
             const headPts = `${hx(0, 0)} ${hx(-head, head * 0.62)} ${hx(-head, -head * 0.62)}`;
+            const dash = a.dash ? `${w * 1.5} ${w * 1.9}` : undefined; // đường dự định đi (ep34)
             return (
-              <g key={`ar${i}`}>
-                <path d={d(body)} fill="none" stroke={COLORS.ink} strokeWidth={w + 9 * u} strokeLinecap="round" strokeLinejoin="round" />
-                <path d={d(body)} fill="none" stroke={col} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />
+              <g key={`ar${i}`} opacity={fadeOut(a.fade, 0.3)}>
+                <path d={d(body)} fill="none" stroke={COLORS.ink} strokeWidth={w + 9 * u} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
+                <path d={d(body)} fill="none" stroke={col} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
                 <polygon points={headPts} fill={col} stroke={COLORS.ink} strokeWidth={5 * u} strokeLinejoin="round" />
+              </g>
+            );
+          })}
+          {dots.map((dt, i) => {
+            if (f < (dt.from ?? 0)) return null;
+            const [cx, cy] = X(dotAt(dt.path as number[][]));
+            const r = (dt.r ?? 22) * u;
+            const op = fadeOut(dt.fade);
+            if (op <= 0.01) return null;
+            const col = sideCol(dt.side);
+            const ph = ((f - (dt.from ?? 0)) % 36) / 36; // vòng sáng lan ra mỗi 1,2 giây
+            return (
+              <g key={`dt${i}`} opacity={op}>
+                {dt.pulse !== false && <circle cx={cx} cy={cy} r={r * (1 + 1.6 * ph)} fill="none" stroke={col} strokeWidth={6 * u} opacity={0.85 * (1 - ph)} />}
+                <circle cx={cx} cy={cy} r={r + 5 * u} fill={COLORS.ink} />
+                <circle cx={cx} cy={cy} r={r} fill={col} />
+                <circle cx={cx - r * 0.3} cy={cy - r * 0.3} r={r * 0.28} fill="rgba(255,255,255,0.55)" />
               </g>
             );
           })}
@@ -168,15 +238,15 @@ export const BattleMap: React.FC<TemplateProps> = ({scene, sb}) => {
         })}
       </AbsoluteFill>
       {title && (
-        <div style={{position: 'absolute', top: 40 * u, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        <div style={{position: 'absolute', top: topPx, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
           <div style={{padding: `${12 * u}px ${30 * u}px ${8 * u}px`, borderRadius: 14 * u, background: theme.panel, color: theme.fg, fontFamily: theme.font, fontWeight: 800, fontSize: 44 * u, lineHeight: 1.3, textShadow: theme.textShadow}}>
             {title}
           </div>
         </div>
       )}
-      {legend && (
+      {legend && (legendRows.length > 0 || note) && (
         <div style={{position: 'absolute', ...legendPos, padding: `${14 * u}px ${20 * u}px`, borderRadius: 12 * u, background: COLORS.paper, border: `${3 * u}px solid ${COLORS.ink}`, fontFamily: theme.font, color: COLORS.ink}}>
-          {([['ta', pStr(p, 'legend_ta', 'Quân ta')], ['dich', pStr(p, 'legend_dich', 'Quân địch')]] as const).map(([side, label]) => (
+          {legendRows.map(([side, label]) => (
             <div key={side} style={{display: 'flex', alignItems: 'center', gap: 14 * u, fontWeight: 800, fontSize: 28 * u, lineHeight: 1.4}}>
               <svg width={64 * u} height={24 * u} viewBox="0 0 64 24">
                 <line x1="2" y1="12" x2="44" y2="12" stroke={COLORS.ink} strokeWidth="13" strokeLinecap="round" />
@@ -186,7 +256,7 @@ export const BattleMap: React.FC<TemplateProps> = ({scene, sb}) => {
               {label}
             </div>
           ))}
-          {note && <div style={{marginTop: 4 * u, fontWeight: 600, fontSize: 20 * u, opacity: 0.8}}>{note}</div>}
+          {note && <div style={{marginTop: legendRows.length ? 4 * u : 0, fontWeight: 600, fontSize: (legendRows.length ? 20 : 24) * u, opacity: 0.8}}>{note}</div>}
         </div>
       )}
     </AbsoluteFill>

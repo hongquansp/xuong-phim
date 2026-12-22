@@ -1,0 +1,3718 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep24_xe_tang_bon_nuoc",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1918,
+    "total_frames": 1918,
+    "total_duration_sec": 63.933,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-12",
+    "notes": "Claude dựng 2026-12-12 (skill 04): 39 cảnh anim_scene, 1918 khung = 63,93 s, không có thẻ kết (video quay vòng), timing measured: audio_sync trên giọng ElevenLabs Tony Hoang eleven_v4, 11 khối, mỗi khối chọn bản đọc tốt nhất (đo bằng Whisper), --tempo 1.04, lặng thêm sau B08. Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): cụm gây tò mò \"Xe tăng. Tên gốc nghĩa là: bồn nước.\" từ khung 0, hết khung 65 = 2,17 s (sau khi đọc lại B01 cho liền mạch; bản trước hết ở 2,8 s). Hình 0–3 s: S001 anh lính giơ cốc hứng nước dưới nòng súng của chiếc xe dán nhãn BỒN NƯỚC → S002 đóng dấu nhãn → S003 nhãn bong, lộ đôi mắt trong khe nhìn; chỉ phụ đề, chữ BỒN NƯỚC là một phần của hình. Khoảnh khắc mạnh nhất: S026–S030 (cốc nước rung → ba cái đầu → bóng hình thoi → hơn 1 s im lặng trước ba gương mặt → \"ting\" ĐÃ GIAO). Hình cần vẽ sau G3: 19 nền 3D + 15 tờ tách lớp, 43 hình (03_cast_prompts.md), bằng Codex, không dùng Gemini; 1 hình chép từ ep18. Khác gợi ý hình của kịch bản: (1) S003 nhãn bong lộ đôi mắt người trong xe thay vì chỉ thép tán đinh; (2) S011 bà cụ thử hứng bằng ấm trà, S012 anh lính đội mũ lông xứ lạnh; (3) bản dịch chữ Nga và dấu ĐÃ ĐÓNG GÓI nằm trên tờ phiếu giấy, S015 lật nhãn chứ không đóng dấu, để không ai hiểu tên tank có sau dòng chữ Nga; (4) S018/S020 là bảng 49 xe đếm được, không vẽ vạch trắng để khỏi nhầm với sơ đồ hành quân; (5) S025 anh lính đi ngang bằng xe, không vượt lên, đúng lời \"chỉ ngang\"; (6) cỗ xe chữ X bật lên từ trang thư như sách dựng; (7) S036 phía xa vẫn có lính đi tiếp; (8) cuối phim không hiện chữ TĂNG trước, để người xem chờ nghe vòng lại. ChatGPT xem thử hai lượt: dừng 9 · xem hết 8 · gửi 7 (cả hai lượt); các sửa sau lượt hai chưa chấm lại. Không theo: vẽ ký tự Nga thật (nguyên văn bản sơn trên xe, có lỗi chính tả, chưa thấy tận mắt) và cảnh chiếm làng Flers (không có trong hồ sơ G1). Cảnh báo validate giữ lại có lý do: cảnh dưới 1 s là cắt nhanh theo câu ngắn; anim_scene lặp là phong cách kênh; S025 nền cuộn, S038 máy bay theo mốc nên không tĩnh. Đồ họa bằng mã (nhãn dán, thanh đơn hàng, phiếu, bảng 49 xe, sương…) làm ở bước dựng; vị trí lớp là dự kiến, đo lại trên ảnh thật. Nhạc và tiếng động làm sau G3. Chưa có tai người nghe kiểm giọng."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Cái bồn nước",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 46,
+      "start_sec": 0,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.22,
+        "bg_focus": [
+          1,
+          0.5
+        ],
+        "labels": [
+          {
+            "text": "BỒN NƯỚC",
+            "quad": [
+              [
+                0.225,
+                0.402
+              ],
+              [
+                0.735,
+                0.384
+              ],
+              [
+                0.735,
+                0.488
+              ],
+              [
+                0.225,
+                0.494
+              ]
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/anh_co.png",
+            "at": [
+              0.79,
+              0.848
+            ],
+            "h": 0.4,
+            "exit": "none",
+            "exit_at": 20
+          },
+          {
+            "file": "assets/cast/anh_lac_coc.png",
+            "at": [
+              0.79,
+              0.848
+            ],
+            "h": 0.4,
+            "enter": "none",
+            "enter_at": 20,
+            "rotate": [
+              [
+                20,
+                0
+              ],
+              [
+                26,
+                -4
+              ],
+              [
+                32,
+                4
+              ],
+              [
+                38,
+                -3
+              ],
+              [
+                46,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Xe tăng. Tên gốc nghĩa là:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW wide-angle three-quarter view in a quiet English country yard in 1916: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from its side and slightly from the front, so enormous that it fills almost the whole frame width between 14% and 80% of the frame height. The upper front part of its flank is ONE big flat clean empty steel plate with a border of rivets (about 50% of the frame width, between 20% and 38% of the frame height), kept completely blank so that a paper label can be added later. From the side sponson box, a short thick gun barrel points horizontally to the RIGHT at about 46% of the frame height, its open end at about 68% of the frame width, with free empty air under it. The lower right corner is empty paved ground, ready for a standing character to be added later. A low brick barn and green trees far behind, soft bright morning light, funny and slightly absurd mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_tank_bon_nuoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tin_cup_shake",
+        "offset_frames": 21,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Khung 0: xe tăng hình thoi chiếm gần hết khung, thân dán nhãn to BỒN NƯỚC; anh lính Anh giơ cái cốc dưới nòng súng chờ nước chảy ra. Khung 20 anh lắc cốc, ghé mắt nhìn vào nòng: không có giọt nào. Tắt tiếng vẫn hiểu trò đùa [F1][F2]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Cái bồn nước",
+      "script_ref": "B01",
+      "start_frame": 46,
+      "duration_frames": 28,
+      "start_sec": 1.533,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.447,
+          0.553
+        ],
+        "labels": [
+          {
+            "text": "BỒN NƯỚC",
+            "quad": [
+              [
+                0.225,
+                0.402
+              ],
+              [
+                0.735,
+                0.384
+              ],
+              [
+                0.735,
+                0.488
+              ],
+              [
+                0.225,
+                0.494
+              ]
+            ],
+            "stamp_at": 17
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/anh_ngo.png",
+            "at": [
+              0.78,
+              1
+            ],
+            "h": 0.5,
+            "bob": "none"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 17,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "bồn nước.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW wide-angle three-quarter view in a quiet English country yard in 1916: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from its side and slightly from the front, so enormous that it fills almost the whole frame width between 14% and 80% of the frame height. The upper front part of its flank is ONE big flat clean empty steel plate with a border of rivets (about 50% of the frame width, between 20% and 38% of the frame height), kept completely blank so that a paper label can be added later. From the side sponson box, a short thick gun barrel points horizontally to the RIGHT at about 46% of the frame height, its open end at about 68% of the frame width, with free empty air under it. The lower right corner is empty paved ground, ready for a standing character to be added later. A low brick barn and green trees far behind, soft bright morning light, funny and slightly absurd mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_tank_bon_nuoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 16,
+        "gain_db": 0
+      },
+      "transition_in": "cut",
+      "notes": "P01 cận nhãn · Con dấu \"cộp\" lên nhãn đúng chữ \"bồn nước\"; anh lính ngước nhìn nhãn, nhìn cốc, ngơ ngác. Hết cụm gây tò mò [F2]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Cái bồn nước",
+      "script_ref": "B01",
+      "start_frame": 74,
+      "duration_frames": 39,
+      "start_sec": 2.467,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.18,
+        "bg_focus": [
+          1,
+          0.46
+        ],
+        "labels": [
+          {
+            "text": "BỒN NƯỚC",
+            "quad": [
+              [
+                0.225,
+                0.402
+              ],
+              [
+                0.735,
+                0.384
+              ],
+              [
+                0.735,
+                0.488
+              ],
+              [
+                0.225,
+                0.494
+              ]
+            ],
+            "z": 5,
+            "peel": [
+              [
+                0,
+                0
+              ],
+              [
+                9,
+                0.6
+              ],
+              [
+                25,
+                0.62
+              ],
+              [
+                30,
+                0.05
+              ]
+            ]
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/khe_mat.png",
+            "at": [
+              0.53,
+              0.478
+            ],
+            "h": 0.095,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          },
+          {
+            "file": "assets/cast/anh_dan.png",
+            "at": [
+              0.85,
+              0.72
+            ],
+            "h": 0.44,
+            "enter": "right",
+            "enter_at": 7,
+            "z": 12
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 29,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "Đó là một cú lừa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW wide-angle three-quarter view in a quiet English country yard in 1916: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from its side and slightly from the front, so enormous that it fills almost the whole frame width between 14% and 80% of the frame height. The upper front part of its flank is ONE big flat clean empty steel plate with a border of rivets (about 50% of the frame width, between 20% and 38% of the frame height), kept completely blank so that a paper label can be added later. From the side sponson box, a short thick gun barrel points horizontally to the RIGHT at about 46% of the frame height, its open end at about 68% of the frame width, with free empty air under it. The lower right corner is empty paved ground, ready for a standing character to be added later. A low brick barn and green trees far behind, soft bright morning light, funny and slightly absurd mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_tank_bon_nuoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "paper_peel",
+        "offset_frames": 3,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P01 cận hơn · Nhãn bong một góc, lộ ra khe nhìn trên thép có một đôi mắt đang ngó ra: trong \"bồn nước\" có người! Anh lính lao vào ép nhãn lại, liếc người xem. Một hình là hiểu cú lừa [F2][F3]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Vì sao phải giấu",
+      "script_ref": "B02",
+      "start_frame": 113,
+      "duration_frames": 76,
+      "start_sec": 3.767,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "smoke": {
+          "at": [
+            0.61,
+            0.41
+          ],
+          "from": 14,
+          "size": 1.2
+        },
+        "layers": [],
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 12,
+            "dur": 7,
+            "at": [
+              0.61,
+              0.42
+            ],
+            "size": 0.12
+          },
+          {
+            "kind": "shake",
+            "from": 12,
+            "dur": 7
+          },
+          {
+            "kind": "burst",
+            "from": 44,
+            "dur": 7,
+            "at": [
+              0.21,
+              0.505
+            ],
+            "size": 0.14
+          },
+          {
+            "kind": "shake",
+            "from": 44,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Năm một chín mười sáu, giữa Thế chiến thứ nhất.",
+      "on_screen_text": "1916",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very HIGH bird-like view straight over a World War I western-front landscape of 1916, like a colorful strategy-game diorama: two long ZIGZAG trenches with wooden planks and sandbags cross the frame from left to right, one near the bottom at about 70% of the frame height and one near the top at about 30%; between them a wide empty strip of brown mud full of round craters with a few lines of barbed-wire posts. All empty. Cool grey-teal light with low mist, tense but clean. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_hai_duong_hao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "distant_rumble",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "P02 · G-CAO: nhìn từ trên xuống, hai đường hào ngoằn ngoèo song song, giữa là bãi đất trống lỗ chỗ. Người xem thấy ngay hai bên đối mặt nhau [F5]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Vì sao phải giấu",
+      "script_ref": "B02",
+      "start_frame": 189,
+      "duration_frames": 49,
+      "start_sec": 6.3,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/binh_anh_ngoi.png",
+            "at": [
+              0.165,
+              0.688
+            ],
+            "h": 0.165
+          },
+          {
+            "file": "assets/cast/binh_anh_ngoi.png",
+            "at": [
+              0.315,
+              0.688
+            ],
+            "h": 0.155,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/duc_ngoi.png",
+            "at": [
+              0.68,
+              0.688
+            ],
+            "h": 0.165
+          },
+          {
+            "file": "assets/cast/duc_ngoi.png",
+            "at": [
+              0.8,
+              0.688
+            ],
+            "h": 0.17,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "Hai bên kẹt dưới chiến hào,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Clean educational CROSS-SECTION view of the ground, seen exactly from the side like a cut-open diorama: the ground surface runs across at about 40% of the frame height; a deep rectangular trench with wooden plank walls and a small ladder is cut into the earth on the LEFT (from 6% to 42% of the width, its floor at about 70% of the frame height) and another similar trench on the RIGHT (from 58% to 94% of the width, floor at the same height); between them a narrow block of solid earth with a few barbed-wire posts standing on top. Visible layers of brown soil and small stones below. Both trenches are empty, ready for sitting characters to be added later. Big empty pale grey-orange sky above. Clear even light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_mat_cat_hai_hao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · Mặt cắt ngang lòng đất: lính Anh ngồi bó gối dưới hào bên trái, lính Đức dưới hào bên phải, ai cũng chán nản; mặt đất ở giữa trống trơn và có dây thép gai [F5]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Vì sao phải giấu",
+      "script_ref": "B02",
+      "start_frame": 238,
+      "duration_frames": 47,
+      "start_sec": 7.933,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0,
+          0.52
+        ],
+        "tracers": {
+          "from": 21,
+          "dur": 20,
+          "y": 0.385,
+          "n": 14,
+          "dir": "left"
+        },
+        "layers": [
+          {
+            "file": "assets/cast/binh_anh_treo.png",
+            "at": [
+              0.34,
+              0.72
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 28,
+            "path": [
+              [
+                0,
+                0.3,
+                0.8
+              ],
+              [
+                20,
+                0.3,
+                0.66
+              ],
+              [
+                25,
+                0.3,
+                0.65
+              ],
+              [
+                28,
+                0.32,
+                0.74
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/binh_anh_hup.png",
+            "at": [
+              0.36,
+              0.8
+            ],
+            "h": 0.25,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 28,
+            "scale": [
+              [
+                28,
+                0.9
+              ],
+              [
+                32,
+                1.06
+              ],
+              [
+                38,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/mu_sat.png",
+            "at": [
+              0.34,
+              0.4
+            ],
+            "h": 0.05,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 28,
+            "path": [
+              [
+                28,
+                0.34,
+                0.41
+              ],
+              [
+                38,
+                0.36,
+                0.37
+              ],
+              [
+                49,
+                0.4,
+                0.53
+              ]
+            ],
+            "rotate": [
+              [
+                28,
+                0
+              ],
+              [
+                49,
+                150
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 30,
+            "dur": 14,
+            "at": [
+              0.36,
+              0.8
+            ]
+          }
+        ]
+      },
+      "voice_text": "ai trèo lên là gặp súng máy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Clean educational CROSS-SECTION view of the ground, seen exactly from the side like a cut-open diorama: the ground surface runs across at about 40% of the frame height; a deep rectangular trench with wooden plank walls and a small ladder is cut into the earth on the LEFT (from 6% to 42% of the width, its floor at about 70% of the frame height) and another similar trench on the RIGHT (from 58% to 94% of the width, floor at the same height); between them a narrow block of solid earth with a few barbed-wire posts standing on top. Visible layers of brown soil and small stones below. Both trenches are empty, ready for sitting characters to be added later. Big empty pale grey-orange sky above. Clear even light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_mat_cat_hai_hao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "bullet_whizz",
+        "offset_frames": 21,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 cận hào Anh · Anh lính vừa trèo thang ló đầu lên, vệt đạn quét ngang mặt đất, anh tụt ngay xuống ôm đầu, cái mũ còn lơ lửng trên không rồi mới rơi. Không ai trúng đạn [F5]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Vì sao phải giấu",
+      "script_ref": "B03",
+      "start_frame": 285,
+      "duration_frames": 64,
+      "start_sec": 9.5,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tho_tan_dinh.png",
+            "at": [
+              0.21,
+              0.58
+            ],
+            "h": 0.13,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/tho_tan_dinh.png",
+            "at": [
+              0.46,
+              0.715
+            ],
+            "h": 0.18
+          },
+          {
+            "file": "assets/cast/tho_tan_dinh.png",
+            "at": [
+              0.84,
+              0.71
+            ],
+            "h": 0.17,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "Người Anh chế cỗ máy hai mươi tám tấn,",
+      "on_screen_text": "XƯỞNG MÁY NÔNG NGHIỆP, ANH",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW angle inside a big brick engineering workshop in England in 1916, with tall windows, wooden beams and warm lamps: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from the side and slightly from the front, standing on the workshop floor, so huge that it almost touches the roof beams; its top at about 30% of the frame height, its bottom at about 72%; wooden ladders lean against both sides; in the front left corner stands one small old-fashioned green farm tractor with big iron wheels, which looks tiny next to it. The floor in front is empty, ready for small characters to be added later. Warm golden light with floating dust, busy and secret mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_xuong_lap_rap.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "rivet_hammer",
+        "offset_frames": 4,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P04 · G-THAP trong xưởng: khối thép khổng lồ, thợ bé xíu trèo thang tán đinh, góc xưởng còn cái máy cày. Nhìn người là thấy xe to cỡ nào [F6]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Vì sao phải giấu",
+      "script_ref": "B03",
+      "start_frame": 349,
+      "duration_frames": 63,
+      "start_sec": 11.633,
+      "duration_sec": 2.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/day_thep_gai.png",
+            "at": [
+              0.82,
+              0.685
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                33,
+                0
+              ],
+              [
+                42,
+                24
+              ]
+            ],
+            "scale": [
+              [
+                33,
+                1
+              ],
+              [
+                42,
+                0.3
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tank_ngang.png",
+            "at": [
+              0.3,
+              0.69
+            ],
+            "h": 0.21,
+            "bob": "none",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                -0.22,
+                0.69
+              ],
+              [
+                14,
+                0.06,
+                0.69
+              ],
+              [
+                23,
+                0.22,
+                0.7
+              ],
+              [
+                31,
+                0.38,
+                0.69
+              ],
+              [
+                44,
+                0.54,
+                0.69
+              ],
+              [
+                62,
+                0.6,
+                0.69
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                22,
+                6
+              ],
+              [
+                28,
+                -6
+              ],
+              [
+                34,
+                0
+              ],
+              [
+                42,
+                -4
+              ],
+              [
+                50,
+                0
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 30,
+            "at": [
+              0.3,
+              0.69
+            ]
+          },
+          {
+            "kind": "dust",
+            "from": 34,
+            "dur": 24,
+            "at": [
+              0.8,
+              0.69
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 36,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "để vượt hào, phá dây thép gai.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Exact SIDE view of a muddy battlefield strip like a level of a side-scrolling video game: the flat brown ground surface runs across the whole frame at about 66% of the frame height; in the middle, between 36% and 52% of the width, one empty trench is cut into the ground with wooden plank walls, about 12% of the frame height deep; the ground right of the trench is flat and empty. Low misty hills and broken tree trunks far behind, big empty pale orange sky in the upper half. Clear light, adventurous mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_hao_nhin_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "track_clank",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P05 · Nhìn ngang: xe tăng bò qua cái hào, chúi rồi ngóc lên, rồi đè bẹp cuộn dây thép gai đúng chữ \"dây thép gai\". Giải thích công dụng bằng hình [F5][F6]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Vì sao phải giấu",
+      "script_ref": "B03",
+      "start_frame": 412,
+      "duration_frames": 57,
+      "start_sec": 13.733,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tam_bat.png",
+            "at": [
+              0.57,
+              0.515
+            ],
+            "h": 0.22,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 12,
+            "path": [
+              [
+                12,
+                0.57,
+                -0.02
+              ],
+              [
+                26,
+                0.57,
+                0.515
+              ]
+            ],
+            "rotate": [
+              [
+                12,
+                -8
+              ],
+              [
+                26,
+                0
+              ],
+              [
+                30,
+                2
+              ],
+              [
+                34,
+                0
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tho_nhun_vai.png",
+            "at": [
+              0.27,
+              0.86
+            ],
+            "h": 0.27
+          },
+          {
+            "file": "assets/cast/tho_nhun_vai.png",
+            "at": [
+              0.75,
+              0.86
+            ],
+            "h": 0.26,
+            "flip": true,
+            "enter": "pop",
+            "enter_at": 30
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 26,
+            "dur": 16,
+            "at": [
+              0.57,
+              0.45
+            ]
+          }
+        ]
+      },
+      "voice_text": "Nhưng to thế thì giấu kiểu gì?",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW angle inside a big brick engineering workshop in England in 1916, with tall windows, wooden beams and warm lamps: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from the side and slightly from the front, standing on the workshop floor, so huge that it almost touches the roof beams; its top at about 30% of the frame height, its bottom at about 72%; wooden ladders lean against both sides; in the front left corner stands one small old-fashioned green farm tractor with big iron wheels, which looks tiny next to it. The floor in front is empty, ready for small characters to be added later. Warm golden light with floating dust, busy and secret mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_xuong_lap_rap.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "cloth_flop",
+        "offset_frames": 24,
+        "gain_db": -5
+      },
+      "transition_in": "cut",
+      "notes": "P04 · Tấm bạt rơi xuống, chỉ che được mỗi cái nóc; hai anh thợ nhìn nhau nhún vai. Câu hỏi \"giấu kiểu gì\" trả lời bằng hình: giấu không nổi. Hình đùa minh họa"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Món hàng giả",
+      "script_ref": "B04",
+      "start_frame": 469,
+      "duration_frames": 26,
+      "start_sec": 15.633,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.3,
+          0.45
+        ],
+        "bg_blur": 4,
+        "layers": [
+          {
+            "file": "assets/cast/ba_cu_nghi.png",
+            "at": [
+              0.42,
+              1
+            ],
+            "h": 0.72
+          }
+        ]
+      },
+      "voice_text": "Dân hỏi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level view on a village lane in the English countryside in 1916: the RIGHT half of the frame is filled by the side of the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, cropped by the right frame edge, standing absurdly large next to small stone cottages; the upper part of its flank between 24% and 40% of the frame height is one flat blank steel plate with rivets; its short gun barrel points to the LEFT at about 47% of the frame height and ends near the middle of the frame. The LEFT half shows the empty lane, a low stone wall, rose bushes and a cottage with a thatched roof, with empty ground at the lower left and lower center, ready for characters to be added later. Fresh sunny morning light, charming and funny mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_lang_anh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 xóa phông · G-CAN: bà cụ xách giỏ nheo mắt nhìn khối thép, không tin chút nào [F3]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Món hàng giả",
+      "script_ref": "B04",
+      "start_frame": 495,
+      "duration_frames": 59,
+      "start_sec": 16.5,
+      "duration_sec": 1.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "labels": [
+          {
+            "text": "BỒN NƯỚC",
+            "quad": [
+              [
+                0.615,
+                0.266
+              ],
+              [
+                0.93,
+                0.21
+              ],
+              [
+                0.93,
+                0.325
+              ],
+              [
+                0.615,
+                0.347
+              ]
+            ],
+            "stamp_at": 36,
+            "no_seal": true
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/anh_tinh_bo.png",
+            "at": [
+              0.8,
+              0.84
+            ],
+            "h": 0.36
+          },
+          {
+            "file": "assets/cast/ba_cu_hung.png",
+            "at": [
+              0.29,
+              0.824
+            ],
+            "h": 0.36,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                -3
+              ],
+              [
+                18,
+                3
+              ],
+              [
+                24,
+                -3
+              ],
+              [
+                30,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "lính Anh tỉnh bơ: bồn nước,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level view on a village lane in the English countryside in 1916: the RIGHT half of the frame is filled by the side of the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, cropped by the right frame edge, standing absurdly large next to small stone cottages; the upper part of its flank between 24% and 40% of the frame height is one flat blank steel plate with rivets; its short gun barrel points to the LEFT at about 47% of the frame height and ends near the middle of the frame. The LEFT half shows the empty lane, a low stone wall, rose bushes and a cottage with a thatched roof, with empty ground at the lower left and lower center, ready for characters to be added later. Fresh sunny morning light, charming and funny mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_lang_anh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "whistle_innocent",
+        "offset_frames": 2,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P06 · Bà cụ giơ hẳn cái ấm trà ra hứng dưới nòng súng, lắc lắc, không có giọt nào; anh lính tựa lưng vào xe, huýt sáo, tay chỉ cái nhãn BỒN NƯỚC ngay trên đầu. Nhãn nảy lên đúng chữ \"bồn nước\". Trò cái cốc ở đầu phim nay có thêm người mắc lừa. Hình đùa minh họa [F3]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Món hàng giả",
+      "script_ref": "B04",
+      "start_frame": 554,
+      "duration_frames": 35,
+      "start_sec": 18.467,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.5
+        ],
+        "snow": {
+          "from": 13,
+          "at": [
+            0.68,
+            0.6
+          ],
+          "w": 0.4
+        },
+        "layers": [
+          {
+            "file": "assets/cast/ba_cu_ngac.png",
+            "at": [
+              0.22,
+              0.92
+            ],
+            "h": 0.42
+          },
+          {
+            "file": "assets/cast/anh_tinh_bo.png",
+            "at": [
+              0.68,
+              0.9
+            ],
+            "h": 0.48,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 13
+          },
+          {
+            "file": "assets/cast/anh_mu_long.png",
+            "at": [
+              0.68,
+              0.9
+            ],
+            "h": 0.48,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 13,
+            "scale": [
+              [
+                13,
+                0.9
+              ],
+              [
+                17,
+                1.06
+              ],
+              [
+                21,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "làm cho quân Nga.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level view on a village lane in the English countryside in 1916: the RIGHT half of the frame is filled by the side of the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, cropped by the right frame edge, standing absurdly large next to small stone cottages; the upper part of its flank between 24% and 40% of the frame height is one flat blank steel plate with rivets; its short gun barrel points to the LEFT at about 47% of the frame height and ends near the middle of the frame. The LEFT half shows the empty lane, a low stone wall, rose bushes and a cottage with a thatched roof, with empty ground at the lower left and lower center, ready for characters to be added later. Fresh sunny morning light, charming and funny mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_lang_anh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 13,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P06 cận · Đúng chữ \"Nga\", anh lính đội phắt cái mũ lông xứ lạnh, mặt vẫn tỉnh bơ, tuyết rơi lất phất chỉ quanh một mình anh; bà cụ há miệng. Giải thích \"quân Nga\" bằng hình, không cần chữ. Mũ và tuyết là hình đùa minh họa [F3]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Món hàng giả",
+      "script_ref": "B04",
+      "start_frame": 589,
+      "duration_frames": 57,
+      "start_sec": 19.633,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "paint": {
+          "from": 8,
+          "dur": 46,
+          "strokes": [
+            [
+              [
+                0.1,
+                0.33
+              ],
+              [
+                0.68,
+                0.31
+              ]
+            ],
+            [
+              [
+                0.14,
+                0.47
+              ],
+              [
+                0.6,
+                0.46
+              ]
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/tay_co_son.png",
+            "at": [
+              0.47,
+              0.5
+            ],
+            "h": 0.24,
+            "bob": "none",
+            "shadow": false,
+            "flip": true,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.6,
+                0.62
+              ],
+              [
+                8,
+                0.43,
+                0.5
+              ],
+              [
+                31,
+                1.01,
+                0.48
+              ],
+              [
+                33,
+                0.47,
+                0.64
+              ],
+              [
+                54,
+                0.93,
+                0.63
+              ],
+              [
+                60,
+                1,
+                0.66
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Rồi họ sơn lên xe chữ Nga:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on MACRO view of one large flat riveted steel plate, the side wall of an early armored vehicle, painted dull olive-grey: a row of big round rivets along the top and along the bottom, soft scratches and a little dried mud near the lower edge; the whole middle of the plate between 24% and 66% of the frame height is smooth, clean and completely empty, ready for paint and labels to be added later. Soft warm side light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_tam_thep.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "brush_stroke",
+        "offset_frames": 8,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P07 · G-VAT: bàn tay cầm cọ quét những vệt sơn trắng lên tấm thép. Không vẽ chữ Nga; người xem đọc bản dịch ở cảnh sau [F4]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Món hàng giả",
+      "script_ref": "B04",
+      "start_frame": 646,
+      "duration_frames": 64,
+      "start_sec": 21.533,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "subtitles": false,
+        "paint": {
+          "from": -99,
+          "dur": 1,
+          "strokes": [
+            [
+              [
+                0.14,
+                0.28
+              ],
+              [
+                0.78,
+                0.26
+              ]
+            ],
+            [
+              [
+                0.18,
+                0.4
+              ],
+              [
+                0.68,
+                0.39
+              ]
+            ]
+          ]
+        },
+        "phieu": {
+          "lines": [
+            [
+              "CẨN THẬN!",
+              2
+            ],
+            [
+              "GỬI ĐI PETROGRAD",
+              24
+            ]
+          ],
+          "note": "dịch từ chữ Nga trên xe",
+          "stamp": [
+            "ĐÃ ĐÓNG GÓI",
+            44
+          ],
+          "at": [
+            0.5,
+            0.62
+          ],
+          "enter": "right"
+        },
+        "layers": []
+      },
+      "voice_text": "cẩn thận, gửi đi Petrograd.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on MACRO view of one large flat riveted steel plate, the side wall of an early armored vehicle, painted dull olive-grey: a row of big round rivets along the top and along the bottom, soft scratches and a little dried mud near the lower edge; the whole middle of the plate between 24% and 66% of the frame height is smooth, clean and completely empty, ready for paint and labels to be added later. Soft warm side light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_tam_thep.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 44,
+        "gain_db": -4
+      },
+      "transition_in": "cut",
+      "notes": "P07 · Vệt sơn trắng vẫn thấy ở nửa trên; một tờ phiếu dịch trượt vào ngay bên dưới, hiện từng dòng theo lời: \"CẨN THẬN!\" rồi \"GỬI ĐI PETROGRAD\", ghi nhỏ \"dịch từ chữ Nga trên xe\"; cuối cảnh dấu đỏ ĐÃ ĐÓNG GÓI. Tắt phụ đề cảnh này vì chữ trên phiếu đã là lời đọc [F4]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Món hàng giả",
+      "script_ref": "B05",
+      "start_frame": 710,
+      "duration_frames": 42,
+      "start_sec": 23.667,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "labels": [
+          {
+            "text": "BỒN NƯỚC",
+            "quad": [
+              [
+                0.12,
+                0.37
+              ],
+              [
+                0.88,
+                0.37
+              ],
+              [
+                0.88,
+                0.56
+              ],
+              [
+                0.12,
+                0.56
+              ]
+            ],
+            "flip_to": {
+              "text": "TANK",
+              "at": 20
+            }
+          }
+        ],
+        "layers": []
+      },
+      "voice_text": "Tên giả là tank,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on MACRO view of one large flat riveted steel plate, the side wall of an early armored vehicle, painted dull olive-grey: a row of big round rivets along the top and along the bottom, soft scratches and a little dried mud near the lower edge; the whole middle of the plate between 24% and 66% of the frame height is smooth, clean and completely empty, ready for paint and labels to be added later. Soft warm side light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_tam_thep.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "card_flip",
+        "offset_frames": 19,
+        "gain_db": -5
+      },
+      "transition_in": "cut",
+      "notes": "P07 · Tấm nhãn BỒN NƯỚC lật như lật thẻ từ vựng, mặt sau là TANK, đúng chữ \"tank\". Không đóng dấu, không thanh đơn hàng: đây là giải nghĩa cái tên, không phải việc xảy ra sau dòng chữ Nga (tên đã chọn từ trước) [F2]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Món hàng giả",
+      "script_ref": "B05",
+      "start_frame": 752,
+      "duration_frames": 48,
+      "start_sec": 25.067,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 3,
+        "layers": [
+          {
+            "file": "assets/cast/bon_nuoc_that.png",
+            "at": [
+              0.24,
+              0.725
+            ],
+            "h": 0.31,
+            "enter": "pop",
+            "enter_at": 0,
+            "bob": "none",
+            "label": {
+              "text": "TANK",
+              "quad": [
+                [
+                  0.17,
+                  0.425
+                ],
+                [
+                  0.83,
+                  0.425
+                ],
+                [
+                  0.83,
+                  0.565
+                ],
+                [
+                  0.17,
+                  0.565
+                ]
+              ],
+              "aspect": 0.595
+            }
+          },
+          {
+            "file": "assets/cast/tank_ngang.png",
+            "at": [
+              0.69,
+              0.725
+            ],
+            "h": 0.155,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 14,
+            "label": {
+              "text": "TANK",
+              "quad": [
+                [
+                  0.28,
+                  0.13
+                ],
+                [
+                  0.92,
+                  0.13
+                ],
+                [
+                  0.92,
+                  0.46
+                ],
+                [
+                  0.28,
+                  0.46
+                ]
+              ],
+              "aspect": 1.77,
+              "enter_at": 18
+            }
+          }
+        ]
+      },
+      "voice_text": "tiếng Anh nghĩa là bồn nước.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Exact SIDE view of a flat open field like a side-scrolling video game: a simple brown dirt track runs across the whole frame at about 70% of the frame height, short green-brown grass in front of it, low soft hills and a line of small round trees behind, a big empty light-blue sky with a few soft clouds in the upper half. Everything is empty, ready for a vehicle and a walking character to be added later; left and right edges similar in color and height so that the picture can scroll. Bright cheerful daylight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_dong_co_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "water_drop",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P12 mờ · Cạnh nhau: một bồn nước thật bằng sắt có vòi đang nhỏ giọt, và xe tăng; cả hai dán cùng một nhãn TANK. Nhìn là hiểu từ này nghĩa là gì, không thêm chữ to nào khác [F2]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Đang vận chuyển",
+      "script_ref": "B06",
+      "start_frame": 800,
+      "duration_frames": 65,
+      "start_sec": 26.667,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "order": {
+          "step": 2,
+          "status": "ĐANG VẬN CHUYỂN",
+          "in_at": 4,
+          "line": "15/9/1916"
+        },
+        "layers": [
+          {
+            "file": "assets/cast/tank_sau.png",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.5,
+                0.84
+              ],
+              [
+                65,
+                0.5,
+                0.66
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1.15
+              ],
+              [
+                65,
+                0.62
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                24,
+                -1
+              ],
+              [
+                36,
+                1
+              ],
+              [
+                48,
+                -1
+              ],
+              [
+                60,
+                1
+              ]
+            ],
+            "label": {
+              "text": "TANK",
+              "quad": [
+                [
+                  0.32,
+                  0.3
+                ],
+                [
+                  0.68,
+                  0.3
+                ],
+                [
+                  0.68,
+                  0.5
+                ],
+                [
+                  0.32,
+                  0.5
+                ]
+              ],
+              "aspect": 0.954
+            }
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 60,
+            "at": [
+              0.5,
+              0.82
+            ]
+          }
+        ]
+      },
+      "voice_text": "Ngày mười lăm tháng chín, hàng ra trận.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW view along the middle of a wide muddy country road at dawn, northern France, September 1916: the road starts very wide at the bottom, runs straight away from the viewer to a vanishing point at about 42% of the frame height; two deep wheel ruts, puddles that reflect the sky, broken wooden fences and a few bare trees at the sides; glowing orange-pink sunrise behind thin mist. The whole road is empty, ready for a vehicle seen from behind to be added later. Epic but calm mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_duong_ra_tran.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "track_clank",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P08 · Nhìn từ sau: xe tăng rời đi trên con đường bùn lúc rạng đông như xe giao hàng. Thanh đơn hàng: ĐANG VẬN CHUYỂN, kèm ngày [F7]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Đang vận chuyển",
+      "script_ref": "B06",
+      "start_frame": 865,
+      "duration_frames": 46,
+      "start_sec": 28.833,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_style": "sticker",
+        "sticker_tone": "blue",
+        "fleet": {
+          "file": "assets/cast/tank_tren.png",
+          "n": 49,
+          "cols": 7,
+          "area": [
+            [
+              0.13,
+              0.27
+            ],
+            [
+              0.87,
+              0.7
+            ]
+          ],
+          "appear": [
+            2,
+            30
+          ],
+          "size": 0.062
+        },
+        "layers": []
+      },
+      "voice_text": "Đưa đi bốn mươi chín xe.",
+      "on_screen_text": "49 XE",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Nearly TOP-DOWN very high view of one big clean flat rectangular field of brown mud, like an empty colorful strategy-game board: only a few small shallow craters and tiny puddles near the outer edges, faint track lines, a low wooden board frame around the edge; the whole middle between 22% and 74% of the frame height is an even plain brown surface, completely empty, ready for rows of small vehicles to be added later. Clear soft even light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_sa_ban_bun.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_run",
+        "offset_frames": 2,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P09 · Sa bàn nhìn từ trên: 49 xe tăng tí hon hiện ra từng hàng, xếp bảy hàng bảy cột, đếm được; số 49 thật lớn. Xếp thành bảng để không ai tưởng là sơ đồ hành quân [F7]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Đang vận chuyển",
+      "script_ref": "B06",
+      "start_frame": 911,
+      "duration_frames": 53,
+      "start_sec": 30.367,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tank_chui.png",
+            "at": [
+              0.31,
+              0.735
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.22,
+                0.66
+              ],
+              [
+                14,
+                0.31,
+                0.735
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -10
+              ],
+              [
+                14,
+                6
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                26,
+                6
+              ],
+              [
+                32,
+                2
+              ],
+              [
+                38,
+                6
+              ],
+              [
+                44,
+                3
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/anh_ngo.png",
+            "at": [
+              0.87,
+              0.69
+            ],
+            "h": 0.22,
+            "enter": "pop",
+            "enter_at": 20
+          }
+        ],
+        "smoke": {
+          "at": [
+            0.17,
+            0.5
+          ],
+          "from": 10,
+          "size": 1.7
+        },
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 12,
+            "dur": 38,
+            "at": [
+              0.5,
+              0.73
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 12,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Mười bảy chiếc hỏng hoặc sa lầy,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. SIDE view of one big deep shell crater in brown mud: the ground surface runs at about 60% of the frame height on the left and on the right, the crater dips down to about 76% of the frame height in the middle-left part of the frame, with a brown puddle at the bottom; mud splashes on the rim, a few broken tree trunks far behind; the crater and the right rim are empty, ready for a vehicle and a character to be added later. Grey-orange cloudy morning light, comic bad-luck mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_ho_bun.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "engine_sputter",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P10 · Một chiếc chúi mũi xuống hố bùn, xích quay tại chỗ, bùn văng, khói bốc; anh lính đứng trên mép hố nhìn bất lực. Không chữ, không bộ đếm, để mắt xem xe mắc kẹt [F7]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Đang vận chuyển",
+      "script_ref": "B06",
+      "start_frame": 964,
+      "duration_frames": 33,
+      "start_sec": 32.133,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "fleet": {
+          "file": "assets/cast/tank_tren.png",
+          "n": 49,
+          "cols": 7,
+          "area": [
+            [
+              0.13,
+              0.27
+            ],
+            [
+              0.87,
+              0.7
+            ]
+          ],
+          "appear": [
+            -30,
+            0
+          ],
+          "size": 0.062,
+          "grey": 17,
+          "grey_at": [
+            -14,
+            10
+          ],
+          "lift": true
+        },
+        "order": {
+          "step": 2,
+          "status": "32/49 TỚI VẠCH XUẤT PHÁT",
+          "in_at": -20
+        },
+        "layers": []
+      },
+      "voice_text": "chưa tới vạch xuất phát.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Nearly TOP-DOWN very high view of one big clean flat rectangular field of brown mud, like an empty colorful strategy-game board: only a few small shallow craters and tiny puddles near the outer edges, faint track lines, a low wooden board frame around the edge; the whole middle between 22% and 74% of the frame height is an even plain brown surface, completely empty, ready for rows of small vehicles to be added later. Clear soft even light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_sa_ban_bun.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P09 · Đúng bảng ở S018: 17 xe xám đi và bốc khói, 32 xe còn sáng nhích lên. Dòng chữ nói rõ \"tới vạch xuất phát\", không phải số xe vào trận [F7]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Trong xe",
+      "script_ref": "B07",
+      "start_frame": 997,
+      "duration_frames": 72,
+      "start_sec": 33.233,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/lai_chen_a.png",
+            "at": [
+              0.12,
+              0.585
+            ],
+            "h": 0.19
+          },
+          {
+            "file": "assets/cast/lai_chen_b.png",
+            "at": [
+              0.29,
+              0.575
+            ],
+            "h": 0.185
+          },
+          {
+            "file": "assets/cast/lai_chen_a.png",
+            "at": [
+              0.71,
+              0.575
+            ],
+            "h": 0.185,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/lai_chen_b.png",
+            "at": [
+              0.88,
+              0.585
+            ],
+            "h": 0.19,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/lai_chen_b.png",
+            "at": [
+              0.12,
+              0.745
+            ],
+            "h": 0.22
+          },
+          {
+            "file": "assets/cast/lai_chen_a.png",
+            "at": [
+              0.32,
+              0.75
+            ],
+            "h": 0.225
+          },
+          {
+            "file": "assets/cast/lai_chen_b.png",
+            "at": [
+              0.68,
+              0.75
+            ],
+            "h": 0.225,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/lai_chen_a.png",
+            "at": [
+              0.88,
+              0.745
+            ],
+            "h": 0.22,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "Trong xe, tám người ngồi sát động cơ,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. CUT-AWAY view inside the hull of an early World War I tank, like a cut-open toy: a cramped dark steel cabin with riveted walls fills the frame; in the exact center stands one big old-fashioned engine block with pipes and hot glowing orange-red parts, from 44% to 74% of the frame height and only about 24% of the frame width; narrow empty steel floor space on the left and on the right of the engine on two levels (a small raised floor at about 53% and the main floor at about 74% of the frame height), ready for characters to be added later; levers, small viewing slits with thin light beams, a little steam. Very warm orange light from the engine against dark teal shadows, hot and cramped mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_trong_xe.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "engine_loop",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P11 · Mặt cắt thân xe: đúng 8 người chen quanh khối động cơ đỏ rực ở giữa, vai chạm vai [F6]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Trong xe",
+      "script_ref": "B07",
+      "start_frame": 1069,
+      "duration_frames": 51,
+      "start_sec": 35.633,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.5,
+          0.5
+        ],
+        "bg_blur": 6,
+        "caption_style": "sticker",
+        "sticker_tone": "orange",
+        "heat": true,
+        "layers": [
+          {
+            "file": "assets/cast/lai_mo_hoi.png",
+            "at": [
+              0.5,
+              1.02
+            ],
+            "h": 0.82,
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                50,
+                1.05
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "có khi nóng tới năm mươi độ.",
+      "on_screen_text": "CÓ KHI TỚI 50°C",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. CUT-AWAY view inside the hull of an early World War I tank, like a cut-open toy: a cramped dark steel cabin with riveted walls fills the frame; in the exact center stands one big old-fashioned engine block with pipes and hot glowing orange-red parts, from 44% to 74% of the frame height and only about 24% of the frame width; narrow empty steel floor space on the left and on the right of the engine on two levels (a small raised floor at about 53% and the main floor at about 74% of the frame height), ready for characters to be added later; levers, small viewing slits with thin light beams, a little steam. Very warm orange light from the engine against dark teal shadows, hot and cramped mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_trong_xe.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "steam_hiss",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P11 xóa phông · G-CAN: một người trong tổ lái mặt đỏ gay, mồ hôi thành vũng, mũ bốc hơi. Chữ ghi \"có khi\" vì đây là mức của cả dòng xe [F8]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Trong xe",
+      "script_ref": "B07",
+      "start_frame": 1120,
+      "duration_frames": 56,
+      "start_sec": 37.333,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.64,
+        "bg_focus": [
+          0,
+          0.5
+        ],
+        "bg_blur": 3,
+        "layers": [
+          {
+            "file": "assets/cast/lai_go_co_le.png",
+            "at": [
+              0.34,
+              0.88
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                36,
+                -7
+              ],
+              [
+                40,
+                7
+              ],
+              [
+                44,
+                -5
+              ],
+              [
+                48,
+                7
+              ],
+              [
+                54,
+                0
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 40,
+            "dur": 5
+          },
+          {
+            "kind": "shake",
+            "from": 48,
+            "dur": 5
+          },
+          {
+            "kind": "burst",
+            "from": 40,
+            "dur": 6,
+            "at": [
+              0.68,
+              0.61
+            ],
+            "size": 0.13
+          },
+          {
+            "kind": "burst",
+            "from": 48,
+            "dur": 6,
+            "at": [
+              0.68,
+              0.6
+            ],
+            "size": 0.15
+          }
+        ]
+      },
+      "voice_text": "Ồn tới mức lái xe phải gõ cờ lê",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. CUT-AWAY view inside the hull of an early World War I tank, like a cut-open toy: a cramped dark steel cabin with riveted walls fills the frame; in the exact center stands one big old-fashioned engine block with pipes and hot glowing orange-red parts, from 44% to 74% of the frame height and only about 24% of the frame width; narrow empty steel floor space on the left and on the right of the engine on two levels (a small raised floor at about 53% and the main floor at about 74% of the frame height), ready for characters to be added later; levers, small viewing slits with thin light beams, a little steam. Very warm orange light from the engine against dark teal shadows, hot and cramped mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_trong_xe.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wrench_clang",
+        "offset_frames": 39,
+        "gain_db": -3
+      },
+      "transition_in": "cut",
+      "notes": "P11 · Người lái vung cờ lê gõ vào khối máy, \"keng\" đúng chữ \"gõ\", \"keng\" lần nữa ở \"cờ lê\" [F9]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Trong xe",
+      "script_ref": "B07",
+      "start_frame": 1176,
+      "duration_frames": 27,
+      "start_sec": 39.2,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.7,
+          0.5
+        ],
+        "bg_blur": 3,
+        "layers": [
+          {
+            "file": "assets/cast/lai_gio_tay.png",
+            "at": [
+              0.28,
+              0.85
+            ],
+            "h": 0.42,
+            "enter": "pop",
+            "enter_at": 1
+          },
+          {
+            "file": "assets/cast/lai_gio_tay.png",
+            "at": [
+              0.73,
+              0.88
+            ],
+            "h": 0.45,
+            "flip": true,
+            "enter": "pop",
+            "enter_at": 6
+          }
+        ]
+      },
+      "voice_text": "gọi đồng đội.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. CUT-AWAY view inside the hull of an early World War I tank, like a cut-open toy: a cramped dark steel cabin with riveted walls fills the frame; in the exact center stands one big old-fashioned engine block with pipes and hot glowing orange-red parts, from 44% to 74% of the frame height and only about 24% of the frame width; narrow empty steel floor space on the left and on the right of the engine on two levels (a small raised floor at about 53% and the main floor at about 74% of the frame height), ready for characters to be added later; levers, small viewing slits with thin light beams, a little steam. Very warm orange light from the engine against dark teal shadows, hot and cramped mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_trong_xe.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P11 · Hai người phía sau quay phắt lại, giơ tay ra hiệu: đã hiểu [F9]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Trong xe",
+      "script_ref": "B07",
+      "start_frame": 1203,
+      "duration_frames": 66,
+      "start_sec": 40.1,
+      "duration_sec": 2.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_scroll": 0.16,
+        "layers": [
+          {
+            "file": "assets/cast/tank_ngang.png",
+            "at": [
+              0.58,
+              0.745
+            ],
+            "h": 0.21,
+            "bob": "none",
+            "rotate": [
+              [
+                0,
+                -1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                20,
+                -1
+              ],
+              [
+                30,
+                1
+              ],
+              [
+                40,
+                -1
+              ],
+              [
+                50,
+                1
+              ],
+              [
+                60,
+                -1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/anh_di_bo.png",
+            "at": [
+              0.12,
+              0.8
+            ],
+            "h": 0.26,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.16,
+                0.8
+              ],
+              [
+                66,
+                0.5,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 60,
+            "at": [
+              0.28,
+              0.745
+            ]
+          }
+        ]
+      },
+      "voice_text": "Chạy hết ga, chỉ ngang người đi bộ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Exact SIDE view of a flat open field like a side-scrolling video game: a simple brown dirt track runs across the whole frame at about 70% of the frame height, short green-brown grass in front of it, low soft hills and a line of small round trees behind, a big empty light-blue sky with a few soft clouds in the upper half. Everything is empty, ready for a vehicle and a walking character to be added later; left and right edges similar in color and height so that the picture can scroll. Bright cheerful daylight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_dong_co_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whistle_innocent",
+        "offset_frames": 8,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P12 · Bên ngoài: xe tăng gầm rú chạy hết ga; một anh lính đi bộ thong thả, vừa huýt sáo vừa đi ngang bằng với xe. Lời nói \"chỉ ngang\", nên không vẽ anh vượt lên trước [F6]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B08",
+      "start_frame": 1269,
+      "duration_frames": 26,
+      "start_sec": 42.3,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.9,
+        "bg_focus": [
+          0.5,
+          0.62
+        ],
+        "bg_blur": 7,
+        "mist": {
+          "density": 0.55
+        },
+        "ripple": {
+          "at": [
+            0.496,
+            0.44
+          ],
+          "r": 0.227,
+          "flat": 0.306,
+          "beats": [
+            4,
+            14,
+            24
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/coc_thiec.png",
+            "at": [
+              0.56,
+              0.7
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "z": 6,
+            "path": [
+              [
+                0,
+                0.56,
+                0.7
+              ],
+              [
+                4,
+                0.56,
+                0.697
+              ],
+              [
+                7,
+                0.56,
+                0.7
+              ],
+              [
+                14,
+                0.56,
+                0.696
+              ],
+              [
+                17,
+                0.56,
+                0.7
+              ],
+              [
+                24,
+                0.56,
+                0.695
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Sáng đó,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from INSIDE a World War I trench looking OUT over its front edge at eye level: a low wall of sandbags and earth runs across the frame at about 70% of the frame height, below it dark wooden planks; beyond the sandbags only a short strip of wet brown mud with two leaning wire posts and then DENSE WHITE FOG that fills the whole upper part of the frame, soft and empty, with no visible horizon, ready for a huge shape to be added later. Cold pale early-morning light, dead-silent suspense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_bo_hao_nhin_ra_suong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "chain_far",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P13 xóa phông · G-VAT: cốc nước thiếc của lính Đức đặt trên bờ hào, mặt nước rung lên từng nhịp. Có cái gì đó rất nặng đang tới. Nhạc tắt, chỉ còn tiếng xích rất xa. Hình minh họa"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B08",
+      "start_frame": 1295,
+      "duration_frames": 33,
+      "start_sec": 43.167,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "mist": {
+          "density": 0.85
+        },
+        "layers": [
+          {
+            "file": "assets/cast/duc_nhom_lung.png",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "z": 9,
+            "enter": "up",
+            "enter_at": 2
+          }
+        ]
+      },
+      "voice_text": "trước mắt lính Đức…",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from INSIDE a World War I trench looking OUT over its front edge at eye level: a low wall of sandbags and earth runs across the frame at about 70% of the frame height, below it dark wooden planks; beyond the sandbags only a short strip of wet brown mud with two leaning wire posts and then DENSE WHITE FOG that fills the whole upper part of the frame, soft and empty, with no visible horizon, ready for a huge shape to be added later. Cold pale early-morning light, dead-silent suspense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_bo_hao_nhin_ra_suong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P13 · G-VAI: ba cái đầu đội mũ từ từ ló lên khỏi bờ hào, thấy từ sau lưng; trước mặt họ sương trắng kín khung. Người xem đứng cùng chỗ với họ. Sương là minh họa, lời không nói [F7]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B08",
+      "start_frame": 1328,
+      "duration_frames": 34,
+      "start_sec": 44.267,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.03,
+        "mist": {
+          "density": [
+            [
+              0,
+              0.88
+            ],
+            [
+              30,
+              0.3
+            ],
+            [
+              34,
+              0.24
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/tank_truoc.png",
+            "at": [
+              0.5,
+              0.6
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "shadow": false,
+            "z": 0,
+            "dark": [
+              [
+                0,
+                1
+              ],
+              [
+                34,
+                0.92
+              ]
+            ],
+            "ease": "linear",
+            "scale": [
+              [
+                0,
+                0.3
+              ],
+              [
+                30,
+                1.06
+              ],
+              [
+                34,
+                1.1
+              ]
+            ],
+            "path": [
+              [
+                0,
+                0.5,
+                0.57
+              ],
+              [
+                34,
+                0.5,
+                0.61
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/duc_nhom_lung.png",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "z": 9
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 28
+          }
+        ]
+      },
+      "voice_text": "nó bò tới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from INSIDE a World War I trench looking OUT over its front edge at eye level: a low wall of sandbags and earth runs across the frame at about 70% of the frame height, below it dark wooden planks; beyond the sandbags only a short strip of wet brown mud with two leaning wire posts and then DENSE WHITE FOG that fills the whole upper part of the frame, soft and empty, with no visible horizon, ready for a huge shape to be added later. Cold pale early-morning light, dead-silent suspense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_bo_hao_nhin_ra_suong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "chain_rise",
+        "offset_frames": 0,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P13 · KHOẢNH KHẮC MẠNH NHẤT (1): cùng góc, bóng đen hiện ra trong sương, to dần; cắt ngay khi vừa nhận ra dáng hình thoi, chưa cho thấy rõ. Tiếng xích nghiến lớn dần theo bóng xe rồi TẮT PHỤT ở cuối cảnh [F11]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B08",
+      "start_frame": 1362,
+      "duration_frames": 34,
+      "start_sec": 45.4,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 4,
+        "shadow_wipe": {
+          "from": 0,
+          "dur": 8
+        },
+        "layers": [
+          {
+            "file": "assets/cast/duc_nhom_mat.png",
+            "at": [
+              0.5,
+              0.82
+            ],
+            "h": 0.35,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 23
+          },
+          {
+            "file": "assets/cast/duc_nhom_chop.png",
+            "at": [
+              0.5,
+              0.82
+            ],
+            "h": 0.35,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 23,
+            "exit": "none",
+            "exit_at": 27
+          },
+          {
+            "file": "assets/cast/duc_nhom_mat.png",
+            "at": [
+              0.5,
+              0.82
+            ],
+            "h": 0.35,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 27
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View INSIDE a World War I trench, the opposite direction: we look along and slightly up at the inner space of the trench, wooden plank walls on both sides leading back to a bend at about 45% of the frame height, sandbags on top of the left wall, wooden duckboard floor in the foreground, pale foggy sky above. The whole center and the foreground are empty, ready for soldiers to be added later. Cold pale morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_trong_hao_nhin_lai.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "notify_ting",
+        "offset_frames": 28,
+        "gain_db": -5
+      },
+      "transition_in": "cut",
+      "notes": "P14 · KHOẢNH KHẮC MẠNH NHẤT (2): góc ngược lại, ba gương mặt đứng hình, bóng xe phủ xuống; hơn một giây im lặng tuyệt đối. Chỉ mỗi anh đứng giữa chớp mắt một cái, sát cú cắt. \"Ting\" [F11]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B09",
+      "start_frame": 1396,
+      "duration_frames": 37,
+      "start_sec": 46.533,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "mist": {
+          "density": 0.05
+        },
+        "order": {
+          "step": 3,
+          "status": "ĐÃ GIAO",
+          "in_at": -6
+        },
+        "layers": [
+          {
+            "file": "assets/cast/tank_truoc.png",
+            "at": [
+              0.5,
+              0.62
+            ],
+            "h": 0.37,
+            "bob": "none",
+            "shadow": false,
+            "z": 0,
+            "label": {
+              "text": "TANK",
+              "quad": [
+                [
+                  0.17,
+                  0.31
+                ],
+                [
+                  0.545,
+                  0.155
+                ],
+                [
+                  0.545,
+                  0.425
+                ],
+                [
+                  0.17,
+                  0.475
+                ]
+              ],
+              "aspect": 1.546
+            }
+          },
+          {
+            "file": "assets/cast/duc_nhom_lung.png",
+            "at": [
+              0.5,
+              0.82
+            ],
+            "h": 0.28,
+            "bob": "none",
+            "z": 9
+          }
+        ]
+      },
+      "voice_text": "Giao hàng thành công.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from INSIDE a World War I trench looking OUT over its front edge at eye level: a low wall of sandbags and earth runs across the frame at about 70% of the frame height, below it dark wooden planks; beyond the sandbags only a short strip of wet brown mud with two leaning wire posts and then DENSE WHITE FOG that fills the whole upper part of the frame, soft and empty, with no visible horizon, ready for a huge shape to be added later. Cold pale early-morning light, dead-silent suspense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_bo_hao_nhin_ra_suong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P13 · Sương tan: xe tăng sừng sững ngay trên bờ hào, nhãn TANK ở mũi xe, ba anh lính vẫn đứng ngây ra. Thanh đơn hàng: ĐÃ GIAO. Trò đùa nằm trước mọi tiếng súng [F11]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B09",
+      "start_frame": 1433,
+      "duration_frames": 43,
+      "start_sec": 47.767,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/duc_ban.png",
+            "at": [
+              0.6,
+              0.8
+            ],
+            "h": 0.38,
+            "bob": "none",
+            "path": [
+              [
+                0,
+                0.6,
+                0.8
+              ],
+              [
+                24,
+                0.6,
+                0.8
+              ],
+              [
+                27,
+                0.64,
+                0.8
+              ],
+              [
+                36,
+                0.61,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 25,
+            "dur": 6,
+            "at": [
+              0.26,
+              0.613
+            ],
+            "size": 0.14
+          },
+          {
+            "kind": "shake",
+            "from": 25,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Lính Đức, người bắn,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View INSIDE a World War I trench, the opposite direction: we look along and slightly up at the inner space of the trench, wooden plank walls on both sides leading back to a bend at about 45% of the frame height, sandbags on top of the left wall, wooden duckboard floor in the foreground, pale foggy sky above. The whole center and the foreground are empty, ready for soldiers to be added later. Cold pale morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_trong_hao_nhin_lai.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "rifle_shot_soft",
+        "offset_frames": 25,
+        "gain_db": -5
+      },
+      "transition_in": "cut",
+      "notes": "P14 · Một anh tì súng lên bờ hào bắn ra ngoài khung, chớp lửa đầu nòng, rồi cắt. Không cho thấy kết quả phát bắn, vì pháo Đức có phá được xe [F11]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Giao tới nơi",
+      "script_ref": "B09",
+      "start_frame": 1476,
+      "duration_frames": 26,
+      "start_sec": 49.2,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.5,
+          0.5
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/duc_chay.png",
+            "at": [
+              0.5,
+              0.84
+            ],
+            "h": 0.4,
+            "bob": "run",
+            "scale": [
+              [
+                0,
+                0.8
+              ],
+              [
+                26,
+                1.3
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/mu_duc.png",
+            "at": [
+              0.62,
+              0.36
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.56,
+                0.5
+              ],
+              [
+                26,
+                0.82,
+                0.24
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                26,
+                200
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 24,
+            "at": [
+              0.5,
+              0.84
+            ]
+          }
+        ]
+      },
+      "voice_text": "người bỏ chạy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View INSIDE a World War I trench, the opposite direction: we look along and slightly up at the inner space of the trench, wooden plank walls on both sides leading back to a bend at about 45% of the frame height, sandbags on top of the left wall, wooden duckboard floor in the foreground, pale foggy sky above. The whole center and the foreground are empty, ready for soldiers to be added later. Cold pale morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_trong_hao_nhin_lai.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "footsteps_run",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P14 · Anh khác quay đầu chạy dọc hào về phía máy, mũ bay. Không ai ngã [F11]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Đánh giá của người nhận",
+      "script_ref": "B10",
+      "start_frame": 1502,
+      "duration_frames": 58,
+      "start_sec": 50.067,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời thư lính pháo binh Đức, 1916",
+        "source_note_y": 0.205,
+        "source_note_size": 42,
+        "caption_style": "sticker",
+        "sticker_tone": "blue",
+        "layers": [
+          {
+            "file": "assets/cast/duc_viet_thu.png",
+            "at": [
+              0.52,
+              0.755
+            ],
+            "h": 0.46,
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Một anh viết thư về cho bố mẹ:",
+      "on_screen_text": "ĐÁNH GIÁ CỦA NGƯỜI NHẬN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Cosy small underground dugout shelter at night, seen at eye level: plank walls and wooden ceiling beams, one simple wooden crate used as a table in the lower center at about 76% of the frame height, one lit candle in a bottle standing on the left end of the crate, its warm light making a soft round glow on the wall; a blanket and a tin box behind. The place behind the crate is empty, ready for a sitting character to be added later. Warm orange candlelight, deep blue shadows, quiet and intimate mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_ham_nen.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 6,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P15 · Hầm nhỏ ban đêm, ánh nến: anh lính ngồi viết thư, mặt còn chưa hết sốc; máy tiến sát về phía tờ thư. Dòng nguồn nhỏ giữ suốt ba cảnh [F10]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Đánh giá của người nhận",
+      "script_ref": "B10",
+      "start_frame": 1560,
+      "duration_frames": 52,
+      "start_sec": 52,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời thư lính pháo binh Đức, 1916",
+        "source_note_y": 0.16,
+        "source_note_size": 46,
+        "scribble": true,
+        "scribble_area": [
+          [
+            0.12,
+            0.54
+          ],
+          [
+            0.8,
+            0.9
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/xe_x.png",
+            "at": [
+              0.46,
+              0.74
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 1,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                28,
+                0
+              ],
+              [
+                33,
+                -8
+              ],
+              [
+                38,
+                6
+              ],
+              [
+                44,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "xe bọc thép, hình chữ X,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW wide view across the surface of ONE huge completely blank sheet of old cream-colored letter paper lying on a dark wooden table at night, as if the paper were a wide empty field: the paper is the ground plane, its far edge at about 52% of the frame height, its softly curled front edge and corner visible near the bottom of the frame, two soft fold lines across it; a giant wooden pencil lies along the right edge, a big softly blurred candle flame glows far behind on the left, deep blue darkness around with warm sparkling dust. The center of the paper is empty, ready for a strange little machine to be added later. Magical warm light, like a pop-up picture book. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_trang_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_pop",
+        "offset_frames": 1,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P16 · Mặt tờ thư to như cánh đồng, mép giấy và cây bút chì vẫn thấy trong khung; từ trang giấy bật lên một cái hộp thép hình chữ X như mô hình trong sách dựng. Người xem biết đây là thứ anh lính tả, không phải xe thật [F10]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Đánh giá của người nhận",
+      "script_ref": "B10",
+      "start_frame": 1612,
+      "duration_frames": 56,
+      "start_sec": 53.733,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời thư lính pháo binh Đức, 1916",
+        "source_note_y": 0.16,
+        "source_note_size": 46,
+        "scribble": true,
+        "scribble_area": [
+          [
+            0.12,
+            0.54
+          ],
+          [
+            0.8,
+            0.9
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/xeng.png",
+            "at": [
+              0.33,
+              0.74
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false,
+            "z": 0,
+            "pivot": [
+              0.5,
+              0.1
+            ],
+            "path": [
+              [
+                0,
+                0.14,
+                0.76
+              ],
+              [
+                56,
+                0.4,
+                0.76
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -28
+              ],
+              [
+                10,
+                24
+              ],
+              [
+                20,
+                -28
+              ],
+              [
+                30,
+                24
+              ],
+              [
+                40,
+                -28
+              ],
+              [
+                50,
+                24
+              ],
+              [
+                56,
+                0
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/xe_x.png",
+            "at": [
+              0.42,
+              0.7
+            ],
+            "h": 0.32,
+            "bob": "walk",
+            "path": [
+              [
+                0,
+                0.3,
+                0.71
+              ],
+              [
+                56,
+                0.56,
+                0.71
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/xeng.png",
+            "at": [
+              0.55,
+              0.76
+            ],
+            "h": 0.38,
+            "bob": "none",
+            "shadow": false,
+            "z": 9,
+            "pivot": [
+              0.5,
+              0.1
+            ],
+            "path": [
+              [
+                0,
+                0.46,
+                0.78
+              ],
+              [
+                56,
+                0.74,
+                0.78
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                24
+              ],
+              [
+                10,
+                -28
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                30,
+                -28
+              ],
+              [
+                40,
+                24
+              ],
+              [
+                50,
+                -28
+              ],
+              [
+                56,
+                0
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 50,
+            "at": [
+              0.5,
+              0.76
+            ]
+          }
+        ]
+      },
+      "voice_text": "chạy bằng hai cái xẻng khổng lồ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW wide view across the surface of ONE huge completely blank sheet of old cream-colored letter paper lying on a dark wooden table at night, as if the paper were a wide empty field: the paper is the ground plane, its far edge at about 52% of the frame height, its softly curled front edge and corner visible near the bottom of the frame, two soft fold lines across it; a giant wooden pencil lies along the right edge, a big softly blurred candle flame glows far behind on the left, deep blue darkness around with warm sparkling dust. The center of the paper is empty, ready for a strange little machine to be added later. Magical warm light, like a pop-up picture book. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_trang_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "shovel_dig",
+        "offset_frames": 6,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P16 · Hai cái xẻng khổng lồ thay nhau xúc đất, cái hộp chữ X lắc lư đi ngang trang thư. Lời kể nghiêm túc, hình tự buồn cười [F10]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B11",
+      "start_frame": 1668,
+      "duration_frames": 70,
+      "start_sec": 55.6,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "labels": [
+          {
+            "text": "TANK",
+            "quad": [
+              [
+                0.355,
+                0.408
+              ],
+              [
+                0.665,
+                0.4
+              ],
+              [
+                0.665,
+                0.462
+              ],
+              [
+                0.355,
+                0.468
+              ]
+            ]
+          }
+        ],
+        "smoke": {
+          "at": [
+            0.62,
+            0.4
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/linh_hiep_uoc_buoc.png",
+            "at": [
+              0.2,
+              0.43
+            ],
+            "h": 0.06,
+            "z": 0,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.17,
+                0.412
+              ],
+              [
+                70,
+                0.27,
+                0.412
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/linh_hiep_uoc_buoc.png",
+            "at": [
+              0.1,
+              0.435
+            ],
+            "h": 0.062,
+            "z": 0,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.07,
+                0.416
+              ],
+              [
+                70,
+                0.18,
+                0.416
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/anh_ngoi_met.png",
+            "at": [
+              0.74,
+              0.72
+            ],
+            "h": 0.26,
+            "z": 12
+          }
+        ]
+      },
+      "voice_text": "Trận đầu, nó chưa đem về chiến thắng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide quiet evening view of a muddy field after a battle: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from the side, stands still and tilted a little, its lower tracks sunk in brown mud, in the center of the frame between 34% and 66% of the frame height; the front part of its flank is a flat blank steel plate; wet craters and broken wire posts around; the lower right area is empty ground, ready for a sitting character to be added later. Low orange-violet sunset light, thin mist, tired and silent mood. No bodies, no graves, no fire. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_sau_tran_chieu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P17 · Chiều tà: chiếc xe nằm im, lún nửa xích trong bùn, khói mỏng; anh lính ngồi cạnh nhấp ngụm nước, mệt mà vẫn cười nhẹ: cái cốc ở đầu phim cuối cùng cũng có nước. Phía xa vài người lính vẫn đi tiếp, để không gợi là thua sạch. Không vẽ thương vong [F11]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B11",
+      "start_frame": 1738,
+      "duration_frames": 76,
+      "start_sec": 57.933,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "labels": [
+          {
+            "text": "TANK",
+            "quad": [
+              [
+                0.355,
+                0.408
+              ],
+              [
+                0.665,
+                0.4
+              ],
+              [
+                0.665,
+                0.462
+              ],
+              [
+                0.355,
+                0.468
+              ]
+            ],
+            "fly": [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                0.12
+              ],
+              [
+                76,
+                1
+              ]
+            ],
+            "to": [
+              [
+                0.5,
+                0.12
+              ],
+              [
+                0.78,
+                0.08
+              ],
+              [
+                0.8,
+                0.15
+              ],
+              [
+                0.52,
+                0.19
+              ]
+            ]
+          }
+        ],
+        "layers": []
+      },
+      "voice_text": "Nhưng cái tên giả sống lâu hơn cuộc chiến.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same place, the same camera position and the same tank position as in the attached picture, but many years later in spring: the mud has become a lush green meadow full of small red wildflowers, the craters are soft grassy hollows with clear water, the same tank is old, rusty and partly overgrown with grass and climbing plants; bright blue sky with light white clouds, gentle morning sun. Peaceful and hopeful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_nhieu_nam_sau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "wind_soft",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "crossfade",
+      "notes": "P18 · Cùng chỗ, nhiều năm sau: cỏ xanh, hoa đỏ dại phủ bãi bùn, chiếc xe gỉ sét. Cái nhãn TANK bong ra, bay lên theo gió: xe nằm lại, cái tên đi tiếp [F13]"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B11",
+      "start_frame": 1814,
+      "duration_frames": 89,
+      "start_sec": 60.467,
+      "duration_sec": 2.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.7,
+            0.3,
+            0.22
+          ],
+          [
+            34,
+            1.7,
+            0.3,
+            0.22
+          ],
+          [
+            54,
+            1.7,
+            0.66,
+            0.5
+          ],
+          [
+            64,
+            1.7,
+            0.66,
+            0.5
+          ],
+          [
+            80,
+            1.7,
+            0.3,
+            0.75
+          ],
+          [
+            89,
+            1.8,
+            0.3,
+            0.75
+          ]
+        ],
+        "places": [
+          [
+            "ANH",
+            0.31,
+            0.125,
+            20
+          ],
+          [
+            "PHÁP",
+            0.66,
+            0.345,
+            46
+          ],
+          [
+            "VIỆT",
+            0.32,
+            0.56,
+            72
+          ]
+        ],
+        "route": [
+          [
+            0.32,
+            0.285
+          ],
+          [
+            0.66,
+            0.55
+          ],
+          [
+            0.34,
+            0.77
+          ]
+        ],
+        "labels": [
+          {
+            "text": "TANK",
+            "quad": null,
+            "w": 0.22,
+            "path": [
+              [
+                0,
+                0.32,
+                0.285
+              ],
+              [
+                34,
+                0.32,
+                0.285
+              ],
+              [
+                54,
+                0.66,
+                0.55
+              ],
+              [
+                64,
+                0.66,
+                0.55
+              ],
+              [
+                80,
+                0.34,
+                0.77
+              ]
+            ],
+            "spin_from": 78
+          }
+        ],
+        "layers": []
+      },
+      "voice_text": "Tank, từ tiếng Anh, qua tiếng Pháp, vào tiếng Việt",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A tall stylized 3D diorama of THREE separate floating miniature land islands above a soft blue sea of clouds, arranged from top to bottom in a zigzag: at the upper LEFT (around 30% of the width, 24% of the height) a small green English island with white chalk cliffs, hedges and one stone cottage; at the middle RIGHT (around 66% of the width, 52% of the height) a small French island with lavender rows, plane trees and two townhouses with grey roofs; at the lower LEFT (around 36% of the width, 80% of the height) a small Vietnamese island with bright green rice terraces, one limestone peak, a few bamboo clumps and one small house with a curved red tile roof. Wide empty sky between the islands. Warm cheerful light, toy-like and clean. No landmarks, no flags. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_duong_bay_cai_ten.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 36,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P19 · Một chuyến bay liền mạch, máy đi theo cái nhãn: ANH → PHÁP → VIỆT; tới Việt Nam cái nhãn bắt đầu xoay tít, chữ nhòe đi, chưa cho đọc [F1]"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B11",
+      "start_frame": 1903,
+      "duration_frames": 15,
+      "start_sec": 63.433,
+      "duration_sec": 0.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.22,
+        "bg_focus": [
+          1,
+          0.5
+        ],
+        "labels": [
+          {
+            "text": "",
+            "quad": [
+              [
+                0.225,
+                0.402
+              ],
+              [
+                0.735,
+                0.384
+              ],
+              [
+                0.735,
+                0.488
+              ],
+              [
+                0.225,
+                0.494
+              ]
+            ],
+            "fly_in": {
+              "from": [
+                0.5,
+                -0.1
+              ],
+              "spin": 2.5,
+              "land_at": 10
+            },
+            "flip_to": {
+              "text": "BỒN NƯỚC",
+              "at": 10,
+              "half": true
+            }
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/anh_co.png",
+            "at": [
+              0.79,
+              0.848
+            ],
+            "h": 0.4
+          }
+        ]
+      },
+      "voice_text": "thành…",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW wide-angle three-quarter view in a quiet English country yard in 1916: the same early British World War I heavy tank as in the attached reference picture: a huge RHOMBOID (diamond-shaped) riveted steel hull, caterpillar tracks running all the way around the outside of the hull on both sides, NO turret on top, one gun sponson box on the side with one short gun barrel, plain mud-brown and olive-grey painted steel, completely unmarked, seen from its side and slightly from the front, so enormous that it fills almost the whole frame width between 14% and 80% of the frame height. The upper front part of its flank is ONE big flat clean empty steel plate with a border of rivets (about 50% of the frame width, between 20% and 38% of the frame height), kept completely blank so that a paper label can be added later. From the side sponson box, a short thick gun barrel points horizontally to the RIGHT at about 46% of the frame height, its open end at about 68% of the frame width, with free empty air under it. The lower right corner is empty paved ground, ready for a standing character to be added later. A low brick barn and green trees far behind, soft bright morning light, funny and slightly absurd mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_tank_bon_nuoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, corpses, graves, explosions",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_fast",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Cái nhãn xoay tít bay xuống chiếc xe ở khung 0, anh lính lại giơ cốc dưới nòng; nhãn áp vào thân xe đúng khung cuối, sang khung 0 là BỒN NƯỚC. Câu bỏ lửng \"thành…\" chạy thẳng vào \"Xe tăng\" ở đầu phim. Không hiện chữ TĂNG trước để người xem chờ nghe vòng lại; không có thẻ kết [F1]"
+    }
+  ]
+}

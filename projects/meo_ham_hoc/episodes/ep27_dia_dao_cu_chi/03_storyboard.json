@@ -1,0 +1,3336 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep27_dia_dao_cu_chi",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1931,
+    "total_frames": 1936,
+    "total_duration_sec": 64.533,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-13",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại: \"ok\" (2026-12-13), trả lời yêu cầu duyệt G3 (storyboard 38 cảnh và các prompt vẽ ảnh: 21 nền mới + 11 tờ tư thế = 32 hình, vẽ bằng ChatGPT qua Codex; tọa độ lớp đo lại trên ảnh thật). — Claude dựng 2026-12-13 (skill 04): 38 cảnh anim_scene, 1936 khung = 64,53 s (giọng 64,37 s + 5 khung cắt về khung 0), timing measured: audio_sync trên giọng ElevenLabs Tony Hoang eleven_v4, 14 khối, mỗi khối chọn bản đọc tốt nhất trong 3–7 lượt (Whisper chép lời + chấm xác suất, có bản đối chứng — assets/voice/_takes/CHON.md), --gap 0.2 --pause B08=1.2 --tempo 1.02; B01 cắt bớt 0,4 s lặng. Mở đầu 0–3 s (audio_timing words[], ±1 khung): cụm gây tò mò \"Đào địa đạo Củ Chi? Đầu tiên, đào hai cái giếng.\" từ khung 0, \"Củ Chi?\" hết 1,03 s, \"giếng\" hết khung 86 = 2,87 s. Hình 0–3 s: S001 mặt cắt lòng đất đỏ, hai giếng, đáy mỗi giếng một người bổ cuốc theo nhịp lời + nhãn \"ĐỊA ĐẠO CỦ CHI\"; S002 (1,87 s) nhìn thẳng xuống hai miệng giếng, dấu 1–2 bật đúng chữ \"hai… giếng\". Khoảnh khắc mạnh nhất S020–S024: mặt cắt cận như chia đôi màn hình, vòng tiếng gõ lan qua vách, vách mỏng dần; sau \"Gần hơn nữa\" lặng ~1,5 s, nhạc tắt hẳn, chỉ còn tiếng gõ hai phía dồn dập; đúng chữ \"thông\" vách vỡ, ánh đèn lọt sang, hai bàn tay gặp nhau, nhạc vào lại. Kết S038 khớp khung 0 để quay vòng. Nền: 22 (21 vẽ mới bằng Codex sau G3, P07 dùng lại của ep22) · tờ tư thế: 11 tờ → 32 hình tách lớp (03_cast_prompts.md). Hiệu ứng mã mới làm sau G3: taps (vòng tiếng gõ), layers[].alt_at (nhát cuốc trong khoảng lặng), pointers[].color (mũi tên đỏ). Tọa độ lớp ở các cảnh phóng nền đo lại trên ảnh thật sau G3. Không cảnh AI giả lập người thật trông như thật; giọng AI → bật khai báo nội dung tổng hợp khi đăng. Nhạc nền: chưa có (làm ở bước dựng)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Đào giếng trước",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 56,
+      "start_sec": 0,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.49,
+          0.5
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_cuoc_len.png",
+            "at": [
+              0.198,
+              0.68
+            ],
+            "h": 0.1473,
+            "file_talk": "assets/cast/a_cuoc_xuong.png",
+            "talk_blocks": [
+              "B01"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_cuoc_len.png",
+            "at": [
+              0.791,
+              0.68
+            ],
+            "h": 0.1429,
+            "file_talk": "assets/cast/b_cuoc_xuong.png",
+            "talk_blocks": [
+              "B01"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 40,
+            "at": [
+              0.247,
+              0.669
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "dust",
+            "from": 9,
+            "dur": 40,
+            "at": [
+              0.747,
+              0.669
+            ],
+            "color": "#F2A66E"
+          }
+        ],
+        "caption_position": "top",
+        "caption_instant": true
+      },
+      "voice_text": "Đào địa đạo Củ Chi? Đầu tiên,",
+      "on_screen_text": "ĐỊA ĐẠO CỦ CHI",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight side view of a cut-away CROSS-SECTION diorama, like a slice cut out of the ground in an educational science-museum model: the top 30% of the frame is the surface of a dry rice field in Cu Chi, southern Vietnam, in the 1960s, seen from slightly above — low earth banks, golden stubble, a clump of tall green bamboo at the far left, a few palms far away, a soft blue sky with small clouds at the very top. At 30% of the frame height the ground is cut straight across and the whole lower 70% of the frame shows the inside of the earth as a smooth vertical cut face: warm RED-ORANGE laterite clay with subtle horizontal layers, many small ochre and dark pebble dots, thin root threads just under the surface. Two narrow vertical round WELL SHAFTS are cut into the earth and shown open in section as two clean dark-brown vertical channels: the left shaft centered at 30% of the frame width, the right one centered at 70%, each about 12% of the frame width wide, both going straight down from the surface to a flat bottom at 62% of the frame height; each well mouth has a small ring of fresh red dirt on the surface. The bottoms of both shafts are empty, ready for small characters to be added later. The red earth between and below the two shafts is solid and untouched: NO horizontal tunnel. The lower 25% of the frame is plain deeper red earth, calm and uniform. Clear warm daylight, very readable like a textbook illustration. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_mat_cat_hai_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hoe_dig",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P01 · KHUNG 0, G-TOAN mặt cắt lòng đất đỏ: hai giếng đứng song song, đáy mỗi giếng một du kích bổ cuốc theo nhịp lời đọc. Tắt tiếng vẫn thấy chuyện lạ: đào địa đạo mà lại đào hai cái giếng. Nhãn \"ĐỊA ĐẠO CỦ CHI\" cho người xem tắt tiếng [F6]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Đào giếng trước",
+      "script_ref": "B01",
+      "start_frame": 56,
+      "duration_frames": 36,
+      "start_sec": 1.867,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "tags": [
+          {
+            "text": "1",
+            "at": [
+              0.27,
+              0.385
+            ],
+            "from": 10,
+            "style": "stat",
+            "size": 2
+          },
+          {
+            "text": "2",
+            "at": [
+              0.74,
+              0.385
+            ],
+            "from": 17,
+            "style": "stat",
+            "size": 2
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 26,
+            "at": [
+              0.27,
+              0.51
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "dust",
+            "from": 5,
+            "dur": 26,
+            "at": [
+              0.74,
+              0.51
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "đào hai cái giếng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. HIGH angle looking almost straight down at the edge of a dry rice field next to a clump of tall bamboo in a southern Vietnamese village of the 1960s: two small round dark WELL HOLES freshly dug in the ground side by side, centered at 32% and 68% of the frame width, both at about 52% of the frame height, each hole about 16% of the frame width wide and surrounded by a ring of fresh red-orange dirt; two empty round woven bamboo baskets and a coil of rope lie between them; golden stubble and dry footpaths around; bamboo leaves frame the upper left corner. Warm late-afternoon light, quiet secret mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_hai_mieng_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 10,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P02 · G-CAO nhìn thẳng xuống hai miệng giếng giữa ruộng, đất đỏ hất lên từ trong lòng giếng; dấu \"1\", \"2\" bật lên đúng chữ \"hai… giếng\" [F6]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Đào giếng trước",
+      "script_ref": "B02",
+      "start_frame": 92,
+      "duration_frames": 62,
+      "start_sec": 3.067,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.88,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.262,
+          0.42
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_cuoc_len.png",
+            "at": [
+              0.278,
+              0.74
+            ],
+            "h": 0.1502,
+            "file_talk": "assets/cast/a_cuoc_xuong.png",
+            "talk_blocks": [
+              "B02"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.169,
+              0.217
+            ],
+            "to": [
+              0.357,
+              0.217
+            ],
+            "at": 14,
+            "color": "#FFD54A"
+          },
+          {
+            "from": [
+              0.409,
+              0.285
+            ],
+            "to": [
+              0.409,
+              0.735
+            ],
+            "at": 43,
+            "color": "#FFD54A",
+            "label": "3–4 M"
+          }
+        ]
+      },
+      "voice_text": "Mỗi giếng rộng chưa tới một mét.",
+      "on_screen_text": "CHƯA TỚI 1 M · SÂU 3–4 M",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight side view of a cut-away CROSS-SECTION diorama, like a slice cut out of the ground in an educational science-museum model: the top 30% of the frame is the surface of a dry rice field in Cu Chi, southern Vietnam, in the 1960s, seen from slightly above — low earth banks, golden stubble, a clump of tall green bamboo at the far left, a few palms far away, a soft blue sky with small clouds at the very top. At 30% of the frame height the ground is cut straight across and the whole lower 70% of the frame shows the inside of the earth as a smooth vertical cut face: warm RED-ORANGE laterite clay with subtle horizontal layers, many small ochre and dark pebble dots, thin root threads just under the surface. Two narrow vertical round WELL SHAFTS are cut into the earth and shown open in section as two clean dark-brown vertical channels: the left shaft centered at 30% of the frame width, the right one centered at 70%, each about 12% of the frame width wide, both going straight down from the surface to a flat bottom at 62% of the frame height; each well mouth has a small ring of fresh red dirt on the surface. The bottoms of both shafts are empty, ready for small characters to be added later. The red earth between and below the two shafts is solid and untouched: NO horizontal tunnel. The lower 25% of the frame is plain deeper red earth, calm and uniform. Clear warm daylight, very readable like a textbook illustration. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_mat_cat_hai_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 cận giếng trái · mũi tên máy dựng: ngang miệng giếng (chưa tới 1 m), dọc thành giếng (3–4 m); người đào trong giếng để thấy tỉ lệ [F7]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Đào giếng trước",
+      "script_ref": "B02",
+      "start_frame": 154,
+      "duration_frames": 35,
+      "start_sec": 5.133,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.5,
+          0.6
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.22,
+              0.641
+            ],
+            "h": 0.0895,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.762,
+              0.641
+            ],
+            "h": 0.0856,
+            "bob": "idle",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.325,
+              0.263
+            ],
+            "to": [
+              0.325,
+              0.637
+            ],
+            "at": -100,
+            "color": "#FFD54A",
+            "label": "3–4 M"
+          }
+        ]
+      },
+      "voice_text": "Từ hai đáy giếng,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight side view of a cut-away CROSS-SECTION diorama, like a slice cut out of the ground in an educational science-museum model: the top 30% of the frame is the surface of a dry rice field in Cu Chi, southern Vietnam, in the 1960s, seen from slightly above — low earth banks, golden stubble, a clump of tall green bamboo at the far left, a few palms far away, a soft blue sky with small clouds at the very top. At 30% of the frame height the ground is cut straight across and the whole lower 70% of the frame shows the inside of the earth as a smooth vertical cut face: warm RED-ORANGE laterite clay with subtle horizontal layers, many small ochre and dark pebble dots, thin root threads just under the surface. Two narrow vertical round WELL SHAFTS are cut into the earth and shown open in section as two clean dark-brown vertical channels: the left shaft centered at 30% of the frame width, the right one centered at 70%, each about 12% of the frame width wide, both going straight down from the surface to a flat bottom at 62% of the frame height; each well mouth has a small ring of fresh red dirt on the surface. The bottoms of both shafts are empty, ready for small characters to be added later. The red earth between and below the two shafts is solid and untouched: NO horizontal tunnel. The lower 25% of the frame is plain deeper red earth, calm and uniform. Clear warm daylight, very readable like a textbook illustration. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_mat_cat_hai_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 cận hai đáy giếng · hai người ngồi thụp ở hai đáy giếng, cuốc giơ sẵn, quay mặt về phía nhau [F6]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Đào giếng trước",
+      "script_ref": "B02",
+      "start_frame": 189,
+      "duration_frames": 55,
+      "start_sec": 6.3,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.275,
+              0.633
+            ],
+            "h": 0.0708,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B02"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.71,
+              0.633
+            ],
+            "h": 0.0677,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B02"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.33,
+              0.6
+            ],
+            "to": [
+              0.49,
+              0.6
+            ],
+            "at": 17,
+            "trace": true,
+            "color": "#E53935"
+          },
+          {
+            "from": [
+              0.66,
+              0.6
+            ],
+            "to": [
+              0.51,
+              0.6
+            ],
+            "at": 17,
+            "trace": true,
+            "color": "#E53935"
+          }
+        ]
+      },
+      "voice_text": "hai người sẽ đào ngang cho gặp nhau.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight side view of a cut-away CROSS-SECTION diorama, like a slice cut out of the ground in an educational science-museum model: the top 30% of the frame is the surface of a dry rice field in Cu Chi, southern Vietnam, in the 1960s, seen from slightly above — low earth banks, golden stubble, a clump of tall green bamboo at the far left, a few palms far away, a soft blue sky with small clouds at the very top. At 30% of the frame height the ground is cut straight across and the whole lower 70% of the frame shows the inside of the earth as a smooth vertical cut face: warm RED-ORANGE laterite clay with subtle horizontal layers, many small ochre and dark pebble dots, thin root threads just under the surface. Two narrow vertical round WELL SHAFTS are cut into the earth and shown open in section as two clean dark-brown vertical channels: the left shaft centered at 30% of the frame width, the right one centered at 70%, each about 12% of the frame width wide, both going straight down from the surface to a flat bottom at 62% of the frame height; each well mouth has a small ring of fresh red dirt on the surface. The bottoms of both shafts are empty, ready for small characters to be added later. The red earth between and below the two shafts is solid and untouched: NO horizontal tunnel. The lower 25% of the frame is plain deeper red earth, calm and uniform. Clear warm daylight, very readable like a textbook illustration. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_mat_cat_hai_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "hoe_dig",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P01 toàn mặt cắt · hai mũi tên đỏ chấm chấm (máy dựng) mọc từ hai đáy giếng vào giữa, gặp nhau đúng chữ \"gặp nhau\". Mở câu hỏi: làm sao gặp nhau dưới đất? [F6]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Tổ đào",
+      "script_ref": "B03",
+      "start_frame": 244,
+      "duration_frames": 74,
+      "start_sec": 8.133,
+      "duration_sec": 2.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.84,
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.262,
+          0.5
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_xuong.png",
+            "at": [
+              0.262,
+              0.713
+            ],
+            "h": 0.1321,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.262,
+                0.372
+              ],
+              [
+                51,
+                0.262,
+                0.713
+              ]
+            ],
+            "exit": "none",
+            "exit_at": 53
+          },
+          {
+            "file": "assets/cast/a_cuoc_len.png",
+            "at": [
+              0.279,
+              0.713
+            ],
+            "h": 0.1591,
+            "file_talk": "assets/cast/a_cuoc_xuong.png",
+            "talk_blocks": [
+              "B03"
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 53
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 55,
+            "dur": 30,
+            "at": [
+              0.323,
+              0.7
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Mỗi giếng, mỗi lần một người xuống đào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight side view of a cut-away CROSS-SECTION diorama, like a slice cut out of the ground in an educational science-museum model: the top 30% of the frame is the surface of a dry rice field in Cu Chi, southern Vietnam, in the 1960s, seen from slightly above — low earth banks, golden stubble, a clump of tall green bamboo at the far left, a few palms far away, a soft blue sky with small clouds at the very top. At 30% of the frame height the ground is cut straight across and the whole lower 70% of the frame shows the inside of the earth as a smooth vertical cut face: warm RED-ORANGE laterite clay with subtle horizontal layers, many small ochre and dark pebble dots, thin root threads just under the surface. Two narrow vertical round WELL SHAFTS are cut into the earth and shown open in section as two clean dark-brown vertical channels: the left shaft centered at 30% of the frame width, the right one centered at 70%, each about 12% of the frame width wide, both going straight down from the surface to a flat bottom at 62% of the frame height; each well mouth has a small ring of fresh red dirt on the surface. The bottoms of both shafts are empty, ready for small characters to be added later. The red earth between and below the two shafts is solid and untouched: NO horizontal tunnel. The lower 25% of the frame is plain deeper red earth, calm and uniform. Clear warm daylight, very readable like a textbook illustration. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_mat_cat_hai_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 cận giếng trái · một người chống tay chân vào hai bên thành giếng tụt xuống, chạm đáy rồi bổ cuốc ngay chữ \"đào\" — giếng hẹp, mỗi lần một người [F9]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Tổ đào",
+      "script_ref": "B03",
+      "start_frame": 318,
+      "duration_frames": 26,
+      "start_sec": 10.6,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.3,
+        "layers": [
+          {
+            "file": "assets/cast/a_gom_dat.png",
+            "at": [
+              0.509,
+              0.9
+            ],
+            "h": 0.4196,
+            "bob": "idle"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 20,
+            "at": [
+              0.62,
+              0.84
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Người gom đất,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close view inside the bottom of a narrow dry well freshly dug in red laterite clay: the curved red-orange earth wall of the round shaft fills the background with visible hoe marks and small pebbles; a thin rope hangs straight down in the upper right; soft daylight falls from the round opening far above (out of frame) and makes a pool of light on the floor of loose red soil; the floor in the lower half of the frame is empty, ready for a crouching character to be added later. Warm, cramped but clear. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_day_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "soil_scoop",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · G-CAN đáy giếng: người dưới đáy dùng ki tre gom đất vào thúng [F5][F9]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Tổ đào",
+      "script_ref": "B03",
+      "start_frame": 344,
+      "duration_frames": 36,
+      "start_sec": 11.467,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.3,
+        "rope": {
+          "from": [
+            [
+              0,
+              0.3,
+              0.57
+            ],
+            [
+              34,
+              0.3,
+              0.46
+            ]
+          ],
+          "to": [
+            0.62,
+            0.736
+          ],
+          "pull": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/c_keo_thung.png",
+            "at": [
+              0.761,
+              0.9
+            ],
+            "h": 0.3385,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/thung_dat.png",
+            "at": [
+              0.3,
+              0.69
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.3,
+                0.69
+              ],
+              [
+                34,
+                0.3,
+                0.58
+              ]
+            ],
+            "enter": "fade"
+          }
+        ]
+      },
+      "voice_text": "người kéo thúng lên,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle at ground level beside the round mouth of a narrow well dug in a dry rice field: the dark round opening with its ring of fresh red dirt sits in the lower left foreground at about 72% of the frame height, a short wooden stake beside it; behind, tall bamboo clumps and a glowing orange-pink dusk sky; the area to the right of the well mouth is empty flat ground, ready for a standing character pulling a rope to be added later. Warm golden dusk light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_mieng_gieng_hoang_hon.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "rope_pull",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P04 · G-THAP bên miệng giếng lúc chạng vạng: chị du kích kéo dây từng nắm, thúng đất đỏ nhô lên khỏi miệng giếng [F5][F9][F18]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Tổ đào",
+      "script_ref": "B03",
+      "start_frame": 380,
+      "duration_frames": 29,
+      "start_sec": 12.667,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.45,
+        "layers": [
+          {
+            "file": "assets/cast/d_ganh_dat.png",
+            "at": [
+              0.667,
+              0.98
+            ],
+            "h": 0.3699,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.667,
+                0.98
+              ],
+              [
+                28,
+                0.547,
+                0.8
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                28,
+                0.75
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "người mang đi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view along a narrow raised earth path between dry rice fields at nightfall in a southern Vietnamese village of the 1960s: the path starts at the lower right and leads away toward a dark line of bamboo and palm trees on the horizon at about 40% of the frame height; a deep blue evening sky with the first stars and a thin moon; the path is empty, ready for a walking character to be added later. Calm, secretive blue dusk. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_bo_ruong_dem_xuong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "whip",
+      "notes": "P05 · G-TOAN bờ ruộng lúc tối xuống: bác lớn tuổi gánh hai thúng đất đi khuất vào màn đêm [F9][F18]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Giấu đất",
+      "script_ref": "B04",
+      "start_frame": 409,
+      "duration_frames": 31,
+      "start_sec": 13.633,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76
+      },
+      "voice_text": "Mang đi đâu?",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. HIGH angle over a flat dark rice field at night under a full moon: in the exact center, at about 55% of the frame height, one conical PILE of fresh bright red-orange soil stands out strongly against the dark blue-grey field, lit by cold moonlight; dark lines of bamboo at the far edge, a bright moon in the upper left; big calm dark areas around the pile. It looks like a telltale sign that must not be seen. Tense night mood, cold blue light, the red pile glowing in contrast. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_dong_dat_dem_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "night_crickets",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P06 · G-CAO ruộng đêm dưới trăng: một đống đất đỏ tươi nổi bật giữa ruộng tối — chính là thứ không được để ai thấy. Máy dừng ở đống đất [F11]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Giấu đất",
+      "script_ref": "B04",
+      "start_frame": 440,
+      "duration_frames": 38,
+      "start_sec": 14.667,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.36,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.5,
+          0.6
+        ],
+        "bg_blur": 9,
+        "source_note": "Theo lời kể của một cựu binh — báo Pháp Luật (2018)",
+        "layers": [
+          {
+            "file": "assets/cast/cuu_binh_ke.png",
+            "at": [
+              0.536,
+              1
+            ],
+            "h": 0.5107,
+            "bob": "idle",
+            "talk_blocks": [
+              "B04"
+            ]
+          }
+        ]
+      },
+      "voice_text": "Một cựu binh kể:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(DÙNG LẠI nền ep22_doi_quan_ong_vo_ve/assets/broll/P07_them_nha_la.png — không vẽ mới; xóa phông khi dựng.) Low eye-level view of the front step of a simple southern Vietnamese house with a thatched nipa-palm roof and woven palm-leaf walls: a wide low earthen step runs across the frame at about 66% of the height, empty, ready for a sitting character to be added later; a few potted green plants at the right edge, a warm dark doorway behind. Late-afternoon warm light, quiet and homely.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_them_nha_la.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P07 (dùng lại nền ep22, xóa phông) · G-CAN: một cụ cựu binh thời nay ngồi kể, tay giơ lên giải thích. Không nêu tên, không vẽ giống ai. Dòng nguồn nhỏ [F11]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Giấu đất",
+      "script_ref": "B04",
+      "start_frame": 478,
+      "duration_frames": 51,
+      "start_sec": 15.933,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.8,
+        "bg_focus": [
+          0.48,
+          0.56
+        ],
+        "caption_style": "sticker",
+        "sticker_tone": "orange"
+      },
+      "voice_text": "quan trọng nhất là giấu đất.",
+      "on_screen_text": "GIẤU ĐẤT",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. HIGH angle over a flat dark rice field at night under a full moon: in the exact center, at about 55% of the frame height, one conical PILE of fresh bright red-orange soil stands out strongly against the dark blue-grey field, lit by cold moonlight; dark lines of bamboo at the far edge, a bright moon in the upper left; big calm dark areas around the pile. It looks like a telltale sign that must not be seen. Tense night mood, cold blue light, the red pile glowing in contrast. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_dong_dat_dem_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P06 cận đống đất · chữ dán \"GIẤU ĐẤT\" bật lên. Lời đọc nói \"một cựu binh kể\" vì ý này chỉ có trong lời kể [F11]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Giấu đất",
+      "script_ref": "B05",
+      "start_frame": 529,
+      "duration_frames": 49,
+      "start_sec": 17.633,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.25,
+        "layers": [
+          {
+            "file": "assets/cast/vet_dat_do.png",
+            "at": [
+              0.76,
+              0.9
+            ],
+            "h": 0.035,
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 9
+          },
+          {
+            "file": "assets/cast/c_do_dat.png",
+            "at": [
+              0.375,
+              0.9
+            ],
+            "h": 0.4149,
+            "bob": "idle"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 9,
+            "dur": 24,
+            "at": [
+              0.58,
+              0.86
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Đất đổ ra ruộng ban đêm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW angle across a flat dry rice field at night: dark earth with old furrows and stubble in the foreground, the center and the right side empty, ready for characters to be added later; far dark silhouettes of bamboo and palm trees on the horizon at about 42% of the frame height; a deep navy sky with a bright moon at the upper left. Quiet, secret, cold blue moonlight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_ruong_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "soil_pour",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P08 · G-THAP ruộng đêm: chị du kích nghiêng thúng, đất đỏ đổ thành vệt dài trên luống [F13]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Giấu đất",
+      "script_ref": "B05",
+      "start_frame": 578,
+      "duration_frames": 38,
+      "start_sec": 19.267,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.55,
+        "layers": [
+          {
+            "file": "assets/cast/vet_dat_do.png",
+            "at": [
+              0.6,
+              0.765
+            ],
+            "h": 0.03,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/cay_trau.png",
+            "at": [
+              0.145,
+              0.77
+            ],
+            "h": 0.1398,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                -0.155,
+                0.77
+              ],
+              [
+                38,
+                0.285,
+                0.77
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "sáng ra nông dân cày",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same field, framing and horizon as the first attached picture, but now at DAWN: a pink-orange sky with the sun just rising on the horizon, warm low light across the furrows, thin white morning mist over the field. The foreground and center are still empty, ready for characters to be added later. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_ruong_rang_dong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "rooster",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P09 · CÙNG thửa ruộng ấy lúc rạng sáng (đêm → sáng bằng chồng mờ): bác nông dân và con trâu kéo cày đi vào khung [F13]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Giấu đất",
+      "script_ref": "B05",
+      "start_frame": 616,
+      "duration_frames": 55,
+      "start_sec": 20.533,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.45,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.76
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/vet_dat_do.png",
+            "at": [
+              0.34,
+              0.775
+            ],
+            "h": 0.018,
+            "bob": "none",
+            "shadow": false,
+            "exit": "fade",
+            "exit_at": 1
+          },
+          {
+            "file": "assets/cast/vet_dat_do.png",
+            "at": [
+              0.5,
+              0.775
+            ],
+            "h": 0.018,
+            "bob": "none",
+            "shadow": false,
+            "exit": "fade",
+            "exit_at": 7
+          },
+          {
+            "file": "assets/cast/vet_dat_do.png",
+            "at": [
+              0.66,
+              0.775
+            ],
+            "h": 0.018,
+            "bob": "none",
+            "shadow": false,
+            "exit": "fade",
+            "exit_at": 14
+          },
+          {
+            "file": "assets/cast/vet_dat_do.png",
+            "at": [
+              0.8,
+              0.775
+            ],
+            "h": 0.018,
+            "bob": "none",
+            "shadow": false,
+            "exit": "fade",
+            "exit_at": 19
+          },
+          {
+            "file": "assets/cast/cay_trau.png",
+            "at": [
+              0.269,
+              0.78
+            ],
+            "h": 0.2151,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.169,
+                0.78
+              ],
+              [
+                38,
+                1.119,
+                0.78
+              ],
+              [
+                54,
+                1.519,
+                0.78
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "cho đất mới lẫn vào đất ruộng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same field, framing and horizon as the first attached picture, but now at DAWN: a pink-orange sky with the sun just rising on the horizon, warm low light across the furrows, thin white morning mist over the field. The foreground and center are still empty, ready for characters to be added later. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_ruong_rang_dong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P09 cận luống cày · lưỡi cày đi qua, vệt đất đỏ tan vào màu đất ruộng — không còn dấu vết [F13]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Giấu đất",
+      "script_ref": "B05",
+      "start_frame": 671,
+      "duration_frames": 65,
+      "start_sec": 22.367,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            26,
+            1.05,
+            0.48,
+            0.55
+          ],
+          [
+            32,
+            1.45,
+            0.42,
+            0.6
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ma_dat.png",
+            "at": [
+              0.45,
+              0.625
+            ],
+            "h": 0.045,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                0.3
+              ],
+              [
+                60,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/c_do_dat.png",
+            "at": [
+              0.285,
+              0.645
+            ],
+            "h": 0.2489,
+            "bob": "idle"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 40,
+            "at": [
+              0.44,
+              0.6
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Có khi đổ xuống chính hố bom của Mỹ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. HIGH angle over a flat green rice field in daylight: in the center, at about 58% of the frame height, one large round BOMB CRATER about 55% of the frame width wide, filled with still brown-green water and ringed by a raised rim of bare red earth; a few smaller water-filled craters further away; far up in the pale sky near the top of the frame one very small dark silhouette of a large high-flying jet bomber aircraft with no markings. The near rim of the big crater is empty, ready for characters to be added later. A calm but scarred landscape, soft daylight. No fire, no smoke. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_ho_bom.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "soil_pour",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P10 · G-CAO hố bom tròn ngập nước giữa ruộng, bóng máy bay ném bom tí xíu tít trên trời; đất đổ xuống, hố đầy dần; máy đẩy vào đúng chữ \"chính\". Không người chết, không lửa [F12][F21]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Đào trong bóng tối",
+      "script_ref": "B06",
+      "start_frame": 736,
+      "duration_frames": 80,
+      "start_sec": 24.533,
+      "duration_sec": 2.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.82,
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.5,
+          0.6
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.347,
+              0.653
+            ],
+            "h": 0.0791,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B06"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.656,
+              0.653
+            ],
+            "h": 0.0757,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B06"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 6,
+            "dur": 40,
+            "at": [
+              0.404,
+              0.632
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "dust",
+            "from": 10,
+            "dur": 40,
+            "at": [
+              0.588,
+              0.632
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Dưới đáy giếng, hai người bắt đầu đào ngang.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same cross-section as the first attached picture (same surface, bamboo, two well shafts, colors and framing); the only change: from the bottom of each shaft a short, low horizontal TUNNEL has been started toward the center — from the left shaft a tunnel runs right to 41% of the frame width, from the right shaft a tunnel runs left to 59% of the frame width; both tunnels are about 7% of the frame height tall with their floor at 62% of the frame height; the block of red earth between the two tunnel ends is still solid. Both tunnels are empty, ready for crouching characters to be added later. Slightly dimmer and cooler light inside the earth. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_mat_cat_nhanh_ham.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hoe_dig_muffled",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "crossfade",
+      "notes": "P11 · về mặt cắt: hai nhánh hầm nhú ra từ hai đáy giếng, hai người đào ngang về phía nhau; khối đất ở giữa vẫn còn nguyên [F6]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Đào trong bóng tối",
+      "script_ref": "B06",
+      "start_frame": 816,
+      "duration_frames": 57,
+      "start_sec": 27.2,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.485,
+              0.9
+            ],
+            "h": 0.4581,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B06"
+            ],
+            "bob": "none",
+            "shadow": false,
+            "dark": [
+              [
+                0,
+                0
+              ],
+              [
+                16,
+                0.55
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 30,
+            "at": [
+              0.82,
+              0.66
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Tối om, không ai thấy ai.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close view inside the end of a very low, narrow tunnel dug by hand in red laterite clay, the camera low at the eye level of a crouching person: on the RIGHT side of the frame the rough end wall of the tunnel (the digging face) of red earth with fresh hoe marks; on the LEFT the tunnel goes back into darkness, with a tiny clay oil lamp with a small flame in a niche of the left wall at about 40% of the frame height, lighting the nearby walls warm orange; the rounded ceiling is just above; everything else fades into deep brown shadow. The floor in the center is empty, ready for a crouching character facing the end wall to be added later. Claustrophobic, quiet, one warm light in the darkness. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_trong_ham_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hoe_dig_muffled",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P12 · G-CAN trong hầm: người đào khom lưng bên ngọn đèn dầu leo lét; tới chữ \"tối om\" người tối dần thành bóng [F6][F22]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Đào trong bóng tối",
+      "script_ref": "B07",
+      "start_frame": 873,
+      "duration_frames": 47,
+      "start_sec": 29.1,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.6,
+          0.55
+        ],
+        "bg_blur": 8,
+        "sfx_extra": [
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 7,
+            "gain_db": -16
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 15,
+            "gain_db": -14.667
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 24,
+            "gain_db": -13.333
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 32,
+            "gain_db": -12
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_nghe.png",
+            "at": [
+              0.597,
+              0.99
+            ],
+            "h": 0.6559,
+            "bob": "none"
+          }
+        ],
+        "taps": [
+          {
+            "at": [
+              1.02,
+              0.5
+            ],
+            "beats": [
+              7,
+              15,
+              24,
+              32
+            ],
+            "r": 0.22
+          }
+        ]
+      },
+      "voice_text": "Họ giữ hướng bằng tai,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close view inside the end of a very low, narrow tunnel dug by hand in red laterite clay, the camera low at the eye level of a crouching person: on the RIGHT side of the frame the rough end wall of the tunnel (the digging face) of red earth with fresh hoe marks; on the LEFT the tunnel goes back into darkness, with a tiny clay oil lamp with a small flame in a niche of the left wall at about 40% of the frame height, lighting the nearby walls warm orange; the rounded ceiling is just above; everything else fades into deep brown shadow. The floor in the center is empty, ready for a crouching character facing the end wall to be added later. Claustrophobic, quiet, one warm light in the darkness. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_trong_ham_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 xóa phông · cận đầy khung: người đào dừng cuốc, nghiêng đầu lắng nghe. Không vẽ áp tai vào vách (chưa có nguồn) [F8]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Đào trong bóng tối",
+      "script_ref": "B07",
+      "start_frame": 920,
+      "duration_frames": 50,
+      "start_sec": 30.667,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.5,
+          0.56
+        ],
+        "sfx_extra": [
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 2,
+            "gain_db": -12
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 7,
+            "gain_db": -11.333
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 14,
+            "gain_db": -10.667
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 20,
+            "gain_db": -10
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 24,
+            "gain_db": -9.333
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 28,
+            "gain_db": -8.667
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 33,
+            "gain_db": -8
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_nghe.png",
+            "at": [
+              0.251,
+              0.625
+            ],
+            "h": 0.1148,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.734,
+              0.625
+            ],
+            "h": 0.1255,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B07"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "taps": [
+          {
+            "at": [
+              0.612,
+              0.582
+            ],
+            "beats": [
+              2,
+              7,
+              14,
+              20,
+              24,
+              28,
+              33
+            ],
+            "r": 0.14
+          }
+        ]
+      },
+      "voice_text": "nghe tiếng đục của người bên kia.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A close cut-away CROSS-SECTION seen perfectly from the side of ONE low horizontal tunnel deep in red laterite earth, in the same style and colors as the attached picture: the tunnel runs across the whole width of the frame with its floor at 60% and its rounded ceiling at 45% of the frame height; exactly in the CENTER, between 40% and 60% of the frame width, a thick block of solid untouched red earth separates the tunnel into two dead ends facing each other; in each half a tiny oil lamp in a small niche gives a little warm glow, the rest of the tunnel is in deep shadow (dark brown, almost black); above and below the tunnel the cut face of solid red earth fills the frame, with pebble dots and a few root threads near the top. The floor of both halves is empty, ready for crouching characters to be added later. Dark, tense, quiet mood: two small warm lights in a big darkness. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_vach_day.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P13 · mặt cắt cận như chia đôi màn hình: bên phải người kia đục, vòng tiếng gõ lan qua khối đất dày; bên trái người này lắng nghe [F8]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Gặp nhau",
+      "script_ref": "B08",
+      "start_frame": 970,
+      "duration_frames": 54,
+      "start_sec": 32.333,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.5,
+          0.56
+        ],
+        "sfx_extra": [
+          {
+            "name": "tap_knock",
+            "offset_frames": 0,
+            "gain_db": -10
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 14,
+            "gain_db": -8.5
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 27,
+            "gain_db": -7
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 6,
+            "gain_db": -10
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 22,
+            "gain_db": -8
+          },
+          {
+            "name": "tap_knock_far",
+            "offset_frames": 32,
+            "gain_db": -6
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.257,
+              0.633
+            ],
+            "h": 0.1457,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B08"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.762,
+              0.633
+            ],
+            "h": 0.1394,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B08"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "taps": [
+          {
+            "at": [
+              0.381,
+              0.585
+            ],
+            "beats": [
+              0,
+              14,
+              27
+            ],
+            "r": 0.13
+          },
+          {
+            "at": [
+              0.619,
+              0.585
+            ],
+            "beats": [
+              6,
+              22,
+              32
+            ],
+            "r": 0.13
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 30,
+            "dur": 26,
+            "at": [
+              0.5,
+              0.616
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Tiếng đục mỗi lúc một gần.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A close cut-away CROSS-SECTION seen perfectly from the side of ONE low horizontal tunnel deep in red laterite earth, in the same style and colors as the attached picture: the tunnel runs across the whole width of the frame with its floor at 60% and its rounded ceiling at 45% of the frame height; exactly in the CENTER, between 40% and 60% of the frame width, a thick block of solid untouched red earth separates the tunnel into two dead ends facing each other; in each half a tiny oil lamp in a small niche gives a little warm glow, the rest of the tunnel is in deep shadow (dark brown, almost black); above and below the tunnel the cut face of solid red earth fills the frame, with pebble dots and a few root threads near the top. The floor of both halves is empty, ready for crouching characters to be added later. Dark, tense, quiet mood: two small warm lights in a big darkness. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_vach_day.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P13 đẩy vào khối đất · hai phía thay nhau đục, vòng tiếng gõ to dần; nhạc bắt đầu tắt dần [F8]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Gặp nhau",
+      "script_ref": "B08",
+      "start_frame": 1024,
+      "duration_frames": 67,
+      "start_sec": 34.133,
+      "duration_sec": 2.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "off",
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.5,
+          0.56
+        ],
+        "sfx_extra": [
+          {
+            "name": "tap_knock",
+            "offset_frames": 2,
+            "gain_db": -8
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 14,
+            "gain_db": -7.286
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 24,
+            "gain_db": -6.571
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 34,
+            "gain_db": -5.857
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 42,
+            "gain_db": -5.143
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 49,
+            "gain_db": -4.429
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 55,
+            "gain_db": -3.714
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 60,
+            "gain_db": -3
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 8,
+            "gain_db": -9
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 29,
+            "gain_db": -8.167
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 38,
+            "gain_db": -7.333
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 46,
+            "gain_db": -6.5
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 52,
+            "gain_db": -5.667
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 58,
+            "gain_db": -4.833
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 62,
+            "gain_db": -4
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.367,
+              0.643
+            ],
+            "h": 0.1666,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B08"
+            ],
+            "bob": "none",
+            "shadow": false,
+            "alt_at": [
+              24,
+              34,
+              42,
+              49,
+              55,
+              60
+            ]
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.656,
+              0.643
+            ],
+            "h": 0.1593,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B08"
+            ],
+            "bob": "none",
+            "shadow": false,
+            "alt_at": [
+              29,
+              38,
+              46,
+              52,
+              58,
+              62
+            ]
+          }
+        ],
+        "taps": [
+          {
+            "at": [
+              0.495,
+              0.592
+            ],
+            "beats": [
+              2,
+              14,
+              24,
+              34,
+              42,
+              49,
+              55,
+              60
+            ],
+            "r": 0.1
+          },
+          {
+            "at": [
+              0.505,
+              0.592
+            ],
+            "beats": [
+              8,
+              29,
+              38,
+              46,
+              52,
+              58,
+              62
+            ],
+            "r": 0.1
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 26,
+            "dur": 40,
+            "at": [
+              0.5,
+              0.624
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "shake",
+            "from": 52,
+            "dur": 10
+          }
+        ]
+      },
+      "voice_text": "Gần hơn nữa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same picture as the first attached one (same tunnel, lamps, earth, framing); the only change: the block of earth in the center is now a very THIN wall, only about 4% of the frame width (from 48% to 52%), with fine cracks across it and small crumbs of soil fallen on the floor on both sides. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_vach_mong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P14 · KHOẢNH KHẮC MẠNH NHẤT: chỉ còn một vách đất mỏng, vụn đất rơi; sau \"Gần hơn nữa\" lặng ~1,5 s, NHẠC TẮT HẲN, chỉ còn tiếng gõ hai phía dồn dập dần (máy gõ thêm trong khoảng lặng) [F8]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Gặp nhau",
+      "script_ref": "B09",
+      "start_frame": 1091,
+      "duration_frames": 40,
+      "start_sec": 36.367,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.84,
+        "music": "off",
+        "bg_zoom": 2,
+        "bg_focus": [
+          0.5,
+          0.56
+        ],
+        "sfx_extra": [
+          {
+            "name": "tap_knock",
+            "offset_frames": 8,
+            "gain_db": -9
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 16,
+            "gain_db": -8.25
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 22,
+            "gain_db": -7.5
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 30,
+            "gain_db": -6.75
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 38,
+            "gain_db": -6
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 12,
+            "gain_db": -10
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 19,
+            "gain_db": -9.25
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 25,
+            "gain_db": -8.5
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 35,
+            "gain_db": -7.75
+          },
+          {
+            "name": "tap_knock",
+            "offset_frames": 40,
+            "gain_db": -7
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.333,
+              0.664
+            ],
+            "h": 0.2082,
+            "bob": "none",
+            "shadow": false,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B09"
+            ],
+            "alt_at": [
+              8,
+              16,
+              22,
+              30,
+              38
+            ]
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.695,
+              0.664
+            ],
+            "h": 0.1992,
+            "bob": "none",
+            "shadow": false,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B09"
+            ],
+            "alt_at": [
+              12,
+              19,
+              25,
+              35,
+              40
+            ]
+          }
+        ],
+        "taps": [
+          {
+            "at": [
+              0.494,
+              0.6
+            ],
+            "beats": [
+              8,
+              16,
+              22,
+              30,
+              38
+            ],
+            "r": 0.12
+          },
+          {
+            "at": [
+              0.506,
+              0.6
+            ],
+            "beats": [
+              12,
+              19,
+              25,
+              35,
+              40
+            ],
+            "r": 0.12
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 44,
+            "at": [
+              0.5,
+              0.64
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "burst",
+            "from": 40,
+            "at": [
+              0.5,
+              0.54
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 38,
+            "dur": 12
+          }
+        ]
+      },
+      "voice_text": "Rồi… hai đầu hầm",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same picture as the first attached one (same tunnel, lamps, earth, framing); the only change: the block of earth in the center is now a very THIN wall, only about 4% of the frame width (from 48% to 52%), with fine cracks across it and small crumbs of soil fallen on the floor on both sides. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_vach_mong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P14 cận sát vách · \"Rồi…\" kéo dài: vách nứt thêm, rung, tiếng gõ dồn lại; vẫn chưa có nhạc [F8]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Gặp nhau",
+      "script_ref": "B09",
+      "start_frame": 1131,
+      "duration_frames": 26,
+      "start_sec": 37.7,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tay_qua_lo.png",
+            "at": [
+              0.53,
+              0.5
+            ],
+            "h": 0.105,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 7
+          },
+          {
+            "file": "assets/cast/tay_voi.png",
+            "at": [
+              0.148,
+              0.879
+            ],
+            "h": 0.429,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                -0.24,
+                1.28
+              ],
+              [
+                6,
+                -0.21,
+                1.23
+              ],
+              [
+                15,
+                0.148,
+                0.879
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 8,
+            "color": "#FFE6A8"
+          },
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 24,
+            "at": [
+              0.5,
+              0.42
+            ]
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 24,
+            "at": [
+              0.5,
+              0.44
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "burst",
+            "from": 3,
+            "at": [
+              0.5,
+              0.42
+            ],
+            "size": 1.4
+          }
+        ]
+      },
+      "voice_text": "thông nhau!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close view from INSIDE a low dark tunnel dug in red laterite clay, looking straight at the tunnel end wall, which fills most of the frame: in the center of the wall, at about 45% of the frame height, a fresh jagged HOLE about a quarter of the frame width wide has just broken through, and warm golden lamplight from the other side shines through it in soft rays, lighting floating dust; small crumbs of soil are falling around the hole; the rest of the tunnel around is dark brown and shadowy, with hoe marks on the walls. The area around the hole is clear, ready for two hands to be added later. A moment of relief and joy: golden light breaking into darkness. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_vach_thung_lo.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "wall_break",
+        "offset_frames": 0,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P15 · G-CAN đúng chữ \"thông\": vách vỡ một lỗ, ánh đèn dầu bên kia ùa sang; một bàn tay lấm đất thò qua lỗ, bàn tay bên này vươn tới. Nhạc vào lại [F6]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Lấp giếng",
+      "script_ref": "B10",
+      "start_frame": 1157,
+      "duration_frames": 24,
+      "start_sec": 38.567,
+      "duration_sec": 0.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 2.4,
+        "bg_focus": [
+          0.5,
+          0.61
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_vui.png",
+            "at": [
+              0.43,
+              0.665
+            ],
+            "h": 0.1138,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_vui.png",
+            "at": [
+              0.575,
+              0.665
+            ],
+            "h": 0.116,
+            "bob": "idle",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 2,
+            "at": [
+              0.5,
+              0.586
+            ]
+          }
+        ]
+      },
+      "voice_text": "Nối xong,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same cross-section as the first attached picture (same surface, bamboo, colors and framing); the changes: the two short tunnels are now joined into ONE continuous low horizontal tunnel running from the bottom of the left shaft to the bottom of the right shaft, floor at 62% of the frame height; the LEFT shaft has been filled up again with lighter, looser brown soil all the way to the surface, where the field shows only a small, slightly sunken round patch; the right shaft is still open. The tunnel is empty, ready for characters to be added later. Warm, calm light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_mat_cat_noi_xong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "warm_chime",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P16 cận · máy lùi: hai người gặp nhau giữa đoạn hầm vừa nối, chìa tay về phía nhau, cười nhẹ nhõm (mặt lấm đất, không vết thương) [F6]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Lấp giếng",
+      "script_ref": "B10",
+      "start_frame": 1181,
+      "duration_frames": 45,
+      "start_sec": 39.367,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.8,
+        "layers": [
+          {
+            "file": "assets/cast/a_vui.png",
+            "at": [
+              0.471,
+              0.633
+            ],
+            "h": 0.0471,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_vui.png",
+            "at": [
+              0.531,
+              0.633
+            ],
+            "h": 0.048,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/c_do_dat.png",
+            "at": [
+              0.205,
+              0.305
+            ],
+            "h": 0.083,
+            "bob": "idle",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 6,
+            "dur": 36,
+            "at": [
+              0.25,
+              0.3
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "họ lấp lại một giếng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same cross-section as the first attached picture (same surface, bamboo, colors and framing); the changes: the two short tunnels are now joined into ONE continuous low horizontal tunnel running from the bottom of the left shaft to the bottom of the right shaft, floor at 62% of the frame height; the LEFT shaft has been filled up again with lighter, looser brown soil all the way to the surface, where the field shows only a small, slightly sunken round patch; the right shaft is still open. The tunnel is empty, ready for characters to be added later. Warm, calm light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_mat_cat_noi_xong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 toàn mặt cắt · cả đoạn hầm liền giữa hai giếng; trên mặt ruộng chị du kích đổ đất lấp giếng bên trái [F10]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Lấp giếng",
+      "script_ref": "B10",
+      "start_frame": 1226,
+      "duration_frames": 61,
+      "start_sec": 40.867,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ma_dat.png",
+            "at": [
+              0.42,
+              0.585
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                0.5
+              ],
+              [
+                47,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/la_phu.png",
+            "at": [
+              0.42,
+              0.595
+            ],
+            "h": 0.1,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 44
+          },
+          {
+            "file": "assets/cast/d_vun_dat.png",
+            "at": [
+              0.712,
+              0.68
+            ],
+            "h": 0.26,
+            "bob": "idle",
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "Chỗ đất lún, vun thêm cho bằng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close HIGH angle on the ground of a dry rice field: a round patch of freshly filled loose brown soil, slightly SUNKEN like a shallow dish, about 40% of the frame width wide, centered at about 58% of the frame height; the ground around is dry field earth with golden stubble and a few fallen leaves; the area to the right of the patch is empty, ready for a crouching character to be added later. Warm afternoon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_cho_dat_lun.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pat_soil",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P17 · G-CAO chỗ giếng vừa lấp bị lún: bác lớn tuổi vun thêm đất, phủ lá, ruộng phẳng như cũ [F10]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Mỗi ngày vài mét",
+      "script_ref": "B11",
+      "start_frame": 1287,
+      "duration_frames": 66,
+      "start_sec": 42.9,
+      "duration_sec": 2.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/luoi_cuoc.png",
+            "at": [
+              0.66,
+              0.56
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.85,
+              0.15
+            ],
+            "rotate": [
+              [
+                0,
+                -28
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                12,
+                -14
+              ],
+              [
+                24,
+                -28
+              ],
+              [
+                32,
+                4
+              ],
+              [
+                36,
+                -14
+              ],
+              [
+                50,
+                -28
+              ],
+              [
+                58,
+                4
+              ],
+              [
+                62,
+                -14
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 8,
+            "at": [
+              0.46,
+              0.54
+            ]
+          },
+          {
+            "kind": "burst",
+            "from": 32,
+            "at": [
+              0.46,
+              0.54
+            ]
+          },
+          {
+            "kind": "burst",
+            "from": 58,
+            "at": [
+              0.46,
+              0.54
+            ]
+          },
+          {
+            "kind": "dust",
+            "from": 8,
+            "dur": 40,
+            "at": [
+              0.46,
+              0.56
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Đất ở đây là sét pha đá ong.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of the freshly dug wall of a tunnel in hard red LATERITE clay: deep red-orange clay full of small dark-brown and ochre pebbles and tiny pores like a sponge, sharp fresh grooves from a hoe blade, a few crumbs falling; warm lamplight from the left, shallow depth of field. The center is clear, ready for a hoe blade to be added later. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_vach_da_ong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hoe_clang",
+        "offset_frames": 8,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P18 · G-VAT cận vách hầm đỏ sẫm lấm tấm sạn đá ong; lưỡi cuốc bổ vào bật ngược lên [F16]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Mỗi ngày vài mét",
+      "script_ref": "B11",
+      "start_frame": 1353,
+      "duration_frames": 71,
+      "start_sec": 45.1,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.6,
+          0.5
+        ],
+        "source_note": "Theo lời kể của một cựu binh — báo Pháp Luật (2018)",
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.485,
+              0.9
+            ],
+            "h": 0.4581,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B11"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 50,
+            "at": [
+              0.82,
+              0.66
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "shake",
+            "from": 20,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 44,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "Theo lời kể, mùa khô đất cứng,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close view inside the end of a very low, narrow tunnel dug by hand in red laterite clay, the camera low at the eye level of a crouching person: on the RIGHT side of the frame the rough end wall of the tunnel (the digging face) of red earth with fresh hoe marks; on the LEFT the tunnel goes back into darkness, with a tiny clay oil lamp with a small flame in a niche of the left wall at about 40% of the frame height, lighting the nearby walls warm orange; the rounded ceiling is just above; everything else fades into deep brown shadow. The floor in the center is empty, ready for a crouching character facing the end wall to be added later. Claustrophobic, quiet, one warm light in the darkness. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_trong_ham_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "hoe_hard",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P12 · mùa khô đất cứng: người đào bổ từng nhát nặng, đất bắn ít. Dòng nguồn nhỏ vì chỉ một người kể [F15]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Mỗi ngày vài mét",
+      "script_ref": "B11",
+      "start_frame": 1424,
+      "duration_frames": 72,
+      "start_sec": 47.467,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.8,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.49,
+          0.56
+        ],
+        "night": [
+          [
+            0,
+            0.5
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            44,
+            0
+          ],
+          [
+            66,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.149,
+              0.662
+            ],
+            "h": 0.0677,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B11"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.252,
+              0.553
+            ],
+            "to": [
+              0.728,
+              0.553
+            ],
+            "at": 29,
+            "label": "6 M",
+            "color": "#FFD54A"
+          }
+        ]
+      },
+      "voice_text": "có khi cả ngày mới đào được chừng sáu mét hầm.",
+      "on_screen_text": "KHOẢNG 6 M MỘT NGÀY",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same cross-section as the first attached picture (same surface, bamboo, colors and framing); the changes: the two short tunnels are now joined into ONE continuous low horizontal tunnel running from the bottom of the left shaft to the bottom of the right shaft, floor at 62% of the frame height; the LEFT shaft has been filled up again with lighter, looser brown soil all the way to the surface, where the field shows only a small, slightly sunken round patch; the right shaft is still open. The tunnel is empty, ready for characters to be added later. Warm, calm light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_mat_cat_noi_xong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "time_whoosh",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P16 · trời sáng lên rồi tối lại trên mặt cắt (một ngày); thước máy dựng đặt dọc đoạn hầm, dừng ở 6 m. \"Sáu mét hầm\" là chiều dài, không phải độ sâu [F15]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Khoảng 250 km",
+      "script_ref": "B12",
+      "start_frame": 1496,
+      "duration_frames": 50,
+      "start_sec": 49.867,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            2.2,
+            0.2,
+            0.47
+          ],
+          [
+            46,
+            1,
+            0.5,
+            0.5
+          ]
+        ]
+      },
+      "voice_text": "Vậy mà đoạn nối đoạn,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A very WIDE cut-away CROSS-SECTION diorama seen from the side, like a giant ant farm, in the same style and colors as the first attached picture: the top 25% of the frame is the surface of a long landscape — rice fields, bamboo clumps, a small village with thatched roofs and the edge of a rubber-tree forest; below it the red laterite earth is pierced by a long branching NETWORK of low tunnels on THREE levels (around 40%, 55% and 72% of the frame height), joined by short vertical shafts and slopes, with a few small chambers; tiny warm lamp lights glow here and there in the tunnels. All tunnels are empty. Wide, astonishing scale, readable like an educational diagram, warm daylight above and warm glow below. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_mang_ham_mat_cat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "riser_soft",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P19 · máy lùi nhanh từ một đoạn hầm ra cả mạng: đoạn nối đoạn, nhiều tầng, dưới ruộng, làng, rừng [F2][F4]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Khoảng 250 km",
+      "script_ref": "B12",
+      "start_frame": 1546,
+      "duration_frames": 77,
+      "start_sec": 51.533,
+      "duration_sec": 2.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Hình minh họa, không theo tỉ lệ",
+        "source_note_y": 0.2
+      },
+      "voice_text": "cả mạng dài tới khoảng hai trăm năm mươi cây số.",
+      "on_screen_text": "KHOẢNG 250 KM",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very HIGH angle bird's-eye view over a large flat region of rice fields, rubber-tree forests, bamboo, small villages and a winding brown river, shown as a huge cut-away diorama block: in a big area the ground is made semi-transparent like glass so that a vast web of thin glowing orange-red tunnel lines can be seen under the land, branching and spreading across the whole region toward the horizon at about 22% of the frame height. Astonishing scale, golden evening light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_mang_ham_toan_vung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "reveal_swell",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P20 · G-TOAN từ trên cao: cả vùng, mạng hầm sáng đỏ cam dưới đất lan tới chân trời. Nói \"cả mạng\", không nói một đường hầm dài; không nêu năm [F2]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Khoảng 250 km",
+      "script_ref": "B13",
+      "start_frame": 1623,
+      "duration_frames": 45,
+      "start_sec": 54.1,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.86,
+        "multi": {
+          "file": "assets/cast/a_dao_ngang.png",
+          "points": [
+            [
+              0.117,
+              0.431,
+              0.04
+            ],
+            [
+              0.861,
+              0.438,
+              0.04
+            ],
+            [
+              0.154,
+              0.515,
+              0.035
+            ],
+            [
+              0.871,
+              0.561,
+              0.04
+            ],
+            [
+              0.638,
+              0.391,
+              0.035
+            ],
+            [
+              0.117,
+              0.676,
+              0.04
+            ],
+            [
+              0.882,
+              0.676,
+              0.04
+            ],
+            [
+              0.285,
+              0.716,
+              0.035
+            ],
+            [
+              0.779,
+              0.716,
+              0.035
+            ]
+          ],
+          "from": 2,
+          "to": 34
+        }
+      },
+      "voice_text": "Vì không phải một tổ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A very WIDE cut-away CROSS-SECTION diorama seen from the side, like a giant ant farm, in the same style and colors as the first attached picture: the top 25% of the frame is the surface of a long landscape — rice fields, bamboo clumps, a small village with thatched roofs and the edge of a rubber-tree forest; below it the red laterite earth is pierced by a long branching NETWORK of low tunnels on THREE levels (around 40%, 55% and 72% of the frame height), joined by short vertical shafts and slopes, with a few small chambers; tiny warm lamp lights glow here and there in the tunnels. All tunnels are empty. Wide, astonishing scale, readable like an educational diagram, warm daylight above and warm glow below. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_mang_ham_mat_cat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_run",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P19 · không phải một tổ: người đào hiện lên lần lượt ở khắp các hầm nhánh trên mặt cắt [F17][F18]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Khoảng 250 km",
+      "script_ref": "B13",
+      "start_frame": 1668,
+      "duration_frames": 71,
+      "start_sec": 55.6,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.6,
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.455,
+              0.53
+            ],
+            "h": 0.0833,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B13"
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 2
+          },
+          {
+            "file": "assets/cast/d_dao_ngang.png",
+            "at": [
+              0.761,
+              0.6
+            ],
+            "h": 0.0969,
+            "bob": "idle",
+            "enter": "pop",
+            "enter_at": 26
+          },
+          {
+            "file": "assets/cast/c_chuyen_thung.png",
+            "at": [
+              0.597,
+              0.84
+            ],
+            "h": 0.149,
+            "bob": "idle",
+            "flip": true,
+            "enter": "pop",
+            "enter_at": 11
+          },
+          {
+            "file": "assets/cast/e_nhan_thung.png",
+            "at": [
+              0.332,
+              0.95
+            ],
+            "h": 0.1988,
+            "bob": "idle",
+            "enter": "pop",
+            "enter_at": 35
+          }
+        ]
+      },
+      "voice_text": "Trai gái, già trẻ cùng đào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Inside a slightly larger underground junction where three low hand-dug tunnels meet, in red laterite clay, lit by two small clay oil lamps in wall niches: warm orange light near the lamps, deep shadows in the tunnel openings; one tunnel goes away into the distance at the center, another opening at the right, and a short slope with steps cut in the earth rises toward a small square wooden trapdoor in the ceiling at the upper left. The floor from the foreground to the center is empty, ready for several crouching characters to be added later. Warm, busy, determined mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_ham_nga_ba.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P21 · trong hầm ngã ba: trai đào, gái chuyền thúng, bác già đào nhánh bên, cậu bé đón thúng — mỗi người hiện đúng chữ của mình (trai · gái · già · trẻ), xếp theo chiều sâu, không đứng hàng ngang [F18]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Khoảng 250 km",
+      "script_ref": "B13",
+      "start_frame": 1739,
+      "duration_frames": 55,
+      "start_sec": 57.967,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.9,
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.5,
+          0.68
+        ],
+        "source_note": "Theo lời kể — báo Tuổi Trẻ (2014)",
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.688,
+              0.768
+            ],
+            "h": 0.1499,
+            "file_talk": "assets/cast/a_dao_ngang.png",
+            "talk_blocks": [
+              "B13"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.244,
+              0.768
+            ],
+            "h": 0.1434,
+            "file_talk": "assets/cast/b_dao_ngang.png",
+            "talk_blocks": [
+              "B13"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Có lời kể, du kích đào ngay",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A cut-away CROSS-SECTION diorama seen from the side, in the same style and colors as the first attached picture: the upper 40% of the frame shows a straight red dirt road running across the whole frame on top of the ground, its flat surface at 40% of the frame height, with roadside grass, two rubber trees and a far tree line; the road is empty, ready for walking characters to be added later; below the road the red laterite earth is cut open and shows one low horizontal tunnel running right under the road, with its ceiling at 62% and its floor at 72% of the frame height, a tiny oil lamp glowing inside; the tunnel is empty, ready for crouching characters to be added later. Daylight above, warm glow below, ironic tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_duong_tuan_tra.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P22 cận đoạn hầm · du kích đào; chưa thấy phía trên. Dòng nguồn nhỏ: chuyện đường tuần tra chỉ có một lời kể [F19]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Khoảng 250 km",
+      "script_ref": "B13",
+      "start_frame": 1794,
+      "duration_frames": 52,
+      "start_sec": 59.8,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.9,
+        "cam": [
+          [
+            0,
+            1.6,
+            0.5,
+            0.68
+          ],
+          [
+            13,
+            1.6,
+            0.5,
+            0.68
+          ],
+          [
+            24,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "source_note": "Theo lời kể — báo Tuổi Trẻ (2014)",
+        "layers": [
+          {
+            "file": "assets/cast/a_dao_ngang_len.png",
+            "at": [
+              0.617,
+              0.735
+            ],
+            "h": 0.0937,
+            "bob": "none",
+            "shadow": false,
+            "exit": "none",
+            "exit_at": 18
+          },
+          {
+            "file": "assets/cast/a_nhin_len.png",
+            "at": [
+              0.626,
+              0.735
+            ],
+            "h": 0.0937,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 18
+          },
+          {
+            "file": "assets/cast/b_dao_ngang_len.png",
+            "at": [
+              0.34,
+              0.735
+            ],
+            "h": 0.0896,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/linh_tuan_a.png",
+            "at": [
+              0.302,
+              0.405
+            ],
+            "h": 0.1171,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.102,
+                0.405
+              ],
+              [
+                50,
+                0.502,
+                0.405
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/linh_tuan_b.png",
+            "at": [
+              0.092,
+              0.405
+            ],
+            "h": 0.1295,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                -0.088,
+                0.405
+              ],
+              [
+                50,
+                0.292,
+                0.405
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "dưới con đường lính Mỹ đi tuần.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A cut-away CROSS-SECTION diorama seen from the side, in the same style and colors as the first attached picture: the upper 40% of the frame shows a straight red dirt road running across the whole frame on top of the ground, its flat surface at 40% of the frame height, with roadside grass, two rubber trees and a far tree line; the road is empty, ready for walking characters to be added later; below the road the red laterite earth is cut open and shows one low horizontal tunnel running right under the road, with its ceiling at 62% and its floor at 72% of the frame height, a tiny oil lamp glowing inside; the tunnel is empty, ready for crouching characters to be added later. Daylight above, warm glow below, ironic tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_duong_tuan_tra.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "boots_walk",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P22 · máy ngửa lên khỏi hầm đúng chữ \"con đường\": lính địch (phục trang xám thép, không phù hiệu, súng khoác vai) đi tuần ngay trên đầu; người đào ngước nhìn trần hầm, bình tĩnh [F19][F20]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Kết",
+      "script_ref": "B14",
+      "start_frame": 1846,
+      "duration_frames": 33,
+      "start_sec": 61.533,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.35,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.78
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_cuoc_len.png",
+            "at": [
+              0.382,
+              0.82
+            ],
+            "h": 0.2062,
+            "file_talk": "assets/cast/a_cuoc_xuong.png",
+            "talk_blocks": [
+              "B14"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_cuoc_len.png",
+            "at": [
+              0.618,
+              0.82
+            ],
+            "h": 0.2,
+            "file_talk": "assets/cast/b_cuoc_xuong.png",
+            "talk_blocks": [
+              "B14"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 30,
+            "at": [
+              0.45,
+              0.8
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "dust",
+            "from": 8,
+            "dur": 30,
+            "at": [
+              0.55,
+              0.8
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Đào tiếp đoạn sau?",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EXACTLY the same field, framing and horizon as the first attached picture, but now at DAWN: a pink-orange sky with the sun just rising on the horizon, warm low light across the furrows, thin white morning mist over the field. The foreground and center are still empty, ready for characters to be added later. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_ruong_rang_dong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hoe_dig",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "whip",
+      "notes": "P09 · một góc ruộng mới lúc sáng sớm: hai du kích bổ cuốc mở hai miệng giếng mới [F6][F7]"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Kết",
+      "script_ref": "B14",
+      "start_frame": 1879,
+      "duration_frames": 57,
+      "start_sec": 62.633,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.49,
+          0.5
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/a_cuoc_len.png",
+            "at": [
+              0.198,
+              0.68
+            ],
+            "h": 0.1473,
+            "file_talk": "assets/cast/a_cuoc_xuong.png",
+            "talk_blocks": [
+              "B14"
+            ],
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/b_cuoc_len.png",
+            "at": [
+              0.791,
+              0.68
+            ],
+            "h": 0.1429,
+            "file_talk": "assets/cast/b_cuoc_xuong.png",
+            "talk_blocks": [
+              "B14"
+            ],
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 4,
+            "dur": 40,
+            "at": [
+              0.247,
+              0.669
+            ],
+            "color": "#F2A66E"
+          },
+          {
+            "kind": "dust",
+            "from": 9,
+            "dur": 40,
+            "at": [
+              0.747,
+              0.669
+            ],
+            "color": "#F2A66E"
+          }
+        ]
+      },
+      "voice_text": "Cách một quãng, lại đào giếng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight side view of a cut-away CROSS-SECTION diorama, like a slice cut out of the ground in an educational science-museum model: the top 30% of the frame is the surface of a dry rice field in Cu Chi, southern Vietnam, in the 1960s, seen from slightly above — low earth banks, golden stubble, a clump of tall green bamboo at the far left, a few palms far away, a soft blue sky with small clouds at the very top. At 30% of the frame height the ground is cut straight across and the whole lower 70% of the frame shows the inside of the earth as a smooth vertical cut face: warm RED-ORANGE laterite clay with subtle horizontal layers, many small ochre and dark pebble dots, thin root threads just under the surface. Two narrow vertical round WELL SHAFTS are cut into the earth and shown open in section as two clean dark-brown vertical channels: the left shaft centered at 30% of the frame width, the right one centered at 70%, each about 12% of the frame width wide, both going straight down from the surface to a flat bottom at 62% of the frame height; each well mouth has a small ring of fresh red dirt on the surface. The bottoms of both shafts are empty, ready for small characters to be added later. The red earth between and below the two shafts is solid and untouched: NO horizontal tunnel. The lower 25% of the frame is plain deeper red earth, calm and uniform. Clear warm daylight, very readable like a textbook illustration. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_mat_cat_hai_gieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire, explosions, fire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 · KHỚP LẠI KHUNG 0 (cùng bố cục, cùng hai người bổ cuốc) để video quay vòng: hết lời là cắt thẳng về khung 0. \"Cách một quãng, lại đào giếng\" theo Tuổi Trẻ: \"cứ cách 16 m lại tạo một giếng\" [F6][F7]"
+    }
+  ]
+}

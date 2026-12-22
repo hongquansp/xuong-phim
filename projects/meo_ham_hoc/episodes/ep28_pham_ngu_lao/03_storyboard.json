@@ -1,0 +1,2748 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep28_pham_ngu_lao",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1938,
+    "total_frames": 1944,
+    "total_duration_sec": 64.8,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-14",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại 2026-12-14: \"duyệt G3, vẽ ảnh rồi dựng bản nháp đi\" (Claude ghi kèm nguyên văn). 43 cảnh, 1944 khung = 64,8 s, timing measured (giọng Tony Hoang đã chọn). Mốc mở đầu đo từng từ: \"Quan Vũ, Triệu Vân từng thua\" xong ở 1,8 s; \"thì chưa\" xong ở 3,0 s. Hình: 0–0,7 s Quan Vũ khuỵu gối; 0,7–1,9 s Triệu Vân lui quân; 1,9–3,2 s Phạm Ngũ Lão bước ra từ khói. Không headline, chỉ phụ đề. Khoảnh khắc mạnh nhất: S024–S026 (33,8–36,9 s) — tắt nhạc, một người trước bức tường voi, rồi trống vào đúng chữ \"xông\". Cần vẽ: 37 tranh + 1 tờ năm tấm phù (03_cast_prompts.md) = 38 ảnh, Codex. Mọi cảnh là anim_scene có chủ ý: cùng một khuôn nhưng mỗi cảnh một tranh hoặc một góc cắt khác. Cảnh dưới 1 s (S001, S010, S011, S018, S025, S038) là cắt nhanh có chủ ý. Không có outro_cta: cảnh cuối nối vòng về khung 0. Thuộc tính depth / air / smoke_close chưa có trong khuôn dựng: viết sau khi G3 được duyệt (kỹ thuật đã thử ở renders/thu_chuyen_dong_anh_mau.mp4). Hình dáng năm tấm phù và diện mạo nhân vật là phỏng đoán nghệ thuật. Giọng AI + ảnh AI: bật khai báo nội dung tổng hợp khi đăng."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Chưa từng thua",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 21,
+      "start_sec": 0,
+      "duration_sec": 0.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 40,
+          "haze": 0.5,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Quan Vũ,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A legendary general of China's Three Kingdoms era in defeat, painted with deep respect: a tall powerful man in his fifties with a very long black beard and ruddy face, emerald-green war robe over dark iron armour, sinks to ONE KNEE in shallow river mud, both hands gripping the shaft of a huge crescent-bladed polearm planted in the ground to hold himself up, head lowered but eyes still burning. Cold blue dusk, drifting smoke, broken spears and fallen plain dark banners around him, faint glow of distant fires far behind. He fills the frame from 12% to 78% of the height, slightly right of centre, seen from a low angle. Mood: a giant brought down, noble and tragic, never ridiculous. Design him only from the old texts (long beard, green robe, great blade), not from any film, television series, opera or video game. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_quan_vu.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu M1) · KHUNG 0, góc thấp. Tắt tiếng vẫn hiểu: một danh tướng lừng lẫy khuỵu gối. Quan Vũ mất Giang Lăng, bị chém ở Lâm Thư [F8]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Chưa từng thua",
+      "script_ref": "B01",
+      "start_frame": 21,
+      "duration_frames": 35,
+      "start_sec": 0.7,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            -0.05,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.4,
+          "color": "#C8D4E0"
+        }
+      },
+      "voice_text": "Triệu Vân từng thua.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A famous cavalry general of China's Three Kingdoms era ordering a retreat, painted with deep respect: a handsome composed man of mature age in silver-white armour and a torn white cape, on a WHITE HORSE that turns away from the battlefield; he looks back over his shoulder at the lost ground, long spear held low. Grey rain-dark sky, volleys of arrows falling like rain far behind, weary soldiers withdrawing through a misty mountain pass, plain dark banners dipping. Horse and rider fill the frame diagonally from 14% to 74% of the height, moving from left to right. Cold steel-blue palette. Dignified, not mocked. Design him only from the old texts (white horse, spear), not from any film, television series, opera or video game. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_trieu_van.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "whoosh_fast",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P02 (tham chiếu M1) · Ngựa trắng quay đầu; hai danh tướng lùi khỏi khung [F9]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Chưa từng thua",
+      "script_ref": "B01",
+      "start_frame": 56,
+      "duration_frames": 40,
+      "start_sec": 1.867,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.2
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.2
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 70,
+          "haze": 0.6,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Phạm Ngũ Lão thì chưa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Repaint the attached reference of the general with the same face, pose, armour, spear and cape, striding straight toward the viewer out of parting smoke, low heroic angle, golden sun behind him. Two changes only: (1) the rows of soldiers far behind him wear wide conical bamboo hats and carry long spears, no pointed metal helmets; (2) thicker dark teal smoke curls in from both lower corners as if it has just opened to let him through. His eyes look directly at the viewer. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_tuong_buoc_ra.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu M1) · Góc thấp. Khói rẽ ra, ông bước thẳng tới: hai người lùi, một người tiến [F1]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Chưa từng thua",
+      "script_ref": "B02",
+      "start_frame": 96,
+      "duration_frames": 42,
+      "start_sec": 3.2,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2
+        },
+        "bg_zoom": 1.55,
+        "bg_focus": [
+          0.415,
+          0
+        ],
+        "air": {
+          "embers": 20,
+          "haze": 0,
+          "color": "#FFB060"
+        },
+        "source_note": "Nam Ông mộng lục · Đại Việt sử ký toàn thư · Cương mục"
+      },
+      "voice_text": "Ba sách cổ cùng chép:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. View from a high three-quarter angle onto a massive dark lacquered wooden table at night, lit by a single warm oil lamp outside the frame on the upper left. In the upper third of the frame, between 10% and 31% of the height, lie THREE very old thread-bound paper books with plain blank indigo and brown covers, closed, stacked in a slight fan, edges worn and yellowed, completely blank covers without any writing. The rest of the table, from 33% to 100% of the height, is EMPTY polished dark wood with deep grain, faint lamp reflections and floating golden dust, ready for small objects to be added later. No people. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_ba_sach_ban_go.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_slap",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P04 (tham chiếu M1) · Cận ba cuốn sách cổ. Dòng nguồn nhỏ ghi tên ba sách, để ai cãi câu mở thì có căn cứ [F1]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Chưa từng thua",
+      "script_ref": "B02",
+      "start_frame": 138,
+      "duration_frames": 42,
+      "start_sec": 4.6,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/phu_vang.png",
+            "at": [
+              0.2,
+              0.475
+            ],
+            "h": 0.14,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 1,
+            "scale": [
+              [
+                1,
+                1.9
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "drop": true
+          },
+          {
+            "file": "assets/cast/phu_may.png",
+            "at": [
+              0.5,
+              0.475
+            ],
+            "h": 0.135,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 5,
+            "scale": [
+              [
+                5,
+                1.9
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            "drop": true
+          },
+          {
+            "file": "assets/cast/phu_rua.png",
+            "at": [
+              0.8,
+              0.475
+            ],
+            "h": 0.14,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 12,
+            "scale": [
+              [
+                12,
+                1.9
+              ],
+              [
+                16,
+                1
+              ]
+            ],
+            "drop": true
+          },
+          {
+            "file": "assets/cast/phu_ho.png",
+            "at": [
+              0.33,
+              0.67
+            ],
+            "h": 0.125,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 21,
+            "scale": [
+              [
+                21,
+                1.9
+              ],
+              [
+                25,
+                1
+              ]
+            ],
+            "drop": true
+          },
+          {
+            "file": "assets/cast/phu_ca_bay.png",
+            "at": [
+              0.7,
+              0.675
+            ],
+            "h": 0.145,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 26,
+            "scale": [
+              [
+                26,
+                1.9
+              ],
+              [
+                30,
+                1
+              ]
+            ],
+            "drop": true
+          }
+        ],
+        "tags": [
+          {
+            "text": "1294",
+            "at": [
+              0.2,
+              0.5
+            ],
+            "from": 4,
+            "style": "gold",
+            "size": 1
+          },
+          {
+            "text": "1297",
+            "at": [
+              0.5,
+              0.5
+            ],
+            "from": 8,
+            "style": "gold",
+            "size": 1
+          },
+          {
+            "text": "1301",
+            "at": [
+              0.8,
+              0.5
+            ],
+            "from": 15,
+            "style": "gold",
+            "size": 1
+          },
+          {
+            "text": "1302",
+            "at": [
+              0.33,
+              0.695
+            ],
+            "from": 24,
+            "style": "gold",
+            "size": 1
+          },
+          {
+            "text": "1318",
+            "at": [
+              0.7,
+              0.695
+            ],
+            "from": 29,
+            "style": "gold",
+            "size": 1
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 1,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 5,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 12,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 21,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 26,
+            "dur": 4
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "stamp_thud",
+            "offset_frames": 5,
+            "gain_db": -13
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 12,
+            "gain_db": -13
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 21,
+            "gain_db": -13
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 26,
+            "gain_db": -13
+          }
+        ]
+      },
+      "voice_text": "ông trận nào cũng thắng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. View from a high three-quarter angle onto a massive dark lacquered wooden table at night, lit by a single warm oil lamp outside the frame on the upper left. In the upper third of the frame, between 10% and 31% of the height, lie THREE very old thread-bound paper books with plain blank indigo and brown covers, closed, stacked in a slight fan, edges worn and yellowed, completely blank covers without any writing. The rest of the table, from 33% to 100% of the height, is EMPTY polished dark wood with deep grain, faint lamp reflections and floating golden dust, ready for small objects to be added later. No people. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_ba_sach_ban_go.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P04 (tham chiếu M1) · Năm tấm phù đập xuống bàn: năm tiếng của \"ông trận nào cũng thắng\" là năm tấm, kèm năm được ban. Lời không nhắc, chỉ hình kể [F6][F7]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B03",
+      "start_frame": 180,
+      "duration_frames": 75,
+      "start_sec": 6,
+      "duration_sec": 2.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.35,
+          "color": "#FFE9B0"
+        },
+        "source_note": "Truyện kể · Vũ trung tùy bút"
+      },
+      "voice_text": "Chuyện kể rằng hồi nghèo, ông ngồi bên đường",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Wide establishing shot at sunrise: a quiet raised earth road beside rice paddies in front of a tiny thatched village; towering old bamboo leans over the road from the left like a green vault; cool morning mist with long shafts of pale gold light. Small at the roadside, at 44% of the width and between 48% and 62% of the height, THE YOUNG MAN sits cross-legged on the ground weaving a bamboo basket, a few finished baskets beside him. Peaceful, humble, fresh green and pale gold morning palette, very different from a battlefield. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ven_duong_som.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "dawn_birds",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P05 (tham chiếu M2) · Toàn cảnh buổi sớm, ánh xanh vàng nhẹ: đổi hẳn không khí sau đoạn mở. Dòng nguồn nhắc đây là truyện kể [F4]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B03",
+      "start_frame": 255,
+      "duration_frames": 38,
+      "start_sec": 8.5,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 15,
+          "haze": 0,
+          "color": "#FFF1C0"
+        }
+      },
+      "voice_text": "chẻ tre đan sọt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme close-up of two strong weathered young hands splitting a fresh GREEN bamboo stalk lengthwise with a short simple iron knife: the stalk stands upright in the middle of the frame, held by the left fist at 45% of the height, thin pale strips peel away and curl toward the viewer, a half-woven basket blurred in the lower left. Behind, softly blurred, the chest of a rough brown hemp shirt. Cool morning light from the right, tiny bamboo fibres floating in the sunbeam. No face visible. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_tay_che_tre.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "bamboo_split",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P06 (tham chiếu M2) · Cận đôi tay chẻ tre. TRE LẦN 1: thanh tre đứng giữa khung để khớp với P31 ở B12 [F4]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B04",
+      "start_frame": 293,
+      "duration_frames": 44,
+      "start_sec": 9.767,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5,
+            0.18
+          ],
+          "pan": [
+            0.02,
+            0.01
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 30,
+          "haze": 0.6,
+          "color": "#E8C08A"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 40
+          }
+        ]
+      },
+      "voice_text": "Quân Trần Hưng Đạo kéo qua,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme low angle from the surface of an earth road: a column of Tran soldiers marches straight toward the viewer, sandalled feet and leg wraps huge in the foreground on the left and right edges, long spears rising like a forest into a dusty golden sky, dust exploding at every step. In the middle distance, at 50% of the width and 40% of the height, eight bearers carry a long dark wooden pole with a covered HAMMOCK LITTER (a Vietnamese vong with a curved woven roof and dark curtains) in which an unseen commander travels. No horse for the commander. Powerful, overwhelming, loud. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_quan_keo_qua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "march_steps",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P07 (tham chiếu M2, M3) · Sát đất: chân lính khổng lồ, giáo dựng như rừng; xa xa là chiếc võng của Hưng Đạo Vương [F4]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B04",
+      "start_frame": 337,
+      "duration_frames": 62,
+      "start_sec": 11.233,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 15,
+          "haze": 0.2,
+          "color": "#E8C08A"
+        }
+      },
+      "voice_text": "thét đứng dậy. Ông cứ ngồi đan.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. On the dusty roadside a big Tran officer bends down and shouts straight at the seated young man, mouth wide open, one arm flung out pointing away; the officer fills the right half of the frame from 12% to 66% of the height, dark against the bright dust. On the left, lower, at 30% of the width and 46% of the height, THE YOUNG MAN sits cross-legged, completely calm, eyes lowered on the bamboo strips in his hands, still weaving as if he heard nothing. Dark blurred legs and spear shafts of other soldiers frame both edges. Strong contrast between the furious officer and the silent weaver. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_linh_thet.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "officer_shout",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P08 (tham chiếu M2) · Một bên quát, một bên vẫn đan: trái ngược trong cùng một khung [F4]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B05",
+      "start_frame": 399,
+      "duration_frames": 26,
+      "start_sec": 13.3,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.06,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.24
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 10,
+          "haze": 0.4,
+          "color": "#E8C08A"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 14,
+            "dur": 12
+          }
+        ]
+      },
+      "voice_text": "Lính đâm giáo vào",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A violent diagonal action shot: a long Tran spear thrusts from the upper right corner down toward the lower left, its leaf-shaped steel head enormous and sharp near the viewer at 34% of the width and 58% of the height, motion-blurred dust streaks along its path; far behind at the other end of the shaft the determined face and both fists of the soldier driving it, slightly out of focus, at 72% of the width and 28% of the height. Below the spear head only blurred brown cloth and bamboo strips. No contact, no wound, nothing pierced. Warm dusty light, strong speed. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_ngon_giao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "spear_thrust",
+        "offset_frames": 8,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P09 (tham chiếu M2) · Mũi giáo lao chéo về phía người xem. Cắt ngay trước khi chạm, không có vết thương [F4]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B05",
+      "start_frame": 425,
+      "duration_frames": 16,
+      "start_sec": 14.167,
+      "duration_sec": 0.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.015,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.2,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 5,
+            "color": "#FFE2B0"
+          },
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "đùi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Tight close-up portrait of THE YOUNG MAN at the exact moment something strikes: his face does not move at all. Eyes lowered, gaze far away, jaw relaxed, a single strand of hair lifted by the shock wave, dust and bamboo fibres bursting past him, golden rim light on cheekbone and temple. Face centred, filling the frame from 14% to 64% of the height. Absolute inner silence inside chaos. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_mat_bat_dong.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "thud_heavy",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P10 (tham chiếu M2) · Đúng chữ \"đùi\" thì cắt sang gương mặt không hề động. Khung rung, mặt thì không [F4]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B05",
+      "start_frame": 441,
+      "duration_frames": 34,
+      "start_sec": 14.7,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5,
+            0.2
+          ],
+          "pan": [
+            -0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 10,
+          "haze": 0.4,
+          "color": "#E8C08A"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 2,
+            "dur": 10
+          },
+          {
+            "kind": "shake",
+            "from": 14,
+            "dur": 10
+          }
+        ]
+      },
+      "voice_text": "rút không ra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A tense, serious struggle of strength: at right a strong Tran soldier leans far back with his whole weight, both hands locked on the shaft of his spear, feet ploughing the dirt, teeth clenched, eyes wide with disbelief, unable to pull it free; his face at 70% of the width and 30% of the height. At left, in the foreground and slightly larger, the broad calm back and shoulder of THE YOUNG MAN seated cross-legged, seen from behind three-quarter, hands still weaving; the spear head disappears behind the folds of his brown trousers and the pile of bamboo strips, so no wound is visible at all. Other soldiers stare from the dust. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_keo_giao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "rope_strain",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P11 (tham chiếu M2) · Người lính dồn hết sức kéo; mũi giáo khuất sau nếp quần và đống nan, không thấy vết thương. Khoảng lặng của lời nằm ở cuối cảnh [F4]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B05",
+      "start_frame": 475,
+      "duration_frames": 34,
+      "start_sec": 15.833,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.24
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Ông vẫn ngồi yên.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Repaint the attached reference of the basket weaver with the same young man, same seated pose, same basket and spear resting against his thigh, calm and unmoving, with these changes: (1) the commander on horseback in the background is REMOVED; instead a covered hammock litter (Vietnamese vong with a curved woven roof and dark curtains) carried by bearers has stopped in the golden mist at 70% of the width and 30% of the height; (2) soldiers stand still around it, staring at him in silence; (3) the spear head is hidden behind the bamboo strips on his lap, no wound. Late golden light, dust slowly settling, a deep stillness. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_ngoi_yen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 (tham chiếu M2) · Ảnh mẫu 2 vẽ lại: Hưng Đạo Vương đi võng, không cưỡi ngựa. Mọi người đứng lặng nhìn [F4]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B06",
+      "start_frame": 509,
+      "duration_frames": 63,
+      "start_sec": 16.967,
+      "duration_sec": 2.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Trần Hưng Đạo hỏi sao không biết đau.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE COMMANDER leans out of his covered hammock litter, one hand lifting the dark curtain aside, looking down with sharp curiosity and growing respect toward someone seated below, out of frame at the lower left. Medium shot from a low angle, his face at 55% of the width and 32% of the height, lit by warm light from below left, the curved woven roof and the dark carrying pole above him, two blurred bearers and spear tips behind, bamboo leaves and golden dust in the air. Quiet authority. THE COMMANDER: Tran Hung Dao as imagined by an artist: a dignified Vietnamese man in his fifties, long dark beard streaked with grey, calm piercing eyes, hair in a topknot under a simple black cloth cap, deep indigo-black robe with bronze trim and a light bronze breastplate. He never wears crimson. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_hung_dao_hoi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "cloth_flop",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P13 (tham chiếu M1, M2) · Góc thấp. Vén rèm võng, cúi hỏi. Áo chàm đen để không lẫn với Phạm Ngũ Lão áo đỏ [F4]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B06",
+      "start_frame": 572,
+      "duration_frames": 61,
+      "start_sec": 19.067,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0.01
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 80,
+          "haze": 0.5,
+          "color": "#FFD27A"
+        }
+      },
+      "voice_text": "Ông đáp: đang mải nghĩ binh thư.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE YOUNG MAN looks up for the first time, medium close-up, calm bright eyes reflecting golden light, his face at 50% of the width and 46% of the height. Around and above his head, rising from the dust like a vision, an entire ghostly army made of glowing golden smoke: ranks of infantry, charging cavalry, curving battle formations sweeping across a dark teal sky from 8% to 36% of the height. The vision glows, he is solid and real. Wonder: a great general's mind inside a poor basket weaver. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_nghi_binh_thu.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "magic_rise",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P14 (tham chiếu M2) · Khoảnh khắc kỳ ảo: cả đạo quân bằng khói vàng hiện ra quanh đầu chàng đan sọt [F4]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B07",
+      "start_frame": 633,
+      "duration_frames": 50,
+      "start_sec": 21.1,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.35,
+          "color": "#FFC890"
+        }
+      },
+      "voice_text": "Chàng đan sọt được đưa về,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Seen from behind and slightly above: THE YOUNG MAN in his brown clothes sits on a simple wooden ox-drawn war cart rolling with the Tran column along a road, looking ahead toward the distant royal citadel of Thang Long at sunset: long brick walls, wooden gate tower with curved tiled roofs, red river mist, flocks of birds. His back at 46% of the width, from 40% to 64% of the height; the citadel glows between 18% and 36% of the height. Marching soldiers with spears on both sides. A life is changing. Amber and violet dusk. THE YOUNG MAN: the SAME man as in the attached reference of the basket weaver: a Vietnamese peasant of about twenty, clean-shaven, strong calm face, hair in a topknot with a plain brown cloth band, rough brown hemp shirt crossed over the chest, brown trousers, barefoot. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_xe_ve_kinh.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "cart_wheels",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P15 (tham chiếu M2) · Nhìn từ sau lưng, phía trước là kinh thành. Vũ trung tùy bút: \"cho lên xe đưa về\" [F4]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B07",
+      "start_frame": 683,
+      "duration_frames": 41,
+      "start_sec": 22.767,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45
+          ],
+          "pan": [
+            -0.04,
+            0
+          ],
+          "zoom": [
+            0,
+            0.2
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 90,
+          "haze": 0.4,
+          "color": "#FF8A3C"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "lập công đánh quân Nguyên,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night battle in a burning river valley: THE GENERAL, younger and without cape, gallops straight toward the viewer at the head of Tran cavalry, spear levelled, mouth closed, eyes fixed; he and his dark horse fill the frame from 18% to 72% of the height, at 48% of the width. Behind him a wave of Tran horsemen with torches; on the far bank, dark silhouettes of Mongol-Yuan riders in fur-trimmed hats wheel away in confusion against a wall of orange fire and smoke. Deep navy night, orange fire reflected in the water and on his armour. No one is shown being hurt. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_dem_danh_nguyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "horse_gallop",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P16 (tham chiếu M1, M3) · Đêm, lửa, phi thẳng vào người xem. Sử chỉ ghi \"có công\" nên không gắn tên trận nào [F3]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Chàng đan sọt",
+      "script_ref": "B07",
+      "start_frame": 724,
+      "duration_frames": 28,
+      "start_sec": 24.133,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.2
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0.06,
+            0.18
+          ],
+          "sway": 2,
+          "focus": [
+            0.5,
+            0.25
+          ]
+        },
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.38,
+          0
+        ],
+        "air": {
+          "embers": 60,
+          "haze": 0.5,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "rồi thành tướng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Repaint the attached reference of the general with the same face, pose, armour, spear and cape, striding straight toward the viewer out of parting smoke, low heroic angle, golden sun behind him. Two changes only: (1) the rows of soldiers far behind him wear wide conical bamboo hats and carry long spears, no pointed metal helmets; (2) thicker dark teal smoke curls in from both lower corners as if it has just opened to let him through. His eyes look directly at the viewer. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_tuong_buoc_ra.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 6,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu M1) · Gặp lại đúng người ở giây thứ 2: chàng đan sọt chính là ông [F3]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Trận voi",
+      "script_ref": "B08",
+      "start_frame": 752,
+      "duration_frames": 40,
+      "start_sec": 25.067,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5
+          ],
+          "pan": [
+            0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "ripple": {
+            "at": [
+              0.5,
+              0.47
+            ],
+            "r": 0.4,
+            "flat": 0.55,
+            "beats": [
+              4,
+              19,
+              34
+            ]
+          }
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.5,
+          "color": "#D08A55"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 4,
+            "dur": 7
+          },
+          {
+            "kind": "shake",
+            "from": 19,
+            "dur": 7
+          },
+          {
+            "kind": "shake",
+            "from": 34,
+            "dur": 7
+          }
+        ],
+        "source_note": "Tương truyền · Vũ trung tùy bút, Nam Hải dị nhân",
+        "sfx_extra": [
+          {
+            "name": "elephant_step",
+            "offset_frames": 19,
+            "gain_db": -5
+          },
+          {
+            "name": "elephant_step",
+            "offset_frames": 34,
+            "gain_db": -5
+          }
+        ]
+      },
+      "voice_text": "Tương truyền, quân Ai Lao",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme low close-up of a muddy puddle in the middle of an empty red-earth road: concentric rings tremble across the water; the reflection shows a dark dust-filled sky and the faint huge shadow of an elephant. Small pebbles jump off the ground. Beyond, softly blurred at 34% of the height, the legs and spear butts of a nervous line of Tran soldiers taking one step back. The whole horizon is a wall of red-brown dust. Ominous silence before something enormous arrives. The puddle lies at 50% of the width and 56% of the height. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_vung_nuoc_rung.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "elephant_step",
+        "offset_frames": 4,
+        "gain_db": -7
+      },
+      "transition_in": "fade_from_black",
+      "notes": "P17 (tham chiếu M3) · Chưa thấy voi, chỉ thấy vũng nước rung theo từng bước chân [F5]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Trận voi",
+      "script_ref": "B08",
+      "start_frame": 792,
+      "duration_frames": 42,
+      "start_sec": 26.4,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.15
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2,
+          "extra": [
+            0.1,
+            0.03,
+            0
+          ]
+        },
+        "air": {
+          "embers": 30,
+          "haze": 0.7,
+          "color": "#D08A55"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 36
+          }
+        ]
+      },
+      "voice_text": "đem voi trận sang đánh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Out of a towering wall of red dust emerges a line of war elephants, seen from the eye level of a man on the ground: the LEAD ELEPHANT, colossal, walks straight at the viewer, filling the frame from 8% to 70% of the height at 54% of the width, trunk curling, tusks shining; four more giants loom as darker and darker shapes behind it on both sides. Tiny Ai Lao spearmen march between their legs to show the terrible scale. Low red sun behind dust, long shadows toward the viewer. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. AI LAO SOLDIERS: indigo and slate-grey cotton clothes, cloth head wraps, round wooden shields, spears; drawn with dignity, as worthy opponents, never caricatured. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_voi_tran_hien.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "elephant_roar",
+        "offset_frames": 4,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P18 (tham chiếu M3) · Tầm mắt người dưới đất nhìn lên; lính bé xíu giữa chân voi để thấy cỡ [F5]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Trận voi",
+      "script_ref": "B08",
+      "start_frame": 834,
+      "duration_frames": 37,
+      "start_sec": 27.8,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45
+          ],
+          "pan": [
+            -0.04,
+            0
+          ],
+          "zoom": [
+            0,
+            0.14
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.6,
+          "color": "#D08A55"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 24
+          }
+        ]
+      },
+      "voice_text": "Không ai chống nổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A Tran shield line breaks: in the foreground soldiers with large rectangular wooden shields are thrown aside and dive away to the left and right, splinters and dust flying, one shield cracking in two at 40% of the width and 52% of the height; above them, immense, the raised foreleg and tusks of a war elephant come down out of red dust, filling the upper half. Every soldier is leaping clear: nobody is trampled, no wounds. Chaos, terror, overwhelming size. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_khien_gay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "wood_crack",
+        "offset_frames": 2,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P19 (tham chiếu M3) · Hàng khiên vỡ; ai cũng nhảy tránh được, không ai bị giẫm [F5]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Trận voi",
+      "script_ref": "B09",
+      "start_frame": 871,
+      "duration_frames": 85,
+      "start_sec": 29.033,
+      "duration_sec": 2.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.04
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.08,
+              0.35,
+              1.3
+            ],
+            [
+              84,
+              0.96,
+              0.5,
+              1.3
+            ]
+          ]
+        },
+        "bg_zoom": 1.12,
+        "air": {
+          "embers": 60,
+          "haze": 0.2,
+          "color": "#FF9A48"
+        }
+      },
+      "voice_text": "Phạm Ngũ Lão sai vót nhọn tre, chất ven đường.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night by torchlight on a country road: in the left half THE GENERAL stands giving a calm order with one pointing hand, at 30% of the width, face at 26% of the height; around him Tran soldiers kneel and sharpen green bamboo poles into long points with heavy knives, pale shavings flying in the torchlight. In the right half, along the edge of the road, neat waist-high PILES of sharpened bamboo stakes lead away into the dark, their cut points bright. Deep blue night, warm orange torches, purposeful silence. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_dem_vot_tre.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "bamboo_chop",
+        "offset_frames": 12,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P20 (tham chiếu M1) · Máy lia từ ông sang đống tre nhọn ven đường, tới chữ \"ven đường\" thì thấy tre chất sẵn. CÀI TRƯỚC cây tre để cú vớ tre sau đó hợp lý [F5]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Trận voi",
+      "script_ref": "B09",
+      "start_frame": 956,
+      "duration_frames": 59,
+      "start_sec": 31.867,
+      "duration_sec": 1.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.12
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2,
+          "extra": [
+            0.04,
+            -0.04,
+            0
+          ],
+          "focus": [
+            0.28,
+            0.3
+          ]
+        },
+        "air": {
+          "embers": 10,
+          "haze": 0.6,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Rồi ông cho cả đội quân lùi lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE GENERAL stands in the foreground at 40% of the width, seen from the front at a low angle, from 14% to 74% of the height, one arm stretched out backwards with open palm ordering his army to fall back, while he himself faces the viewer and the unseen enemy, jaw set. Behind him the whole Tran army, hundreds of spears and conical hats, is stepping BACKWARD into pale dust, faces puzzled, the gap between them and him already wide and empty. Low piles of sharpened green bamboo along the right edge of the road. Cold pale dawn, the only warm colour is his crimson cape. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_quan_lui.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "march_steps",
+        "offset_frames": 6,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P21 (tham chiếu M1) · Ông đứng yên, cả đội quân phía sau nhỏ dần. Người xem phải tự hỏi: sao lại lùi? [F5]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Trận voi",
+      "script_ref": "B09",
+      "start_frame": 1015,
+      "duration_frames": 33,
+      "start_sec": 33.833,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.5,
+          "color": "#D08A55"
+        },
+        "music": "off",
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 6,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 22,
+            "dur": 6
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "elephant_step",
+            "offset_frames": 22,
+            "gain_db": -4
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A vast, almost silent wide shot from far behind: one tiny figure, THE GENERAL in crimson, empty-handed, stands alone in the middle of a wide empty red-earth road at 50% of the width, only from 52% to 62% of the height. In front of him the entire horizon is a gigantic wall of red dust, and inside it the dark towering silhouettes of a whole herd of war elephants, ten times his height, from 12% to 48% of the height. Piles of sharpened bamboo line both sides of the road. Nobody else. Immense scale, stillness, dread. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_mot_minh.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "elephant_step",
+        "offset_frames": 6,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P22 (tham chiếu M3) · KHOẢNG LẶNG hơn 1 giây: tắt nhạc, chỉ còn tiếng chân voi. Một người bé xíu trước bức tường bụi [F5]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Trận voi",
+      "script_ref": "B10",
+      "start_frame": 1048,
+      "duration_frames": 22,
+      "start_sec": 34.933,
+      "duration_sec": 0.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.2,
+          "color": "#FFB060"
+        },
+        "music": "off"
+      },
+      "voice_text": "Còn ông,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Tight heroic close-up of THE GENERAL's face, three-quarter view, filling the frame from 12% to 66% of the height: steady eyes locked on something huge, sweat and red dust on the skin, the tails of his crimson headband snapping in the wind, and in his dark pupils the tiny orange reflection of the approaching dust storm. Hard warm light from the front, cold shadow behind. The last breath before the charge. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P23_mat_tuong.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "heartbeat",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P23 (tham chiếu M1) · Cận mặt, vẫn chưa có nhạc [F5]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Trận voi",
+      "script_ref": "B10",
+      "start_frame": 1070,
+      "duration_frames": 36,
+      "start_sec": 35.667,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5,
+            0.14
+          ],
+          "pan": [
+            0.03,
+            0.005
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "extra": [
+            0,
+            0.11,
+            0.02
+          ],
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "ground": [
+            0.68,
+            0.8
+          ]
+        },
+        "air": {
+          "embers": 50,
+          "haze": 0.5,
+          "color": "#E8A060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 10,
+            "dur": 27
+          }
+        ]
+      },
+      "voice_text": "một mình xông lên.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Repaint the composition of the attached elephant reference with these changes: THE GENERAL, seen from behind, sprints away from the viewer straight toward the herd with BOTH HANDS EMPTY, body low, cape and headband streaming, at 40% of the width from 36% to 78% of the height; the LEAD ELEPHANT ahead is much LARGER than in the reference, at least five times his height, at 60% of the width, its tusks and raised trunk towering up to 8% of the height; three more giants beside it in the dust. On the right edge of the road a pile of green bamboo stakes with long sharpened points. Burning red-gold sun behind the herd, dirt exploding under his feet. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_xong_len.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 16,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P24 (tham chiếu M3, M1) · KHOẢNH KHẮC MẠNH NHẤT. Tay không, chạy ngược về phía bầy voi; trống và nhạc vào lại đúng chữ \"xông\"; voi lớn dần, người nhỏ dần [F5]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Trận voi",
+      "script_ref": "B11",
+      "start_frame": 1106,
+      "duration_frames": 32,
+      "start_sec": 36.867,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.3
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.6,
+          "color": "#D08A55"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 33
+          }
+        ]
+      },
+      "voice_text": "Voi ập tới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Worm's-eye view from the ground directly beneath a charging war elephant: the giant head, open mouth, spread tusks and lashing trunk rush down at the viewer, one enormous front foot about to land in the centre at 50% of the width and 58% of the height, clods of red earth hanging in the air, sun flaring between the tusks. The elephant fills the entire frame. Overwhelming, deafening, unstoppable. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P25_voi_ap_toi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "elephant_roar",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P25 (tham chiếu M3) · Nhìn từ mặt đất lên: voi phủ kín khung [F5]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Trận voi",
+      "script_ref": "B11",
+      "start_frame": 1138,
+      "duration_frames": 38,
+      "start_sec": 37.933,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45
+          ],
+          "pan": [
+            -0.07,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.4,
+          "color": "#E8A060"
+        }
+      },
+      "voice_text": "Ông vớ tre ven đường,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Side view of a split-second action: THE GENERAL slides low across the dirt on one knee along the roadside, from left to right, right hand closing around a long green bamboo stake with a sharply cut point pulled from a roadside pile, left hand braced on the ground, eyes up at the beast; his face at 42% of the width and 38% of the height. Directly above and behind him the massive foreleg and belly of a war elephant pass like a moving wall. A fan of dirt and bamboo leaves sprays from his knee. Golden backlight. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P26_vo_tre.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "dirt_slide",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P26 (tham chiếu M3, M1) · Trượt dưới bụng voi, vớ đoạn tre vót nhọn đã cài ở B09 [F5]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Trận voi",
+      "script_ref": "B11",
+      "start_frame": 1176,
+      "duration_frames": 32,
+      "start_sec": 39.2,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.04,
+            0.01
+          ],
+          "zoom": [
+            0,
+            0.22
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 40,
+          "haze": 0.3,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 8,
+            "dur": 14
+          },
+          {
+            "kind": "flash",
+            "from": 26,
+            "dur": 6,
+            "color": "#FFE2B0"
+          }
+        ]
+      },
+      "voice_text": "đâm vào chân voi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The decisive strike frozen a hair before contact: THE GENERAL, low on one knee at the lower left, both hands on a long sharpened green bamboo stake, drives it upward to the right with his whole body, face fierce at 30% of the width and 42% of the height; the gigantic foot of the war elephant descends from the upper right, its toenails just above the bamboo point at 60% of the width and 46% of the height, a ring of dust and light bursting from the narrow gap between them. No contact, no wound. Heroic diagonal composition. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P27_dam_chan_voi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "impact_stake",
+        "offset_frames": 9,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P27 (tham chiếu M3, M1) · Dừng hình ngay trước khi chạm; chớp sáng rồi cắt, không có vết thương [F5]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Trận voi",
+      "script_ref": "B11",
+      "start_frame": 1208,
+      "duration_frames": 32,
+      "start_sec": 40.267,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            -0.05,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.6,
+          "color": "#D08A55"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 26
+          }
+        ]
+      },
+      "voice_text": "Voi đau, quay đầu",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The lead war elephant rears up on its hind legs and twists away to the right, trunk flung high, trumpeting, ears flat, red dust swirling in a spiral around it; the wooden tower on its back tilts and its two indigo-clad riders cling on. The animal fills the frame from 8% to 68% of the height, seen from a low angle against a blazing break in the clouds. Behind it other elephants collide in confusion and begin to turn. Far below, small at 24% of the width and 64% of the height, the crimson figure of the general holds his bamboo. The elephant shows no injury. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P28_voi_quay_dau.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "elephant_cry",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P28 (tham chiếu M3) · Voi dựng lên, xoay đi; không vẽ voi bị thương [F5]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Trận voi",
+      "script_ref": "B11",
+      "start_frame": 1240,
+      "duration_frames": 35,
+      "start_sec": 41.333,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 10,
+          "haze": 0.7,
+          "color": "#D08A55"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "giẫm lên quân Ai Lao.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. High wide view from behind: the whole herd of war elephants stampedes AWAY from the viewer, back into its own army; the formation of Ai Lao soldiers splits open and runs aside to the left and right, dropping shields and spears, dust rising like an explosion down the middle. Everyone is running clear, nobody is trampled. The elephants occupy the centre from 20% to 60% of the height, heading toward distant karst mountains. Harsh golden light, total reversal. ELEPHANTS: gigantic ASIAN war elephants with twin-domed foreheads, SMALL rounded ears and long tusks (not African elephants with huge ears), wrinkled grey-brown skin caked with red dust, simple wooden towers on their backs, small indigo-clad riders. AI LAO SOLDIERS: indigo and slate-grey cotton clothes, cloth head wraps, round wooden shields, spears; drawn with dignity, as worthy opponents, never caricatured. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P29_voi_chay_nguoc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "elephant_stampede",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P29 (tham chiếu M3) · Góc cao: cả bầy quay về phía quân mình, hàng ngũ Ai Lao tách đôi chạy tránh. Lời nói \"giẫm lên\", hình không vẽ ai bị giẫm [F5]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Trận voi",
+      "script_ref": "B11",
+      "start_frame": 1275,
+      "duration_frames": 53,
+      "start_sec": 42.5,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.15
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.22
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 70,
+          "haze": 0.4,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "Quân Trần tràn lên đánh tan.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The Tran army surges forward in triumph: THE GENERAL in front at 46% of the width, from 18% to 72% of the height, running toward the viewer, a sharpened green bamboo stake raised high in his right hand, mouth open in a battle cry; behind him a flood of soldiers, hundreds of spears and conical hats, crimson cloth, pouring out of the dust as the sun breaks through the clouds. Bright gold and crimson, pure exhilaration. No enemy visible, no one hurt. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P30_quan_tran_tran_len.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "army_cheer",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P30 (tham chiếu M1, M3) · Mặt trời ló ra, đỏ và vàng tràn khung: vỡ òa [F5]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Trận voi",
+      "script_ref": "B12",
+      "start_frame": 1328,
+      "duration_frames": 36,
+      "start_sec": 44.267,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2
+        },
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.31,
+          0.45
+        ],
+        "air": {
+          "embers": 25,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Vẫn là tre.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. After the battle: THE GENERAL stands still, medium shot, holding a long green bamboo stake UPRIGHT in front of his chest in the middle of the frame, his left fist in a dark bronze arm guard closed around it at 45% of the height, his face above it at 25% of the height, looking down at the bamboo with quiet recognition, a faint smile in his eyes. Dust settling, soft late golden sun, and far behind, tiny, the last elephants vanish toward the mountains. Calm after the storm. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P31_tay_tuong_nam_tre.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_soft",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P31 (tham chiếu M1, M3) · Cận bàn tay tướng nắm thanh tre đứng giữa khung [F5]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Trận voi",
+      "script_ref": "B12",
+      "start_frame": 1364,
+      "duration_frames": 47,
+      "start_sec": 45.467,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 15,
+          "haze": 0,
+          "color": "#FFF1C0"
+        }
+      },
+      "voice_text": "Hồi nghèo, đan sọt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme close-up of two strong weathered young hands splitting a fresh GREEN bamboo stalk lengthwise with a short simple iron knife: the stalk stands upright in the middle of the frame, held by the left fist at 45% of the height, thin pale strips peel away and curl toward the viewer, a half-woven basket blurred in the lower left. Behind, softly blurred, the chest of a rough brown hemp shirt. Cool morning light from the right, tiny bamboo fibres floating in the sunbeam. No face visible. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_tay_che_tre.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "bamboo_split",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "crossfade",
+      "notes": "P06 (tham chiếu M2) · Nối hình: cùng thanh tre giữa khung, nhưng là bàn tay chàng trai nghèo. TRE LẦN 2 [F4]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Trận voi",
+      "script_ref": "B12",
+      "start_frame": 1411,
+      "duration_frames": 49,
+      "start_sec": 47.033,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            -0.02,
+            0
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 40,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Làm tướng, đánh voi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. After the battle: THE GENERAL stands still, medium shot, holding a long green bamboo stake UPRIGHT in front of his chest in the middle of the frame, his left fist in a dark bronze arm guard closed around it at 45% of the height, his face above it at 25% of the height, looking down at the bamboo with quiet recognition, a faint smile in his eyes. Dust settling, soft late golden sun, and far behind, tiny, the last elephants vanish toward the mountains. Calm after the storm. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P31_tay_tuong_nam_tre.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "gong_low",
+        "offset_frames": 12,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P31 (tham chiếu M1, M3) · Lùi ra thấy cả người: vị tướng nhìn thanh tre, voi khuất dần sau lưng [F5]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Vì sao thắng",
+      "script_ref": "B13",
+      "start_frame": 1460,
+      "duration_frames": 51,
+      "start_sec": 48.667,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 50,
+          "haze": 0.3,
+          "color": "#FF9A48"
+        }
+      },
+      "voice_text": "Nhưng đâu thể thắng một mình.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Wide night view over a military camp on a hillside under a huge starry sky: dozens of small campfires, hundreds of Tran soldiers sitting shoulder to shoulder around them, simple tents, spears stacked together, blue mist in the valley, limestone mountains in silhouette. In the middle ground at 48% of the width and 54% of the height, one figure in a crimson cape walks among the fires like any other man. Warm orange points in deep blue night, intimate and large at once. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P32_trai_dem.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P32 (tham chiếu M1) · Trại quân đêm dưới trời sao, ông đi giữa các đống lửa như mọi người lính [F2]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Vì sao thắng",
+      "script_ref": "B13",
+      "start_frame": 1511,
+      "duration_frames": 83,
+      "start_sec": 50.367,
+      "duration_sec": 2.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.04,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 50,
+          "haze": 0.15,
+          "color": "#FF9A48"
+        },
+        "source_note": "Đại Việt sử ký toàn thư, quyển 6"
+      },
+      "voice_text": "Sử ghi: ông với lính chia ngọt sẻ bùi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Around a campfire at night: on the LEFT, at 30% of the width with his face at 32% of the height, THE GENERAL sits on the ground among his men, without spear, smiling slightly, handing a plain wooden bowl of rice to a tired older soldier; firelight glows on every face. On the RIGHT, at 74% of the width and 46% of the height, a very young adult soldier sleeps against a bundle of spears, and the general's own crimson cape has been laid over his shoulders. Other soldiers laugh quietly in the shadow. Tender, brotherly, like a father with his sons. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P33_chia_com.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P33 (tham chiếu M1) · Đưa bát cơm cho người lính già. Dòng nguồn báo đây là chính sử, không còn là truyện kể [F2]"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Vì sao thắng",
+      "script_ref": "B13",
+      "start_frame": 1594,
+      "duration_frames": 29,
+      "start_sec": 53.133,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          1,
+          0.373
+        ],
+        "air": {
+          "embers": 30,
+          "haze": 0.1,
+          "color": "#FF9A48"
+        }
+      },
+      "voice_text": "như cha con.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Around a campfire at night: on the LEFT, at 30% of the width with his face at 32% of the height, THE GENERAL sits on the ground among his men, without spear, smiling slightly, handing a plain wooden bowl of rice to a tired older soldier; firelight glows on every face. On the RIGHT, at 74% of the width and 46% of the height, a very young adult soldier sleeps against a bundle of spears, and the general's own crimson cape has been laid over his shoulders. Other soldiers laugh quietly in the shadow. Tender, brotherly, like a father with his sons. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P33_chia_com.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P33 (tham chiếu M1) · Cận người lính trẻ ngủ say dưới áo choàng đỏ của ông [F2]"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Người xưa",
+      "script_ref": "B14",
+      "start_frame": 1623,
+      "duration_frames": 85,
+      "start_sec": 54.1,
+      "duration_sec": 2.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.04,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.4,
+          "color": "#A8BCD8"
+        },
+        "source_note": "Thuật hoài (Tỏ lòng)"
+      },
+      "voice_text": "Vậy mà trong thơ, ông thấy mình làm chưa đủ,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A moonlit river at night: THE GENERAL stands alone on a rock at the water's edge, seen from behind three-quarter, long spear planted upright beside him, cape moving in a light wind, looking across wide silver water to dark karst mountains and a full moon at 64% of the width and 20% of the height; he stands at 36% of the width from 26% to 64% of the height. Silver, indigo and black, only his cape keeps a trace of crimson. Solitude, unfinished ambition, poetry. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P34_song_trang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "crossfade",
+      "notes": "P34 (tham chiếu M1) · Ánh trăng bạc, một mình với cây giáo, gợi câu thơ \"múa giáo non sông\" mà không hiện thơ [F11]"
+    },
+    {
+      "scene_id": "S040",
+      "chapter": "Người xưa",
+      "script_ref": "B14",
+      "start_frame": 1708,
+      "duration_frames": 50,
+      "start_sec": 56.933,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5
+          ],
+          "pan": [
+            0,
+            0.01
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2,
+          "ripple": {
+            "at": [
+              0.53,
+              0.45
+            ],
+            "r": 0.45,
+            "flat": 0.5,
+            "beats": [
+              2,
+              18,
+              34
+            ],
+            "amp": 7
+          }
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.2,
+          "color": "#A8BCD8"
+        }
+      },
+      "voice_text": "thẹn khi nghe chuyện Gia Cát Lượng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Looking down at the surface of a calm moonlit river: in the upper part, at 24% of the height, only the lower edge of the general's crimson cape and the butt of his spear on the rock; in the water below, at 50% of the width and from 34% to 64% of the height, instead of his own reflection appears the shimmering silver silhouette of an ancient Chinese strategist: a slender scholar in long robes with a tall cloth cap, holding a fan of white feathers, his face only suggested by moonlight and ripples. Gentle rings spread across the image. Dreamlike, respectful, silent. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P35_bong_gia_cat_luong.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "water_drop",
+        "offset_frames": 2,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P35 (tham chiếu M1) · Soi xuống nước không thấy mình mà thấy bóng Gia Cát Lượng cầm quạt lông [F11]"
+    },
+    {
+      "scene_id": "S041",
+      "chapter": "Người xưa",
+      "script_ref": "B15",
+      "start_frame": 1758,
+      "duration_frames": 53,
+      "start_sec": 58.6,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.3,
+          "color": "#FFC070"
+        },
+        "source_note": "Đại Việt sử ký toàn thư, quyển 6"
+      },
+      "voice_text": "Còn sử gia Ngô Sĩ Liên viết:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. An old Vietnamese court historian of the 15th century writes at night: seen from the side and slightly behind, thin grey beard, dark scholar's robe and black cloth cap, brush poised above a sheet of paper whose surface is turned away from the viewer so that no writing can be seen; his face at 56% of the width and 32% of the height is lit by one oil lamp. Shelves of scrolls and thread-bound books with blank covers sink into warm darkness; in the lamp smoke above him faint shapes of two warriors seem to form. Reverent stillness. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P36_su_gia.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "brush_stroke",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P36 (tham chiếu M1) · Sử gia già bên đèn; mặt giấy quay đi, không thấy chữ [F12]"
+    },
+    {
+      "scene_id": "S042",
+      "chapter": "Người xưa",
+      "script_ref": "B15",
+      "start_frame": 1811,
+      "duration_frames": 84,
+      "start_sec": 60.367,
+      "duration_sec": 2.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.12
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0.16,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 30,
+          "haze": 0.5,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "tài cầm quân của Trần Hưng Đạo và Phạm Ngũ Lão,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Majestic finale at sunrise on a mountain ridge: THE COMMANDER on the left at 34% of the width and THE GENERAL on the right at 64% of the width stand side by side, seen from a low angle, from 20% to 66% of the height, capes in the wind, looking out over a valley where an endless army with spears fills the river plain between limestone peaks; a sea of golden clouds behind them. Equal dignity, calm strength. The grandest image of the whole film. THE COMMANDER: Tran Hung Dao as imagined by an artist: a dignified Vietnamese man in his fifties, long dark beard streaked with grey, calm piercing eyes, hair in a topknot under a simple black cloth cap, deep indigo-black robe with bronze trim and a light bronze breastplate. He never wears crimson. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P37_hai_tuong_dinh_nui.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "gong_low",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P37 (tham chiếu M1, P13) · Bức tranh lớn nhất phim: hai vị đứng ngang hàng, vì lời khen dành cho cả hai [F12]"
+    },
+    {
+      "scene_id": "S043",
+      "chapter": "Người xưa",
+      "script_ref": "B15",
+      "start_frame": 1895,
+      "duration_frames": 49,
+      "start_sec": 63.167,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.2
+          ],
+          "pan": [
+            -0.02,
+            0
+          ],
+          "zoom": [
+            0.02,
+            0.1
+          ],
+          "sway": 2,
+          "focus": [
+            0.5,
+            0.2
+          ],
+          "view": [
+            [
+              0,
+              0.42,
+              0.12,
+              1
+            ],
+            [
+              48,
+              0.42,
+              0.12,
+              1.45
+            ]
+          ]
+        },
+        "air": {
+          "embers": 70,
+          "haze": 0.9,
+          "color": "#FFB060"
+        },
+        "smoke_close": true
+      },
+      "voice_text": "người xưa không ai hơn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Repaint the attached reference of the general with the same face, pose, armour, spear and cape, striding straight toward the viewer out of parting smoke, low heroic angle, golden sun behind him. Two changes only: (1) the rows of soldiers far behind him wear wide conical bamboo hats and carry long spears, no pointed metal helmets; (2) thicker dark teal smoke curls in from both lower corners as if it has just opened to let him through. His eyes look directly at the viewer. THE GENERAL: the SAME man as in the attached reference of the general: a Vietnamese man of about forty, strong cheekbones, steady dark eyes, short moustache and goatee, hair in a topknot, crimson cloth headband with two long tails, dark bronze and lacquered-leather scale armour over a crimson robe, weathered crimson cape. TRAN SOLDIERS: wide conical or low round hats of woven bamboo and lacquer, dark leather scale vests over crimson-brown tunics, long spears, cloth leg wraps. No pointed metal helmets. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, bamboo groves, rice country. Clothing and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene. Clear separation between foreground, middle ground and background. Keep every important face and action between 12% and 66% of the image height and inside the central 84% of the width; the lowest quarter is calmer and darker because subtitles are placed there. STYLE (match the attached reference paintings exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers and dust, crimson and bronze accents against deep teal shadows. Original design, not based on any film, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_tuong_buoc_ra.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, cartoon, chibi, anime eyes, 3D render skin, samurai armour, chinese opera costume, european armour, pointed metal helmets, african elephants, extra fingers, extra limbs, modern objects",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 24,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu M1) · Máy đẩy vào mắt ông, khói khép lại che khung; khói ấy mở ra ở khung 0 khi video chạy lại, \"người xưa không ai hơn\" nối vào \"Quan Vũ, Triệu Vân từng thua\" [F12]"
+    }
+  ]
+}

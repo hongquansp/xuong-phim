@@ -18,7 +18,8 @@ updated: {{CREATED}}
 # Kịch bản thu âm — ep00_template
 
 > **Cách đọc bảng:** mỗi dòng là một **khối thoại** (`B01`, `B02`…), đọc liền trong 1–3 hơi.
-> - **Thoại đọc:** đúng từng chữ sẽ đọc. `[ngừng]` = ngừng ~0,6 giây. Không dùng ký tự `|` và không xuống dòng trong ô.
+> - **Thoại đọc:** đúng từng chữ sẽ đọc. `[ngừng]` (kênh tiếng Anh: `[pause]`) = ngừng ~0,6 giây. Không dùng ký tự `|` và không xuống dòng trong ô.
+> - **Kênh không nói tiếng Việt** (brief `language` ≠ `vi`): Thoại đọc và Chữ trên màn hình viết bằng ngôn ngữ của kênh. Luật dự án yêu cầu duyệt bằng tiếng Việt → thêm cột **`Dịch tiếng Việt`** ngay sau `Thoại đọc` (công cụ chỉ đọc cột Thoại đọc; tên cột không được bắt đầu bằng "Thoại"). Thoại nhiều vai → thêm cột **`Vai`** trước `Thoại đọc` (skill 03, mục "Kênh không nói tiếng Việt").
 > - **Gợi ý hình ảnh:** người xem THẤY gì (Claude dùng để làm storyboard).
 > - **Chữ trên màn hình:** ≤ 7 từ, chỉ từ khóa; `—` nếu không có.
 > - **Ghi chú:** cảm xúc / nhịp đọc · mã số liệu `[F#]` từ hồ sơ nghiên cứu · hướng dẫn phát âm.

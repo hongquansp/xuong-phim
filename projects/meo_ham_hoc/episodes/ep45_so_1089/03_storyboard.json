@@ -1,0 +1,3800 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep45_so_1089",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_phanthuong_cuolat_nhanh_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 949,
+    "total_frames": 949,
+    "total_duration_sec": 31.633,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-20",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-20): \"Duyệt G3, làm tiếp đi\" — trả lời câu hỏi \"Anh/chị có duyệt G3 cho storyboard ep45 (25 cảnh, 31,6 giây) để tôi vẽ ảnh bằng ChatGPT (1 nền, 2 tờ nhân vật, 1 tờ đồ vật) rồi dựng bản nháp không?\" · Claude 2026-12-20: 25 cảnh · 949 khung = 31,63 giây · timing measured (giọng Tony Hoang eleven_v4, tts_speed 1.2 + audio_sync --tempo 1.25 --pause B07=1.0; B01–B07, B09 lượt seed 11, B08 lượt seed 104 — chọn theo Whisper large-v3, assets/voice/_takes/CHON.md). Mở đầu: cụm gây tò mò \"Cậu bé cá với bố: đoán trúng số bố sắp tính\" từ khung 2 đến khung 61 (giây 2,03, đo bằng words[]); cả câu 1 hết lời ở khung 95 (giây 3,17); khung 0 = cậu bé đập tờ giấy úp + tờ giấy trắng và bút của bố + dấu \"= ?\" + bong bóng chồng bát, lịch bảy ô. Con dấu BỐ THUA ở khung 276 (giây 9,20, trước giây 10); câu đáng kể lại B08 từ giây 22,70 (trong 10 giây cuối, từ giây 21,63); vòng lớn nhất (vì sao) đóng ở cuối giữ hình B07, giây 22,70 (72%). Khoảnh khắc nổi nhất B06 (bồn rửa bát) 3,40 giây liền. Nhịp cắt: 25 cảnh ≈ 47 cắt/phút. Cần vẽ sau G3 (Codex): 1 nền mới (P08 bồn rửa bát) + 2 tờ nhân vật (bố 4 tư thế; cậu bé 3 tư thế — cùng khuôn mặt, quần áo bố và cậu bé của ep42) + 1 tờ đồ vật (tờ giấy úp, tờ giấy trắng, bút, bát, chồng bát, bong bóng nghĩ); nền phòng khách P03 dùng lại của ep33. 14 cảnh dựng hoàn toàn bằng mã (vở ô ly, bảng phấn): mọi chữ số, phép tính, lịch bảy ô, dấu \"= ?\", con dấu BỐ THUA, nhãn, dấu ✓, chữ RA SỐ MẤY? dựng bằng mã — không để AI vẽ số. Tiếng động mới làm sau G3 (ElevenLabs): bat_dia_lach_cach, but_roi, ha_ngac_nhien (\"hả?\" của bố), be_cuoi_khuc_khich; còn lại chép từ các tập trước. Đổi nhỏ so với gợi ý G2: (1) B07 bỏ phép cộng cột có nhớ (9 + 9 = 18) — 1,2 giây giữ hình chỉ đủ cho tám dòng cùng ra 1089, vẫn đủ ý \"vì sao\"; (2) B05 cảnh thứ tư là ba thẻ ghi cả số giữa (742 → 495 → 1089…) để thấy số giữa khác mà đích như nhau; (3) \"khoanh tròn\" chữ số 7 và 2 làm bằng tô màu + nhãn \"đầu\", \"cuối\"; (4) tiếng \"hả?\" của bố đặt ở khoảng lặng ngắn trước \"Bố thua.\" (cảnh S011) thay vì giữa hình hai cái bát. Chữ nhỏ \"Chuyện minh họa\" cố định ở trên suốt câu chuyện (S001–S017). Khai báo nội dung tổng hợp: Có (giọng AI + hình AI)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Ván cá",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 32,
+      "start_sec": 0,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.5,
+            0.45
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/bo_ngoi_but.png",
+            "at": [
+              0.8,
+              0.6
+            ],
+            "h": 0.26,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/be_dap_giay.png",
+            "at": [
+              0.56,
+              0.69
+            ],
+            "h": 0.3,
+            "flip": true,
+            "bob": "idle",
+            "z": 4
+          },
+          {
+            "file": "assets/cast/giay_up.png",
+            "at": [
+              0.41,
+              0.6
+            ],
+            "h": 0.0376,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3,
+            "scale": [
+              [
+                0,
+                1.18
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/giay_trang.png",
+            "at": [
+              0.22,
+              0.6
+            ],
+            "h": 0.0382,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3
+          },
+          {
+            "file": "assets/cast/bong_bong.png",
+            "at": [
+              0.6,
+              0.34
+            ],
+            "h": 0.26,
+            "flip": true,
+            "bob": "float",
+            "shadow": false,
+            "z": 20
+          },
+          {
+            "file": "assets/cast/chong_bat.png",
+            "at": [
+              0.6,
+              0.215
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "shadow": false,
+            "z": 21
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "= "
+                },
+                {
+                  "t": "?",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.315,
+                0.55
+              ],
+              "size": 0.026,
+              "style": "card",
+              "from": -20,
+              "z": 40
+            },
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "T2",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T3",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T4",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T5",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T6",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T7",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "CN",
+                  "bottom": "",
+                  "c": "#D8392C"
+                }
+              ],
+              "cols": 7,
+              "cw": 0.055,
+              "ch": 0.05,
+              "gap": 0.006,
+              "size": 0.016,
+              "at": [
+                0.6,
+                0.248
+              ],
+              "z": 95
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "Cậu bé cá với bố:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "paper_slap",
+        "offset_frames": 0,
+        "gain_db": -4
+      },
+      "transition_in": "cut",
+      "notes": "P03 · KHUNG 0 (đủ ba thứ): cậu bé đập tờ giấy úp xuống bàn trà, nháy mắt cười; bên cạnh là tờ giấy trắng và cây bút của bố đang nhướn mày nghi ngờ; giữa hai tờ là dấu \"= ?\" (hai số phải trùng nhau); bong bóng trên đầu bố đã có chồng bát và dải lịch bảy ô (cả tuần). Chữ nhỏ cố định \"Chuyện minh họa\" ở trên"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Ván cá",
+      "script_ref": "B01",
+      "start_frame": 32,
+      "duration_frames": 32,
+      "start_sec": 1.067,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.55,
+            0.37,
+            0.56
+          ],
+          [
+            32,
+            1.68,
+            0.37,
+            0.565
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/bo_ngoi_but.png",
+            "at": [
+              0.8,
+              0.6
+            ],
+            "h": 0.26,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/be_dap_giay.png",
+            "at": [
+              0.56,
+              0.69
+            ],
+            "h": 0.3,
+            "flip": true,
+            "bob": "idle",
+            "z": 4
+          },
+          {
+            "file": "assets/cast/giay_up.png",
+            "at": [
+              0.41,
+              0.6
+            ],
+            "h": 0.0376,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3
+          },
+          {
+            "file": "assets/cast/giay_trang.png",
+            "at": [
+              0.22,
+              0.6
+            ],
+            "h": 0.0382,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3
+          },
+          {
+            "file": "assets/cast/but.png",
+            "at": [
+              0.25,
+              0.585
+            ],
+            "h": 0.05,
+            "bob": "float",
+            "shadow": false,
+            "z": 5
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "= "
+                },
+                {
+                  "t": "?",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.315,
+                0.55
+              ],
+              "size": 0.026,
+              "style": "card",
+              "from": -20,
+              "z": 40
+            }
+          ]
+        }
+      },
+      "voice_text": "đoán trúng số bố sắp tính",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Máy đẩy sát vào hai tờ giấy trên bàn: tờ úp của cậu bé (không lộ số), tờ trắng của bố với cây bút lơ lửng, dấu \"= ?\" ở giữa"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Ván cá",
+      "script_ref": "B01",
+      "start_frame": 64,
+      "duration_frames": 35,
+      "start_sec": 2.133,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 10,
+        "layers": [
+          {
+            "file": "assets/cast/bong_bong.png",
+            "at": [
+              0.5,
+              0.62
+            ],
+            "h": 0.4,
+            "bob": "float",
+            "shadow": false,
+            "z": 2,
+            "enter": "pop",
+            "enter_at": 0
+          },
+          {
+            "file": "assets/cast/bo_tap_de.png",
+            "at": [
+              0.39,
+              0.565
+            ],
+            "h": 0.17,
+            "bob": "idle",
+            "shadow": false,
+            "z": 3
+          },
+          {
+            "file": "assets/cast/chong_bat.png",
+            "at": [
+              0.63,
+              0.565
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "z": 4,
+            "scale": [
+              [
+                0,
+                0.8
+              ],
+              [
+                35,
+                1.55
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                -4
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                28,
+                -3
+              ],
+              [
+                35,
+                0
+              ]
+            ]
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "T2",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T3",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T4",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T5",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T6",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T7",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "CN",
+                  "bottom": "",
+                  "c": "#D8392C"
+                }
+              ],
+              "cols": 7,
+              "cw": 0.08,
+              "ch": 0.075,
+              "gap": 0.01,
+              "size": 0.022,
+              "at": [
+                0.5,
+                0.32
+              ],
+              "lit": [
+                [
+                  10,
+                  0
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  17,
+                  2
+                ],
+                [
+                  21,
+                  3
+                ],
+                [
+                  24,
+                  4
+                ],
+                [
+                  28,
+                  5
+                ],
+                [
+                  31,
+                  6
+                ]
+              ],
+              "dim": 0.45,
+              "z": 60
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "bat_dia_lach_cach",
+            "offset_frames": 10,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "thì bố rửa bát cả tuần.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "bubble_pop",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Bong bóng phóng to giữa khung: bố đeo tạp dề cạnh chồng bát; dải lịch bảy ô (T2 → CN) sáng dần từng ngày đúng lúc đọc \"rửa bát cả tuần\", chồng bát cao dần, lắc lư"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Bố tính",
+      "script_ref": "B02",
+      "start_frame": 99,
+      "duration_frames": 35,
+      "start_sec": 3.3,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "layers": [
+          {
+            "file": "assets/cast/but.png",
+            "h": 0.14,
+            "rotate": -25,
+            "bob": "none",
+            "shadow": false,
+            "z": 30,
+            "path": [
+              [
+                6,
+                0.34,
+                0.37
+              ],
+              [
+                14,
+                0.38,
+                0.37
+              ],
+              [
+                21,
+                0.53,
+                0.37
+              ],
+              [
+                29,
+                0.68,
+                0.37
+              ],
+              [
+                37,
+                0.86,
+                0.46
+              ]
+            ]
+          }
+        ],
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.28
+              ],
+              "size": 0.14,
+              "style": "ink",
+              "from": 10,
+              "stagger": 8
+            },
+            {
+              "type": "label",
+              "text": "3 chữ số",
+              "at": [
+                0.5,
+                0.42
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#1F3A93",
+              "from": 29
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 10,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "Bố chọn bảy trăm bốn mươi hai,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "paper_swish",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Tờ giấy của bố (vở ô ly dựng bằng mã): bố cầm bút viết 742 — mỗi chữ số hiện đúng lúc đọc \"bảy\", \"bốn\", \"hai\"; nhãn \"3 chữ số\""
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Bố tính",
+      "script_ref": "B02",
+      "start_frame": 134,
+      "duration_frames": 41,
+      "start_sec": 4.467,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.4
+          ],
+          [
+            31,
+            1.08,
+            0.5,
+            0.36
+          ]
+        ],
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.28
+              ],
+              "size": 0.14,
+              "style": "ink",
+              "lit": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  5,
+                  2
+                ]
+              ]
+            },
+            {
+              "type": "label",
+              "text": "3 chữ số",
+              "at": [
+                0.5,
+                0.42
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#1F3A93"
+            },
+            {
+              "type": "label",
+              "text": "đầu",
+              "at": [
+                0.3506666666666667,
+                0.175
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 1
+            },
+            {
+              "type": "label",
+              "text": "cuối",
+              "at": [
+                0.6493333333333333,
+                0.175
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 5
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "7 − 2 = "
+                },
+                {
+                  "t": "5",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.44,
+                0.52
+              ],
+              "size": 0.05,
+              "style": "ink",
+              "from": 11
+            },
+            {
+              "type": "check",
+              "at": [
+                0.67,
+                0.52
+              ],
+              "size": 0.05,
+              "from": 25
+            },
+            {
+              "type": "label",
+              "text": "đầu, cuối cách ≥ 2",
+              "at": [
+                0.5,
+                0.61
+              ],
+              "size": 0.034,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 21
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 1,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 5,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "đầu cuối cách nhau ít nhất hai.",
+      "on_screen_text": "742 · 3 chữ số · đầu, cuối cách ≥ 2",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ding_soft",
+        "offset_frames": 21,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Chữ số 7 và 2 đỏ lên đúng lúc đọc \"đầu\", \"cuối\" (nhãn nhỏ \"đầu\", \"cuối\"); hiện \"7 − 2 = 5\" và dấu ✓; nhãn đỏ \"đầu, cuối cách ≥ 2\" — luật chọn số nói ngay, trước khi người xem nhẩm theo"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Bố tính",
+      "script_ref": "B03",
+      "start_frame": 175,
+      "duration_frames": 39,
+      "start_sec": 5.833,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.15
+              ],
+              "size": 0.085,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "7",
+              "size": 0.065,
+              "style": "ink",
+              "path": [
+                [
+                  2,
+                  0.43066666666666664,
+                  0.15
+                ],
+                [
+                  8,
+                  0.43066666666666664,
+                  0.245
+                ],
+                [
+                  12,
+                  0.5,
+                  0.215
+                ],
+                [
+                  17,
+                  0.5693333333333334,
+                  0.245
+                ]
+              ],
+              "from": 2,
+              "fade_in": false
+            },
+            {
+              "type": "digits",
+              "text": "4",
+              "size": 0.065,
+              "style": "ink",
+              "path": [
+                [
+                  2,
+                  0.5,
+                  0.15
+                ],
+                [
+                  8,
+                  0.5,
+                  0.245
+                ]
+              ],
+              "from": 2,
+              "fade_in": false
+            },
+            {
+              "type": "digits",
+              "text": "2",
+              "size": 0.065,
+              "style": "ink",
+              "path": [
+                [
+                  2,
+                  0.5693333333333334,
+                  0.15
+                ],
+                [
+                  8,
+                  0.5693333333333334,
+                  0.245
+                ],
+                [
+                  12,
+                  0.5,
+                  0.275
+                ],
+                [
+                  17,
+                  0.43066666666666664,
+                  0.245
+                ]
+              ],
+              "from": 2,
+              "fade_in": false
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "742",
+                  "at": 19
+                },
+                {
+                  "t": " − ",
+                  "at": 25
+                },
+                {
+                  "t": "247",
+                  "at": 25
+                },
+                {
+                  "t": " = ",
+                  "at": 29
+                },
+                {
+                  "t": "495",
+                  "c": "#D8392C",
+                  "at": 33
+                }
+              ],
+              "at": [
+                0.5,
+                0.34
+              ],
+              "size": 0.045,
+              "style": "ink"
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 19,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "Đảo ngược, lớn trừ bé,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 6,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Cùng tờ giấy: một bản 742 rơi xuống dòng dưới, chữ 7 và 2 nhảy đổi chỗ thành 247 đúng lúc đọc \"đảo ngược\"; \"lớn trừ bé\" hiện 742 − 247 = 495 (495 đỏ)"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Bố tính",
+      "script_ref": "B03",
+      "start_frame": 214,
+      "duration_frames": 31,
+      "start_sec": 7.133,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.04,
+            0.5,
+            0.42
+          ],
+          [
+            20,
+            1.08,
+            0.5,
+            0.45
+          ]
+        ],
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.15
+              ],
+              "size": 0.085,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "247",
+              "at": [
+                0.5,
+                0.245
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "742 − 247 = "
+                },
+                {
+                  "t": "495",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.34
+              ],
+              "size": 0.045,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "4",
+              "size": 0.065,
+              "style": "ink",
+              "path": [
+                [
+                  1,
+                  0.43066666666666664,
+                  0.435
+                ],
+                [
+                  7,
+                  0.43066666666666664,
+                  0.435
+                ],
+                [
+                  11,
+                  0.5,
+                  0.405
+                ],
+                [
+                  16,
+                  0.5693333333333334,
+                  0.435
+                ]
+              ],
+              "from": 1,
+              "fade_in": false
+            },
+            {
+              "type": "digits",
+              "text": "9",
+              "size": 0.065,
+              "style": "ink",
+              "path": [
+                [
+                  1,
+                  0.5,
+                  0.435
+                ],
+                [
+                  7,
+                  0.5,
+                  0.435
+                ]
+              ],
+              "from": 1,
+              "fade_in": false
+            },
+            {
+              "type": "digits",
+              "text": "5",
+              "size": 0.065,
+              "style": "ink",
+              "path": [
+                [
+                  1,
+                  0.5693333333333334,
+                  0.435
+                ],
+                [
+                  7,
+                  0.5693333333333334,
+                  0.435
+                ],
+                [
+                  11,
+                  0.5,
+                  0.46499999999999997
+                ],
+                [
+                  16,
+                  0.43066666666666664,
+                  0.435
+                ]
+              ],
+              "from": 1,
+              "fade_in": false
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "495",
+                  "at": 15
+                },
+                {
+                  "t": " + ",
+                  "at": 20
+                },
+                {
+                  "t": "594",
+                  "at": 20
+                },
+                {
+                  "t": " = ",
+                  "at": 24
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 999
+                }
+              ],
+              "at": [
+                0.5,
+                0.53
+              ],
+              "size": 0.045,
+              "style": "ink"
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 15,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "đảo kết quả rồi cộng:",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "card_flip",
+        "offset_frames": 5,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · \"Đảo kết quả\": 495 hiện dòng dưới rồi chữ 4 và 5 đổi chỗ thành 594; \"rồi cộng\": 495 + 594 = … (chưa ra kết quả). Các dòng cũ vẫn ở trên tờ"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Bố tính",
+      "script_ref": "B03",
+      "start_frame": 245,
+      "duration_frames": 21,
+      "start_sec": 8.167,
+      "duration_sec": 0.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 9,
+        "layers": [
+          {
+            "file": "assets/cast/be_gio_giay.png",
+            "at": [
+              0.5,
+              0.83
+            ],
+            "h": 0.62,
+            "bob": "none",
+            "z": 2
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 1
+                }
+              ],
+              "at": [
+                0.5,
+                0.602
+              ],
+              "size": 0.07,
+              "style": "ink",
+              "z": 40
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 5,
+            "color": "#FFFFFF"
+          }
+        ]
+      },
+      "voice_text": "một nghìn không trăm",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "paper_flip",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P03 · CÚ LẬT GIẤY, trùng tiếng \"một nghìn…\": cận cậu bé giơ tờ giấy lật ra — 1089 viết sẵn (số đỏ dựng bằng mã, đặt đúng lên mặt giấy sau khi vẽ)"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Bố tính",
+      "script_ref": "B03",
+      "start_frame": 266,
+      "duration_frames": 24,
+      "start_sec": 8.867,
+      "duration_sec": 0.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 12,
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "1089",
+                  "c": "#1F3A93"
+                }
+              ],
+              "at": [
+                0.25,
+                0.34
+              ],
+              "size": 0.06,
+              "style": "card",
+              "from": -20
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "="
+                }
+              ],
+              "at": [
+                0.5,
+                0.34
+              ],
+              "size": 0.07,
+              "style": "plain",
+              "from": -20
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "1089",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.75,
+                0.34
+              ],
+              "size": 0.06,
+              "style": "card",
+              "from": -20
+            },
+            {
+              "type": "label",
+              "text": "bố tính ra",
+              "at": [
+                0.25,
+                0.41
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#1F3A93",
+              "from": -20
+            },
+            {
+              "type": "label",
+              "text": "con viết sẵn",
+              "at": [
+                0.75,
+                0.41
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": -20
+            },
+            {
+              "type": "stamp",
+              "text": "BỐ THUA",
+              "at": [
+                0.5,
+                0.57
+              ],
+              "size": 0.075,
+              "rot": -10,
+              "from": 10,
+              "z": 80
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "stamp_thud",
+            "offset_frames": 10,
+            "gain_db": -8
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "tám mươi chín.",
+      "on_screen_text": "BỐ THUA",
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "notify_ting",
+        "offset_frames": 1,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Hai số 1089 đặt cạnh nhau (bố tính ra · con viết sẵn), \"ting\"; con dấu đỏ BỐ THUA đập xuống khi đọc xong con số (trước giây 10)"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Lật giấy",
+      "script_ref": "B04",
+      "start_frame": 290,
+      "duration_frames": 33,
+      "start_sec": 9.667,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.31,
+          0.55
+        ],
+        "bg_blur": 5,
+        "layers": [
+          {
+            "file": "assets/cast/bat.png",
+            "h": 0.1269,
+            "bob": "none",
+            "shadow": false,
+            "z": 10,
+            "path": [
+              [
+                0,
+                -0.15,
+                0.47
+              ],
+              [
+                9,
+                0.3,
+                0.47
+              ],
+              [
+                14,
+                0.43,
+                0.47
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                30
+              ],
+              [
+                3,
+                -25
+              ],
+              [
+                6,
+                20
+              ],
+              [
+                9,
+                -15
+              ],
+              [
+                14,
+                0
+              ]
+            ],
+            "pivot": [
+              0.5,
+              0.6
+            ],
+            "exit": "none",
+            "exit_at": 15
+          },
+          {
+            "file": "assets/cast/bat.png",
+            "h": 0.1269,
+            "bob": "none",
+            "shadow": false,
+            "z": 10,
+            "path": [
+              [
+                0,
+                1.15,
+                0.47
+              ],
+              [
+                9,
+                0.7,
+                0.47
+              ],
+              [
+                14,
+                0.57,
+                0.47
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -30
+              ],
+              [
+                3,
+                25
+              ],
+              [
+                6,
+                -20
+              ],
+              [
+                9,
+                15
+              ],
+              [
+                14,
+                0
+              ]
+            ],
+            "pivot": [
+              0.5,
+              0.6
+            ],
+            "exit": "none",
+            "exit_at": 15
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "digits",
+              "text": "495",
+              "size": 0.04,
+              "style": "ink",
+              "path": [
+                [
+                  0,
+                  -0.15,
+                  0.425
+                ],
+                [
+                  9,
+                  0.3,
+                  0.425
+                ],
+                [
+                  14,
+                  0.43,
+                  0.425
+                ]
+              ],
+              "from": 0,
+              "fade_in": false,
+              "until": 15,
+              "z": 50
+            },
+            {
+              "type": "digits",
+              "text": "594",
+              "size": 0.04,
+              "style": "ink",
+              "path": [
+                [
+                  0,
+                  1.15,
+                  0.425
+                ],
+                [
+                  9,
+                  0.7,
+                  0.425
+                ],
+                [
+                  14,
+                  0.57,
+                  0.425
+                ]
+              ],
+              "from": 0,
+              "fade_in": false,
+              "until": 15,
+              "z": 50
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "+"
+                }
+              ],
+              "at": [
+                0.5,
+                0.43
+              ],
+              "size": 0.08,
+              "style": "plain",
+              "from": 0,
+              "until": 15
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 15
+                }
+              ],
+              "at": [
+                0.5,
+                0.43
+              ],
+              "size": 0.11,
+              "style": "card",
+              "from": 14,
+              "z": 60
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 14,
+            "at": [
+              0.5,
+              0.43
+            ],
+            "size": 0.14,
+            "color": "#FFE9A8"
+          },
+          {
+            "kind": "shake",
+            "from": 14,
+            "dur": 6
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "but_roi",
+            "offset_frames": 14,
+            "gain_db": -8
+          },
+          {
+            "name": "ding",
+            "offset_frames": 15,
+            "gain_db": -8
+          }
+        ]
+      },
+      "voice_text": "Đúng số cậu viết sẵn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_fast",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · HÌNH MẸO KỲ QUẶC (cắt thẳng từ con dấu): hai cái bát in số 495 và 594 xoay lắc từ hai bên trượt vào hai bên dấu cộng, đập vào nhau — bật ra 1089 to giữa khung, tiếng bút rơi"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Lật giấy",
+      "script_ref": "B04",
+      "start_frame": 323,
+      "duration_frames": 22,
+      "start_sec": 10.767,
+      "duration_sec": 0.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 9,
+        "layers": [
+          {
+            "file": "assets/cast/bo_ha_hoc.png",
+            "at": [
+              0.36,
+              0.99
+            ],
+            "h": 0.56,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/be_gio_giay.png",
+            "at": [
+              0.75,
+              0.95
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "z": 3
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "1089",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.75,
+                0.78
+              ],
+              "size": 0.036,
+              "style": "ink",
+              "z": 40
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 1,
+            "dur": 5
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "comic_pluck",
+            "offset_frames": 9,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "Bố thua.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "ha_ngac_nhien",
+        "offset_frames": 1,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Cận mặt bố há hốc, hai tay giơ cạnh má (\"hả?\"); cậu bé giơ tờ giấy 1089 cạnh mặt, cười toe — \"Bố thua.\""
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Thử lại",
+      "script_ref": "B05",
+      "start_frame": 345,
+      "duration_frames": 28,
+      "start_sec": 11.5,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.45,
+          0.55
+        ],
+        "bg_blur": 4,
+        "layers": [
+          {
+            "file": "assets/cast/bo_viet.png",
+            "at": [
+              0.58,
+              0.8
+            ],
+            "h": 0.44,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/giay_trang.png",
+            "at": [
+              0.4,
+              0.83
+            ],
+            "h": 0.1093,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3
+          }
+        ],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 10
+          }
+        ]
+      },
+      "voice_text": "Bố không tin, thử",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "paper_swish",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Bố không tin: giành bút, chồm tới cau mày cắm cúi viết trên tờ giấy mới"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Thử lại",
+      "script_ref": "B05",
+      "start_frame": 373,
+      "duration_frames": 25,
+      "start_sec": 12.433,
+      "duration_sec": 0.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "913",
+              "at": [
+                0.5,
+                0.17
+              ],
+              "size": 0.085,
+              "style": "ink",
+              "from": 1,
+              "stagger": 4
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "913 − 319 = ",
+                  "at": 10
+                },
+                {
+                  "t": "594",
+                  "c": "#D8392C",
+                  "at": 13
+                }
+              ],
+              "at": [
+                0.5,
+                0.29
+              ],
+              "size": 0.05,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "594 + 495 = ",
+                  "at": 16
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 20
+                }
+              ],
+              "at": [
+                0.5,
+                0.41
+              ],
+              "size": 0.05,
+              "style": "ink"
+            },
+            {
+              "type": "check",
+              "at": [
+                0.9,
+                0.41
+              ],
+              "size": 0.045,
+              "from": 22
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "ding_soft",
+            "offset_frames": 20,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "chín trăm mười ba,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 1,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Tờ 913: 913 − 319 = 594 (số giữa đỏ), 594 + 495 = 1089 ✓, \"ting\" — các bước giữa chạy bằng hoạt ảnh, dừng hình vẫn đọc đủ số"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Thử lại",
+      "script_ref": "B05",
+      "start_frame": 398,
+      "duration_frames": 30,
+      "start_sec": 13.267,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "581",
+              "at": [
+                0.5,
+                0.17
+              ],
+              "size": 0.085,
+              "style": "ink",
+              "from": 5,
+              "stagger": 4
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "581 − 185 = ",
+                  "at": 12
+                },
+                {
+                  "t": "396",
+                  "c": "#D8392C",
+                  "at": 15
+                }
+              ],
+              "at": [
+                0.5,
+                0.29
+              ],
+              "size": 0.05,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "396 + 693 = ",
+                  "at": 18
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 22
+                }
+              ],
+              "at": [
+                0.5,
+                0.41
+              ],
+              "size": 0.05,
+              "style": "ink"
+            },
+            {
+              "type": "check",
+              "at": [
+                0.9,
+                0.41
+              ],
+              "size": 0.045,
+              "from": 24
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "ding_soft",
+            "offset_frames": 22,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "rồi năm trăm tám mươi mốt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 5,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Tờ 581: 581 − 185 = 396 (số giữa khác: 396), 396 + 693 = 1089 ✓, \"ting\""
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Thử lại",
+      "script_ref": "B05",
+      "start_frame": 428,
+      "duration_frames": 27,
+      "start_sec": 14.267,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "742 → "
+                },
+                {
+                  "t": "495",
+                  "c": "#1F3A93"
+                },
+                {
+                  "t": " → "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 7
+                }
+              ],
+              "at": [
+                0.5,
+                0.22
+              ],
+              "size": 0.05,
+              "style": "card",
+              "from": 0
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "913 → "
+                },
+                {
+                  "t": "594",
+                  "c": "#1F3A93"
+                },
+                {
+                  "t": " → "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 7
+                }
+              ],
+              "at": [
+                0.5,
+                0.33
+              ],
+              "size": 0.05,
+              "style": "card",
+              "from": 3
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "581 → "
+                },
+                {
+                  "t": "396",
+                  "c": "#1F3A93"
+                },
+                {
+                  "t": " → "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C",
+                  "at": 7
+                }
+              ],
+              "at": [
+                0.5,
+                0.44
+              ],
+              "size": 0.05,
+              "style": "card",
+              "from": 6
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 0,
+            "gain_db": -17
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 3,
+            "gain_db": -17
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 6,
+            "gain_db": -17
+          },
+          {
+            "name": "ding",
+            "offset_frames": 7,
+            "gain_db": -13
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Vẫn ra số ấy.",
+      "on_screen_text": "913 → 1089 · 581 → 1089",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "MÃ · Ba tờ xếp chồng thành ba thẻ: 742 → 495 → 1089 · 913 → 594 → 1089 · 581 → 396 → 1089 — số giữa khác nhau, đích như nhau; ba số 1089 cùng bật ra đúng chữ \"ra\""
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Bố thua",
+      "script_ref": "B06",
+      "start_frame": 455,
+      "duration_frames": 56,
+      "start_sec": 15.167,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "layers": [
+          {
+            "file": "assets/cast/bo_tap_de.png",
+            "at": [
+              0.4,
+              0.74
+            ],
+            "h": 0.42,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/chong_bat.png",
+            "at": [
+              0.79,
+              0.578
+            ],
+            "h": 0.26,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                -3
+              ],
+              [
+                20,
+                3
+              ],
+              [
+                30,
+                -3
+              ],
+              [
+                40,
+                3
+              ],
+              [
+                56,
+                0
+              ]
+            ]
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "T2",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T3",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T4",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T5",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T6",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "T7",
+                  "bottom": "",
+                  "c": "#1B1F27"
+                },
+                {
+                  "top": "CN",
+                  "bottom": "",
+                  "c": "#D8392C"
+                }
+              ],
+              "cols": 7,
+              "cw": 0.1,
+              "ch": 0.085,
+              "gap": 0.01,
+              "size": 0.026,
+              "at": [
+                0.5,
+                0.165
+              ],
+              "lit": [
+                [
+                  34,
+                  0
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  40,
+                  2
+                ],
+                [
+                  44,
+                  3
+                ],
+                [
+                  47,
+                  4
+                ],
+                [
+                  50,
+                  5
+                ],
+                [
+                  53,
+                  6
+                ]
+              ],
+              "dim": 0.45,
+              "z": 60
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "water_splash",
+            "offset_frames": 20,
+            "gain_db": -18
+          }
+        ]
+      },
+      "voice_text": "Bố đeo tạp dề rửa bát cả tuần,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. A cozy Vietnamese apartment kitchen in the evening, the SAME warm cozy home as the attached living-room reference: a wide stainless-steel double sink set into a light wooden counter along the back wall, the counter top at about 55% of the frame height; a curved faucet with a thin gentle stream of water, soap foam in one basin, a green sponge and an empty dish rack on the left; soft mint-green tiled backsplash, a window above the sink showing a deep-blue evening sky with a few warm city lights, a warm ceiling lamp. The counter to the RIGHT of the sink is clear and empty (a tall stack of dishes will be placed there later). The floor in front of the counter is open and empty, ready for a character to stand there later. Warm cozy light, clean and cheerful. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_bon_rua_bat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "bat_dia_lach_cach",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P08 · Nền mới: bồn rửa bát buổi tối. Bố đeo tạp dề hồng chấm bi, găng vàng, mặt chán đời, cầm đĩa và miếng rửa; chồng bát cao ngất lắc lư bên cạnh, tiếng bát đĩa lách cách; dải lịch bảy ô ở trên sáng dần cả tuần (gọi lại khung đầu)"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Bố thua",
+      "script_ref": "B06",
+      "start_frame": 511,
+      "duration_frames": 46,
+      "start_sec": 17.033,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.45,
+          0.55
+        ],
+        "bg_blur": 6,
+        "layers": [
+          {
+            "file": "assets/cast/bo_tap_de.png",
+            "at": [
+              0.34,
+              1
+            ],
+            "h": 0.62,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/be_cuoi.png",
+            "at": [
+              0.87,
+              1
+            ],
+            "h": 0.48,
+            "bob": "idle",
+            "z": 3,
+            "enter": "right",
+            "enter_at": 8
+          },
+          {
+            "file": "assets/cast/bong_bong.png",
+            "at": [
+              0.64,
+              0.44
+            ],
+            "h": 0.27,
+            "bob": "float",
+            "shadow": false,
+            "z": 20,
+            "enter": "pop",
+            "enter_at": 4
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "853 − 358 = 495"
+                }
+              ],
+              "at": [
+                0.64,
+                0.255
+              ],
+              "size": 0.03,
+              "style": "ink",
+              "max_w": 0.48,
+              "from": 8,
+              "until": 24,
+              "z": 70
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "495 + 594 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.64,
+                0.315
+              ],
+              "size": 0.03,
+              "style": "ink",
+              "max_w": 0.48,
+              "from": 13,
+              "until": 24,
+              "z": 70
+            },
+            {
+              "type": "check",
+              "at": [
+                0.87,
+                0.315
+              ],
+              "size": 0.03,
+              "from": 17,
+              "until": 24,
+              "z": 71
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "461 − 164 = 297"
+                }
+              ],
+              "at": [
+                0.64,
+                0.255
+              ],
+              "size": 0.03,
+              "style": "ink",
+              "max_w": 0.48,
+              "from": 24,
+              "z": 70
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "297 + 792 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.64,
+                0.315
+              ],
+              "size": 0.03,
+              "style": "ink",
+              "max_w": 0.48,
+              "from": 29,
+              "z": 70
+            },
+            {
+              "type": "check",
+              "at": [
+                0.87,
+                0.315
+              ],
+              "size": 0.03,
+              "from": 33,
+              "z": 71
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "be_cuoi_khuc_khich",
+            "offset_frames": 10,
+            "gain_db": -15
+          },
+          {
+            "name": "bat_dia_lach_cach",
+            "offset_frames": 0,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "vừa rửa vừa nhẩm thử số khác.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. A cozy Vietnamese apartment kitchen in the evening, the SAME warm cozy home as the attached living-room reference: a wide stainless-steel double sink set into a light wooden counter along the back wall, the counter top at about 55% of the frame height; a curved faucet with a thin gentle stream of water, soap foam in one basin, a green sponge and an empty dish rack on the left; soft mint-green tiled backsplash, a window above the sink showing a deep-blue evening sky with a few warm city lights, a warm ceiling lamp. The counter to the RIGHT of the sink is clear and empty (a tall stack of dishes will be placed there later). The floor in front of the counter is open and empty, ready for a character to stand there later. Warm cozy light, clean and cheerful. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_bon_rua_bat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P08 · Cận bố vừa cọ đĩa vừa lẩm nhẩm: bong bóng nghĩ hiện 853 − 358 = 495, 495 + 594 = 1089 ✓ rồi 461 − 164 = 297, 297 + 792 = 1089 ✓ (số nào cũng đủ luật); cậu bé ló vào từ bên phải che miệng cười khúc khích"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Vì sao",
+      "script_ref": "B07",
+      "start_frame": 557,
+      "duration_frames": 50,
+      "start_sec": 18.567,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "chalk",
+          "items": [
+            {
+              "type": "label",
+              "text": "3 chữ số · đầu, cuối cách ≥ 2",
+              "at": [
+                0.5,
+                0.12
+              ],
+              "size": 0.03,
+              "color": "#3A2414",
+              "bg": "#FFD54A"
+            },
+            {
+              "type": "digits",
+              "text": "742 − 247",
+              "at": [
+                0.5,
+                0.27
+              ],
+              "size": 0.075,
+              "style": "chalk",
+              "from": 0,
+              "hl": [
+                {
+                  "start": 1,
+                  "len": 1,
+                  "at": 23,
+                  "color": "rgba(255,255,255,0.22)"
+                },
+                {
+                  "start": 7,
+                  "len": 1,
+                  "at": 23,
+                  "color": "rgba(255,255,255,0.22)"
+                }
+              ],
+              "lit": [
+                [
+                  26,
+                  0
+                ],
+                [
+                  26,
+                  2
+                ],
+                [
+                  26,
+                  6
+                ],
+                [
+                  26,
+                  8
+                ]
+              ]
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "(7 − 2)",
+                  "at": 28
+                },
+                {
+                  "t": " × 99",
+                  "at": 33
+                },
+                {
+                  "t": " = ",
+                  "at": 36
+                },
+                {
+                  "t": "495",
+                  "c": "#FFD54A",
+                  "at": 39
+                }
+              ],
+              "at": [
+                0.5,
+                0.4
+              ],
+              "size": 0.06,
+              "style": "chalk"
+            },
+            {
+              "type": "label",
+              "text": "Hiệu = 99 × độ lệch hai đầu",
+              "at": [
+                0.5,
+                0.52
+              ],
+              "size": 0.03,
+              "color": "#3A2414",
+              "bg": "#FFD54A",
+              "from": 42
+            }
+          ]
+        }
+      },
+      "voice_text": "Bố đâu biết: chọn số như thế,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "chalk_write",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Bảng phấn, dòng đầu ghi luật. 742 − 247: hai chữ số 4 ở giữa mờ đi (triệt nhau), hai đầu 7 và 2 sáng lên; hiện (7 − 2) × 99 = 495; chốt dòng \"Hiệu = 99 × độ lệch hai đầu\""
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Vì sao",
+      "script_ref": "B07",
+      "start_frame": 607,
+      "duration_frames": 38,
+      "start_sec": 20.233,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "chalk",
+          "items": [
+            {
+              "type": "label",
+              "text": "3 chữ số · đầu, cuối cách ≥ 2",
+              "at": [
+                0.5,
+                0.12
+              ],
+              "size": 0.03,
+              "color": "#3A2414",
+              "bg": "#FFD54A"
+            },
+            {
+              "type": "lines",
+              "at": [
+                0.2,
+                0.19
+              ],
+              "size": 0.038,
+              "gap": 1.45,
+              "style": "chalk",
+              "lines": [
+                {
+                  "t": "lệch 2  →  198",
+                  "at": 1
+                },
+                {
+                  "t": "lệch 3  →  297",
+                  "at": 4
+                },
+                {
+                  "t": "lệch 4  →  396",
+                  "at": 6
+                },
+                {
+                  "t": "lệch 5  →  495",
+                  "at": 9
+                },
+                {
+                  "t": "lệch 6  →  594",
+                  "at": 11
+                },
+                {
+                  "t": "lệch 7  →  693",
+                  "at": 14
+                },
+                {
+                  "t": "lệch 8  →  792",
+                  "at": 17
+                },
+                {
+                  "t": "lệch 9  →  891",
+                  "at": 19
+                }
+              ]
+            },
+            {
+              "type": "label",
+              "text": "8 hiệu",
+              "at": [
+                0.85,
+                0.39
+              ],
+              "size": 0.04,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 21
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 21,
+            "gain_db": -10
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "phép trừ chỉ có tám kết quả.",
+      "on_screen_text": "lệch 2…9 → 8 hiệu",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "chalk_write",
+        "offset_frames": 1,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Cột tám dòng viết phấn nhanh: lệch 2 → 198, lệch 3 → 297, … lệch 9 → 891 — độ lệch chỉ từ 2 tới 9 nên chỉ có tám hiệu; đúng chữ \"tám\" bật nhãn đỏ \"8 hiệu\""
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Vì sao",
+      "script_ref": "B07",
+      "start_frame": 645,
+      "duration_frames": 36,
+      "start_sec": 21.5,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "chalk",
+          "items": [
+            {
+              "type": "label",
+              "text": "3 chữ số · đầu, cuối cách ≥ 2",
+              "at": [
+                0.5,
+                0.12
+              ],
+              "size": 0.03,
+              "color": "#3A2414",
+              "bg": "#FFD54A"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "198 + 891 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.2
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "297 + 792 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.256
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "396 + 693 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.312
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "495 + 594 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.368
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 0
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "594 + 495 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.42400000000000004
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "693 + 396 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.48000000000000004
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "792 + 297 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.536
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "891 + 198 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#FFD54A"
+                }
+              ],
+              "at": [
+                0.5,
+                0.5920000000000001
+              ],
+              "size": 0.038,
+              "style": "chalk",
+              "from": 9
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 9,
+            "at": [
+              0.72,
+              0.4
+            ],
+            "size": 0.1,
+            "color": "#FFE9A8"
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "shimmer",
+            "offset_frames": 9,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Giữ hình ~1 giây sau lời: dòng 495 + 594 = 1089 sáng trước, rồi bảy dòng còn lại cùng bật số đảo một lúc: 198 + 891, 297 + 792, … 891 + 198 — cả tám dòng đều = 1089 (vàng)"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Mẹo 1089",
+      "script_ref": "B08",
+      "start_frame": 681,
+      "duration_frames": 37,
+      "start_sec": 22.7,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.15
+              ],
+              "size": 0.085,
+              "style": "ink",
+              "lit": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  17,
+                  2
+                ]
+              ]
+            },
+            {
+              "type": "digits",
+              "text": "247",
+              "at": [
+                0.5,
+                0.245
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "742 − 247 = "
+                },
+                {
+                  "t": "495",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.34
+              ],
+              "size": 0.045,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "594",
+              "at": [
+                0.5,
+                0.435
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "495 + 594 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.53
+              ],
+              "size": 0.045,
+              "style": "ink"
+            },
+            {
+              "type": "label",
+              "text": "3 chữ số",
+              "at": [
+                0.78,
+                0.15
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#1F3A93",
+              "from": 17
+            }
+          ]
+        }
+      },
+      "voice_text": "Số ba chữ số,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Quay lại tờ giấy 742 đã đủ các dòng tính; \"số ba chữ số\": ba chữ số 7, 4, 2 sáng lần lượt"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Mẹo 1089",
+      "script_ref": "B08",
+      "start_frame": 718,
+      "duration_frames": 48,
+      "start_sec": 23.933,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.42
+          ],
+          [
+            38,
+            1.18,
+            0.5,
+            0.3
+          ]
+        ],
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.15
+              ],
+              "size": 0.085,
+              "style": "ink",
+              "hl": [
+                {
+                  "start": 0,
+                  "len": 1,
+                  "at": 1
+                },
+                {
+                  "start": 2,
+                  "len": 1,
+                  "at": 7
+                }
+              ],
+              "lit": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  7,
+                  2
+                ]
+              ]
+            },
+            {
+              "type": "digits",
+              "text": "247",
+              "at": [
+                0.5,
+                0.245
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "742 − 247 = "
+                },
+                {
+                  "t": "495",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.34
+              ],
+              "size": 0.045,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "594",
+              "at": [
+                0.5,
+                0.435
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "495 + 594 = "
+                },
+                {
+                  "t": "1089",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.53
+              ],
+              "size": 0.045,
+              "style": "ink"
+            },
+            {
+              "type": "label",
+              "text": "đầu",
+              "at": [
+                0.4093333333333333,
+                0.09
+              ],
+              "size": 0.024,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 1
+            },
+            {
+              "type": "label",
+              "text": "cuối",
+              "at": [
+                0.5906666666666667,
+                0.09
+              ],
+              "size": 0.024,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 7
+            },
+            {
+              "type": "label",
+              "text": "cách ≥ 2",
+              "at": [
+                0.8,
+                0.15
+              ],
+              "size": 0.028,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 24
+            }
+          ]
+        }
+      },
+      "voice_text": "đầu cuối cách nhau ít nhất hai:",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 1,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · \"Đầu cuối cách nhau ít nhất hai\": máy đẩy nhẹ vào 742, chữ 7 và 2 tô vàng, nhãn \"đầu\", \"cuối\", \"cách ≥ 2\""
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Mẹo 1089",
+      "script_ref": "B08",
+      "start_frame": 766,
+      "duration_frames": 73,
+      "start_sec": 25.533,
+      "duration_sec": 2.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.08,
+            0.5,
+            0.36
+          ],
+          [
+            63,
+            1.08,
+            0.5,
+            0.4
+          ]
+        ],
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "742",
+              "at": [
+                0.5,
+                0.15
+              ],
+              "size": 0.085,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "247",
+              "at": [
+                0.5,
+                0.245
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "742 − 247 = "
+                },
+                {
+                  "t": "495",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.34
+              ],
+              "size": 0.045,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "594",
+              "at": [
+                0.5,
+                0.435
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "495 + 594 = 1089",
+              "at": [
+                0.5,
+                0.53
+              ],
+              "size": 0.045,
+              "style": "ink",
+              "hl": [
+                {
+                  "start": 0,
+                  "len": 16,
+                  "at": 42
+                }
+              ],
+              "lit": [
+                [
+                  57,
+                  12
+                ],
+                [
+                  57,
+                  13
+                ],
+                [
+                  57,
+                  14
+                ],
+                [
+                  57,
+                  15
+                ]
+              ]
+            },
+            {
+              "type": "label",
+              "text": "đảo",
+              "at": [
+                0.2,
+                0.2
+              ],
+              "size": 0.022,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 1
+            },
+            {
+              "type": "label",
+              "text": "lớn trừ bé",
+              "at": [
+                0.2,
+                0.29500000000000004
+              ],
+              "size": 0.022,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 17
+            },
+            {
+              "type": "label",
+              "text": "đảo",
+              "at": [
+                0.2,
+                0.39
+              ],
+              "size": 0.022,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 42
+            },
+            {
+              "type": "label",
+              "text": "cộng",
+              "at": [
+                0.2,
+                0.48500000000000004
+              ],
+              "size": 0.022,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 57
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 1,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 17,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 42,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 57,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "đảo, lớn trừ bé, đảo kết quả cộng vào,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "MÃ · Nhãn đỏ viết tay hiện cạnh từng dòng đúng lúc đọc: \"đảo\" (247), \"lớn trừ bé\" (742 − 247 = 495), \"đảo\" (594), \"cộng\"; khi đọc \"đảo kết quả cộng vào\" dòng 495 + 594 tô vàng, 1089 sáng đỏ"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Mẹo 1089",
+      "script_ref": "B08",
+      "start_frame": 839,
+      "duration_frames": 52,
+      "start_sec": 27.967,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "3 chữ số · đầu, cuối cách ≥ 2",
+              "at": [
+                0.5,
+                0.14
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#1F3A93"
+            },
+            {
+              "type": "label",
+              "text": "đảo → lớn trừ bé → đảo → cộng",
+              "at": [
+                0.5,
+                0.21
+              ],
+              "size": 0.028,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "digits",
+              "text": "1089",
+              "at": [
+                0.5,
+                0.36
+              ],
+              "size": 0.17,
+              "style": "ink",
+              "from": 13,
+              "stagger": 3,
+              "lit": [
+                [
+                  25,
+                  0
+                ],
+                [
+                  25,
+                  1
+                ],
+                [
+                  25,
+                  2
+                ],
+                [
+                  25,
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 13,
+            "dur": 60,
+            "at": [
+              0.5,
+              0.36
+            ],
+            "color": "#FFE9A8"
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "luôn ra một nghìn không trăm tám mươi chín.",
+      "on_screen_text": "1089",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ding",
+        "offset_frames": 13,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · \"Luôn ra một nghìn không trăm tám mươi chín\": luật và bốn bước gói lại thành hai dòng; 1089 rất to giữa khung, sáng lên"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Mẹo 1089",
+      "script_ref": "B09",
+      "start_frame": 891,
+      "duration_frames": 58,
+      "start_sec": 29.7,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.5,
+            0.45
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/bo_ngoi_but.png",
+            "at": [
+              0.8,
+              0.6
+            ],
+            "h": 0.26,
+            "bob": "idle",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/be_dap_giay.png",
+            "at": [
+              0.56,
+              0.69
+            ],
+            "h": 0.3,
+            "flip": true,
+            "bob": "idle",
+            "z": 4
+          },
+          {
+            "file": "assets/cast/giay_up.png",
+            "at": [
+              0.41,
+              0.6
+            ],
+            "h": 0.0376,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3
+          },
+          {
+            "file": "assets/cast/giay_trang.png",
+            "at": [
+              0.22,
+              0.6
+            ],
+            "h": 0.0382,
+            "bob": "none",
+            "shadow": false,
+            "drop": true,
+            "z": 3
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "= "
+                },
+                {
+                  "t": "?",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.315,
+                0.55
+              ],
+              "size": 0.026,
+              "style": "card",
+              "from": -20,
+              "z": 40
+            },
+            {
+              "type": "stamp",
+              "text": "RA SỐ MẤY?",
+              "at": [
+                0.5,
+                0.2
+              ],
+              "size": 0.055,
+              "rot": -6,
+              "from": 43,
+              "color": "#D8392C",
+              "z": 90
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 43,
+            "gain_db": -8
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Còn bạn, chọn một số như thế: ra số mấy?",
+      "on_screen_text": "RA SỐ MẤY?",
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "paper_slap",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Khung cuối giống khung 0 (cùng góc máy, cậu bé, bố, hai tờ giấy, dấu \"= ?\", cây bút chĩa ra ngoài) — xem lại thì nối thẳng vào khung 0; đúng chữ \"ra số mấy\" bật chữ đỏ RA SỐ MẤY?"
+    }
+  ]
+}

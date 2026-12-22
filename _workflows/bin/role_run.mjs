@@ -13,7 +13,8 @@
 //   runner api    → chạy _workflows/bin/api_run.mjs: API chính thức (Gemini/OpenAI/Anthropic) bằng
 //                   khóa của người dùng trong kho khóa .secrets/vault.json — agent nhỏ chỉ ghi được thư mục tập
 //   runner self   → Claude Code tự làm (mã 10) — in skill cần đọc
-//   runner codex  → Claude gọi Codex chỉ đọc theo STUDIO_RULES.md mục 3 (mã 12)
+//   runner codex  → việc chữ (soát, góp ý): chạy _workflows/bin/codex_text.mjs, kèm các file có ghi đường dẫn trong yêu cầu;
+//                   việc vẽ ảnh: Claude gọi codex_image.mjs, chỉ đọc theo STUDIO_RULES.md mục 3 (mã 12)
 //   runner script → in lệnh script cần chạy (mã 13)
 //   manual/human  → in hướng dẫn cho người (mã 11)
 //
@@ -106,10 +107,25 @@ for (let i = 0; i < candidates.length; i++) {
       say(`→ ${c.id}${tag}: Claude Code TỰ LÀM vai trò này (${skillLine}). Yêu cầu ở trên chính là việc cần làm.`);
       if (!opts.dry) R.logUsage({ kind: c.id, role: roleId, project: project ?? null, ep: opts.ep ? path.basename(opts.ep) : null, title: `${r.role.name} — Claude Code tự làm${tag}`, quota_group: c.quota_group ?? null, result: 'giao_claude', rc: 0 });
       process.exit(10);
-    case 'codex':
+    case 'codex': {
+      if (!(r.role.requires ?? []).includes('sinh_anh')) {
+        // ChatGPT chạy trong thư mục trống, không tự đọc được kho mã → kèm sẵn các file nêu trong yêu cầu
+        const found = [...new Set(prompt.match(/(?:projects|formats|_workflows|templates_dna)\/[\w./-]+\.(?:md|json|txt)/g) ?? [])].filter((f) => fs.existsSync(path.join(P.ROOT, f)));
+        const args = [path.join(P.ROOT, '_workflows', 'bin', 'codex_text.mjs'), '--role', roleId, ...found.flatMap((f) => ['-f', f])];
+        const model = (i === 0 && opts.model) || c.model || null;
+        if (model && model !== 'auto') args.push('-m', model);
+        say(`→ giao ${c.id}${tag} (ChatGPT, chỉ đọc) · kèm ${found.length} file: ${found.join(', ') || '(không có — ghi đường dẫn đầy đủ trong yêu cầu)'}`);
+        say('   ChatGPT không ghi được file: câu trả lời in ra stdout, Claude tự lưu.');
+        if (opts.dry) process.exit(0);
+        const res = spawnSync(process.execPath, args, { input: prompt, stdio: ['pipe', 'inherit', 'inherit'], cwd: P.ROOT });
+        const rc = res.status ?? 3;
+        if ((rc === 3 || rc === 6) && hasNext) { say(`${c.id} ${rc === 6 ? 'hết hạn mức' : 'lỗi kết nối'} (mã ${rc}) → chuyển sang dự phòng ${candidates[i + 1].id}`); continue; }
+        process.exit(rc);
+      }
       say(`→ ${c.id}${tag}: Claude gọi Codex CHỈ ĐỌC theo STUDIO_RULES.md mục 3: ${c.invoke ?? ''}`);
       say('   kèm ảnh tham chiếu của dự án; Claude chép ảnh vào assets/broll/_goc/ rồi ghi lượt: studio.mjs log-usage ' + `${roleId} --connection ${c.id} --units <số ảnh> --unit ảnh${opts.ep ? ` --ep ${path.basename(opts.ep)}` : ''}`);
       process.exit(12);
+    }
     case 'script':
       say(`→ ${c.id}${tag}: chạy script: ${c.invoke ?? '(chưa khai báo invoke)'}`);
       process.exit(13);

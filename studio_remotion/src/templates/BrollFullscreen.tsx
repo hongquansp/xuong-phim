@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Easing, interpolate, useCurrentFrame} from 'remotion';
 import {Media} from '../components';
+import {styledCaption} from '../components/StyledCaption';
 import {pStr} from '../lib/props';
 import {safePadding, theme, unit} from '../lib/theme';
 import type {TemplateProps} from '../lib/types';
@@ -9,6 +10,7 @@ import type {TemplateProps} from '../lib/types';
  * broll_fullscreen — props: caption?, caption_position? (bottom | top | center),
  *                    badge? (nhãn cố định, vd "TRUYỀN THUYẾT" / "SỰ THẬT" — luôn ở đỉnh khung, hiện đủ ngay khung 0),
  *                    badge_tone? (legend = vàng · fact = chàm; mặc định legend)
+ *                    caption_style? (box | sticker | alert) + sticker_tone? — components/StyledCaption.tsx
  */
 const BADGE_TONES: Record<string, {bg: string; fg: string}> = {
   legend: {get bg() { return theme.accent; }, fg: '#1a1206'}, // đọc lúc dựng để theo theme đang dùng
@@ -19,9 +21,10 @@ export const BrollFullscreen: React.FC<TemplateProps> = ({scene, sb}) => {
   const f = useCurrentFrame();
   const u = unit(sb);
   const p = scene.template_props;
-  const caption = pStr(p, 'caption', scene.on_screen_text);
-  const pos = pStr(p, 'caption_position', 'bottom');
   const badge = pStr(p, 'badge');
+  // on_screen_text trùng nhãn thì không lặp thành hộp chữ thứ hai trong dải phụ đề
+  const caption = pStr(p, 'caption', badge && scene.on_screen_text?.trim().toUpperCase() === badge.trim().toUpperCase() ? null : scene.on_screen_text);
+  const pos = pStr(p, 'caption_position', 'bottom');
   const tone = BADGE_TONES[pStr(p, 'badge_tone', 'legend') ?? 'legend'] ?? BADGE_TONES.legend;
   const t = interpolate(f, [4, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const short = sb.format === 'short';
@@ -72,10 +75,11 @@ export const BrollFullscreen: React.FC<TemplateProps> = ({scene, sb}) => {
           >
             {badge}
           </div>
-          {pos === 'top' && captionBox}
+          {pos === 'top' && !styledCaption(pStr(p, 'caption_style'), {text: caption ?? '', sb}) && captionBox}
         </AbsoluteFill>
       )}
-      {caption && !(badge && pos === 'top') && (
+      {caption && styledCaption(pStr(p, 'caption_style'), {text: caption, sb, pos: pos ?? 'bottom', tone: pStr(p, 'sticker_tone')})}
+      {caption && !styledCaption(pStr(p, 'caption_style'), {text: caption, sb}) && !(badge && pos === 'top') && (
         <AbsoluteFill
           style={{
             padding: safePadding(sb),

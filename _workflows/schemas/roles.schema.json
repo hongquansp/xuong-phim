@@ -34,6 +34,12 @@
           "skill": { "type": ["string", "null"], "description": "Skill trong _workflows/skills/ (không đuôi .md)." },
           "command": { "type": ["string", "null"], "description": "Lệnh điều phối dùng vai trò này." },
           "requires": { "type": "array", "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]+$" }, "description": "Mã khả năng bắt buộc (trong capabilities)." },
+          "requires_by_language": {
+            "type": "object",
+            "description": "Khả năng bắt buộc thay cho requires khi ngôn ngữ của dự án (project.json → channel.language) khớp mã này — vd kênh tiếng Anh cần viết tiếng Anh thay vì tiếng Việt.",
+            "propertyNames": { "pattern": "^[a-z]{2}$" },
+            "additionalProperties": { "type": "array", "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]+$" } }
+          },
           "review_of": { "type": "string", "pattern": "^[a-z][a-z0-9_]+$", "description": "Vai trò được soát — nên gán kết nối khác vai trò này." },
           "output": { "type": "string" },
           "does": { "type": "string" },

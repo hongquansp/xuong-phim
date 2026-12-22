@@ -71,7 +71,7 @@ copy('_workflows', { skip: /^_workflows\/(plans(\/|$)|bin\/build_release\.mjs$)/
 copy('formats');
 copy('templates_dna');
 copy('pipelines');
-copy('studio_remotion', { skip: /^studio_remotion\/public\/ep(\/|$)/ });
+copy('studio_remotion', { skip: /^studio_remotion\/(public\/ep|src\/dev)(\/|$)/ });
 copy('.claude/commands');
 copy('.claude/settings.json');
 for (const f of ['STUDIO_RULES.md', 'CLAUDE.md', 'GEMINI.md', 'HUONG_DAN.md', 'Xuong-Phim.cmd', 'studio.config.json', '.gitignore', '.gitattributes']) copy(f);

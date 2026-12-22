@@ -1,0 +1,30 @@
+{
+  "mode": "don_gian",
+  "created": "2026-12-05T03:26:14",
+  "consents": [
+    {
+      "id": "kich_ban",
+      "covers": [
+        "G1"
+      ],
+      "by": "Chủ kênh",
+      "at": "2026-12-05T03:26:14",
+      "via": "ứng dụng Xưởng Phim (chế độ đơn giản)",
+      "text": "Gửi ý tưởng: cho phép xưởng tự tìm hiểu chủ đề rồi viết kịch bản — hồ sơ nghiên cứu (G1) được duyệt gộp khi chủ kênh duyệt kịch bản."
+    },
+    {
+      "id": "ban_nhap",
+      "covers": [
+        "G3"
+      ],
+      "by": "Chủ kênh",
+      "at": "2026-12-05T07:04:47",
+      "via": "ứng dụng Xưởng Phim (chế độ đơn giản)",
+      "text": "Duyệt kịch bản: cho phép xưởng tự lồng tiếng, lên phân cảnh, vẽ ảnh minh họa (tốn hạn mức tạo ảnh) và dựng bản nháp — phân cảnh (G3) được duyệt gộp khi chủ kênh duyệt bản nháp."
+    }
+  ],
+  "requests": [],
+  "stage": "done",
+  "idea": "Vì sao Lý Thường Kiệt lại nằm trong top 10 vị tướng xuất sắc nhất Thế Giới",
+  "finalized_at": "2026-12-05T12:23:47"
+}

@@ -111,6 +111,17 @@ Từ khóa chính (khớp brief nếu đã có), 5–10 từ khóa phụ, các c
 - [ ] B10 ghi rõ giả định, giới hạn, mức truy cập web
 - [ ] `gate_status: review`; không sửa file nào khác
 
+## Kênh không nói tiếng Việt (brief `language` ≠ `vi`, vd `en`)
+
+Ngôn ngữ: brief `language` → `project.json → channel.language` → `vi`. Các bước trên vẫn áp dụng, thay các điểm sau:
+
+- **Hồ sơ vẫn viết tiếng Việt** (chủ kênh duyệt G1). Trích dẫn tiếng Anh quan trọng giữ nguyên văn và kèm nghĩa tiếng Việt trong ngoặc. Tên người, địa danh, tác phẩm giữ tên gốc.
+- **"Góc Việt Nam"** (bước 2, tự kiểm) → **góc của khán giả kênh** theo `channel.audience` (vd khán giả Mỹ/Anh: ví dụ, đơn vị, văn hóa của họ). Không áp dụng thì ghi lý do.
+- **Bước 8 — khoảng trống nội dung:** xét các video cùng chủ đề **bằng ngôn ngữ của kênh**.
+- **Bước 9 — từ khóa:** viết bằng ngôn ngữ của kênh, theo cách người xem đó tìm. Thay "biến thể không dấu" bằng biến thể chính tả, số nhiều, cách gọi khác.
+- **Bước 10 — 3 góc kể chuyện:** câu hook gợi ý viết bằng ngôn ngữ của kênh, kèm nghĩa tiếng Việt.
+- Giai thoại phổ biến mà sử liệu không xác nhận (vd "quả táo rơi trúng đầu") ghi rõ ở bước 7: phần nào là sự thật, phần nào là giai thoại, nguồn nói vậy.
+
 ## Bàn giao
 
 Tóm tắt theo `GEMINI.md`, thêm: số số liệu đã kiểm chứng / chưa kiểm chứng, 1 phát hiện bất ngờ nhất, 1 rủi ro thông tin lớn nhất.

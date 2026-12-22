@@ -1,0 +1,2962 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep31_yet_kieu_xich_bich",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1929,
+    "total_frames": 1950,
+    "total_duration_sec": 65,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-14",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại 2026-12-14: \"duyệt\" — trả lời câu hỏi: \"Bạn có duyệt chốt G3 (storyboard) của tập Yết Kiêu – Xích Bích, để tôi vẽ 40 tranh bằng ChatGPT, làm nhạc và tiếng động, rồi dựng bản nháp không?\" (Claude ghi kèm nguyên văn). 45 cảnh, 1950 khung = 65,0 s (giọng 64,3 s + 0,7 s hình kết), timing measured, giọng Tony Hoang kể hào hùng theo lời chủ kênh. Mốc mở đầu đo từng từ: \"Tào Tháo thua trận Xích Bích\" xong ở khoảng 1,5 s; trọn câu \"vì thiếu một người Việt\" xong ở 2,7 s. Hình: 0–1,5 s Tào Tháo trước biển lửa; 1,5–3 s bóng người lặn dưới nước. Ba giây đầu chỉ một dòng chữ \"THIẾU 1 NGƯỜI\", không phụ đề. Khoảnh khắc mạnh nhất: S024–S030 (33,4–41,9 s): tường lửa → tắt hẳn nhạc → giật dây → hơn 1 giây không lời, nút giẻ bung hàng loạt → \"Chìm sạch\". Câu đáng kể lại: S043–S045, tranh P40 là tranh lớn nhất phim. Cần vẽ: 40 tranh bằng Codex, theo phong cách tranh đã duyệt của ep28. Mọi cảnh là anim_scene có chủ ý, mỗi cảnh một tranh hoặc một góc cắt khác. Cảnh dưới 1 s (S004, S007, S008, S015, S016, S018, S026, S031, S042) là cắt nhanh có chủ ý. Không có outro_cta: cảnh cuối hạ xuống mặt nước, nối về khung 0. Chữ GIẢ SỬ hiện từ S007 đến S031, trừ S011–S012 (đoạn kịch lớp 4, hiện dòng nguồn). Chính sử S035–S038 có dòng nguồn Toàn thư. Hiệu ứng \"rewind\" (tua băng) chưa có trong khuôn dựng: viết sau khi G3 được duyệt. Diện mạo nhân vật, thuyền, trang phục là hình dung nghệ thuật. Giọng AI + tranh AI: bật khai báo nội dung tổng hợp khi đăng."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Trận lửa",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 45,
+      "start_sec": 0,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.01,
+            0.015
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.46,
+              0,
+              1.03
+            ],
+            [
+              45,
+              0.46,
+              0,
+              1.16
+            ]
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ]
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 120,
+          "haze": 0.4,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Tào Tháo thua trận Xích Bích",
+      "on_screen_text": "THIẾU 1 NGƯỜI",
+      "visual_asset_prompt": "Create one image. OPENING IMAGE, must be understood with the sound off: THE WARLORD stands frozen on the very tip of the bow of his flagship, seen from a low angle close to the water, at 50% of the width, his face at 27% of the height, body down to 56%; eyes wide open with disbelief, cape torn sideways by hot wind. Behind him his ENTIRE chained fleet burns from edge to edge, a wall of towering flames and sparks up to 16% of the height, masts collapsing like black skeletons. In the lower part, from 60% to 88% of the height, dark water mirrors the fire, and just BELOW the surface, at 46% of the width and 72% of the height, the faint dark teal silhouette of a single man swims past, barely visible, as if he were the thing that was missing. THE WARLORD (Cao Cao as described in the old novel): a man of about fifty-three, not tall but imposing, long narrow piercing eyes, long thin black beard streaked with grey, hair in a topknot under a small dark bronze crown-cap, deep crimson robe over black lamellar armour, heavy dark cape. Drawn with respect, proud and intelligent, never ugly, never mocked. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_tao_thao_bien_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_roar_mo",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu K1) · KHUNG 0. Tắt tiếng vẫn hiểu: một vị tướng đứng sững trước cả đoàn thuyền cháy; dưới nước có bóng người. Máy hạ dần xuống mặt nước [F2]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Trận lửa",
+      "script_ref": "B01",
+      "start_frame": 45,
+      "duration_frames": 45,
+      "start_sec": 1.5,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.02,
+            0.01
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.1,
+              0.36,
+              1.16
+            ],
+            [
+              45,
+              0.9,
+              0.4,
+              1.2
+            ]
+          ]
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 50,
+          "haze": 0.2,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "vì thiếu một người Việt.",
+      "on_screen_text": "THIẾU 1 NGƯỜI",
+      "visual_asset_prompt": "Create one image. UNDERWATER, directly beneath the burning fleet: looking slightly upward through deep teal water; the surface far above, at 16% to 24% of the height, is a rippling ceiling of orange firelight, with the black undersides of huge ships. In the middle of the frame, from 34% to 58% of the height, the dark SILHOUETTE of a lean man glides across from left to right in a long powerful stroke, arms forward, topknot and trailing rope visible, silver bubbles streaming behind him; his face is NOT visible, only his outline rimmed with faint gold. Total silence and mystery after the inferno above. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bong_nguoi_lan.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "dive_under",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P02 (tham chiếu K1, P01) · Chìm xuống nước: tiếng lửa tắt phụt, chỉ còn tiếng nước. Bóng người Việt lướt ngang, chưa thấy mặt [F12]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Trận lửa",
+      "script_ref": "B02",
+      "start_frame": 90,
+      "duration_frames": 49,
+      "start_sec": 3,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.3
+          ],
+          "sway": 2
+        },
+        "source_note": "Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 140,
+          "haze": 0.4,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 48
+          }
+        ]
+      },
+      "voice_text": "Thuyền lửa của Hoàng Cái lao tới,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme low angle from the surface of the river: the spiked bow of ONE fire ship, already a roaring torch, rushes straight at the viewer, filling the frame from 16% to 70% of the height at 50% of the width, iron spikes as long as arms aimed at the lens, black water exploding to both sides, burning reeds streaming backward, the sail a sheet of fire; two more burning ships loom behind it left and right. No people. Pure speed and terror. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_mui_thuyen_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "fire_ship_pass",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu K1) · Mũi thuyền đóng đinh lao thẳng vào mặt người xem, đúng câu 2 đi tiếp sự việc [F1]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Trận lửa",
+      "script_ref": "B02",
+      "start_frame": 139,
+      "duration_frames": 23,
+      "start_sec": 4.633,
+      "duration_sec": 0.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.03,
+            -0.02
+          ],
+          "zoom": [
+            0.12,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 60,
+          "haze": 0.4,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "hai mươi chiếc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. High wide view over the night river: exactly TWENTY fire ships, small and distinct, all ablaze, race in a loose arrowhead formation from the lower right toward the upper left, each drawing a long orange wake on black water; ahead of them, across the top at 18% to 30% of the height, the endless dark line of the chained fleet waits with its tiny lanterns. Smoke trails lean with a strong wind. The ships spread between 30% and 70% of the height. Like twenty burning arrows. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_hai_muoi_thuyen_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P04 (tham chiếu K1, P03) · Nhìn từ trên cao, đếm được hai mươi chiếc, như hai mươi mũi tên lửa [F1]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Trận lửa",
+      "script_ref": "B02",
+      "start_frame": 162,
+      "duration_frames": 44,
+      "start_sec": 5.4,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.14
+          ],
+          "sway": 2
+        },
+        "source_note": "Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 60,
+          "haze": 0.5,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 8,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 22,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 36,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "Thuyền Tào khóa chặt vào nhau,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Close-up of the trap: two colossal dark wooden hulls pressed side by side, LOCKED by a massive iron ring and thick chain at 50% of the width and 44% of the height, the iron already glowing in the reflection of approaching fire. On the deck above, three soldiers in dark armour heave at the chain with all their strength, a fourth swings an axe at it, sparks flying, their faces tense and lit orange, at 26% to 34% of the height. The chain does not move. Rising smoke, trembling light. Nobody is hurt. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_vong_sat_khoa.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "chain_clank",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P05 (tham chiếu K1) · Vòng sắt khóa hai mạn thuyền, lính giằng không ra [F2]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Trận lửa",
+      "script_ref": "B02",
+      "start_frame": 206,
+      "duration_frames": 52,
+      "start_sec": 6.867,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0.16,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 160,
+          "haze": 0.6,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 27,
+            "dur": 14
+          }
+        ]
+      },
+      "voice_text": "hết đường chạy. Cháy sạch.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Vast panorama from high above the river: the whole chained fleet of the warlord, hundreds of great tower ships, burns as ONE single sea of fire from the left edge to the right edge, flames leaning with the wind, the sky glowing crimson with smoke, the black river turned to molten gold. Tiny boats of survivors row away safely in the foreground darkness. The fire fills from 20% to 66% of the height. Scale beyond belief. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_ca_trai_chay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "fire_burst_chay",
+        "offset_frames": 26,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P06 (tham chiếu K1, P01) · Cả trại thuyền thành một biển lửa; tiếng bùng lớn đúng chữ \"cháy\" [F2]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Tua lại",
+      "script_ref": "B03",
+      "start_frame": 258,
+      "duration_frames": 16,
+      "start_sec": 8.6,
+      "duration_sec": 0.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.45
+        ],
+        "air": {
+          "embers": 40,
+          "haze": 0.3,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "rewind",
+            "from": 8,
+            "dur": 40
+          }
+        ]
+      },
+      "voice_text": "Giờ,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Vast panorama from high above the river: the whole chained fleet of the warlord, hundreds of great tower ships, burns as ONE single sea of fire from the left edge to the right edge, flames leaning with the wind, the sky glowing crimson with smoke, the black river turned to molten gold. Tiny boats of survivors row away safely in the foreground darkness. The fire fills from 20% to 66% of the height. Scale beyond belief. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_ca_trai_chay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "tape_stop",
+        "offset_frames": 2,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "P06 (tham chiếu K1, P01) · Hình đứng khựng lại như bấm nút dừng, rồi bắt đầu tua [F12]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Tua lại",
+      "script_ref": "B03",
+      "start_frame": 274,
+      "duration_frames": 19,
+      "start_sec": 9.133,
+      "duration_sec": 0.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            -0.02
+          ],
+          "zoom": [
+            0.34,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 60,
+          "haze": 0.2,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "rewind",
+            "from": 0,
+            "dur": 40
+          }
+        ]
+      },
+      "voice_text": "tua lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme low angle from the surface of the river: the spiked bow of ONE fire ship, already a roaring torch, rushes straight at the viewer, filling the frame from 16% to 70% of the height at 50% of the width, iron spikes as long as arms aimed at the lens, black water exploding to both sides, burning reeds streaming backward, the sail a sheet of fire; two more burning ships loom behind it left and right. No people. Pure speed and terror. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_mui_thuyen_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "tape_rewind",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu K1) · TUA LẠI: con thuyền lửa giật lùi xa dần, vệt quét ngang kiểu băng cũ"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Tua lại",
+      "script_ref": "B03",
+      "start_frame": 293,
+      "duration_frames": 64,
+      "start_sec": 9.767,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.008,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.48,
+              0,
+              1.03
+            ],
+            [
+              64,
+              0.48,
+              0,
+              1.16
+            ]
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ]
+        },
+        "source_note": "GIẢ SỬ · Yết Kiêu sinh sau hơn 1.000 năm",
+        "air": {
+          "embers": 60,
+          "haze": 0.15,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "Giả sử Tào Tháo có Yết Kiêu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. HERO PORTRAIT, the first time we see his face: THE DIVER floats upright under water and looks calmly straight at the viewer, chest-up, his face at 50% of the width and 38% of the height, filling the frame from 20% to 66%. Broken moonlight dances over his cheekbones and shoulders, fine silver bubbles rise from his lips, a few loose strands of hair drift, the coil of hemp rope across his chest, one hand resting on the awl in his belt. Behind him only deep teal darkness and slanting rays of moonlight. Quiet confidence of a man who is at home here. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_yet_kieu.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 1,
+        "gain_db": -8
+      },
+      "transition_in": "fade_from_black",
+      "notes": "P07 (tham chiếu K1, K2) · Lần đầu thấy mặt Yết Kiêu: điềm tĩnh nhìn thẳng người xem. Dòng nhỏ nói rõ đây là giả sử [F12]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Tua lại",
+      "script_ref": "B04",
+      "start_frame": 357,
+      "duration_frames": 72,
+      "start_sec": 11.9,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.015,
+            0
+          ],
+          "zoom": [
+            0,
+            0.09
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.5,
+              1
+            ],
+            [
+              72,
+              0.5,
+              0.42,
+              1.1
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 50,
+          "haze": 0.25,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "Tương truyền, ông đi dưới nước như trên đất bằng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Wide, almost mythical underwater view: THE DIVER WALKS upright along the sandy bed of a deep river as easily as on a road, seen from a low three-quarter front angle, striding toward the viewer at 48% of the width, from 30% to 68% of the height; small clouds of silt rise at each step. Huge shafts of moonlight fall from the distant surface, a school of large silver fish parts around him, water plants bend as if in a wind, far above the small dark hull of a fishing boat. Wonder and freedom. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_di_duoi_day_song.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "underwater_hum",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P08 (tham chiếu P07) · Đi trên đáy sông như đi trên đường: hình kỳ ảo, rộng, nhiều ánh trăng [F4]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Tua lại",
+      "script_ref": "B04",
+      "start_frame": 429,
+      "duration_frames": 35,
+      "start_sec": 14.3,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.04,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "source_note": "Kịch Yết Kiêu · Tiếng Việt 4",
+        "air": {
+          "embers": 25,
+          "haze": 0.2,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Vua cho chọn vũ khí,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Inside a royal armoury of the Tran dynasty: long rows of magnificent gleaming weapons, golden swords, halberds, great bows, polished shields, recede on both sides into warm lamp light. THE DIVER, humble and barefoot, walks down the middle and passes them all without a glance, seen from the front at 46% of the width, from 24% to 70% of the height. Deep in the background at 62% of the width and 30% of the height, slightly blurred, a dignified king in a dark golden robe watches him with curiosity. Bronze and amber palette, polished dark wood floor. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_kho_binh_khi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hall_steps",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P09 (tham chiếu P07, K2) · Đi qua kho binh khí sáng lóa mà không nhìn món nào. Dòng nguồn nhắc bài học lớp 4 [F7]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Tua lại",
+      "script_ref": "B04",
+      "start_frame": 464,
+      "duration_frames": 49,
+      "start_sec": 15.467,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.42,
+              1
+            ],
+            [
+              49,
+              0.52,
+              0.38,
+              1.14
+            ]
+          ]
+        },
+        "source_note": "Kịch Yết Kiêu · Tiếng Việt 4",
+        "air": {
+          "embers": 20,
+          "haze": 0.1,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "ông chỉ xin một chiếc dùi sắt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme close-up: a strong brown weathered hand lifts ONE small plain iron awl with a worn wooden handle from a dark wooden table; the simple iron point, no longer than a hand, catches a single sharp star of light at 52% of the width and 40% of the height. Behind it, blurred, rows of splendid golden weapons shine uselessly. The hand enters from the lower left. Humble tool, enormous promise. No face. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_dui_sat.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "metal_ting",
+        "offset_frames": 26,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P10 (tham chiếu P07) · Món nhỏ nhất kho: chiếc dùi sắt; ánh lóe đúng chữ \"dùi\" [F7]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Tua lại",
+      "script_ref": "B05",
+      "start_frame": 513,
+      "duration_frames": 50,
+      "start_sec": 17.1,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.04
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0,
+              0.42,
+              1.16
+            ],
+            [
+              50,
+              1,
+              0.42,
+              1.16
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 40,
+          "haze": 0.3,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "Nửa đêm, ông lặn qua sông,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. SPLIT VIEW at the waterline, the surface cutting the image at 38% of the height: ABOVE, a wide calm moonlit river at midnight, mist, and on the far southern bank a line of moored warships with a few dim lanterns; BELOW, in deep teal water, THE DIVER swims swiftly just under the surface from left to right, body stretched like an arrow, awl at his belt, rope across his chest, a thin trail of silver bubbles behind him, at 48% of the width and 54% of the height. Not a ripple above him betrays him. Stealth. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_lan_qua_song.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "swim_glide",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P11 (tham chiếu P07, K1) · Nửa trên nửa dưới mặt nước: trên yên ắng, dưới có người lướt đi [F4]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Tua lại",
+      "script_ref": "B05",
+      "start_frame": 563,
+      "duration_frames": 44,
+      "start_sec": 18.767,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.44,
+              1
+            ],
+            [
+              44,
+              0.5,
+              0.42,
+              1.1
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 15,
+          "haze": 0.35,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "ngoi lên cạnh thuyền Hoàng Cái.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night close-up at the waterline: only the upper half of the face of THE DIVER rises without a sound from black water beside a tall wooden hull, his eyes at 50% of the width and 42% of the height, alert and bright, water running down his forehead, nose just above the surface. On the right the planks of a warship rise out of the frame, dark blue-green oiled cloth hanging over its side. Cold moonlight from the left, a single warm lantern glow far behind. Thick tension. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_ngoi_len_mui_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "water_drop",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P12 (tham chiếu P07) · Nửa gương mặt nhô lên cạnh mạn thuyền, không một tiếng động [F1]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Tua lại",
+      "script_ref": "B05",
+      "start_frame": 607,
+      "duration_frames": 29,
+      "start_sec": 20.233,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.14
+          ],
+          "sway": 2
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 10,
+          "haze": 0.2,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Nồng mùi dầu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Close-up of a secret: a corner of heavy dark blue-green oiled cloth on a ship deck is lifted by the wind and reveals tightly packed dry reeds and brushwood soaked with thick shining amber oil and dusted with pale yellow powder; one fat golden drop of oil hangs from a reed at 50% of the width and 44% of the height, about to fall into black water below, where earlier drops have already spread in rainbow rings. No flame anywhere yet. Moonlit, cold, ominous. No people. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_dau_nho_giot.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "oil_drip",
+        "offset_frames": 8,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P13 (tham chiếu K1) · Vải dầu hé ra: chất sậy khô tẩm dầu, một giọt rơi xuống nước [F1]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Tua lại",
+      "script_ref": "B05",
+      "start_frame": 636,
+      "duration_frames": 22,
+      "start_sec": 21.2,
+      "duration_sec": 0.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.5,
+          0.42
+        ],
+        "air": {
+          "embers": 10,
+          "haze": 0.2,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Thuyền lửa!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night close-up at the waterline: only the upper half of the face of THE DIVER rises without a sound from black water beside a tall wooden hull, his eyes at 50% of the width and 42% of the height, alert and bright, water running down his forehead, nose just above the surface. On the right the planks of a warship rise out of the frame, dark blue-green oiled cloth hanging over its side. Cold moonlight from the left, a single warm lantern glow far behind. Thick tension. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_ngoi_len_mui_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "heartbeat",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P12 (tham chiếu P07) · Cận đôi mắt: ông hiểu ra [F1]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Tua lại",
+      "script_ref": "B06",
+      "start_frame": 658,
+      "duration_frames": 66,
+      "start_sec": 21.933,
+      "duration_sec": 2.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.15
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "focus": [
+            0.5,
+            0.5
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 60,
+          "haze": 0.2,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "Ông lặn xuống, đục đáy cả hai mươi chiếc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Looking straight up from the depth of the river: the dark bellies of TWENTY narrow warships hang in neat rows near the moonlit surface like a herd of sleeping whales, filling the frame from 16% to 60% of the height. Far below them, tiny, at 50% of the width and 62% of the height, THE DIVER rises toward the first keel, a thread of bubbles behind him. Immense scale: one man against a fleet. Silver moonlight between the hulls, deep teal and black. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_day_hai_muoi_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "underwater_hum",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P14 (tham chiếu P07, P02) · Nhìn từ đáy sông lên: hai mươi đáy thuyền như đàn cá voi, một người bé xíu [F1][F4]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Tua lại",
+      "script_ref": "B06",
+      "start_frame": 724,
+      "duration_frames": 27,
+      "start_sec": 24.133,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.012,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.5,
+              0.35,
+              1.04
+            ],
+            [
+              27,
+              0.6,
+              0.28,
+              1.2
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 70,
+          "haze": 0.1,
+          "color": "#BFE6F2"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 4,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 12,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 20,
+            "dur": 4
+          }
+        ]
+      },
+      "voice_text": "Đục lỗ nào,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Underwater close-up of patient, powerful work: THE DIVER, seen from the side and slightly below, braces one hand against the barnacled planks of a ship bottom and drives the iron awl up into the wood with the other; curls of pale wood and silver bubbles spiral around the point at 56% of the width and 34% of the height, a neat row of small round holes already behind it. His concentrated face at 40% of the width and 46% of the height, jaw set, muscles taut. One ray of moonlight on the awl. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_duc_day_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "wood_bore",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P15 (tham chiếu P07, P10) · Dùi xoáy vào ván, vụn gỗ và bọt bay lên [F4]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Tua lại",
+      "script_ref": "B06",
+      "start_frame": 751,
+      "duration_frames": 60,
+      "start_sec": 25.033,
+      "duration_sec": 2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.4,
+              0.4,
+              1
+            ],
+            [
+              24,
+              0.42,
+              0.42,
+              1.14
+            ],
+            [
+              60,
+              0.62,
+              0.42,
+              1.14
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 40,
+          "haze": 0.1,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "nhét giẻ lỗ nấy, cho khỏi chìm ngay.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme underwater close-up of two brown hands: the thumb pushes a tight plug of pale cloth RAG into a small round hole in dark ship planks at 50% of the width and 40% of the height; from the plug hangs a thin knotted hemp cord that leads out of the frame to the lower right. Beside it a straight line of five more holes, each already sealed with its own cloth plug and cord. A last tiny stream of bubbles escapes from the hole being closed. Precise, clever, quiet. No face. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_nhet_gie.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "cloth_squeeze",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P16 (tham chiếu P07, P15) · Cận ngón tay ấn nút giẻ vào lỗ, đuôi giẻ buộc dây; cả hàng lỗ đã bịt kín [F5]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Tua lại",
+      "script_ref": "B06",
+      "start_frame": 811,
+      "duration_frames": 60,
+      "start_sec": 27.033,
+      "duration_sec": 2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.008,
+            0
+          ],
+          "zoom": [
+            0.05,
+            0
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.42,
+              0.66,
+              1.6
+            ],
+            [
+              12,
+              0.42,
+              0.66,
+              1.55
+            ],
+            [
+              50,
+              0.5,
+              0.5,
+              1
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 60,
+          "haze": 0.2,
+          "color": "#BFE6F2"
+        }
+      },
+      "voice_text": "Rồi buộc mọi nút giẻ vào một sợi dây.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE TRICK REVEALED, the key image of the plan: underwater, THE DIVER swims away toward the viewer in the lower middle, his calm face at 48% of the width and 58% of the height, and in his right fist he holds ONE single hemp rope. Behind and above him that rope fans out into dozens of thin cords, spreading like the ribs of a giant fan or a spider web up to the bottoms of all the twenty dark hulls that hang in rows from 16% to 44% of the height; every cord ends at a small pale cloth plug. Moonlight glitters along the cords. Instantly understandable: one pull, and everything opens. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_mot_soi_day.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "rope_strain",
+        "offset_frames": 20,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P17 (tham chiếu P07, P14) · HÌNH PHẢI HIỂU NGAY: mọi sợi dây từ hai mươi đáy thuyền chụm về một nắm tay. Máy lùi ra để lộ cả tấm lưới dây [F5]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Giật dây",
+      "script_ref": "B07",
+      "start_frame": 871,
+      "duration_frames": 51,
+      "start_sec": 29.033,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.015,
+            0
+          ],
+          "zoom": [
+            0,
+            0.07
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.4,
+              1
+            ],
+            [
+              51,
+              0.5,
+              0.3,
+              1.1
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ · Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 40,
+          "haze": 0.5,
+          "color": "#D8DCE0"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 24,
+            "dur": 14
+          }
+        ]
+      },
+      "voice_text": "Khổng Minh cầu được gió đông.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. On top of a high three-tiered earthen altar above the river at night, THE STRATEGIST stands with both arms raised to the sky, seen from a low angle, at 50% of the width from 22% to 64% of the height, loose hair and pale robe suddenly blown hard to the LEFT by a rising east wind; around him tall plain pennants without symbols all snap round in the same direction, torches stream sideways, storm clouds open around a cold moon. Below in the distance the river with tiny ship lights. Awe, a man calling the wind. THE STRATEGIST (Kongming as described in the old novel at the wind altar): a tall slender man of about twenty-seven, calm luminous face, thin moustache, LONG BLACK HAIR COMPLETELY LOOSE, plain pale Daoist robe, BAREFOOT, empty hands, no fan, no hat. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_khong_minh_cau_gio.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_howl",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P18 (tham chiếu K1) · Tóc xõa, chân đất, không cầm quạt: đúng nguyên tác hồi 49. Gió đổi chiều, cờ bật ngược [F3]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Giật dây",
+      "script_ref": "B07",
+      "start_frame": 922,
+      "duration_frames": 40,
+      "start_sec": 30.733,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.015,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.3,
+              0.34,
+              1.06
+            ],
+            [
+              40,
+              0.66,
+              0.26,
+              1.14
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ · Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 70,
+          "haze": 0.3,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 22,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Hoàng Cái vung đao.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE OLD ADMIRAL stands at the bow of the leading ship, low heroic angle, at 48% of the width, face at 30% of the height, and sweeps his broad sword forward in a great arc of reflected light; teal cape flying forward with the wind; behind him rows of dark ships with bulging sails, on every deck a soldier touches a torch to the reeds and the first flames leap up one after another. The moment the order is given. Cold blue night breaking into orange. THE OLD ADMIRAL (Huang Gai): a veteran general in his sixties, broad, weathered face, short iron-grey beard, dark teal robe under worn dark iron lamellar armour, a broad single-edged sword. Dignified and fearless. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_hoang_cai_vung_dao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "sword_sweep",
+        "offset_frames": 18,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P19 (tham chiếu K1, P03) · Đao vung lên đúng chữ \"vung đao\", lửa nhóm lên từng thuyền phía sau [F1]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Giật dây",
+      "script_ref": "B07",
+      "start_frame": 962,
+      "duration_frames": 40,
+      "start_sec": 32.067,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.2
+          ],
+          "sway": 2
+        },
+        "source_note": "GIẢ SỬ · Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 150,
+          "haze": 0.5,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 16,
+            "dur": 24
+          }
+        ]
+      },
+      "voice_text": "Hai mươi thuyền bùng cháy,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Frontal view from the water: a long line of fire ships side by side across the whole width bursts into flame in the same second, fire jumping from deck to sail from left to right, sails swollen by wind, spiked bows lifting out of the waves toward the viewer; the crews have already slipped away in small rowing boats behind. Burning hulls from 24% to 64% of the height. Roaring orange against a black sky, sparks like snow. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_dong_loat_boc_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "fire_burst_dong",
+        "offset_frames": 15,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P20 (tham chiếu K1, P04) · Cả hàng thuyền bùng lửa cùng lúc [F1]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Giật dây",
+      "script_ref": "B07",
+      "start_frame": 1002,
+      "duration_frames": 34,
+      "start_sec": 33.4,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.15
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.24
+          ],
+          "sway": 2,
+          "extra": [
+            0,
+            0.12,
+            0
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ],
+          "view": [
+            [
+              0,
+              0.3,
+              0,
+              1.03
+            ],
+            [
+              34,
+              0.3,
+              0,
+              1.06
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ · Theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 160,
+          "haze": 0.5,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 34
+          }
+        ]
+      },
+      "voice_text": "lao thẳng tới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Over the shoulder of THE WARLORD: he stands at left on the deck of his flagship, dark back and profile at 30% of the width, face at 34% of the height lit violently orange, one hand gripping the rail; in front of him, filling the right two thirds, the whole line of twenty burning ships charges straight at him across the last stretch of black water, very close, spikes glowing, walls of flame up to 18% of the height. His soldiers step back. One second before disaster. THE WARLORD (Cao Cao as described in the old novel): a man of about fifty-three, not tall but imposing, long narrow piercing eyes, long thin black beard streaked with grey, hair in a topknot under a small dark bronze crown-cap, deep crimson robe over black lamellar armour, heavy dark cape. Drawn with respect, proud and intelligent, never ugly, never mocked. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_lua_toi_truoc_tao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_roar_toi",
+        "offset_frames": 0,
+        "gain_db": -17
+      },
+      "transition_in": "cut",
+      "notes": "P21 (tham chiếu P01, P04) · Qua vai Tào Tháo: tường lửa ập tới. Trống và lửa lên tới đỉnh rồi TẮT PHỤT ở cuối cảnh [F1][F2]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Giật dây",
+      "script_ref": "B08",
+      "start_frame": 1036,
+      "duration_frames": 55,
+      "start_sec": 34.533,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.008,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.5,
+              0,
+              1.03
+            ],
+            [
+              55,
+              0.5,
+              0,
+              1.16
+            ]
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 15,
+          "haze": 0.15,
+          "color": "#BFE6F2"
+        },
+        "music": "off"
+      },
+      "voice_text": "Dưới nước, Yết Kiêu",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Deep under the battle, almost no light: THE DIVER hangs motionless in black-teal water, three-quarter view, his face at 46% of the width and 36% of the height turned UP toward a faint trembling orange glow on the surface far above; he slowly winds the single taut rope around his right fist, held in front of his chest at 54% of the width and 52% of the height. Not one bubble. The stillness before the strike, like a held breath. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_quan_day_vao_tay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "deep_silence",
+        "offset_frames": 0,
+        "gain_db": -18
+      },
+      "transition_in": "cut",
+      "notes": "P22 (tham chiếu P07, P17) · Cắt xuống nước: tối, lặng, không nhạc. Ông quấn dây quanh nắm tay [F5]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Giật dây",
+      "script_ref": "B08",
+      "start_frame": 1091,
+      "duration_frames": 22,
+      "start_sec": 36.367,
+      "duration_sec": 0.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.015,
+            0.01
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ],
+          "view": [
+            [
+              0,
+              0.3,
+              0.62,
+              1.4
+            ],
+            [
+              7,
+              0.42,
+              0.5,
+              1.06
+            ],
+            [
+              22,
+              0.46,
+              0.48,
+              1.02
+            ]
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 160,
+          "haze": 0.1,
+          "color": "#BFE6F2"
+        },
+        "music": "off",
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 4,
+            "color": "#CFEFFF"
+          },
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 18
+          }
+        ]
+      },
+      "voice_text": "giật dây.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE PULL, the strongest image of the whole film: THE DIVER wrenches the rope down with his entire body, back arched, both fists at his hip, hair and cloth whipping in the water, eyes fierce; the rope, straight as a steel bar, cuts the frame diagonally from his fists at 40% of the width and 58% of the height up to the dark hulls at the upper right; a shock wave of silver bubbles explodes along it, ring after ring, and far above orange fire flickers through the surface. Heroic diagonal, enormous force, deep teal, silver and one streak of orange. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P23_giat_day.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "rope_snap",
+        "offset_frames": 0,
+        "gain_db": -4
+      },
+      "transition_in": "cut",
+      "notes": "P23 (tham chiếu P07, P22) · KHOẢNH KHẮC MẠNH NHẤT: cả người dồn vào cú giật, đúng chữ \"giật\" [F5]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Giật dây",
+      "script_ref": "B08",
+      "start_frame": 1113,
+      "duration_frames": 40,
+      "start_sec": 37.1,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0.02,
+            -0.04
+          ],
+          "zoom": [
+            0,
+            0.2
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 200,
+          "haze": 0.1,
+          "color": "#BFE6F2"
+        },
+        "music": "off",
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Under the fire ships at the same instant: seen from below at a steep angle, along three great ship bottoms receding into the distance, HUNDREDS of pale cloth plugs burst out of their holes in one long wave, each on its cord, pulled downward; behind each open hole the hull glows faintly orange from inside. Cords whip through the water in parallel arcs toward the lower left, storms of silver bubbles. The plugs fill the frame from 18% to 64% of the height. No people. Like a string of firecrackers going off. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_gie_bung_hang_loat.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "plugs_burst",
+        "offset_frames": 0,
+        "gain_db": 0
+      },
+      "transition_in": "cut",
+      "notes": "P24 (tham chiếu P16, P17) · KHOẢNG LẶNG hơn 1 giây, không lời: hàng loạt nút giẻ bung ra; cuối nhịp là tiếng \"xèo\" dài [F5]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Giật dây",
+      "script_ref": "B09",
+      "start_frame": 1153,
+      "duration_frames": 32,
+      "start_sec": 38.433,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45
+          ],
+          "pan": [
+            -0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.14
+          ],
+          "sway": 2,
+          "ground": [
+            2,
+            3
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.35
+        ],
+        "air": {
+          "embers": 160,
+          "haze": 0.1,
+          "color": "#BFE6F2"
+        },
+        "music": "off"
+      },
+      "voice_text": "Giẻ bật ra,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Under the fire ships at the same instant: seen from below at a steep angle, along three great ship bottoms receding into the distance, HUNDREDS of pale cloth plugs burst out of their holes in one long wave, each on its cord, pulled downward; behind each open hole the hull glows faintly orange from inside. Cords whip through the water in parallel arcs toward the lower left, storms of silver bubbles. The plugs fill the frame from 18% to 64% of the height. No people. Like a string of firecrackers going off. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_gie_bung_hang_loat.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P24 (tham chiếu P16, P17) · Cận một nút giẻ bật khỏi lỗ, khớp chữ \"bật ra\" [F5]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Giật dây",
+      "script_ref": "B09",
+      "start_frame": 1185,
+      "duration_frames": 37,
+      "start_sec": 39.5,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            -0.04
+          ],
+          "zoom": [
+            0,
+            0.18
+          ],
+          "sway": 2
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 100,
+          "haze": 0.5,
+          "color": "#E8F2F5"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "nước ùa vào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. INSIDE the hull of a burning fire ship, no people: dozens of hard white jets of river water shoot up through round holes in the floor planks from 40% to 66% of the height, crossing each other like spears of glass, and strike the burning reeds above; where water meets fire, thick white steam explodes. Orange fire at the top, black water rising fast at the bottom. Violent contrast of fire and water at its peak. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P25_nuoc_ua_vao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "water_gush",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P25 (tham chiếu K1, P13) · Bên trong lòng thuyền: cột nước phụt lên dập vào lửa, hơi trắng nổ ra. Nhạc vào lại [F5]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Giật dây",
+      "script_ref": "B09",
+      "start_frame": 1222,
+      "duration_frames": 34,
+      "start_sec": 40.733,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0.02
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 30,
+          "haze": 0.8,
+          "color": "#E8F2F5"
+        }
+      },
+      "voice_text": "Chìm sạch.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. On the surface: in the middle of the dark river the whole line of fire ships goes down together; some hulls already only show a spiked bow or a smoking mast, others tilt with their last flames dying in hissing water, and from every one a tall column of white steam rises into the night, lit from below by the last orange glow, from 18% to 60% of the height. Between them the river closes, smooth and black. In the far background the chained fleet stands untouched with all its lanterns. No people. FIRE SHIPS: narrow fast wooden river warships of the late Han, low hull, the bow studded with LONG IRON SPIKES, decks piled high with dry reeds and brushwood under dark blue-green oiled cloth, one wind-filled sail, one plain dark teal pennant without any symbol. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P26_chim_sach.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "steam_hiss",
+        "offset_frames": 0,
+        "gain_db": -17
+      },
+      "transition_in": "cut",
+      "notes": "P26 (tham chiếu P04, P21) · Cả hàng thuyền lửa chìm, khói trắng; đoàn thuyền Tào phía sau còn nguyên đèn. Đối lại \"cháy sạch\". Không nói Tào Tháo thắng [F5]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B10",
+      "start_frame": 1256,
+      "duration_frames": 27,
+      "start_sec": 41.867,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.008,
+            0
+          ],
+          "zoom": [
+            0,
+            0.04
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0,
+              1.03
+            ],
+            [
+              27,
+              0.5,
+              0,
+              1.08
+            ]
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ]
+        },
+        "source_note": "GIẢ SỬ",
+        "source_note_size": 46,
+        "air": {
+          "embers": 10,
+          "haze": 0.6,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Thế còn ít.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE WARLORD alone at the rail of his flagship, medium shot from the front, his face at 50% of the width and 34% of the height: no fire at all on his skin any more, only cold blue moonlight and drifting white steam; mouth slightly open, long narrow eyes searching the empty dark river in front of him, one hand still half raised as if to give an order. Behind him, intact, his great ships with their lanterns. Astonishment, silence. THE WARLORD (Cao Cao as described in the old novel): a man of about fifty-three, not tall but imposing, long narrow piercing eyes, long thin black beard streaked with grey, hair in a topknot under a small dark bronze crown-cap, deep crimson robe over black lamellar armour, heavy dark cape. Drawn with respect, proud and intelligent, never ugly, never mocked. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P27_tao_thao_lang_nguoi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P27 (tham chiếu P01, P26) · Tào Tháo ngơ ngác nhìn mặt sông trống trơn; cảnh cuối còn chữ GIẢ SỬ"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B10",
+      "start_frame": 1283,
+      "duration_frames": 48,
+      "start_sec": 42.767,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.14
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Truyện dân gian kể",
+        "air": {
+          "embers": 20,
+          "haze": 0.5,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Đánh giặc Nguyên, người ta kể,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A different river, a different war: a Vietnamese estuary at night between limestone karst towers, a big Yuan war fleet at anchor; ship after ship tilts and settles into the calm black water for no visible reason, sails slanting at every angle, lanterns sliding down the decks, sailors climbing into small boats in confusion, nobody hurt. The nearest great junk leans at 56% of the width from 20% to 62% of the height. Cold blue moon, mist, a few warm lanterns. Uncanny and magnificent. YUAN FLEET: 13th-century Mongol-Yuan war junks with high sterns, battened slate-grey sails, hulls of dark wood. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P28_thuyen_nguyen_chim.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "wood_groan",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "crossfade",
+      "notes": "P28 (tham chiếu K1, P14) · Chữ GIẢ SỬ biến mất: sang cửa sông nước Việt, thuyền Nguyên nghiêng chìm từng chiếc [F5]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B10",
+      "start_frame": 1331,
+      "duration_frames": 57,
+      "start_sec": 44.367,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.012,
+            -0.008
+          ],
+          "zoom": [
+            0,
+            0.07
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0,
+              1.03
+            ],
+            [
+              57,
+              0.5,
+              0,
+              1.13
+            ]
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ]
+        },
+        "source_note": "Truyện dân gian kể",
+        "air": {
+          "embers": 50,
+          "haze": 0.35,
+          "color": "#CFE0EE"
+        }
+      },
+      "voice_text": "có đêm ông đục ba mươi thuyền.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. HEROIC IMAGE: THE DIVER rises out of the river in front of the sinking Yuan fleet, waist-deep, seen from a low angle at the waterline, at 48% of the width, face at 32% of the height, water streaming from his shoulders and shining like silver, iron awl held low in his right hand, chin lifted, calm eyes looking just past the viewer. Behind him the tilting black junks and slanted masts between karst mountains, a huge pale moon exactly behind his head at 30% of the height like a halo. One man, a whole fleet. National pride without shouting. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. YUAN FLEET: 13th-century Mongol-Yuan war junks with high sterns, battened slate-grey sails, hulls of dark wood. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P29_yet_kieu_troi_len.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "hero_rise",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P29 (tham chiếu P07, P28) · Hình oai nhất nửa đầu: ông trồi lên trước đoàn thuyền đang chìm, trăng sau đầu [F5]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B11",
+      "start_frame": 1388,
+      "duration_frames": 72,
+      "start_sec": 46.267,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.04
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0,
+              0.34,
+              1.28
+            ],
+            [
+              72,
+              1,
+              0.34,
+              1.28
+            ]
+          ]
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.5,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Nhưng Tào Tháo có mời cũng vô ích.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A symbolic scene in grey river mist at first light: on the left THE WARLORD in crimson at the edge of a richly lit pier holds out one open hand in invitation, his face at 28% of the width and 32% of the height, behind him chests and rolls of silk glimmer; on the right THE DIVER has already turned his back and wades away from him into the shining river toward the viewer, at 64% of the width, face at 36% of the height, serene, looking ahead toward a warm golden light outside the frame. A wide empty gap between them. Quiet refusal, dignity. THE WARLORD (Cao Cao as described in the old novel): a man of about fifty-three, not tall but imposing, long narrow piercing eyes, long thin black beard streaked with grey, hair in a topknot under a small dark bronze crown-cap, deep crimson robe over black lamellar armour, heavy dark cape. Drawn with respect, proud and intelligent, never ugly, never mocked. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P30_moi_vo_ich.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "water_steps",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P30 (tham chiếu P01, P07, P27) · Một người chìa tay, một người đã quay lưng đi. Khoảng trống giữa hai người nói hết ý [F6]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B12",
+      "start_frame": 1460,
+      "duration_frames": 59,
+      "start_sec": 48.667,
+      "duration_sec": 1.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Đại Việt sử ký toàn thư, quyển 5",
+        "air": {
+          "embers": 0,
+          "haze": 0.7,
+          "color": "#AEB8BC"
+        }
+      },
+      "voice_text": "Sử chép, có trận ta thua,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Defeat, told with respect: a grey stormy dusk on a Vietnamese river; a fleet of slender Tran war boats scatters in every direction, downstream and into side channels, torn sails, oars pulling hard, rain in diagonal sheets; on the far hills, at 24% of the height, the red glow of an enemy advance. The boats spread between 34% and 66% of the height, moving away from the viewer. No one wounded. Cold grey-green palette, heavy hearts. TRAN SAILORS AND SOLDIERS: wide conical bamboo hats, dark leather vests over brown tunics, long poles and spears. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P31_thuy_quan_tan.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "storm_rain",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "crossfade",
+      "notes": "P31 (tham chiếu K1, K2) · Từ đây là chính sử, có dòng nguồn. Thuyền ta tản đi các ngả, không cảnh chết chóc [F6]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B12",
+      "start_frame": 1519,
+      "duration_frames": 36,
+      "start_sec": 50.633,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.04,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2
+        },
+        "source_note": "Đại Việt sử ký toàn thư, quyển 5",
+        "air": {
+          "embers": 0,
+          "haze": 0.8,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "thủy quân tản hết.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The abandoned landing place a little later: an old wooden river pier in thick fog, completely deserted, broken mooring poles, a torn rope swinging, a single conical hat floating on the grey water, long ripples where boats used to lie; dark reed banks and the ghost of a limestone mountain. The pier leads from the lower left toward the empty middle at 46% of the height. Loneliness, only wind. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P32_ben_vang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P32 (tham chiếu P31) · Bến vắng ngắt, chiếc nón trôi, sương dày [F6]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B12",
+      "start_frame": 1555,
+      "duration_frames": 45,
+      "start_sec": 51.833,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2
+        },
+        "source_note": "Đại Việt sử ký toàn thư, quyển 5",
+        "air": {
+          "embers": 0,
+          "haze": 0.7,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Bến chỉ còn một con thuyền:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The fog opens: in the immense empty grey river beside the deserted pier lies ONE small wooden boat, at 54% of the width and 48% of the height, and in it ONE man stands upright at the bow with a long pole planted in the river bed, tiny, motionless, a dark figure against the first pale gold break in the clouds. All around only water and mist. Very wide shot. The smallest thing in the picture holds the whole picture. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P33_mot_con_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "gong_low",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P33 (tham chiếu P32, P07) · Sương mở: một con thuyền, một bóng người. Vật bé nhất giữ cả bức tranh [F6]"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B12",
+      "start_frame": 1600,
+      "duration_frames": 62,
+      "start_sec": 53.333,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.46,
+              0,
+              1.03
+            ],
+            [
+              62,
+              0.46,
+              0,
+              1.14
+            ]
+          ],
+          "focus": [
+            0.5,
+            0.05
+          ]
+        },
+        "source_note": "Đại Việt sử ký toàn thư, quyển 5",
+        "air": {
+          "embers": 25,
+          "haze": 0.45,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Yết Kiêu vẫn chờ Trần Hưng Đạo.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Medium heroic shot: THE DIVER, now with a rough brown hemp shirt open over his shoulders, stands at the bow of his small boat, both hands on the long bamboo pole, seen from a low angle, his face at 48% of the width and 32% of the height; rain drops on his skin, jaw firm, eyes fixed on the misty mountain road where his lord must come; behind him the empty river and a thin line of golden dawn. He will not move. Loyalty made visible. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P34_yet_kieu_cho.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P34 (tham chiếu P07, P33) · Cận người giữ thuyền: mưa trên mặt, mắt nhìn đường núi. Nhạc ấm lên [F6]"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B13",
+      "start_frame": 1662,
+      "duration_frames": 35,
+      "start_sec": 55.4,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.01,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.4,
+              1
+            ],
+            [
+              35,
+              0.46,
+              0.42,
+              1.15
+            ]
+          ]
+        },
+        "air": {
+          "embers": 30,
+          "haze": 0.35,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Chủ tướng vừa lên,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The moment of arrival: THE COMMANDER, travel-worn, cape wet with rain, steps from the pier into the small boat, his forearm locked in the strong grip of THE DIVER who pulls him aboard; their eyes meet, deep trust. THE COMMANDER at 60% of the width, face at 30% of the height; THE DIVER at 34% of the width, face at 38% of the height. Reeds bend in the wind, behind them on the mountain road a distant cloud of dust. Warm dawn light on both faces. THE COMMANDER (Tran Hung Dao, the SAME man as the man in the dark indigo robe in the attached reference): a dignified Vietnamese man in his fifties, long dark beard streaked with grey, calm piercing eyes, hair in a topknot under a black cloth band, deep indigo-black robe with bronze trim and a light bronze breastplate. He never wears crimson. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P35_hung_dao_len_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "arm_clasp",
+        "offset_frames": 6,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P35 (tham chiếu K2, P34) · Hai cánh tay nắm chặt: chủ tướng bước lên thuyền. Trần Hưng Đạo cùng khuôn với ep28 [F6]"
+    },
+    {
+      "scene_id": "S040",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B13",
+      "start_frame": 1697,
+      "duration_frames": 35,
+      "start_sec": 56.567,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.012,
+            0
+          ],
+          "zoom": [
+            0,
+            0.09
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.45,
+              1
+            ],
+            [
+              35,
+              0.5,
+              0.45,
+              1.08
+            ]
+          ]
+        },
+        "air": {
+          "embers": 40,
+          "haze": 0.3,
+          "color": "#FFD9A0"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 8,
+            "dur": 14
+          }
+        ]
+      },
+      "voice_text": "thuyền rời bến.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Dynamic low angle from the water: THE DIVER throws his whole weight against the long bamboo pole, body like a drawn bow, face at 40% of the width and 36% of the height, and the small boat leaps away from the pier toward the viewer, bow wave bursting white; behind him THE COMMANDER stands steady in the boat at 64% of the width, face at 30% of the height, looking back at the shore. Golden spray, wind, urgency. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. THE COMMANDER (Tran Hung Dao, the SAME man as the man in the dark indigo robe in the attached reference): a dignified Vietnamese man in his fifties, long dark beard streaked with grey, calm piercing eyes, hair in a topknot under a black cloth band, deep indigo-black robe with bronze trim and a light bronze breastplate. He never wears crimson. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P36_day_sao_roi_ben.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "boat_launch",
+        "offset_frames": 4,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P36 (tham chiếu P34, P35) · Dồn cả người vào cây sào, thuyền vọt khỏi bến [F6]"
+    },
+    {
+      "scene_id": "S041",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B13",
+      "start_frame": 1732,
+      "duration_frames": 30,
+      "start_sec": 57.733,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 30,
+          "haze": 0.6,
+          "color": "#C8A880"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "Kỵ binh giặc ập tới",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Yuan cavalry bursts out of the dust onto the river bank: the leading horses rear and brace their hooves at the very edge of the water, mud and spray flying, riders hauling on the reins, one arm pointing at the river; seen from the water at a low angle, the first horse at 48% of the width from 18% to 64% of the height, a dense wave of riders and spears behind it, the broken pier at the right. Thunder stopped dead by water. Nobody hurt. YUAN CAVALRY: riders in fur-trimmed hats and slate-grey lamellar coats on sturdy steppe horses, drawn as worthy, dangerous opponents, never caricatured. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P37_ky_binh_toi_ben.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "horses_halt",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P37 (tham chiếu K1, P32) · Kỵ binh giặc ập tới, ngựa dựng vó ở mép nước [F6]"
+    },
+    {
+      "scene_id": "S042",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B13",
+      "start_frame": 1762,
+      "duration_frames": 25,
+      "start_sec": 58.733,
+      "duration_sec": 0.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.5,
+            0.16
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 15,
+          "haze": 0.4,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "thì đã muộn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. From behind the halted riders: in the dark foreground the backs of three Yuan horsemen and their lowered spears at the left and right edges; between them, far out on a wide river of liquid gold, ONE tiny boat with two upright figures glides away into the sunrise toward blue limestone mountains, at 52% of the width and 38% of the height. The long shining wake is already closing. Too late. Vast calm, relief, beauty. YUAN CAVALRY: riders in fur-trimmed hats and slate-grey lamellar coats on sturdy steppe horses, drawn as worthy, dangerous opponents, never caricatured. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P38_thuyen_da_xa.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "calm_water",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P38 (tham chiếu P37, P33) · Nhìn từ sau lưng kỵ binh: con thuyền đã ra giữa dòng sông vàng [F6]"
+    },
+    {
+      "scene_id": "S043",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B14",
+      "start_frame": 1787,
+      "duration_frames": 58,
+      "start_sec": 59.567,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0.18,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Số quân theo Tam Quốc diễn nghĩa",
+        "air": {
+          "embers": 60,
+          "haze": 0.4,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Tào Tháo có tám mươi ba vạn quân,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The power of the warlord at its height, before any fire: seen from behind and above, THE WARLORD stands small and alone on a high command tower at 50% of the width and 52% of the height, and before him, to the horizon and beyond, an endless sea of warships, tents, spears and hundreds of thousands of lanterns covers the river and both banks from 18% to 48% of the height. Overwhelming numbers, cold blue night and countless orange points. Grand, and strangely empty around him. THE WARLORD (Cao Cao as described in the old novel): a man of about fifty-three, not tall but imposing, long narrow piercing eyes, long thin black beard streaked with grey, hair in a topknot under a small dark bronze crown-cap, deep crimson robe over black lamellar armour, heavy dark cape. Drawn with respect, proud and intelligent, never ugly, never mocked. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P39_tam_ba_van_quan.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 0,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P39 (tham chiếu P01, P06) · CÂU ĐÁNG KỂ LẠI, vế 1: biển quân, biển đèn, một người đứng trơ trọi trên đài [F2]"
+    },
+    {
+      "scene_id": "S044",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B14",
+      "start_frame": 1845,
+      "duration_frames": 38,
+      "start_sec": 61.5,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            -0.008,
+            0
+          ],
+          "zoom": [
+            0,
+            0.05
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.5,
+              0.3,
+              1.4
+            ],
+            [
+              38,
+              0.5,
+              0.28,
+              1.55
+            ]
+          ]
+        },
+        "bg_zoom": 1.45,
+        "bg_focus": [
+          0.5,
+          0.34
+        ],
+        "air": {
+          "embers": 5,
+          "haze": 0.5,
+          "color": "#D8DCE0"
+        },
+        "music": "low"
+      },
+      "voice_text": "mà không có Yết Kiêu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE WARLORD alone at the rail of his flagship, medium shot from the front, his face at 50% of the width and 34% of the height: no fire at all on his skin any more, only cold blue moonlight and drifting white steam; mouth slightly open, long narrow eyes searching the empty dark river in front of him, one hand still half raised as if to give an order. Behind him, intact, his great ships with their lanterns. Astonishment, silence. THE WARLORD (Cao Cao as described in the old novel): a man of about fifty-three, not tall but imposing, long narrow piercing eyes, long thin black beard streaked with grey, hair in a topknot under a small dark bronze crown-cap, deep crimson robe over black lamellar armour, heavy dark cape. Drawn with respect, proud and intelligent, never ugly, never mocked. WARLORD FLEET: enormous multi-deck dark wooden tower ships moored side by side and LOCKED together by thick iron rings, chains and planks, plain dark crimson pennants without any symbol, hundreds of tiny lanterns. SETTING: the Yangtze river at night, year 208, end of the Han dynasty, as told in old tales: black water, low dark hills, winter sky. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P27_tao_thao_lang_nguoi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P27 (tham chiếu P01, P26) · Cận mặt Tào Tháo giữa khói trắng. Nhạc lắng để dồn cho vế sau [F2]"
+    },
+    {
+      "scene_id": "S045",
+      "chapter": "Yết Kiêu thật",
+      "script_ref": "B14",
+      "start_frame": 1883,
+      "duration_frames": 67,
+      "start_sec": 62.767,
+      "duration_sec": 2.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [],
+          "pan": [
+            0.006,
+            0.006
+          ],
+          "zoom": [
+            0.04,
+            0
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0.46,
+              0.3,
+              1.34
+            ],
+            [
+              66,
+              0.5,
+              0.62,
+              1
+            ]
+          ]
+        },
+        "air": {
+          "embers": 70,
+          "haze": 0.4,
+          "color": "#FFE2A8"
+        }
+      },
+      "voice_text": "Đại Việt thì có.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. GRAND FINALE, the most majestic image of the whole film: sunrise over a wide Vietnamese river between limestone peaks; THE DIVER stands at the bow of the leading boat, low heroic angle, at 44% of the width, face at 32% of the height, rope across his chest, pole in hand, calm and proud, bathed in gold; a step behind him at 66% of the width THE COMMANDER stands with one hand on his sword, face at 28% of the height; behind them, filling the river to the horizon, the reborn Tran fleet, hundreds of boats with warm brown sails and rows of soldiers in conical hats raising their spears; birds, shafts of light, clouds of gold and rose. In the lowest quarter clear water reflects everything. Pride of a nation, warm and noble, no enemy visible. THE DIVER (Yet Kieu as imagined by an artist): a Vietnamese fisherman of about thirty, lean and powerfully built, sun-browned skin, calm steady dark eyes, strong cheekbones, clean-shaven, long black hair in a tight topknot tied with a plain brown cloth, wearing only knee-length rough brown wrapped cloth breeches and a wide cloth belt, barefoot; a coil of thin hemp rope slung across his chest and a small plain iron awl with a wooden handle in his belt. Always composed, dignified, never comic. THE COMMANDER (Tran Hung Dao, the SAME man as the man in the dark indigo robe in the attached reference): a dignified Vietnamese man in his fifties, long dark beard streaked with grey, calm piercing eyes, hair in a topknot under a black cloth band, deep indigo-black robe with bronze trim and a light bronze breastplate. He never wears crimson. TRAN SAILORS AND SOLDIERS: wide conical bamboo hats, dark leather vests over brown tunics, long poles and spears. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, wide silty rivers, bamboo. Clothing, boats and armour read as Vietnamese of that time, never Japanese samurai, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, dark or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic light, volumetric haze, floating embers or bubbles. Two colour worlds: ABOVE the water burning orange, crimson and black; UNDER the water deep teal, cold blue and silver. Original design, not based on any film, television series, opera, game, artist or real person. FORBIDDEN: any text, letters, characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, corpses, people on fire, people drowning, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P40_dai_viet_thi_co.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, burning people, drowning people, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, feather fan, diving goggles, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "triumph_hit",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P40 (tham chiếu P34, P29, K2) · CÂU ĐÁNG KỂ LẠI, vế 2: bức tranh lớn nhất phim, hình lên trước lời nửa giây. Yết Kiêu ở mũi thuyền, sau lưng là Hưng Đạo Vương và thủy quân Đại Việt. Máy hạ dần xuống mặt nước trong, nối về khung 0 [F6]"
+    }
+  ]
+}

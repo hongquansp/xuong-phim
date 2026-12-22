@@ -1,0 +1,5254 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep42_meo_nho_cung_dien",
+  "mode": "A_remodel",
+  "dna_ref": "templates_dna/dna_kechuyen_phanthuong_cuolat_nhanh_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 957,
+    "total_frames": 957,
+    "total_duration_sec": 31.9,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-18",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-18): \"Duyệt G3, làm tiếp đi\" — trả lời câu hỏi \"Anh/chị có duyệt G3 cho ep42 (file 03_bang_hinh_tieng_viet.md: 20 cảnh) để tôi bắt đầu vẽ 10 ảnh bằng Codex không?\" · Claude 2026-12-18: 20 cảnh · 957 khung = 31,90 giây · timing measured (giọng Tony Hoang eleven_v4, tts_speed 1.2 + audio_sync --tempo 1.25; B01, B03–B07 lượt seed 11, B02 và B08 lượt seed 7 — chọn theo Whisper large-v3, assets/voice/_takes/CHON.md). Mở đầu: câu thử thách \"Bố hứa thưởng xe đạp nếu cậu bé nhắc đúng thứ tự mười món nghe một lần\" từ khung 2 đến khung 82 (giây 2,73, đo bằng words[]); khung 0 = bố giơ tờ giấy + cậu bé + xe đạp đỏ thắt nơ sáng lấp lánh. Nhịp cắt theo DNA: cảnh 1–2 giây, nhanh dần ở lần hai (20 cảnh ≈ 38 cắt/phút). Cần vẽ sau G3 (Codex): 5 nền (P02 sơ đồ nhà, P04 trứng trên tay nắm cửa, P05 chai nước mắm xem ti vi, P07 phòng ngủ buổi tối, P06 chuối đắp chăn — vẽ theo đúng phòng ngủ P07) + 3 tờ nhân vật (bố + xe đạp; cậu bé ngồi 3 tư thế; cậu bé nhắm mắt/đạp xe + anh trai) + 2 tờ đồ vật (10 món lần một, 10 món mới lần hai); nền phòng khách P03 dùng lại của ep33. Đường đi trên sơ đồ (kiểu trail mới trong AnimMath.tsx), ô \"?\", con dấu THUA, thẻ 4/10, dấu ✓, 10/10, chữ CUNG ĐIỆN TRÍ NHỚ dựng bằng mã. Đổi nhỏ so với gợi ý G2: chai nước mắm ló ra ở cảnh sơ đồ đầu tiên (S009, giây 11,9) thay vì đầu khối B04 — cảnh đầu B04 dành cho anh trai bước vào búng tay. Chữ nhỏ \"Chuyện minh họa\" cố định ở trên suốt câu chuyện (S001–S018). Khai báo nội dung tổng hợp: Có (giọng AI + hình AI). Còn 4 cảnh báo validate giữ có lý do: S007 (0,7 giây — con dấu THUA) và S016 (0,6 giây — nhắm mắt) là cắt chớp có chủ đích; S009 báo máy đứng yên nhưng thật ra dùng máy quay theo điểm (cam) (đẩy sát cửa rồi lùi ra); cảnh cuối không phải outro (Short không có outro). · Sau G3 (Claude 2026-12-18): đo lại 10 chỗ trên ảnh P02 thật; thứ tự chỗ 4–10 đổi theo bố cục ảnh cho đường đi khỏi chéo nhau (4 tủ quần áo → 5 bàn học → 6 giá sách → 7 bồn rửa mặt → 8 bếp → 9 tủ lạnh → 10 bàn ăn; chỗ \"cửa sổ\" đổi thành \"giá sách\" vì cửa sổ nằm ngay trên bàn học). Tên chỗ không đọc và không hiện chữ trên hình — chỉ có số thứ tự; ba chỗ đầu (cửa, ti vi, giường) giữ nguyên."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Thử thách",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 36,
+      "start_sec": 0,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            17,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            27,
+            1.32,
+            0.68,
+            0.66
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/bo_doc.png",
+            "at": [
+              0.27,
+              0.83
+            ],
+            "h": 0.36,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/be_ngoi.png",
+            "at": [
+              0.6,
+              0.575
+            ],
+            "h": 0.22,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/xe_dap.png",
+            "at": [
+              0.76,
+              0.87
+            ],
+            "h": 0.24,
+            "bob": "none",
+            "glow": "#FFD54A"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 17,
+            "at": [
+              0.8,
+              0.7
+            ],
+            "size": 0.08,
+            "color": "#FFE9A8"
+          }
+        ]
+      },
+      "voice_text": "Bố hứa thưởng xe đạp nếu cậu bé",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "sparkle_pop",
+        "offset_frames": 17,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P03 · KHUNG 0: phòng khách — bố giơ tờ giấy đọc, cậu bé ngồi sofa, chiếc xe đạp đỏ thắt nơ sáng lấp lánh ngay tiền cảnh; đúng chữ \"xe đạp\" máy đẩy vào chiếc xe. Chữ nhỏ cố định \"Chuyện minh họa\" ở trên"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Thử thách",
+      "script_ref": "B01",
+      "start_frame": 36,
+      "duration_frames": 49,
+      "start_sec": 1.2,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 8,
+        "layers": [
+          {
+            "file": "assets/cast/be_ngoi.png",
+            "at": [
+              0.5,
+              0.94
+            ],
+            "h": 0.5,
+            "bob": "idle"
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "?",
+                  "bottom": "1",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "2",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "3",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "4",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "5",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "6",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "7",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "8",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "9",
+                  "c": "#3FA7FF"
+                },
+                {
+                  "top": "?",
+                  "bottom": "10",
+                  "c": "#3FA7FF"
+                }
+              ],
+              "cols": 5,
+              "cw": 0.155,
+              "ch": 0.12,
+              "gap": 0.018,
+              "size": 0.046,
+              "at": [
+                0.5,
+                0.25
+              ],
+              "from": 22,
+              "stagger": 1
+            }
+          ]
+        }
+      },
+      "voice_text": "nhắc đúng thứ tự mười món nghe một lần.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 22,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Cận cậu bé mắt sáng háo hức; đúng chữ \"mười món\" hiện 10 ô trống \"?\" đánh số 1–10 — mười món phải nhớ đúng thứ tự"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Lần một",
+      "script_ref": "B02",
+      "start_frame": 85,
+      "duration_frames": 32,
+      "start_sec": 2.833,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 6,
+        "layers": [
+          {
+            "file": "assets/cast/bo_doc.png",
+            "at": [
+              0.42,
+              0.97
+            ],
+            "h": 0.56,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "Lần đầu, bố đọc:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_flip",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Cận bố giơ tờ giấy, bắt đầu đọc"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Lần một",
+      "script_ref": "B02",
+      "start_frame": 117,
+      "duration_frames": 92,
+      "start_sec": 3.9,
+      "duration_sec": 3.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 5,
+        "layers": [
+          {
+            "file": "assets/cast/be_ngoi.png",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "h": 0.42,
+            "bob": "idle",
+            "z": 25
+          },
+          {
+            "file": "assets/cast/trung.png",
+            "h": 0.085,
+            "path": [
+              [
+                1,
+                -0.08,
+                0.42
+              ],
+              [
+                9,
+                0.7680618399884351,
+                0.4358212154684206
+              ],
+              [
+                11,
+                0.7180721437414608,
+                0.448863818280664
+              ],
+              [
+                13,
+                0.6597022107715463,
+                0.4592257082372855
+              ],
+              [
+                15,
+                0.5945104937488603,
+                0.46635092123657984
+              ],
+              [
+                17,
+                0.5245116760708524,
+                0.4697583523649297
+              ],
+              [
+                19,
+                0.452144085087424,
+                0.4690760290674897
+              ],
+              [
+                21,
+                0.38020780970371815,
+                0.46407521570855303
+              ],
+              [
+                23,
+                0.31177159382980235,
+                0.4547021709551971
+              ],
+              [
+                25,
+                0.2500483346246676,
+                0.4411050593468081
+              ],
+              [
+                27,
+                0.1982412145303437,
+                0.4236533129777547
+              ],
+              [
+                29,
+                0.15936507038169545,
+                0.40294669612730616
+              ],
+              [
+                31,
+                0.1360504293587741,
+                0.3798114913352041
+              ],
+              [
+                33,
+                0.1303405402190529,
+                0.35528163998778567
+              ],
+              [
+                35,
+                0.14349446171102087,
+                0.3305633619081573
+              ],
+              [
+                37,
+                0.17581155045025143,
+                0.3069827560158003
+              ],
+              [
+                39,
+                0.22649419408016436,
+                0.2859171319150963
+              ],
+              [
+                41,
+                0.2935660257975866,
+                0.26871229336176433
+              ],
+              [
+                43,
+                0.37386181605574625,
+                0.25658960684843646
+              ],
+              [
+                45,
+                0.4631025081107034,
+                0.2505483233125013
+              ],
+              [
+                47,
+                0.5560642918416892,
+                0.2512701251023297
+              ],
+              [
+                49,
+                0.6468441920027327,
+                0.2590340633554324
+              ],
+              [
+                51,
+                0.7292165748124347,
+                0.27365073731925055
+              ],
+              [
+                53,
+                0.7970656714245437,
+                0.29442455423663144
+              ],
+              [
+                55,
+                0.8448693443454638,
+                0.3201520294614685
+              ],
+              [
+                57,
+                0.8681997855813539,
+                0.34916222734941593
+              ],
+              [
+                59,
+                0.8641987309370982,
+                0.37940257094485214
+              ],
+              [
+                61,
+                0.8319793189148699,
+                0.40856943663289147
+              ],
+              [
+                63,
+                0.7729051325476064,
+                0.434278400672894
+              ],
+              [
+                65,
+                0.6907003077584605,
+                0.4542640576737301
+              ],
+              [
+                67,
+                0.5913536196600033,
+                0.4665944591070656
+              ],
+              [
+                69,
+                0.4827944115004292,
+                0.469881003750127
+              ],
+              [
+                71,
+                0.3743386819761587,
+                0.46346169478315324
+              ],
+              [
+                73,
+                0.2759283747343757,
+                0.44753469818896907
+              ],
+              [
+                75,
+                0.19721385858068086,
+                0.42322064079990046
+              ],
+              [
+                77,
+                0.1465559055971251,
+                0.3925364315437902
+              ],
+              [
+                79,
+                0.13004572782381207,
+                0.3582706469309939
+              ],
+              [
+                81,
+                0.15065610868302415,
+                0.3237603916051588
+              ],
+              [
+                83,
+                0.20763982933874392,
+                0.29258130344133426
+              ],
+              [
+                85,
+                0.29628063820661044,
+                0.26817486917487293
+              ],
+              [
+                87,
+                0.4080754584632228,
+                0.25344893123771384
+              ],
+              [
+                89,
+                0.5313847553863073,
+                0.2503964423545507
+              ],
+              [
+                91,
+                0.6525336476502119,
+                0.25978237031785933
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 30,
+            "enter": "pop",
+            "enter_at": 1
+          },
+          {
+            "file": "assets/cast/nuoc_mam.png",
+            "h": 0.085,
+            "path": [
+              [
+                12,
+                -0.08,
+                0.42
+              ],
+              [
+                20,
+                0.22019725646544958,
+                0.4319744567037855
+              ],
+              [
+                22,
+                0.1773149334019254,
+                0.4138217717476723
+              ],
+              [
+                24,
+                0.14710709818368634,
+                0.39306100987083376
+              ],
+              [
+                26,
+                0.13167800445148242,
+                0.37046430570785643
+              ],
+              [
+                28,
+                0.1326046675338225,
+                0.3469708134701741
+              ],
+              [
+                30,
+                0.15077864937000113,
+                0.32365615228692546
+              ],
+              [
+                32,
+                0.18626544874725526,
+                0.30168831140694563
+              ],
+              [
+                34,
+                0.23819466017184976,
+                0.28227056324279226
+              ],
+              [
+                36,
+                0.3046944737049726,
+                0.2665730524120704
+              ],
+              [
+                38,
+                0.38288344522143564,
+                0.2556559701280694
+              ],
+              [
+                40,
+                0.4689305627957815,
+                0.25038850232430193
+              ],
+              [
+                42,
+                0.5581913290122505,
+                0.2513689469789176
+              ],
+              [
+                44,
+                0.6454228323245703,
+                0.2588523987471128
+              ],
+              [
+                46,
+                0.7250746913401022,
+                0.27269304972833325
+              ],
+              [
+                48,
+                0.7916455879222222,
+                0.2923083033356274
+              ],
+              [
+                50,
+                0.8400873061856032,
+                0.3166714058118853
+              ],
+              [
+                52,
+                0.8662303988736675,
+                0.3443380608219366
+              ],
+              [
+                54,
+                0.8671986109044425,
+                0.37351045365713587
+              ],
+              [
+                56,
+                0.8417739234276325,
+                0.40213929401532694
+              ],
+              [
+                58,
+                0.7906715081117921,
+                0.42806100365420574
+              ],
+              [
+                60,
+                0.7166849117239268,
+                0.4491632457467335
+              ],
+              [
+                62,
+                0.6246671542339656,
+                0.46356794200716517
+              ],
+              [
+                64,
+                0.52132352671259,
+                0.4698171738257745
+              ],
+              [
+                66,
+                0.4148066649878003,
+                0.46704440746131093
+              ],
+              [
+                68,
+                0.3141233200827914,
+                0.45511184083447775
+              ],
+              [
+                70,
+                0.22838386304223846,
+                0.43469482871750564
+              ],
+              [
+                72,
+                0.16594800634283635,
+                0.40729668825534193
+              ],
+              [
+                74,
+                0.13354097511393548,
+                0.37518191979134585
+              ],
+              [
+                76,
+                0.13543050472657647,
+                0.34122294390273245
+              ],
+              [
+                78,
+                0.17276356339546384,
+                0.3086644827999569
+              ],
+              [
+                80,
+                0.2431598755884513,
+                0.28081998388355034
+              ],
+              [
+                82,
+                0.3406451754214491,
+                0.26072494023405124
+              ],
+              [
+                84,
+                0.45597988522605887,
+                0.25078127985330495
+              ],
+              [
+                86,
+                0.5773994618976565,
+                0.2524336951077357
+              ],
+              [
+                88,
+                0.6917337664902402,
+                0.2659214163033881
+              ],
+              [
+                90,
+                0.7858192547155403,
+                0.29014629819070564
+              ],
+              [
+                92,
+                0.8480660746411522,
+                0.3226894762019332
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 31,
+            "enter": "pop",
+            "enter_at": 12
+          },
+          {
+            "file": "assets/cast/chuoi.png",
+            "h": 0.085,
+            "path": [
+              [
+                28,
+                -0.08,
+                0.42
+              ],
+              [
+                36,
+                0.5267085403573264,
+                0.25028696333036027
+              ],
+              [
+                38,
+                0.6115488651495865,
+                0.2551181438509712
+              ],
+              [
+                40,
+                0.6915767343117805,
+                0.26589314568681255
+              ],
+              [
+                42,
+                0.7618517780553905,
+                0.2822843902337389
+              ],
+              [
+                44,
+                0.8176280452556841,
+                0.30358207051255404
+              ],
+              [
+                46,
+                0.8547034592356355,
+                0.32869831314030606
+              ],
+              [
+                48,
+                0.8697792094247353,
+                0.3562004489189716
+              ],
+              [
+                50,
+                0.8608011939712173,
+                0.3843756561958044
+              ],
+              [
+                52,
+                0.8272517714758028,
+                0.41132687642901095
+              ],
+              [
+                54,
+                0.7703584546940698,
+                0.4350970301149609
+              ],
+              [
+                56,
+                0.6931874890256704,
+                0.4538153614730888
+              ],
+              [
+                58,
+                0.600595062065385,
+                0.4658564730166018
+              ],
+              [
+                60,
+                0.4990174929939282,
+                0.4699996121790027
+              ],
+              [
+                62,
+                0.3960940982231434,
+                0.46557343223039666
+              ],
+              [
+                64,
+                0.300132017012359,
+                0.4525701815158678
+              ],
+              [
+                66,
+                0.21944009055789193,
+                0.43171346789571013
+              ],
+              [
+                68,
+                0.16157738142052064,
+                0.40446570956881917
+              ],
+              [
+                70,
+                0.1325790934839251,
+                0.3729652897305319
+              ],
+              [
+                72,
+                0.13623617412340505,
+                0.33988925189848573
+              ],
+              [
+                74,
+                0.1735123105315482,
+                0.3082448280272848
+              ],
+              [
+                76,
+                0.24218112235231837,
+                0.28110162899049995
+              ],
+              [
+                78,
+                0.3367553995512029,
+                0.26128511941506316
+              ],
+              [
+                80,
+                0.44875845567118944,
+                0.25105998862834794
+              ],
+              [
+                82,
+                0.567355547315087,
+                0.25183801727613214
+              ],
+              [
+                84,
+                0.6803228572471811,
+                0.26394781775820464
+              ],
+              [
+                86,
+                0.775286374884584,
+                0.2865023525261755
+              ],
+              [
+                88,
+                0.8411182527567556,
+                0.3173937211287684
+              ],
+              [
+                90,
+                0.8693400982423587,
+                0.35343321595880045
+              ],
+              [
+                92,
+                0.8553578512610717,
+                0.39063864300188456
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 32,
+            "enter": "pop",
+            "enter_at": 28
+          },
+          {
+            "file": "assets/cast/banh_mi.png",
+            "h": 0.0557,
+            "path": [
+              [
+                39,
+                -0.08,
+                0.42
+              ],
+              [
+                47,
+                0.8305029513508929,
+                0.4094513632197131
+              ],
+              [
+                49,
+                0.7776135166802076,
+                0.43271987629040565
+              ],
+              [
+                51,
+                0.7054001894580795,
+                0.45149358119578553
+              ],
+              [
+                53,
+                0.6179780531827582,
+                0.46425821548797136
+              ],
+              [
+                55,
+                0.5209034995352955,
+                0.46982431115024753
+              ],
+              [
+                57,
+                0.4208901333987088,
+                0.4674562683391721
+              ],
+              [
+                59,
+                0.3253874176643492,
+                0.4569802039279529
+              ],
+              [
+                61,
+                0.24203871862952525,
+                0.4388572197494721
+              ],
+              [
+                63,
+                0.17805045725812257,
+                0.4142096916348607
+              ],
+              [
+                65,
+                0.13951886286902498,
+                0.38479065486561576
+              ],
+              [
+                67,
+                0.13077362151965866,
+                0.3528904197624883
+              ],
+              [
+                69,
+                0.15380657820426336,
+                0.32118008200517106
+              ],
+              [
+                71,
+                0.20785666431519878,
+                0.29249827618352503
+              ],
+              [
+                73,
+                0.28921771568808374,
+                0.26959481572745375
+              ],
+              [
+                75,
+                0.3913227098422656,
+                0.25485201621248077
+              ],
+              [
+                77,
+                0.5051359177539173,
+                0.25001059781376445
+              ],
+              [
+                79,
+                0.6198543720344541,
+                0.2559311120787233
+              ],
+              [
+                81,
+                0.7238840066925871,
+                0.2724228811631185
+              ],
+              [
+                83,
+                0.8060172298711474,
+                0.29816969866339604
+              ],
+              [
+                85,
+                0.8567020988903764,
+                0.33077458291350426
+              ],
+              [
+                87,
+                0.8692639969704129,
+                0.36693474570295564
+              ],
+              [
+                89,
+                0.8409242658749607,
+                0.4027432926955128
+              ],
+              [
+                91,
+                0.7734615380260492,
+                0.4340973105745683
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 33,
+            "enter": "pop",
+            "enter_at": 39
+          },
+          {
+            "file": "assets/cast/xa_phong.png",
+            "h": 0.085,
+            "path": [
+              [
+                54,
+                -0.08,
+                0.42
+              ],
+              [
+                62,
+                0.1301610264620563,
+                0.3632449513452941
+              ],
+              [
+                64,
+                0.14210461928212365,
+                0.3320937802388629
+              ],
+              [
+                66,
+                0.18389024230677214,
+                0.30283333892838943
+              ],
+              [
+                68,
+                0.25317548639868903,
+                0.2780528382134757
+              ],
+              [
+                70,
+                0.34498462657029766,
+                0.2601195078092147
+              ],
+              [
+                72,
+                0.45192524560092595,
+                0.2509324768801113
+              ],
+              [
+                74,
+                0.5646749792814197,
+                0.2516935104176785
+              ],
+              [
+                76,
+                0.672726127638494,
+                0.26272166902367194
+              ],
+              [
+                78,
+                0.7653443647774897,
+                0.28333857967790965
+              ],
+              [
+                80,
+                0.8326654906125875,
+                0.3118473161720469
+              ],
+              [
+                82,
+                0.8668250873260348,
+                0.34562065659868507
+              ],
+              [
+                84,
+                0.8629945538673426,
+                0.3813039058442915
+              ],
+              [
+                86,
+                0.8201877511416416,
+                0.4151242456541118
+              ],
+              [
+                88,
+                0.7417091761711637,
+                0.4432839386867605
+              ],
+              [
+                90,
+                0.6351395635954539,
+                0.462400383991997
+              ],
+              [
+                92,
+                0.5117983424094015,
+                0.4699440613895572
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 34,
+            "enter": "pop",
+            "enter_at": 54
+          },
+          {
+            "file": "assets/cast/but.png",
+            "h": 0.085,
+            "path": [
+              [
+                72,
+                -0.08,
+                0.42
+              ],
+              [
+                80,
+                0.8643345066438268,
+                0.3791759459345279
+              ],
+              [
+                82,
+                0.8251970697544595,
+                0.41246843821261436
+              ],
+              [
+                84,
+                0.7515488991400894,
+                0.4406674191633201
+              ],
+              [
+                86,
+                0.6500514148232234,
+                0.4605482898860932
+              ],
+              [
+                88,
+                0.5308865017845112,
+                0.46961606716333815
+              ],
+              [
+                90,
+                0.4068748294734509,
+                0.46645887972623873
+              ],
+              [
+                92,
+                0.2921751121609295,
+                0.4510083386452184
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 35,
+            "enter": "pop",
+            "enter_at": 72
+          },
+          {
+            "file": "assets/cast/keo.png",
+            "h": 0.085,
+            "path": [
+              [
+                81,
+                -0.08,
+                0.42
+              ],
+              [
+                89,
+                0.25791246071336105,
+                0.4431867499685373
+              ],
+              [
+                91,
+                0.17845782723386788,
+                0.4144229732721004
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 36,
+            "enter": "pop",
+            "enter_at": 81
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 1,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 12,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 28,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 39,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 54,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 72,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 81,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "trứng, nước mắm, chuối, bánh mì, xà phòng, bút, kéo,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Mỗi món bay vào đúng lúc đọc tên (trứng, nước mắm, chuối, bánh mì, xà phòng, bút, kéo) rồi xoay vòng quanh đầu cậu bé, quay nhanh dần"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Lần một",
+      "script_ref": "B02",
+      "start_frame": 209,
+      "duration_frames": 37,
+      "start_sec": 6.967,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 5,
+        "layers": [
+          {
+            "file": "assets/cast/be_choang.png",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "h": 0.42,
+            "bob": "idle",
+            "z": 25
+          },
+          {
+            "file": "assets/cast/trung.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.7078248878390706,
+                0.2689916613547816
+              ],
+              [
+                2,
+                0.7993249603341394,
+                0.29533898731493113
+              ],
+              [
+                4,
+                0.8557566473456228,
+                0.329773171227431
+              ],
+              [
+                6,
+                0.8689423405430446,
+                0.3683113039585187
+              ],
+              [
+                8,
+                0.8357553091365726,
+                0.4062183740509305
+              ],
+              [
+                10,
+                0.7589390727910308,
+                0.4385734633961321
+              ],
+              [
+                12,
+                0.6472027144331729,
+                0.4609197826526979
+              ],
+              [
+                14,
+                0.5144880633300907,
+                0.46991563807507464
+              ],
+              [
+                16,
+                0.3784137433918542,
+                0.46389116997346763
+              ],
+              [
+                18,
+                0.2580275346470589,
+                0.4432163366805365
+              ],
+              [
+                20,
+                0.17112484523224536,
+                0.410401434824808
+              ],
+              [
+                22,
+                0.13149626750748344,
+                0.36988261623258434
+              ],
+              [
+                24,
+                0.14652951563541206,
+                0.32748891722762963
+              ],
+              [
+                26,
+                0.21559202299087316,
+                0.2896390168867553
+              ],
+              [
+                28,
+                0.3295489226577959,
+                0.2623676263060345
+              ],
+              [
+                30,
+                0.4716268317281303,
+                0.2503239028620643
+              ],
+              [
+                32,
+                0.6196300006897495,
+                0.2559082966843831
+              ],
+              [
+                34,
+                0.7492789087182707,
+                0.2787121415689316
+              ],
+              [
+                36,
+                0.8382106399533867,
+                0.31539196659740165
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/nuoc_mam.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.8480660746411522,
+                0.3226894762019332
+              ],
+              [
+                2,
+                0.8699999994981494,
+                0.35999427079946905
+              ],
+              [
+                4,
+                0.8475745112476618,
+                0.3977133769142945
+              ],
+              [
+                6,
+                0.7820483788907849,
+                0.43119554111791575
+              ],
+              [
+                8,
+                0.6802535955770339,
+                0.45606367195101744
+              ],
+              [
+                10,
+                0.5541388421034363,
+                0.46881608477592024
+              ],
+              [
+                12,
+                0.41956141426826377,
+                0.46736904710097305
+              ],
+              [
+                14,
+                0.29440733771296035,
+                0.45145536427345745
+              ],
+              [
+                16,
+                0.19623185125874487,
+                0.4228028925153051
+              ],
+              [
+                18,
+                0.13971348957020313,
+                0.385039476190981
+              ],
+              [
+                20,
+                0.13428594320856913,
+                0.3433056815304537
+              ],
+              [
+                22,
+                0.18233533839600607,
+                0.3036002949374748
+              ],
+              [
+                24,
+                0.2783138979225033,
+                0.2719300865010271
+              ],
+              [
+                26,
+                0.4090195208818447,
+                0.25337733757658293
+              ],
+              [
+                28,
+                0.5551307424419073,
+                0.2512279417104103
+              ],
+              [
+                30,
+                0.6938857810280689,
+                0.2663120484419034
+              ],
+              [
+                32,
+                0.8025819780961991,
+                0.2966930228147418
+              ],
+              [
+                34,
+                0.862384760939609,
+                0.33779747430302276
+              ],
+              [
+                36,
+                0.861812513056102,
+                0.3830126263960581
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 31
+          },
+          {
+            "file": "assets/cast/chuoi.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.8553578512610717,
+                0.39063864300188456
+              ],
+              [
+                2,
+                0.7993476146913105,
+                0.4246517426438815
+              ],
+              [
+                4,
+                0.7066307254762266,
+                0.4512483544504331
+              ],
+              [
+                6,
+                0.5874215229740537,
+                0.4668855014177097
+              ],
+              [
+                8,
+                0.45590113510144603,
+                0.46921591224993564
+              ],
+              [
+                10,
+                0.32865941384389313,
+                0.4574946602939968
+              ],
+              [
+                12,
+                0.2226449198459055,
+                0.4328069848963648
+              ],
+              [
+                14,
+                0.1528560212519005,
+                0.39806224977288235
+              ],
+              [
+                16,
+                0.13007906724516144,
+                0.3577260447081024
+              ],
+              [
+                18,
+                0.1590166457894363,
+                0.3172983868569645
+              ],
+              [
+                20,
+                0.23713738071560975,
+                0.2825865904724511
+              ],
+              [
+                22,
+                0.3545115129925207,
+                0.2588607440207804
+              ],
+              [
+                24,
+                0.49477483636971953,
+                0.2500109693447691
+              ],
+              [
+                26,
+                0.6371984694832015,
+                0.2578418913411496
+              ],
+              [
+                28,
+                0.7596544924382267,
+                0.2816354863551246
+              ],
+              [
+                30,
+                0.8420869519106047,
+                0.31808580718058177
+              ],
+              [
+                32,
+                0.8699579242530768,
+                0.36165886250485496
+              ],
+              [
+                34,
+                0.837071951487022,
+                0.4053634172172663
+              ],
+              [
+                36,
+                0.7472143037264014,
+                0.4418432450818234
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 32
+          },
+          {
+            "file": "assets/cast/banh_mi.png",
+            "h": 0.0557,
+            "path": [
+              [
+                0,
+                0.7269150068683914,
+                0.4468848895442901
+              ],
+              [
+                2,
+                0.6143546155235984,
+                0.4646144462302421
+              ],
+              [
+                4,
+                0.4867610256929216,
+                0.46992956200400404
+              ],
+              [
+                6,
+                0.3594026166295138,
+                0.4617488330805136
+              ],
+              [
+                8,
+                0.24839294215181607,
+                0.4406513861817044
+              ],
+              [
+                10,
+                0.16862626584365303,
+                0.40893358930139145
+              ],
+              [
+                12,
+                0.1316686390899599,
+                0.3704351290797455
+              ],
+              [
+                14,
+                0.14390190568274347,
+                0.33013064954735416
+              ],
+              [
+                16,
+                0.205223506393862,
+                0.29351777053350686
+              ],
+              [
+                18,
+                0.3085638537191602,
+                0.26586786236913834
+              ],
+              [
+                20,
+                0.4403934044174652,
+                0.25143679066895697
+              ],
+              [
+                22,
+                0.5822593446540949,
+                0.25275295129127184
+              ],
+              [
+                24,
+                0.7132316097269231,
+                0.27010392350915513
+              ],
+              [
+                26,
+                0.8129722659464405,
+                0.3013273703869922
+              ],
+              [
+                28,
+                0.8649990516547459,
+                0.34197561170032637
+              ],
+              [
+                30,
+                0.8596225342711403,
+                0.3858693629652611
+              ],
+              [
+                32,
+                0.7960225177526383,
+                0.42599107310077633
+              ],
+              [
+                34,
+                0.6830091132206481,
+                0.4556020766003563
+              ],
+              [
+                36,
+                0.5381886328783552,
+                0.46941252589591975
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 33
+          },
+          {
+            "file": "assets/cast/xa_phong.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.5117983424094015,
+                0.4699440613895572
+              ],
+              [
+                2,
+                0.38568203999629797,
+                0.46461798707089863
+              ],
+              [
+                4,
+                0.271948164118734,
+                0.4466214132404344
+              ],
+              [
+                6,
+                0.18508713200320032,
+                0.417747568822201
+              ],
+              [
+                8,
+                0.13699009349083136,
+                0.3812807718318557
+              ],
+              [
+                10,
+                0.1351666213121655,
+                0.34168155038718273
+              ],
+              [
+                12,
+                0.1813824190791452,
+                0.30407740863165583
+              ],
+              [
+                14,
+                0.2709651588137121,
+                0.2736081259728548
+              ],
+              [
+                16,
+                0.39296254701559125,
+                0.2547034483672419
+              ],
+              [
+                18,
+                0.5312331628528681,
+                0.25039261502261834
+              ],
+              [
+                20,
+                0.6664171216781776,
+                0.26175444690215166
+              ],
+              [
+                22,
+                0.7785869025500969,
+                0.28760988597538184
+              ],
+              [
+                24,
+                0.8502411556442948,
+                0.32453412343778354
+              ],
+              [
+                26,
+                0.8692012943542106,
+                0.3672237997356702
+              ],
+              [
+                28,
+                0.8309263790006307,
+                0.40920044074957757
+              ],
+              [
+                30,
+                0.7397945316604742,
+                0.4437717013645184
+              ],
+              [
+                32,
+                0.6090165709060111,
+                0.4651169367262801
+              ],
+              [
+                34,
+                0.45904301395496444,
+                0.4693239921171811
+              ],
+              [
+                36,
+                0.3145762022546691,
+                0.4551899406127528
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 34
+          },
+          {
+            "file": "assets/cast/but.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.2921751121609295,
+                0.4510083386452184
+              ],
+              [
+                2,
+                0.2006750396658607,
+                0.4246610126850689
+              ],
+              [
+                4,
+                0.14424335265437715,
+                0.39022682877256903
+              ],
+              [
+                6,
+                0.1310576594569553,
+                0.35168869604148134
+              ],
+              [
+                8,
+                0.16424469086342736,
+                0.3137816259490695
+              ],
+              [
+                10,
+                0.24106092720896877,
+                0.281426536603868
+              ],
+              [
+                12,
+                0.352797285566827,
+                0.25908021734730213
+              ],
+              [
+                14,
+                0.4855119366699099,
+                0.25008436192492534
+              ],
+              [
+                16,
+                0.6215862566081458,
+                0.2561088300265323
+              ],
+              [
+                18,
+                0.741972465352941,
+                0.27678366331946347
+              ],
+              [
+                20,
+                0.8288751547677549,
+                0.30959856517519213
+              ],
+              [
+                22,
+                0.8685037324925166,
+                0.35011738376741564
+              ],
+              [
+                24,
+                0.853470484364588,
+                0.39251108277237035
+              ],
+              [
+                26,
+                0.7844079770091268,
+                0.43036098311324467
+              ],
+              [
+                28,
+                0.6704510773422042,
+                0.4576323736939655
+              ],
+              [
+                30,
+                0.5283731682718698,
+                0.4696760971379357
+              ],
+              [
+                32,
+                0.38036999931025056,
+                0.4640917033156169
+              ],
+              [
+                34,
+                0.25072109128172926,
+                0.4412878584310684
+              ],
+              [
+                36,
+                0.16178936004661326,
+                0.4046080334025983
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 35
+          },
+          {
+            "file": "assets/cast/keo.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.15193392535884775,
+                0.39731052379806675
+              ],
+              [
+                2,
+                0.13000000050185057,
+                0.3600057292005309
+              ],
+              [
+                4,
+                0.15242548875233813,
+                0.3222866230857055
+              ],
+              [
+                6,
+                0.21795162110921507,
+                0.2888044588820842
+              ],
+              [
+                8,
+                0.319746404422966,
+                0.26393632804898254
+              ],
+              [
+                10,
+                0.4458611578965643,
+                0.2511839152240797
+              ],
+              [
+                12,
+                0.5804385857317362,
+                0.25263095289902693
+              ],
+              [
+                14,
+                0.705592662287039,
+                0.2685446357265424
+              ],
+              [
+                16,
+                0.8037681487412551,
+                0.29719710748469486
+              ],
+              [
+                18,
+                0.8602865104297968,
+                0.334960523809019
+              ],
+              [
+                20,
+                0.865714056791431,
+                0.37669431846954604
+              ],
+              [
+                22,
+                0.817664661603994,
+                0.41639970506252516
+              ],
+              [
+                24,
+                0.7216861020774968,
+                0.44806991349897285
+              ],
+              [
+                26,
+                0.5909804791181554,
+                0.46662266242341705
+              ],
+              [
+                28,
+                0.4448692575580927,
+                0.4687720582895897
+              ],
+              [
+                30,
+                0.30611421897193125,
+                0.45368795155809655
+              ],
+              [
+                32,
+                0.19741802190380092,
+                0.4233069771852582
+              ],
+              [
+                34,
+                0.13761523906039103,
+                0.3822025256969772
+              ],
+              [
+                36,
+                0.13818748694389799,
+                0.3369873736039419
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 36
+          },
+          {
+            "file": "assets/cast/sua.png",
+            "h": 0.085,
+            "path": [
+              [
+                1,
+                -0.08,
+                0.42
+              ],
+              [
+                9,
+                0.6093319146974231,
+                0.25491201493644094
+              ],
+              [
+                11,
+                0.7280118991170133,
+                0.27336929491827694
+              ],
+              [
+                13,
+                0.8175752845378425,
+                0.30355582486821114
+              ],
+              [
+                15,
+                0.8648631982286702,
+                0.34173411943067383
+              ],
+              [
+                17,
+                0.8619350403738333,
+                0.38284169506048904
+              ],
+              [
+                19,
+                0.807618023880325,
+                0.4211241734948976
+              ],
+              [
+                21,
+                0.70819110846693,
+                0.45093432697553104
+              ],
+              [
+                23,
+                0.5769935630366854,
+                0.4675920484887203
+              ],
+              [
+                25,
+                0.43289379528046285,
+                0.46817568034122203
+              ],
+              [
+                27,
+                0.2977335698215411,
+                0.4521085809131945
+              ],
+              [
+                29,
+                0.19305077867642467,
+                0.4214206254868962
+              ],
+              [
+                31,
+                0.1365484006666246,
+                0.380603657082167
+              ],
+              [
+                33,
+                0.13888415458099013,
+                0.3360397076612352
+              ],
+              [
+                35,
+                0.20137485799837718,
+                0.2950536211939508
+              ],
+              [
+                37,
+                0.3151229267044006,
+                0.26471611521419575
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 37,
+            "enter": "pop",
+            "enter_at": 1
+          },
+          {
+            "file": "assets/cast/choi.png",
+            "h": 0.085,
+            "path": [
+              [
+                12,
+                -0.08,
+                0.42
+              ],
+              [
+                20,
+                0.5596065955825361,
+                0.46856320933104295
+              ],
+              [
+                22,
+                0.4177406553459051,
+                0.46724704870872813
+              ],
+              [
+                24,
+                0.2867683902730769,
+                0.44989607649084484
+              ],
+              [
+                26,
+                0.18702773405355955,
+                0.4186726296130078
+              ],
+              [
+                28,
+                0.1350009483452541,
+                0.3780243882996736
+              ],
+              [
+                30,
+                0.14037746572885973,
+                0.3341306370347389
+              ],
+              [
+                32,
+                0.20397748224736162,
+                0.29400892689922364
+              ],
+              [
+                34,
+                0.3169908867793519,
+                0.26439792339964374
+              ],
+              [
+                36,
+                0.4618113671216447,
+                0.2505874741040802
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 38,
+            "enter": "pop",
+            "enter_at": 12
+          },
+          {
+            "file": "assets/cast/den_pin.png",
+            "h": 0.0475,
+            "path": [
+              [
+                22,
+                -0.08,
+                0.42
+              ],
+              [
+                30,
+                0.2602054683395258,
+                0.2762282986354816
+              ],
+              [
+                32,
+                0.39098342909398887,
+                0.2548830632737199
+              ],
+              [
+                34,
+                0.5409569860450355,
+                0.25067600788281885
+              ],
+              [
+                36,
+                0.6854237977453309,
+                0.26481005938724717
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "z": 39,
+            "enter": "pop",
+            "enter_at": 22
+          }
+        ],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 37
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 1,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 12,
+            "gain_db": -14
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 22,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "sữa, chổi, đèn pin.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "whoosh_fast",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Sữa, chổi, đèn pin bay vào; cả 10 món quay tít, cậu bé chóng mặt (mắt quay vòng)"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Lần một",
+      "script_ref": "B03",
+      "start_frame": 246,
+      "duration_frames": 49,
+      "start_sec": 8.2,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 5,
+        "layers": [
+          {
+            "file": "assets/cast/be_buon.png",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "h": 0.42,
+            "bob": "idle",
+            "z": 25
+          },
+          {
+            "file": "assets/cast/trung.png",
+            "h": 0.095,
+            "path": [
+              [
+                0,
+                0.8619440940975397,
+                0.3371709883919882
+              ],
+              [
+                6,
+                0.6799316230477148,
+                0.45611700751639084
+              ],
+              [
+                20,
+                0.2,
+                0.31
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "glow": "#FFE066",
+            "z": 30
+          },
+          {
+            "file": "assets/cast/nuoc_mam.png",
+            "h": 0.095,
+            "path": [
+              [
+                0,
+                0.8379540672168557,
+                0.4047795742744389
+              ],
+              [
+                6,
+                0.45553520432862143,
+                0.4692027979058044
+              ],
+              [
+                20,
+                0.4,
+                0.31
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "glow": "#FFE066",
+            "z": 31
+          },
+          {
+            "file": "assets/cast/chuoi.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.6848770732955993,
+                0.4552838847858043
+              ],
+              [
+                6,
+                0.2481228262531755,
+                0.44057683116178653
+              ],
+              [
+                22,
+                0.6848770732955993,
+                1.15
+              ]
+            ],
+            "rotate": [
+              [
+                6,
+                0
+              ],
+              [
+                22,
+                -160
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "z": 32
+          },
+          {
+            "file": "assets/cast/banh_mi.png",
+            "h": 0.0557,
+            "path": [
+              [
+                0,
+                0.4611833211160296,
+                0.4693929898891214
+              ],
+              [
+                6,
+                0.13691896755875377,
+                0.38117325361972787
+              ],
+              [
+                22,
+                0.4611833211160296,
+                1.15
+              ]
+            ],
+            "rotate": [
+              [
+                6,
+                0
+              ],
+              [
+                22,
+                160
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "z": 33
+          },
+          {
+            "file": "assets/cast/xa_phong.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.25231622093974626,
+                0.44171769098576774
+              ],
+              [
+                6,
+                0.1643997225864849,
+                0.3136822128473549
+              ],
+              [
+                22,
+                0.25231622093974626,
+                1.15
+              ]
+            ],
+            "rotate": [
+              [
+                6,
+                0
+              ],
+              [
+                22,
+                -160
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "z": 34
+          },
+          {
+            "file": "assets/cast/but.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.1380559059024603,
+                0.38282901160801175
+              ],
+              [
+                6,
+                0.3200683769522852,
+                0.26388299248360914
+              ],
+              [
+                22,
+                0.1380559059024603,
+                1.15
+              ]
+            ],
+            "rotate": [
+              [
+                6,
+                0
+              ],
+              [
+                22,
+                160
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "z": 35
+          },
+          {
+            "file": "assets/cast/keo.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.16204593278314433,
+                0.31522042572556114
+              ],
+              [
+                6,
+                0.5444647956713785,
+                0.2507972020941956
+              ],
+              [
+                22,
+                0.16204593278314433,
+                1.15
+              ]
+            ],
+            "rotate": [
+              [
+                6,
+                0
+              ],
+              [
+                22,
+                -160
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "z": 36
+          },
+          {
+            "file": "assets/cast/sua.png",
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                0.3151229267044006,
+                0.26471611521419575
+              ],
+              [
+                6,
+                0.7518771737468245,
+                0.27942316883821344
+              ],
+              [
+                22,
+                0.3151229267044006,
+                1.15
+              ]
+            ],
+            "rotate": [
+              [
+                6,
+                0
+              ],
+              [
+                22,
+                160
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "z": 37
+          },
+          {
+            "file": "assets/cast/choi.png",
+            "h": 0.095,
+            "path": [
+              [
+                0,
+                0.5388166788839703,
+                0.25060701011087855
+              ],
+              [
+                6,
+                0.8630810324412462,
+                0.3388267463802721
+              ],
+              [
+                20,
+                0.6000000000000001,
+                0.31
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "glow": "#FFE066",
+            "z": 38
+          },
+          {
+            "file": "assets/cast/den_pin.png",
+            "h": 0.0531,
+            "path": [
+              [
+                0,
+                0.7476837790602537,
+                0.2782823090142322
+              ],
+              [
+                6,
+                0.8356002774135152,
+                0.40631778715264505
+              ],
+              [
+                20,
+                0.8,
+                0.31
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "glow": "#FFE066",
+            "z": 39
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "4",
+                  "c": "#D8392C"
+                },
+                {
+                  "t": "/10"
+                }
+              ],
+              "at": [
+                0.5,
+                0.155
+              ],
+              "size": 0.06,
+              "style": "card",
+              "from": 20
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "whoosh_soft",
+            "offset_frames": 6,
+            "gain_db": -10
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Cậu chỉ nhớ được bốn món.",
+      "on_screen_text": "4/10",
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 20,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · 6 món rơi lả tả xuống đất; chỉ 4 món (trứng, nước mắm, chổi, đèn pin) còn sáng, xếp hàng trên đầu cậu bé; thẻ 4/10"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Lần một",
+      "script_ref": "B03",
+      "start_frame": 295,
+      "duration_frames": 22,
+      "start_sec": 9.833,
+      "duration_sec": 0.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 8,
+        "layers": [
+          {
+            "file": "assets/cast/be_buon.png",
+            "at": [
+              0.5,
+              0.97
+            ],
+            "h": 0.56,
+            "bob": "idle"
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "stamp",
+              "text": "THUA",
+              "at": [
+                0.5,
+                0.26
+              ],
+              "size": 0.075,
+              "rot": -12,
+              "from": 1
+            }
+          ]
+        },
+        "caption_hidden": true
+      },
+      "voice_text": "Thua.",
+      "on_screen_text": "THUA",
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 1,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Cận cậu bé buồn thiu; con dấu đỏ THUA đập xuống đúng chữ \"Thua\""
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Mẹo của anh",
+      "script_ref": "B04",
+      "start_frame": 317,
+      "duration_frames": 41,
+      "start_sec": 10.567,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "layers": [
+          {
+            "file": "assets/cast/be_buon.png",
+            "at": [
+              0.47,
+              0.6
+            ],
+            "h": 0.24,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/anh_bung_tay.png",
+            "at": [
+              0.73,
+              0.86
+            ],
+            "h": 0.38,
+            "bob": "idle",
+            "enter": "right",
+            "enter_at": 11
+          }
+        ],
+        "fx": [
+          {
+            "kind": "burst",
+            "from": 27,
+            "at": [
+              0.62,
+              0.57
+            ],
+            "size": 0.06,
+            "color": "#FFE9A8"
+          }
+        ]
+      },
+      "voice_text": "Tối đó, anh trai chỉ mẹo.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. A cozy Vietnamese kid bedroom in the evening: a single bed against the back wall with a fluffy pillow and a colorful patterned blanket neatly folded at the foot, completely empty and ready for characters to sit on it later; a small study desk with a lamp glowing warm, a few books, a window with light curtains showing a deep-blue night sky and a crescent moon, a small rug on the wooden floor. The floor in front of the bed is open and empty. Warm lamp light against cool blue night, calm and cozy. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_phong_ngu_toi.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "sparkle_pop",
+        "offset_frames": 27,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P07 · Phòng ngủ buổi tối: cậu bé ngồi buồn trên giường; anh trai bước vào từ bên phải, đúng chữ \"mẹo\" búng tay — chớp sáng"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Mẹo của anh",
+      "script_ref": "B04",
+      "start_frame": 358,
+      "duration_frames": 64,
+      "start_sec": 11.933,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.55,
+            0.53,
+            0.63
+          ],
+          [
+            11,
+            1.55,
+            0.53,
+            0.63
+          ],
+          [
+            33,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/nuoc_mam.png",
+            "at": [
+              0.11,
+              0.478
+            ],
+            "h": 0.07,
+            "bob": "idle",
+            "shadow": false,
+            "z": 21
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "trail",
+              "pts": [
+                [
+                  0.53,
+                  0.63
+                ],
+                [
+                  0.11,
+                  0.49
+                ],
+                [
+                  0.27,
+                  0.27
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.73,
+                  0.22
+                ],
+                [
+                  0.87,
+                  0.21
+                ],
+                [
+                  0.68,
+                  0.35
+                ],
+                [
+                  0.83,
+                  0.46
+                ],
+                [
+                  0.9,
+                  0.56
+                ],
+                [
+                  0.64,
+                  0.5
+                ]
+              ],
+              "w": 0.011,
+              "z": 5,
+              "run": [
+                [
+                  5,
+                  0
+                ],
+                [
+                  22,
+                  1
+                ],
+                [
+                  57,
+                  9
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "door_close",
+            "offset_frames": 5,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "Từ cửa vào, tưởng tượng mỗi món ở một chỗ quen,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high three-quarter top-down angle, isometric cutaway. A cozy small Vietnamese family apartment seen as an isometric cutaway dollhouse with the roof and the two front walls removed, like a colorful 3D video-game level map. Inside, clearly separated, each piece with open floor space next to it: an entrance with a closed front door that has a big round door handle; a living room with a small sofa and a TV on a low cabinet (the TV screen is dark and blank); a bedroom with a bed, a pillow and a folded blanket; a study desk with a chair; a wardrobe; a window with curtains; a small bathroom with a washbasin; a kitchen with a fridge and a stove; a small dining table. The whole apartment fits inside the upper 70% of the frame with a small margin on every side; the lowest 28% of the frame is a plain soft warm-beige floor with nothing on it. Warm cozy evening lamps, clean and readable like a board-game map. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_so_do_nha.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P02 · Sơ đồ căn nhà nhìn từ trên cao; chai nước mắm ló ra trước ti vi ngay từ khung đầu. Máy bắt đầu sát cửa, đúng chữ \"cửa\" chỗ số 1 sáng; nét vàng chạy qua 10 chỗ quen (1 tay nắm cửa → 2 ti vi → 3 giường → … → 10), máy lùi ra thấy cả nhà"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Mẹo của anh",
+      "script_ref": "B04",
+      "start_frame": 422,
+      "duration_frames": 30,
+      "start_sec": 14.067,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            9,
+            1.45,
+            0.30333333333333334,
+            0.4633333333333334
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/trung.png",
+            "at": [
+              0.53,
+              0.618
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "z": 20,
+            "enter": "pop",
+            "enter_at": 1,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                0
+              ],
+              [
+                19,
+                -14
+              ],
+              [
+                23,
+                12
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "file": "assets/cast/nuoc_mam.png",
+            "at": [
+              0.11,
+              0.478
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "z": 21,
+            "enter": "pop",
+            "enter_at": 9,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                0
+              ],
+              [
+                19,
+                -14
+              ],
+              [
+                23,
+                12
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "file": "assets/cast/chuoi.png",
+            "at": [
+              0.27,
+              0.258
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "z": 22,
+            "enter": "pop",
+            "enter_at": 15,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                15,
+                0
+              ],
+              [
+                19,
+                -14
+              ],
+              [
+                23,
+                12
+              ],
+              [
+                27,
+                0
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ]
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "trail",
+              "pts": [
+                [
+                  0.53,
+                  0.63
+                ],
+                [
+                  0.11,
+                  0.49
+                ],
+                [
+                  0.27,
+                  0.27
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.73,
+                  0.22
+                ],
+                [
+                  0.87,
+                  0.21
+                ],
+                [
+                  0.68,
+                  0.35
+                ],
+                [
+                  0.83,
+                  0.46
+                ],
+                [
+                  0.9,
+                  0.56
+                ],
+                [
+                  0.64,
+                  0.5
+                ]
+              ],
+              "w": 0.011,
+              "z": 5
+            }
+          ]
+        }
+      },
+      "voice_text": "theo cách thật kỳ quặc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high three-quarter top-down angle, isometric cutaway. A cozy small Vietnamese family apartment seen as an isometric cutaway dollhouse with the roof and the two front walls removed, like a colorful 3D video-game level map. Inside, clearly separated, each piece with open floor space next to it: an entrance with a closed front door that has a big round door handle; a living room with a small sofa and a TV on a low cabinet (the TV screen is dark and blank); a bedroom with a bed, a pillow and a folded blanket; a study desk with a chair; a wardrobe; a window with curtains; a small bathroom with a washbasin; a kitchen with a fridge and a stove; a small dining table. The whole apartment fits inside the upper 70% of the frame with a small margin on every side; the lowest 28% of the frame is a plain soft warm-beige floor with nothing on it. Warm cozy evening lamps, clean and readable like a board-game map. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_so_do_nha.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "comic_pluck",
+        "offset_frames": 15,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P02 · Trứng, nước mắm, chuối bật lên ba chỗ đầu (cửa, ti vi, giường) rồi lắc lư — đúng chữ \"kỳ quặc\""
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Mẹo của anh",
+      "script_ref": "B05",
+      "start_frame": 452,
+      "duration_frames": 41,
+      "start_sec": 15.067,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "sfx_extra": [
+          {
+            "name": "water_drip",
+            "offset_frames": 19,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "Trứng vỡ ngay tay nắm cửa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: close-up, slightly low angle, shallow depth of field. Close-up of the inside of a wooden front door of a Vietnamese apartment: a big round brass door handle in the center of the frame at 45% of the height, and a cartoonish white egg cracked open on top of the handle, bright yellow yolk sliding down over the handle in a funny glossy drip, a few eggshell pieces. The egg has a tiny simple surprised cartoon face (two small dot eyes, a small round mouth) on its shell. Warm evening hallway light, softly blurred hallway in the background. Funny and clean, not disgusting. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_trung_tay_nam_cua.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 8,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P04 · Cận tay nắm cửa: quả trứng (mặt ngạc nhiên) vỡ trên tay nắm, lòng đỏ chảy xuống"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Mẹo của anh",
+      "script_ref": "B05",
+      "start_frame": 493,
+      "duration_frames": 42,
+      "start_sec": 16.433,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26
+      },
+      "voice_text": "Chai nước mắm ngồi xem ti vi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot from behind and to the side of the sofa, eye level. A cozy Vietnamese living room in the evening: a tall glass bottle of amber-brown fish sauce with a red cap and a plain blank cream label (no writing) is sitting upright on a mustard-yellow sofa cushion like a person, leaning back relaxed, with a tiny simple happy cartoon face on the bottle, watching a TV on a low cabinet in front of it. The TV is seen at an angle from the side so its screen shows only a soft glow, no picture; the bluish TV light shines on the bottle. A bowl of snacks next to the bottle. Funny and cozy. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_nuoc_mam_xem_tivi.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "comic_pluck",
+        "offset_frames": 15,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P05 · Chai nước mắm ngồi ườn trên sofa xem ti vi (màn hình chỉ có ánh sáng, không hình)"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Mẹo của anh",
+      "script_ref": "B05",
+      "start_frame": 535,
+      "duration_frames": 41,
+      "start_sec": 17.833,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "sfx_extra": [
+          {
+            "name": "cloth_flop",
+            "offset_frames": 14,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "Quả chuối đắp chăn trên giường.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. The SAME kid bedroom as the attached reference image (same bed, blanket pattern, desk lamp, window and colors), now later at night: a big bright yellow banana is lying in the bed, tucked under the blanket up to its middle, its top resting on the pillow, with a tiny simple sleeping cartoon face (closed curved eyes, a small smile). A small warm bedside lamp glows, moonlight through a window with curtains. Funny, calm and cozy. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_chuoi_dap_chan.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 · Quả chuối đắp chăn ngủ ngon trên giường, gối đầu lên gối"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Lần hai",
+      "script_ref": "B06",
+      "start_frame": 576,
+      "duration_frames": 65,
+      "start_sec": 19.2,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "layers": [
+          {
+            "file": "assets/cast/bo_doc.png",
+            "at": [
+              0.27,
+              0.83
+            ],
+            "h": 0.36,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/be_ngoi.png",
+            "at": [
+              0.64,
+              0.575
+            ],
+            "h": 0.22,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/dep.png",
+            "h": 0.0529,
+            "path": [
+              [
+                28,
+                0.34,
+                0.55
+              ],
+              [
+                36,
+                0.13193839877112018,
+                0.40227728081802533
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 28,
+            "z": 40
+          },
+          {
+            "file": "assets/cast/o.png",
+            "h": 0.06,
+            "path": [
+              [
+                30,
+                0.34,
+                0.55
+              ],
+              [
+                38,
+                0.12447321505030995,
+                0.3339924078317135
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 30,
+            "z": 41
+          },
+          {
+            "file": "assets/cast/goi.png",
+            "h": 0.0461,
+            "path": [
+              [
+                32,
+                0.34,
+                0.55
+              ],
+              [
+                40,
+                0.1777417234605581,
+                0.26991372508035516
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 32,
+            "z": 42
+          },
+          {
+            "file": "assets/cast/tao.png",
+            "h": 0.06,
+            "path": [
+              [
+                34,
+                0.34,
+                0.55
+              ],
+              [
+                42,
+                0.28312884427991586,
+                0.22040463444727032
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 34,
+            "z": 43
+          },
+          {
+            "file": "assets/cast/noi_com.png",
+            "h": 0.06,
+            "path": [
+              [
+                36,
+                0.34,
+                0.55
+              ],
+              [
+                44,
+                0.42359038996453335,
+                0.19347220756811148
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 36,
+            "z": 44
+          },
+          {
+            "file": "assets/cast/bong.png",
+            "h": 0.06,
+            "path": [
+              [
+                38,
+                0.34,
+                0.55
+              ],
+              [
+                46,
+                0.5764096100354664,
+                0.19347220756811145
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 38,
+            "z": 45
+          },
+          {
+            "file": "assets/cast/mu.png",
+            "h": 0.06,
+            "path": [
+              [
+                40,
+                0.34,
+                0.55
+              ],
+              [
+                48,
+                0.7168711557200839,
+                0.22040463444727024
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 40,
+            "z": 46
+          },
+          {
+            "file": "assets/cast/coc.png",
+            "h": 0.058,
+            "path": [
+              [
+                42,
+                0.34,
+                0.55
+              ],
+              [
+                50,
+                0.8222582765394417,
+                0.26991372508035505
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 42,
+            "z": 47
+          },
+          {
+            "file": "assets/cast/dong_ho.png",
+            "h": 0.06,
+            "path": [
+              [
+                44,
+                0.34,
+                0.55
+              ],
+              [
+                52,
+                0.87552678494969,
+                0.33399240783171347
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 44,
+            "z": 48
+          },
+          {
+            "file": "assets/cast/ban_chai.png",
+            "h": 0.06,
+            "path": [
+              [
+                46,
+                0.34,
+                0.55
+              ],
+              [
+                54,
+                0.8680616012288799,
+                0.4022772808180252
+              ]
+            ],
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 46,
+            "z": 49
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "whoosh_fast",
+            "offset_frames": 28,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "Lần hai, bố đọc mười món mới, đúng một lượt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_flip",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Lần hai: bố đọc tờ giấy mới; đúng chữ \"mười món mới\" 10 món khác hẳn (dép, ô, gối, táo, nồi cơm, bóng, mũ bảo hiểm, cốc, đồng hồ, bàn chải) bung ra thành hình vòm"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Lần hai",
+      "script_ref": "B06",
+      "start_frame": 641,
+      "duration_frames": 71,
+      "start_sec": 21.367,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "layers": [
+          {
+            "file": "assets/cast/dep.png",
+            "at": [
+              0.53,
+              0.618
+            ],
+            "h": 0.0617,
+            "bob": "none",
+            "shadow": false,
+            "z": 20,
+            "path": [
+              [
+                5,
+                0.53,
+                -0.05
+              ],
+              [
+                11,
+                0.53,
+                0.618
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 5
+          },
+          {
+            "file": "assets/cast/o.png",
+            "at": [
+              0.11,
+              0.478
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 21,
+            "path": [
+              [
+                11,
+                0.11,
+                -0.05
+              ],
+              [
+                17,
+                0.11,
+                0.478
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 11
+          },
+          {
+            "file": "assets/cast/goi.png",
+            "at": [
+              0.27,
+              0.258
+            ],
+            "h": 0.0537,
+            "bob": "none",
+            "shadow": false,
+            "z": 22,
+            "path": [
+              [
+                18,
+                0.27,
+                -0.05
+              ],
+              [
+                24,
+                0.27,
+                0.258
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 18
+          },
+          {
+            "file": "assets/cast/tao.png",
+            "at": [
+              0.52,
+              0.188
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 23,
+            "path": [
+              [
+                24,
+                0.52,
+                -0.05
+              ],
+              [
+                30,
+                0.52,
+                0.188
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 24
+          },
+          {
+            "file": "assets/cast/noi_com.png",
+            "at": [
+              0.73,
+              0.208
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 24,
+            "path": [
+              [
+                30,
+                0.73,
+                -0.05
+              ],
+              [
+                36,
+                0.73,
+                0.208
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 30
+          },
+          {
+            "file": "assets/cast/bong.png",
+            "at": [
+              0.87,
+              0.19799999999999998
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 25,
+            "path": [
+              [
+                37,
+                0.87,
+                -0.05
+              ],
+              [
+                43,
+                0.87,
+                0.19799999999999998
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 37
+          },
+          {
+            "file": "assets/cast/mu.png",
+            "at": [
+              0.68,
+              0.33799999999999997
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 26,
+            "path": [
+              [
+                43,
+                0.68,
+                -0.05
+              ],
+              [
+                49,
+                0.68,
+                0.33799999999999997
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 43
+          },
+          {
+            "file": "assets/cast/coc.png",
+            "at": [
+              0.83,
+              0.448
+            ],
+            "h": 0.0676,
+            "bob": "none",
+            "shadow": false,
+            "z": 27,
+            "path": [
+              [
+                49,
+                0.83,
+                -0.05
+              ],
+              [
+                55,
+                0.83,
+                0.448
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 49
+          },
+          {
+            "file": "assets/cast/dong_ho.png",
+            "at": [
+              0.9,
+              0.548
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 28,
+            "path": [
+              [
+                56,
+                0.9,
+                -0.05
+              ],
+              [
+                62,
+                0.9,
+                0.548
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 56
+          },
+          {
+            "file": "assets/cast/ban_chai.png",
+            "at": [
+              0.64,
+              0.488
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 29,
+            "path": [
+              [
+                62,
+                0.64,
+                -0.05
+              ],
+              [
+                68,
+                0.64,
+                0.488
+              ]
+            ],
+            "enter": "none",
+            "enter_at": 62
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "trail",
+              "pts": [
+                [
+                  0.53,
+                  0.63
+                ],
+                [
+                  0.11,
+                  0.49
+                ],
+                [
+                  0.27,
+                  0.27
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.73,
+                  0.22
+                ],
+                [
+                  0.87,
+                  0.21
+                ],
+                [
+                  0.68,
+                  0.35
+                ],
+                [
+                  0.83,
+                  0.46
+                ],
+                [
+                  0.9,
+                  0.56
+                ],
+                [
+                  0.64,
+                  0.5
+                ]
+              ],
+              "w": 0.011,
+              "z": 5,
+              "run": [
+                [
+                  11,
+                  0
+                ],
+                [
+                  17,
+                  1
+                ],
+                [
+                  24,
+                  2
+                ],
+                [
+                  30,
+                  3
+                ],
+                [
+                  36,
+                  4
+                ],
+                [
+                  43,
+                  5
+                ],
+                [
+                  49,
+                  6
+                ],
+                [
+                  55,
+                  7
+                ],
+                [
+                  62,
+                  8
+                ],
+                [
+                  68,
+                  9
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 11,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 17,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 24,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 30,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 36,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 43,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 49,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 55,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 62,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 68,
+            "gain_db": -15
+          }
+        ],
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.42
+          ],
+          [
+            71,
+            1.05,
+            0.5,
+            0.42
+          ]
+        ]
+      },
+      "voice_text": "Nghe đến món nào, cậu tưởng tượng đặt ngay món đó vào chỗ kế tiếp.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high three-quarter top-down angle, isometric cutaway. A cozy small Vietnamese family apartment seen as an isometric cutaway dollhouse with the roof and the two front walls removed, like a colorful 3D video-game level map. Inside, clearly separated, each piece with open floor space next to it: an entrance with a closed front door that has a big round door handle; a living room with a small sofa and a TV on a low cabinet (the TV screen is dark and blank); a bedroom with a bed, a pillow and a folded blanket; a study desk with a chair; a wardrobe; a window with curtains; a small bathroom with a washbasin; a kitchen with a fridge and a stove; a small dining table. The whole apartment fits inside the upper 70% of the frame with a small margin on every side; the lowest 28% of the frame is a plain soft warm-beige floor with nothing on it. Warm cozy evening lamps, clean and readable like a board-game map. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_so_do_nha.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P02 · Nghe món nào, món đó rơi đúng vào chỗ kế tiếp trên đường đi (1 cửa → 2 ti vi → 3 giường → …); nét vàng nối dài theo từng món"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Lần hai",
+      "script_ref": "B06",
+      "start_frame": 712,
+      "duration_frames": 18,
+      "start_sec": 23.733,
+      "duration_sec": 0.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 10,
+        "layers": [
+          {
+            "file": "assets/cast/be_nham_mat.png",
+            "at": [
+              0.5,
+              0.96
+            ],
+            "h": 0.55,
+            "bob": "idle"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 60,
+            "at": [
+              0.5,
+              0.5
+            ],
+            "color": "#FFE9A8"
+          }
+        ]
+      },
+      "voice_text": "Rồi nhắm mắt,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. A cozy Vietnamese kid bedroom in the evening: a single bed against the back wall with a fluffy pillow and a colorful patterned blanket neatly folded at the foot, completely empty and ready for characters to sit on it later; a small study desk with a lamp glowing warm, a few books, a window with light curtains showing a deep-blue night sky and a crescent moon, a small rug on the wooden floor. The floor in front of the bed is open and empty. Warm lamp light against cool blue night, calm and cozy. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_phong_ngu_toi.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "riser_soft",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P07 · Cận cậu bé nhắm mắt, ngón tay chạm thái dương — cắt chớp 0,6 giây có chủ đích (nhắm mắt → vào trong đầu)"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Lần hai",
+      "script_ref": "B06",
+      "start_frame": 730,
+      "duration_frames": 62,
+      "start_sec": 24.333,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "layers": [
+          {
+            "file": "assets/cast/dep.png",
+            "at": [
+              0.53,
+              0.618
+            ],
+            "h": 0.0617,
+            "bob": "none",
+            "shadow": false,
+            "z": 20,
+            "scale": [
+              [
+                -2,
+                1
+              ],
+              [
+                1,
+                1.45
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/o.png",
+            "at": [
+              0.11,
+              0.478
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 21,
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                1.45
+              ],
+              [
+                9,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/goi.png",
+            "at": [
+              0.27,
+              0.258
+            ],
+            "h": 0.0537,
+            "bob": "none",
+            "shadow": false,
+            "z": 22,
+            "scale": [
+              [
+                3,
+                1
+              ],
+              [
+                6,
+                1.45
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tao.png",
+            "at": [
+              0.52,
+              0.188
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 23,
+            "scale": [
+              [
+                5,
+                1
+              ],
+              [
+                8,
+                1.45
+              ],
+              [
+                14,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/noi_com.png",
+            "at": [
+              0.73,
+              0.208
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 24,
+            "scale": [
+              [
+                8,
+                1
+              ],
+              [
+                11,
+                1.45
+              ],
+              [
+                17,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/bong.png",
+            "at": [
+              0.87,
+              0.19799999999999998
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 25,
+            "scale": [
+              [
+                10,
+                1
+              ],
+              [
+                13,
+                1.45
+              ],
+              [
+                19,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/mu.png",
+            "at": [
+              0.68,
+              0.33799999999999997
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 26,
+            "scale": [
+              [
+                13,
+                1
+              ],
+              [
+                16,
+                1.45
+              ],
+              [
+                22,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/coc.png",
+            "at": [
+              0.83,
+              0.448
+            ],
+            "h": 0.0676,
+            "bob": "none",
+            "shadow": false,
+            "z": 27,
+            "scale": [
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                1.45
+              ],
+              [
+                24,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/dong_ho.png",
+            "at": [
+              0.9,
+              0.548
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 28,
+            "scale": [
+              [
+                18,
+                1
+              ],
+              [
+                21,
+                1.45
+              ],
+              [
+                27,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ban_chai.png",
+            "at": [
+              0.64,
+              0.488
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 29,
+            "scale": [
+              [
+                20,
+                1
+              ],
+              [
+                23,
+                1.45
+              ],
+              [
+                29,
+                1
+              ]
+            ]
+          }
+        ],
+        "math": {
+          "dim": 0.3,
+          "items": [
+            {
+              "type": "trail",
+              "pts": [
+                [
+                  0.53,
+                  0.63
+                ],
+                [
+                  0.11,
+                  0.49
+                ],
+                [
+                  0.27,
+                  0.27
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.73,
+                  0.22
+                ],
+                [
+                  0.87,
+                  0.21
+                ],
+                [
+                  0.68,
+                  0.35
+                ],
+                [
+                  0.83,
+                  0.46
+                ],
+                [
+                  0.9,
+                  0.56
+                ],
+                [
+                  0.64,
+                  0.5
+                ]
+              ],
+              "w": 0.011,
+              "z": 5,
+              "run": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  9
+                ]
+              ],
+              "color": "#FFF3A0"
+            },
+            {
+              "type": "check",
+              "at": [
+                0.5750000000000001,
+                0.56
+              ],
+              "size": 0.06,
+              "from": 31,
+              "z": 60
+            },
+            {
+              "type": "check",
+              "at": [
+                0.155,
+                0.42
+              ],
+              "size": 0.06,
+              "from": 34,
+              "z": 61
+            },
+            {
+              "type": "check",
+              "at": [
+                0.315,
+                0.2
+              ],
+              "size": 0.06,
+              "from": 36,
+              "z": 62
+            },
+            {
+              "type": "check",
+              "at": [
+                0.5650000000000001,
+                0.13
+              ],
+              "size": 0.06,
+              "from": 39,
+              "z": 63
+            },
+            {
+              "type": "check",
+              "at": [
+                0.775,
+                0.15
+              ],
+              "size": 0.06,
+              "from": 41,
+              "z": 64
+            },
+            {
+              "type": "check",
+              "at": [
+                0.915,
+                0.13999999999999999
+              ],
+              "size": 0.06,
+              "from": 44,
+              "z": 65
+            },
+            {
+              "type": "check",
+              "at": [
+                0.7250000000000001,
+                0.27999999999999997
+              ],
+              "size": 0.06,
+              "from": 46,
+              "z": 66
+            },
+            {
+              "type": "check",
+              "at": [
+                0.875,
+                0.39
+              ],
+              "size": 0.06,
+              "from": 49,
+              "z": 67
+            },
+            {
+              "type": "check",
+              "at": [
+                0.9450000000000001,
+                0.49000000000000005
+              ],
+              "size": 0.06,
+              "from": 51,
+              "z": 68
+            },
+            {
+              "type": "check",
+              "at": [
+                0.685,
+                0.43
+              ],
+              "size": 0.06,
+              "from": 54,
+              "z": 69
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "10/10",
+                  "c": "#2FB86B"
+                }
+              ],
+              "at": [
+                0.5,
+                0.45
+              ],
+              "size": 0.09,
+              "style": "card",
+              "from": 47,
+              "z": 80
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 31,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 34,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 36,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 39,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 41,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 44,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 46,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 49,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 51,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 54,
+            "gain_db": -15
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 47,
+            "gain_db": -8
+          }
+        ],
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.42
+          ],
+          [
+            62,
+            1.05,
+            0.5,
+            0.42
+          ]
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "đi lại đường ấy trong đầu, cậu đọc đúng thứ tự cả mười.",
+      "on_screen_text": "10/10",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high three-quarter top-down angle, isometric cutaway. A cozy small Vietnamese family apartment seen as an isometric cutaway dollhouse with the roof and the two front walls removed, like a colorful 3D video-game level map. Inside, clearly separated, each piece with open floor space next to it: an entrance with a closed front door that has a big round door handle; a living room with a small sofa and a TV on a low cabinet (the TV screen is dark and blank); a bedroom with a bed, a pillow and a folded blanket; a study desk with a chair; a wardrobe; a window with curtains; a small bathroom with a washbasin; a kitchen with a fridge and a stove; a small dining table. The whole apartment fits inside the upper 70% of the frame with a small margin on every side; the lowest 28% of the frame is a plain soft warm-beige floor with nothing on it. Warm cozy evening lamps, clean and readable like a board-game map. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_so_do_nha.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 1,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P02 · \"Đi lại đường ấy trong đầu\": sơ đồ tối đi, chấm sáng chạy lại từ cửa qua 10 chỗ, món nào được đi qua thì phóng to lên. \"Cậu đọc đúng thứ tự\": đọc tới đâu, món đó có dấu ✓ xanh tới đó; đúng chữ \"cả mười\" bật thẻ 10/10"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Thắng",
+      "script_ref": "B07",
+      "start_frame": 792,
+      "duration_frames": 46,
+      "start_sec": 26.4,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "math": {
+          "items": [
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "10/10",
+                  "c": "#2FB86B"
+                }
+              ],
+              "at": [
+                0.5,
+                0.22
+              ],
+              "size": 0.07,
+              "style": "card",
+              "from": -20,
+              "until": 24
+            }
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/bo_vui.png",
+            "at": [
+              0.16,
+              0.7
+            ],
+            "h": 0.3,
+            "bob": "idle",
+            "z": 11
+          },
+          {
+            "file": "assets/cast/be_dap_xe.png",
+            "path": [
+              [
+                0,
+                0.3,
+                0.9
+              ],
+              [
+                46,
+                0.78,
+                0.9
+              ]
+            ],
+            "h": 0.34,
+            "bob": "run",
+            "z": 20
+          }
+        ],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 46,
+            "at": [
+              0.55,
+              0.6
+            ],
+            "color": "#FFE9A8"
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "reo_mung",
+            "offset_frames": 0,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "Chiếc xe đạp là của cậu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ của ep33 — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot, slightly high angle. A cozy modern Vietnamese apartment living room on a sunny lazy Sunday morning: a big soft mustard-yellow sofa in the center with two plump cushions, completely empty and ready for a character to lie on it later; a small round wooden coffee table with a glass of iced tea, a potted monstera plant, warm golden sunlight streaming through a window with light curtains, a few soft toys. Cheerful and relaxed. No calendar, no screens with content, no posters, no writing anywhere. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no hieroglyphs, no symbols, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_phong_khach_chu_nhat.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại nền ep33)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "tada",
+        "offset_frames": 6,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Cậu bé đạp chiếc xe đạp đỏ băng qua phòng khách, một tay giơ cao reo; bố vỗ tay phía sau; thẻ 10/10 còn ở trên 0,8 giây đầu"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Kết",
+      "script_ref": "B08",
+      "start_frame": 838,
+      "duration_frames": 31,
+      "start_sec": 27.933,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "items": [
+            {
+              "type": "trail",
+              "pts": [
+                [
+                  0.53,
+                  0.63
+                ],
+                [
+                  0.11,
+                  0.49
+                ],
+                [
+                  0.27,
+                  0.27
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.73,
+                  0.22
+                ],
+                [
+                  0.87,
+                  0.21
+                ],
+                [
+                  0.68,
+                  0.35
+                ],
+                [
+                  0.83,
+                  0.46
+                ],
+                [
+                  0.9,
+                  0.56
+                ],
+                [
+                  0.64,
+                  0.5
+                ]
+              ],
+              "w": 0.011,
+              "z": 5
+            },
+            {
+              "type": "label",
+              "text": "CUNG ĐIỆN TRÍ NHỚ",
+              "at": [
+                0.5,
+                0.1
+              ],
+              "size": 0.042,
+              "color": "#3A2414",
+              "bg": "#FFD54A",
+              "from": 1
+            }
+          ]
+        },
+        "cam": [
+          [
+            0,
+            1.05,
+            0.5,
+            0.42
+          ],
+          [
+            31,
+            1,
+            0.5,
+            0.42
+          ]
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Cung điện trí nhớ:",
+      "on_screen_text": "CUNG ĐIỆN TRÍ NHỚ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high three-quarter top-down angle, isometric cutaway. A cozy small Vietnamese family apartment seen as an isometric cutaway dollhouse with the roof and the two front walls removed, like a colorful 3D video-game level map. Inside, clearly separated, each piece with open floor space next to it: an entrance with a closed front door that has a big round door handle; a living room with a small sofa and a TV on a low cabinet (the TV screen is dark and blank); a bedroom with a bed, a pillow and a folded blanket; a study desk with a chair; a wardrobe; a window with curtains; a small bathroom with a washbasin; a kitchen with a fridge and a stove; a small dining table. The whole apartment fits inside the upper 70% of the frame with a small margin on every side; the lowest 28% of the frame is a plain soft warm-beige floor with nothing on it. Warm cozy evening lamps, clean and readable like a board-game map. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_so_do_nha.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "memory_chime",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P02 · Toàn cảnh sơ đồ nhà với đường đi 10 chỗ; chữ lớn CUNG ĐIỆN TRÍ NHỚ"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Kết",
+      "script_ref": "B08",
+      "start_frame": 869,
+      "duration_frames": 88,
+      "start_sec": 28.967,
+      "duration_sec": 2.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trung.png",
+            "at": [
+              0.53,
+              0.618
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 20,
+            "enter": "pop",
+            "enter_at": 13,
+            "scale": [
+              [
+                58,
+                1
+              ],
+              [
+                61,
+                1.4
+              ],
+              [
+                67,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/nuoc_mam.png",
+            "at": [
+              0.11,
+              0.478
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 21,
+            "enter": "pop",
+            "enter_at": 16,
+            "scale": [
+              [
+                61,
+                1
+              ],
+              [
+                64,
+                1.4
+              ],
+              [
+                70,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/chuoi.png",
+            "at": [
+              0.27,
+              0.258
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 22,
+            "enter": "pop",
+            "enter_at": 20,
+            "scale": [
+              [
+                63,
+                1
+              ],
+              [
+                66,
+                1.4
+              ],
+              [
+                72,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/banh_mi.png",
+            "at": [
+              0.52,
+              0.188
+            ],
+            "h": 0.0459,
+            "bob": "none",
+            "shadow": false,
+            "z": 23,
+            "enter": "pop",
+            "enter_at": 23,
+            "scale": [
+              [
+                66,
+                1
+              ],
+              [
+                69,
+                1.4
+              ],
+              [
+                75,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/xa_phong.png",
+            "at": [
+              0.73,
+              0.208
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 24,
+            "enter": "pop",
+            "enter_at": 27,
+            "scale": [
+              [
+                69,
+                1
+              ],
+              [
+                72,
+                1.4
+              ],
+              [
+                78,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/but.png",
+            "at": [
+              0.87,
+              0.19799999999999998
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 25,
+            "enter": "pop",
+            "enter_at": 30,
+            "scale": [
+              [
+                71,
+                1
+              ],
+              [
+                74,
+                1.4
+              ],
+              [
+                80,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/keo.png",
+            "at": [
+              0.68,
+              0.33799999999999997
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 26,
+            "enter": "pop",
+            "enter_at": 34,
+            "scale": [
+              [
+                74,
+                1
+              ],
+              [
+                77,
+                1.4
+              ],
+              [
+                83,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/sua.png",
+            "at": [
+              0.83,
+              0.448
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 27,
+            "enter": "pop",
+            "enter_at": 37,
+            "scale": [
+              [
+                77,
+                1
+              ],
+              [
+                80,
+                1.4
+              ],
+              [
+                86,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/choi.png",
+            "at": [
+              0.9,
+              0.548
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": 28,
+            "enter": "pop",
+            "enter_at": 41,
+            "scale": [
+              [
+                79,
+                1
+              ],
+              [
+                82,
+                1.4
+              ],
+              [
+                88,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/den_pin.png",
+            "at": [
+              0.64,
+              0.488
+            ],
+            "h": 0.0391,
+            "bob": "none",
+            "shadow": false,
+            "z": 29,
+            "enter": "pop",
+            "enter_at": 44,
+            "scale": [
+              [
+                82,
+                1
+              ],
+              [
+                85,
+                1.4
+              ],
+              [
+                91,
+                1
+              ]
+            ]
+          }
+        ],
+        "math": {
+          "items": [
+            {
+              "type": "trail",
+              "pts": [
+                [
+                  0.53,
+                  0.63
+                ],
+                [
+                  0.11,
+                  0.49
+                ],
+                [
+                  0.27,
+                  0.27
+                ],
+                [
+                  0.52,
+                  0.2
+                ],
+                [
+                  0.73,
+                  0.22
+                ],
+                [
+                  0.87,
+                  0.21
+                ],
+                [
+                  0.68,
+                  0.35
+                ],
+                [
+                  0.83,
+                  0.46
+                ],
+                [
+                  0.9,
+                  0.56
+                ],
+                [
+                  0.64,
+                  0.5
+                ]
+              ],
+              "w": 0.011,
+              "z": 5,
+              "run": [
+                [
+                  61,
+                  0
+                ],
+                [
+                  85,
+                  9
+                ]
+              ],
+              "ghost": true
+            },
+            {
+              "type": "label",
+              "text": "CUNG ĐIỆN TRÍ NHỚ",
+              "at": [
+                0.5,
+                0.1
+              ],
+              "size": 0.042,
+              "color": "#3A2414",
+              "bg": "#FFD54A"
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 13,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 16,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 20,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 23,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 27,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 30,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 34,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 37,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 41,
+            "gain_db": -16
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 44,
+            "gain_db": -16
+          }
+        ],
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.42
+          ],
+          [
+            88,
+            1.05,
+            0.5,
+            0.42
+          ]
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "tưởng tượng đặt từng món dọc đường quen, rồi đi lại đường ấy trong đầu.",
+      "on_screen_text": "CUNG ĐIỆN TRÍ NHỚ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high three-quarter top-down angle, isometric cutaway. A cozy small Vietnamese family apartment seen as an isometric cutaway dollhouse with the roof and the two front walls removed, like a colorful 3D video-game level map. Inside, clearly separated, each piece with open floor space next to it: an entrance with a closed front door that has a big round door handle; a living room with a small sofa and a TV on a low cabinet (the TV screen is dark and blank); a bedroom with a bed, a pillow and a folded blanket; a study desk with a chair; a wardrobe; a window with curtains; a small bathroom with a washbasin; a kitchen with a fridge and a stove; a small dining table. The whole apartment fits inside the upper 70% of the frame with a small margin on every side; the lowest 28% of the frame is a plain soft warm-beige floor with nothing on it. Warm cozy evening lamps, clean and readable like a board-game map. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no human characters, no animals, no text, no letters, no numbers, no symbols, no screen content, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_so_do_nha.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, screen content, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "ding_soft",
+        "offset_frames": 61,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P02 · CÂU ĐÁNG KỂ LẠI: đúng \"đặt từng món\" 10 món lần một bật vào 10 chỗ theo thứ tự (trứng ở cửa, nước mắm ở ti vi, chuối ở giường…); đúng \"đi lại đường ấy\" nét vàng chạy lại từ cửa, món nào được đi qua thì phóng to; khung cuối đứng yên"
+    }
+  ]
+}

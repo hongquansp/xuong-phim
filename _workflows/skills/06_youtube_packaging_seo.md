@@ -51,9 +51,10 @@ Luật cho **mọi** tiêu đề:
 ## Bước 3 — 3 ý tưởng thumbnail
 
 Mỗi ý tưởng gồm:
-- **Chữ ≤ 5 từ** (lý tưởng 2–3) trong khối ```` ```yt-thumb-text ````, đọc được ở cỡ 168×94 px.
+- **Chữ ≤ 5 từ** (lý tưởng 2–3) trong khối ```` ```yt-thumb-text ````, đọc được ở cỡ 168×94 px. Muốn tự quyết chỗ ngắt dòng thì xuống dòng ngay trong khối (tối đa 3 dòng); dòng dài bị rớt thì giảm `--size`.
 - **Một chủ thể duy nhất** (khuôn mặt cảm xúc mạnh, vật thể lạ, hoặc kết quả trực quan), chiếm 40–60% khung.
 - **Bố cục:** chữ và chủ thể theo quy tắc 1/3; **tránh góc dưới phải** (nhãn thời lượng che); chừa lề an toàn.
+- **Shorts (`format: short`) — ảnh bìa KHỔ DỌC 1080×1920**, không phải 16:9: kệ Shorts cắt ảnh bìa thành ô dọc (~2:3, cắt giữa), ảnh ngang chỉ còn một dải giữa (lỗi ep10, ep13 — chủ kênh phát hiện 2026-12-07). Chữ căn giữa ở phần trên (khoảng 11–45% chiều cao), chủ thể ở nửa dưới; không đặt gì quan trọng ở 10% trên cùng và 10% dưới cùng. Phác thảo ASCII vẽ khung dọc; prompt nền ghi "vertical 9:16".
 - **Tương phản:** nền tối – chủ thể sáng (hoặc ngược lại), tối đa 3 màu chính; chữ có viền/bóng.
 - **Phác thảo ASCII** bố cục.
 - **Prompt Nano Banana 2** cho nền/chủ thể — **không có chữ** ("no text"); chữ tiếng Việt thêm sau bằng phần mềm thiết kế (AI vẽ chữ dễ sai dấu). Không dùng người thật nhận diện được, logo, thương hiệu.
@@ -98,6 +99,16 @@ Nếu chạy được lệnh: `node _workflows/bin/studio.mjs seo-check <thư_m�
 - [ ] 3–5 hashtag; tags ≤ 500 ký tự
 - [ ] Mục tuân thủ đã điền dựa trên dữ kiện
 - [ ] `gate_status: review`; không sửa file nào khác
+
+## Kênh không nói tiếng Việt (brief `language` ≠ `vi`, vd `en`)
+
+Ngôn ngữ: brief `language` → `project.json → channel.language` → `vi`. Mọi bước ở trên vẫn áp dụng, với các điểm thay/thêm sau:
+
+- **Mọi chữ khán giả thấy** viết bằng ngôn ngữ của kênh, như người bản xứ: tiêu đề, chữ thumbnail, mô tả, tags, hashtag, bình luận ghim, tiêu đề chương. Tiêu đề tiếng Anh: viết hoa kiểu tiêu đề hoặc kiểu câu, nhất quán cả kênh; không viết HOA toàn bộ.
+- **Từ khóa:** nghiên cứu theo cách người xem ngôn ngữ đó tìm (từ khóa trong file 01, mục B7). Tags dùng biến thể chính tả/số nhiều/cách gọi khác thay cho "biến thể không dấu".
+- **Thumbnail:** chữ do khuôn dựng vẽ bằng font chuẩn (không để AI vẽ chữ) — giữ nguyên luật này với mọi ngôn ngữ.
+- **"Dành cho trẻ em":** theo `channel.audience` của hồ sơ kênh; không rõ → ghi "chủ kênh xác nhận".
+- **Bản dịch cho chủ kênh duyệt** (khi `rules.md` của dự án yêu cầu duyệt bằng tiếng Việt): ngay **dưới** mỗi khối ```` ```yt-title ````, ```` ```yt-thumb-text ````, ```` ```yt-description ```` và ```` ```yt-tags ```` thêm một dòng `- Dịch: …` (mô tả dài: dịch từng đoạn, mỗi đoạn một dòng `- Dịch: …`). Dòng dịch nằm **ngoài** khối — không đặt chữ tiếng Việt vào trong khối `yt-…` (khối là phần chép lên YouTube và được `seo-check` đếm ký tự). Bình luận ghim kèm dịch ngay sau. Phần phân tích (định vị, rủi ro, lý do đề xuất, tuân thủ) viết tiếng Việt.
 
 ## Bàn giao
 

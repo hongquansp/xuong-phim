@@ -12,6 +12,7 @@
   "capabilities": {
     "van_ban": { "name": "Viết, biên tập văn bản" },
     "viet_dai_vi": { "name": "Viết dài tiếng Việt tự nhiên, giàu cảm xúc" },
+    "viet_dai_en": { "name": "Viết dài tiếng Anh tự nhiên như người bản xứ" },
     "doc_dai": { "name": "Đọc tài liệu dài, đối chiếu chi tiết" },
     "tim_web": { "name": "Tìm kiếm web" },
     "dan_nguon": { "name": "Dẫn nguồn kiểm chứng được" },
@@ -31,7 +32,7 @@
   "roles": {
     "phan_tich_mau": { "name": "Bóc DNA video mẫu", "kind": "ai", "skill": "01_clone_dna_extractor", "command": "/analyze-sample", "requires": ["xem_video", "doc_dai", "theo_schema"], "output": "01_research_or_dna.md + templates_dna/dna_*.json" },
     "nghien_cuu": { "name": "Nghiên cứu & kiểm chứng số liệu", "kind": "ai", "skill": "02_deep_topic_research", "command": "/research", "requires": ["tim_web", "dan_nguon", "doc_dai"], "output": "01_research_or_dna.md" },
-    "bien_kich": { "name": "Viết kịch bản thu âm", "kind": "ai", "skill": "03_viral_scriptwriter", "command": "/make-script", "requires": ["viet_dai_vi", "doc_dai"], "output": "02_script_voice.md" },
+    "bien_kich": { "name": "Viết kịch bản thu âm", "kind": "ai", "skill": "03_viral_scriptwriter", "command": "/make-script", "requires": ["viet_dai_vi", "doc_dai"], "requires_by_language": { "en": ["viet_dai_en", "doc_dai"] }, "output": "02_script_voice.md" },
     "soat_kich_ban": { "name": "Soát kịch bản trước G2", "kind": "ai", "skill": null, "command": "/make-script", "requires": ["doc_dai", "van_ban"], "review_of": "bien_kich", "output": "02_script_review.md", "note": "Đối chiếu số liệu với hồ sơ nghiên cứu, kế hoạch 3 giây đầu (Shorts), trùng lời video mẫu (chế độ A). Chỉ ghi nhận xét — không sửa kịch bản, không duyệt." },
     "dung_storyboard": { "name": "Đóng khung storyboard", "kind": "ai", "skill": "04_storyboard_architect", "command": "/build-storyboard", "requires": ["thao_tac_file", "theo_schema"], "output": "03_storyboard.json" },
     "prompt_hinh": { "name": "Tối ưu prompt ảnh / video", "kind": "ai", "skill": "04_storyboard_architect", "command": "/build-storyboard", "requires": ["van_ban"], "output": "03_prompt_patch.json" },

@@ -1,5 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Img, OffthreadVideo, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {tr} from '../lib/i18n';
 import {cameraTransform} from '../lib/motion';
 import {theme, unit} from '../lib/theme';
 import type {Scene, Storyboard} from '../lib/types';
@@ -45,8 +46,12 @@ export const Placeholder: React.FC<{scene: Scene; sb: Storyboard}> = ({scene, sb
 /** Ảnh/video nền của cảnh + chuyển động camera; thiếu file → Placeholder (hoặc nền gradient nếu cảnh chữ thuần) */
 export const Media: React.FC<{scene: Scene; sb: Storyboard; dim?: number; file?: string | null}> = ({scene, sb, dim = 0, file}) => {
   const f = useCurrentFrame();
-  const path = file === undefined ? scene.asset.file : file;
-  const transform = cameraTransform(scene.camera_motion, f, scene.duration_frames, scene.scene_id);
+  // template_props.still_file: ảnh khung đầu của clip Veo — dùng thay khi clip (asset.file) chưa có; ảnh tĩnh thì luôn có chuyển động
+  const still = typeof scene.template_props?.still_file === 'string' ? (scene.template_props.still_file as string) : null;
+  const useStill = file === undefined && !isAvailable(sb, scene.asset.file) && isAvailable(sb, still);
+  const path = useStill ? still : file === undefined ? scene.asset.file : file;
+  const motion = useStill && scene.camera_motion === 'static' ? 'slow_zoom_in' : scene.camera_motion;
+  const transform = cameraTransform(motion, f, scene.duration_frames, scene.scene_id);
   let inner: React.ReactNode;
   if (isAvailable(sb, path)) {
     inner = /\.(mp4|mov|webm|mkv|m4v)$/i.test(path) ? (
@@ -106,7 +111,9 @@ export const KineticText: React.FC<{
     >
       {words.map((w, i) => {
         if (w === ' ') return <span key={i} style={{flexBasis: '100%', height: 0}} />;
-        const start = wordFrames?.[i] ?? i * stagger;
+        // thứ tự từ không tính dấu xuống dòng — để mốc từng từ của giọng không lệch sau chỗ ngắt dòng
+        const wi = words.slice(0, i).filter((x) => x !== ' ').length;
+        const start = wordFrames?.[wi] ?? wi * stagger;
         const s = spring({frame: f - start, fps, config: {damping: 14, stiffness: 180, mass: 0.6}});
         const clean = cleanWord(w);
         const isHl = clean !== '' && hl.some((h) => h.includes(clean));
@@ -135,7 +142,7 @@ export const SourceLine: React.FC<{text: string | null; sb: Storyboard}> = ({tex
   return (
     <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'flex-start', padding: `0 ${60 * u}px ${sb.format === 'short' ? 420 * u : 48 * u}px`}}>
       <div style={{fontFamily: theme.font, fontSize: (sb.format === 'short' ? 20 : 26) * u, color: theme.muted, background: 'rgba(0,0,0,0.45)', padding: `${4 * u}px ${12 * u}px`, borderRadius: 6 * u}}>
-        Nguồn: {text}
+        {tr(sb, 'source')}: {text}
       </div>
     </AbsoluteFill>
   );

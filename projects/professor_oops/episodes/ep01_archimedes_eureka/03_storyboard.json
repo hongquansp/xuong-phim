@@ -1,0 +1,1635 @@
+{
+ "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+ "schema_version": "1.0",
+ "episode_id": "ep01_archimedes_eureka",
+ "mode": "B_original",
+ "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+ "format": "short",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "theme": "keo_ngot",
+ "timing_source": "measured",
+ "audio": {
+  "voice_file": "assets/voice/voice_full.wav",
+  "voice_frames": 1775,
+  "total_frames": 1775,
+  "total_duration_sec": 59.167,
+  "music_file": "assets/music/bed.mp3",
+  "lufs_target": -14
+ },
+ "gate": {
+  "gate": "G3",
+  "status": "approved",
+  "approved_by": "Chủ kênh",
+  "approved_at": "2026-12-06",
+  "notes": "Claude dựng (skill 04, 2026-12-06) sau G2. Chủ kênh ủy quyền trước làm tiếp đến bản master (lời kèm /approve G2: \"uỷ quyền bạn tự duyệt luôn G3 4 5 đến khi ra bản master nhé\") — G3 vẫn chờ chủ kênh duyệt gộp. 25 cảnh (TB 2,37 s), 59,17 s, timing measured (ElevenLabs eleven_v4, 4 vai). Hook 0–3 s (luật Short mục 1.6): cụm \"I just cannonballed into Archimedes' bath.\" từ khung 0 đến khung 82 = 0–2,733 s — measured, mốc từng từ (alignment ElevenLabs trong audio_timing.json); câu hook chính cũ đo 3,8 s nên đã đổi sang hook dự phòng 1 theo điều kiện trong bản G2. Khung 0: thầy lơ lửng ôm gối trên bồn tắm (anim_scene), nhãn nhỏ SYRACUSE, 250 BC + phụ đề từng cụm, không headline. Khuôn: 22 anim_scene (nền không nhân vật + lớp tách nền; 10 tư thế lấy từ thư viện, 6 tư thế mới + 6 đồ vật ở 03_cast_prompts.md), 1 split_compare [F9], 1 stat_callout +25% [F10], 1 broll_fullscreen (cuộn giấy La Mã [F3]). Cần vẽ: 3 nền (N01 nhà tắm, N02 hai chậu, N04 cuộn giấy) + 3 tờ tách lớp (P01 đồ vật, C01 Archimedes + vua Hiero, C02 thầy) = 6 lượt vẽ. Bỏ Bước 8 (agy tối ưu prompt): prompt chép nguyên văn khối của kinh thánh nhân vật bản 3 — viết lại dễ trôi phong cách. Cảnh báo giữ lại: anim_scene liền nhau (luật kênh: cảnh có bộ ba = anim_scene; đổi nền/cỡ cảnh/chuyển động máy giữa các cảnh) · cảnh cuối không phải outro_cta (rules.md mục 4 nhịp 8: cắt ngay ở punchline). Toạ độ nhân vật/đồ vật là tạm, chỉnh sau khi có ảnh. Shorts không hiện chapters. — Cập nhật 2026-12-06 (bản nháp v2→v3, gate vẫn review): sửa 8 lỗi Antigravity xem/nghe kiểm v1: (1) đèn Clicker đỏ từ S008 khung 20 đến hết S015, xanh lại từ S023 khung 8 (3 bản tư thế *_do.png do Claude đổi sắc đèn ăng-ten từ ảnh thư viện, không vẽ mới); (2) Archimedes lùi vào trong (S005 x 0,70; S013 0,68; S014 0,66→0,69), S013–S014 cùng chiều; (3) S015 đi bằng oops_hoang_do, vương miện + thỏi vàng chồng trên tay trái, khung 47 tung lên, khung 50 đổi sang oops_truot; (4) S023 Archimedes nhỏ dần trong cửa vòm (scale 1→0,55); (5) S007 vỏ chuối nằm sẵn trên sàn; (7) phụ đề S025 y 0,27 + thầy h 0,54, S012 y 0,33, bỏ chớp trắng S002; (8) vũng nước S024. Kiểm lại v2: 6/7 điểm ĐẠT; 3 lỗi mới được nêu — 2 lỗi ở S015 (đèn xanh, dư vương miện) không có trong ảnh kiểm từng khung (oops_truot không cầm máy, tay trống) mà do 2 khung đồ vật chồng lên mặt lúc đổi dáng → đã cho tung sớm 3 khung; nhãn Mia ở S019 không thấy trong ảnh kiểm (split_compare không hiện phụ đề/nhãn). Chưa làm (chủ kênh quyết): giọng Leo, hình cốc chia vạch B13, cây thước B16."
+ },
+ "scenes": [
+  {
+   "scene_id": "S001",
+   "chapter": "The Crown Problem",
+   "script_ref": "B01",
+   "start_frame": 0,
+   "duration_frames": 42,
+   "start_sec": 0,
+   "duration_sec": 1.4,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_nhay_bom.png",
+      "at": [
+       0.43,
+       0.4
+      ],
+      "h": 0.24,
+      "path": [
+       [
+        0,
+        0.43,
+        0.4
+       ],
+       [
+        36,
+        0.5,
+        0.645
+       ]
+      ],
+      "ease": "linear",
+      "rotate": [
+       [
+        0,
+        -8
+       ],
+       [
+        36,
+        12
+       ]
+      ],
+      "bob": "none",
+      "exit": "none",
+      "exit_at": 38,
+      "role": "Professor Oops",
+      "shadow": false,
+      "z": 2
+     },
+     {
+      "file": "assets/cast/nuoc_ban.png",
+      "at": [
+       0.5,
+       0.67
+      ],
+      "h": 0.3,
+      "shadow": false,
+      "enter": "pop",
+      "enter_at": 38,
+      "z": 3
+     },
+     {
+      "file": "assets/cast/archi_sung_so.png",
+      "at": [
+       0.86,
+       0.85
+      ],
+      "h": 0.44,
+      "role": "Archimedes",
+      "bob": "none"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "speed_lines",
+      "from": 0,
+      "dur": 36
+     },
+     {
+      "kind": "shake",
+      "from": 38,
+      "dur": 8
+     }
+    ]
+   },
+   "voice_text": "I just cannonballed",
+   "on_screen_text": "SYRACUSE, 250 BC",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": {
+    "name": "splash_big",
+    "offset_frames": 36,
+    "gain_db": -8
+   },
+   "transition_in": "cut",
+   "notes": "Hook khung 0: thầy đang lơ lửng ôm gối trên bồn tắm (hành động rõ khi tắt tiếng); rơi tõm ở khung ~38 (\"cannonballed\" dứt ở khung 38), nước bắn. Nhãn nhỏ \"SYRACUSE, 250 BC\" ở đỉnh khung + phụ đề từng cụm — không headline lớn (luật Short mục 1.4) · Kịch bản gợi ý: Nền: nhà tắm đá kiểu Hy Lạp, cột tròn, nắng ấm. Thầy lơ lửng tư thế nhảy bom nước (tư thế mới) rồi rơi tõm vào bồn; Archimedes quấn khăn tắm đứng cạnh bồn bị nước hắt vào mặt"
+  },
+  {
+   "scene_id": "S002",
+   "chapter": "The Crown Problem",
+   "script_ref": "B01",
+   "start_frame": 42,
+   "duration_frames": 47,
+   "start_sec": 1.4,
+   "duration_sec": 1.567,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/nuoc_ban.png",
+      "at": [
+       0.3,
+       0.8
+      ],
+      "h": 0.34,
+      "shadow": false,
+      "z": 3
+     },
+     {
+      "file": "assets/cast/archi_sung_so.png",
+      "at": [
+       0.64,
+       0.99
+      ],
+      "h": 0.58,
+      "role": "Archimedes",
+      "bob": "none"
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "into Archimedes' bath.",
+   "on_screen_text": "SYRACUSE, 250 BC",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận Archimedes (quấn khăn) ướt sũng, đứng sững — \"…into Archimedes' bath.\" · Kịch bản gợi ý: Nền: nhà tắm đá kiểu Hy Lạp, cột tròn, nắng ấm. Thầy lơ lửng tư thế nhảy bom nước (tư thế mới) rồi rơi tõm vào bồn; Archimedes quấn khăn tắm đứng cạnh bồn bị nước hắt vào mặt"
+  },
+  {
+   "scene_id": "S003",
+   "chapter": "The Crown Problem",
+   "script_ref": "B02",
+   "start_frame": 89,
+   "duration_frames": 97,
+   "start_sec": 2.967,
+   "duration_sec": 3.233,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/archi_cam_vuong_mien.png",
+      "at": [
+       0.64,
+       0.85
+      ],
+      "h": 0.44,
+      "role": "Archimedes"
+     },
+     {
+      "file": "assets/cast/hiero_chan_dung.png",
+      "at": [
+       0.25,
+       0.5
+      ],
+      "h": 0.22,
+      "card": true,
+      "enter": "pop",
+      "enter_at": 7,
+      "bob": "none"
+     }
+    ]
+   },
+   "voice_text": "The king thinks his gold crown has silver in it.",
+   "on_screen_text": "PURE GOLD?",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": {
+    "name": "pop",
+    "offset_frames": 7,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Archimedes giơ vương miện; khung tranh nhỏ vua Hiero cau mày bật ra đúng chữ \"king\" (khung 7) · Kịch bản gợi ý: Archimedes (quấn khăn, ướt sũng) giơ vương miện vàng lấp lánh; bên cạnh là khối vàng thỏi; ảnh nhỏ vua Hiero cau mày"
+  },
+  {
+   "scene_id": "S004",
+   "chapter": "The Crown Problem",
+   "script_ref": "B02",
+   "start_frame": 186,
+   "duration_frames": 53,
+   "start_sec": 6.2,
+   "duration_sec": 1.767,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/archi_cam_vuong_mien.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.58,
+      "role": "Archimedes"
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "And I can't damage it!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "\"And I can't damage it!\" — cận Archimedes, vương miện trong tay · Kịch bản gợi ý: Archimedes (quấn khăn, ướt sũng) giơ vương miện vàng lấp lánh; bên cạnh là khối vàng thỏi; ảnh nhỏ vua Hiero cau mày"
+  },
+  {
+   "scene_id": "S005",
+   "chapter": "The Crown Problem",
+   "script_ref": "B03",
+   "start_frame": 239,
+   "duration_frames": 80,
+   "start_sec": 7.967,
+   "duration_sec": 2.667,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.33,
+       0.85
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/archi_cam_vuong_mien.png",
+      "at": [
+       0.7,
+       0.85
+      ],
+      "h": 0.4,
+      "role": "Archimedes"
+     }
+    ]
+   },
+   "voice_text": "He needed this bath to solve it.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Đặt cược: thầy đứng cạnh bồn cười trừ, Archimedes bực bội phía sau · Kịch bản gợi ý: Thầy ngồi trong bồn ướt sũng, tóc lọn lò xo rũ xuống, cười trừ (`oops_cuoi_tru`)"
+  },
+  {
+   "scene_id": "S006",
+   "chapter": "The Crown Problem",
+   "script_ref": "B04",
+   "start_frame": 319,
+   "duration_frames": 88,
+   "start_sec": 10.633,
+   "duration_sec": 2.933,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/mia_to_bo.png",
+      "at": [
+       0.7,
+       0.84
+      ],
+      "h": 0.39,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.24,
+       0.85
+      ],
+      "h": 0.42
+     }
+    ]
+   },
+   "voice_text": "Great. You sank ancient science.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia tỉnh bơ ôm sổ (lối cửa phía sau bên phải), thầy cười trừ bên trái · Kịch bản gợi ý: Mia đứng ngoài cửa nhà tắm, tỉnh bơ ôm sổ (`mia_to_bo`)"
+  },
+  {
+   "scene_id": "S007",
+   "chapter": "The Crown Problem",
+   "script_ref": "B05",
+   "start_frame": 407,
+   "duration_frames": 55,
+   "start_sec": 13.567,
+   "duration_sec": 1.833,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/leo_nhai.png",
+      "at": [
+       0.46,
+       0.85
+      ],
+      "h": 0.33,
+      "role": "Leo"
+     },
+     {
+      "file": "assets/cast/mia_to_bo.png",
+      "at": [
+       0.78,
+       0.84
+      ],
+      "h": 0.39,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/vo_chuoi.png",
+      "at": [
+       0.3,
+       0.855
+      ],
+      "h": 0.06,
+      "shadow": false,
+      "rotate": 200,
+      "z": -1
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "Totally sunk!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Leo nhai đồ ăn, gật gù; vỏ chuối rơi xuống sàn (cài sẵn cho cú trượt ở B11) · Kịch bản gợi ý: Leo cạnh Mia, vừa nhai chuối vừa gật gù (`leo_nhai`); vỏ chuối rơi xuống sàn đá (để dành cho B11)"
+  },
+  {
+   "scene_id": "S008",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B06",
+   "start_frame": 462,
+   "duration_frames": 46,
+   "start_sec": 15.4,
+   "duration_sec": 1.533,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_bam_nut.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.58,
+      "role": "Professor Oops",
+      "exit": "none",
+      "exit_at": 20
+     },
+     {
+      "file": "assets/cast/oops_bam_nut_do.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.58,
+      "role": "Professor Oops",
+      "enter": "none",
+      "enter_at": 20
+     }
+    ],
+    "fx": [
+     {
+      "kind": "flash",
+      "from": 20,
+      "dur": 8,
+      "color": "#FF3B30"
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "My Clicker's red.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "alarm_beep",
+    "offset_frames": 18,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Cận thầy bấm máy Chrono-Clicker; chớp đỏ khi \"red\" · Kịch bản gợi ý: Cận máy Chrono-Clicker: đèn ăng-ten chuyển xanh sang đỏ, bốc khói; thầy hoảng (`oops_hoang`)"
+  },
+  {
+   "scene_id": "S009",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B06",
+   "start_frame": 508,
+   "duration_frames": 57,
+   "start_sec": 16.933,
+   "duration_sec": 1.9,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_hoang_do.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.58,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 16
+     },
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 59,
+      "color": "#FF3B30"
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "I'm breaking history!",
+   "on_screen_text": "HISTORY BREAKING",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "shake_light",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Bằng chứng giả: thầy hoảng giơ hai tay, tia đỏ sau lưng · Kịch bản gợi ý: Cận máy Chrono-Clicker: đèn ăng-ten chuyển xanh sang đỏ, bốc khói; thầy hoảng (`oops_hoang`)"
+  },
+  {
+   "scene_id": "S010",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B07",
+   "start_frame": 565,
+   "duration_frames": 73,
+   "start_sec": 18.833,
+   "duration_sec": 2.433,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_tu_tin_do.png",
+      "at": [
+       0.26,
+       0.85
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/can_dia.png",
+      "at": [
+       0.68,
+       0.855
+      ],
+      "h": 0.26,
+      "shadow": true,
+      "enter": "pop",
+      "enter_at": 48
+     }
+    ]
+   },
+   "voice_text": "Fix one: I weigh the crown",
+   "on_screen_text": "FIX 1",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_right",
+   "sfx_cue": {
+    "name": "pop",
+    "offset_frames": 48,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Thầy tự tin; cân đĩa bật ra khi nói \"weigh\" · Kịch bản gợi ý: Cân đĩa cổ: vương miện một bên, khối vàng một bên — cân thăng bằng tuyệt đối"
+  },
+  {
+   "scene_id": "S011",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B07",
+   "start_frame": 638,
+   "duration_frames": 52,
+   "start_sec": 21.267,
+   "duration_sec": 1.733,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/can_dia.png",
+      "at": [
+       0.5,
+       0.85
+      ],
+      "h": 0.42,
+      "shadow": true
+     }
+    ]
+   },
+   "voice_text": "against pure gold.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận cân đĩa: vương miện và thỏi vàng thăng bằng tuyệt đối — \"against pure gold.\" · Kịch bản gợi ý: Cân đĩa cổ: vương miện một bên, khối vàng một bên — cân thăng bằng tuyệt đối"
+  },
+  {
+   "scene_id": "S012",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B08",
+   "start_frame": 690,
+   "duration_frames": 70,
+   "start_sec": 23,
+   "duration_sec": 2.333,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.28,
+       0.84
+      ],
+      "h": 0.39,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/can_dia.png",
+      "at": [
+       0.7,
+       0.855
+      ],
+      "h": 0.26,
+      "shadow": true
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "Same weight. Useless.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia chỉ cái cân, mặt chán · Kịch bản gợi ý: Mia giơ tay chỉ cái cân, mặt chán (`mia_giang_giai`)"
+  },
+  {
+   "scene_id": "S013",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B09",
+   "start_frame": 760,
+   "duration_frames": 48,
+   "start_sec": 25.333,
+   "duration_sec": 1.6,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/leo_hao_hec.png",
+      "at": [
+       0.24,
+       0.85
+      ],
+      "h": 0.331,
+      "role": "Leo",
+      "path": [
+       [
+        0,
+        0.24,
+        0.85
+       ],
+       [
+        30,
+        0.34,
+        0.85
+       ]
+      ],
+      "bob": "run"
+     },
+     {
+      "file": "assets/cast/archi_cam_vuong_mien.png",
+      "at": [
+       0.68,
+       0.85
+      ],
+      "h": 0.44,
+      "role": "Archimedes"
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "Wait, let me bite it!",
+   "on_screen_text": "FIX 2",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Leo lao tới định cắn vương miện trong tay Archimedes (chữ FIX 2 giữ nhịp ba) · Kịch bản gợi ý: Leo há miệng định cắn vương miện (`leo_hao_hec`)"
+  },
+  {
+   "scene_id": "S014",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B10",
+   "start_frame": 808,
+   "duration_frames": 55,
+   "start_sec": 26.933,
+   "duration_sec": 1.833,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/archi_cam_vuong_mien.png",
+      "at": [
+       0.66,
+       0.85
+      ],
+      "h": 0.44,
+      "role": "Archimedes",
+      "path": [
+       [
+        0,
+        0.66,
+        0.85
+       ],
+       [
+        10,
+        0.69,
+        0.85
+       ]
+      ]
+     },
+     {
+      "file": "assets/cast/leo_giat_minh.png",
+      "at": [
+       0.32,
+       0.85
+      ],
+      "h": 0.386,
+      "role": "Leo"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 6
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "Don't bite the crown!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Archimedes giật vương miện ra xa, Leo giật mình nhảy lên · Kịch bản gợi ý: Archimedes giật vội vương miện lại, Leo giật mình (`leo_giat_minh`)"
+  },
+  {
+   "scene_id": "S015",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B11",
+   "start_frame": 863,
+   "duration_frames": 85,
+   "start_sec": 28.767,
+   "duration_sec": 2.833,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/vo_chuoi.png",
+      "at": [
+       0.5,
+       0.855
+      ],
+      "h": 0.05,
+      "shadow": false,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/oops_hoang_do.png",
+      "at": [
+       0.3,
+       0.85
+      ],
+      "h": 0.46,
+      "role": "Professor Oops",
+      "path": [
+       [
+        0,
+        0.3,
+        0.85
+       ],
+       [
+        50,
+        0.5,
+        0.85
+       ]
+      ],
+      "bob": "walk",
+      "exit": "none",
+      "exit_at": 50
+     },
+     {
+      "file": "assets/cast/oops_truot.png",
+      "at": [
+       0.5,
+       0.85
+      ],
+      "h": 0.46,
+      "role": "Professor Oops",
+      "path": [
+       [
+        50,
+        0.5,
+        0.85
+       ],
+       [
+        70,
+        0.56,
+        0.83
+       ]
+      ],
+      "rotate": [
+       [
+        50,
+        0
+       ],
+       [
+        56,
+        -22
+       ],
+       [
+        70,
+        -30
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ],
+      "bob": "none",
+      "enter": "none",
+      "enter_at": 50
+     },
+     {
+      "file": "assets/cast/thoi_vang.png",
+      "at": [
+       0.117,
+       0.572
+      ],
+      "h": 0.05,
+      "shadow": false,
+      "path": [
+       [
+        0,
+        0.117,
+        0.572
+       ],
+       [
+        47,
+        0.31,
+        0.572
+       ],
+       [
+        51,
+        0.4,
+        0.41
+       ],
+       [
+        62,
+        0.55,
+        0.3
+       ],
+       [
+        84,
+        0.72,
+        0.12
+       ]
+      ],
+      "rotate": [
+       [
+        47,
+        0
+       ],
+       [
+        84,
+        140
+       ]
+      ],
+      "z": 3
+     },
+     {
+      "file": "assets/cast/vuong_mien.png",
+      "at": [
+       0.117,
+       0.527
+      ],
+      "h": 0.07,
+      "shadow": false,
+      "path": [
+       [
+        0,
+        0.117,
+        0.527
+       ],
+       [
+        47,
+        0.31,
+        0.527
+       ],
+       [
+        51,
+        0.3,
+        0.38
+       ],
+       [
+        62,
+        0.36,
+        0.26
+       ],
+       [
+        84,
+        0.34,
+        0.1
+       ]
+      ],
+      "rotate": [
+       [
+        47,
+        0
+       ],
+       [
+        84,
+        -160
+       ]
+      ],
+      "z": 4
+     }
+    ]
+   },
+   "voice_text": "Fix three: I slip on a banana",
+   "on_screen_text": "FIX 3",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_right",
+   "sfx_cue": {
+    "name": "slip_whoosh",
+    "offset_frames": 50,
+    "gain_db": -10
+   },
+   "transition_in": "cut",
+   "notes": "Thầy ôm vương miện + thỏi vàng bước đi, giẫm vỏ chuối (khung ~50 \"banana\") trượt ngửa, hai món bay vọt lên · Kịch bản gợi ý: Thầy ôm vương miện và khối vàng trèo ra khỏi bồn, trượt vỏ chuối của Leo; vương miện bay vào **một chậu nước đầy**, khối vàng bay vào **một chậu nước đầy khác** đặt cạnh bồn — cả hai chậu tràn nước ra sàn"
+  },
+  {
+   "scene_id": "S016",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B11",
+   "start_frame": 948,
+   "duration_frames": 41,
+   "start_sec": 31.6,
+   "duration_sec": 1.367,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/vuong_mien.png",
+      "at": [
+       0.26,
+       0.2
+      ],
+      "h": 0.08,
+      "shadow": false,
+      "path": [
+       [
+        0,
+        0.27,
+        -0.05
+       ],
+       [
+        14,
+        0.245,
+        0.585
+       ]
+      ],
+      "rotate": [
+       [
+        0,
+        -160
+       ],
+       [
+        14,
+        -10
+       ]
+      ],
+      "exit": "none",
+      "exit_at": 15
+     },
+     {
+      "file": "assets/cast/thoi_vang.png",
+      "at": [
+       0.74,
+       0.2
+      ],
+      "h": 0.06,
+      "shadow": false,
+      "path": [
+       [
+        4,
+        0.73,
+        -0.05
+       ],
+       [
+        20,
+        0.75,
+        0.585
+       ]
+      ],
+      "rotate": [
+       [
+        4,
+        140
+       ],
+       [
+        20,
+        10
+       ]
+      ],
+      "exit": "none",
+      "exit_at": 21
+     },
+     {
+      "file": "assets/cast/nuoc_ban.png",
+      "at": [
+       0.245,
+       0.6
+      ],
+      "h": 0.24,
+      "shadow": false,
+      "enter": "pop",
+      "enter_at": 15,
+      "z": 2
+     },
+     {
+      "file": "assets/cast/nuoc_ban.png",
+      "at": [
+       0.75,
+       0.6
+      ],
+      "h": 0.18,
+      "shadow": false,
+      "enter": "pop",
+      "enter_at": 21,
+      "z": 2,
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 15,
+      "dur": 8
+     }
+    ]
+   },
+   "voice_text": "and drop both.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Closer view inside the same sunny ancient Greek bathhouse: two identical round bronze basins standing side by side on short round stone stands on a warm beige tiled floor, each basin filled exactly to the brim with clear turquoise water, small calm ripples; the left basin is centered at about 26% of the frame width and the right basin at about 74%, both basin rims at about 60% of the frame height, a clear empty gap of floor between them in the middle; cream plastered stone wall behind with a round cream column at the far left edge and part of the big round stone bath tub rim visible in the far background; the floor in front of and between the basins is open and empty from about 66% to 92% of the frame height; warm afternoon sunlight. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_hai_chau.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "static",
+   "sfx_cue": {
+    "name": "splash_big",
+    "offset_frames": 14,
+    "gain_db": -9
+   },
+   "transition_in": "cut",
+   "notes": "Vương miện rơi vào chậu trái, thỏi vàng rơi vào chậu phải; cả hai chậu tràn — \"and drop both.\" · Kịch bản gợi ý: Thầy ôm vương miện và khối vàng trèo ra khỏi bồn, trượt vỏ chuối của Leo; vương miện bay vào **một chậu nước đầy**, khối vàng bay vào **một chậu nước đầy khác** đặt cạnh bồn — cả hai chậu tràn nước ra sàn"
+  },
+  {
+   "scene_id": "S017",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 989,
+   "duration_frames": 104,
+   "start_sec": 32.967,
+   "duration_sec": 3.467,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/vung_nuoc.png",
+      "at": [
+       0.245,
+       0.76
+      ],
+      "h": 0.08,
+      "shadow": false,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/vung_nuoc.png",
+      "at": [
+       0.75,
+       0.73
+      ],
+      "h": 0.045,
+      "shadow": false,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/archi_sung_so.png",
+      "at": [
+       0.5,
+       0.86
+      ],
+      "h": 0.38,
+      "role": "Archimedes"
+     }
+    ],
+    "subtitle_y": 0.33
+   },
+   "voice_text": "Wait. The crown spilled more water than the gold.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Closer view inside the same sunny ancient Greek bathhouse: two identical round bronze basins standing side by side on short round stone stands on a warm beige tiled floor, each basin filled exactly to the brim with clear turquoise water, small calm ripples; the left basin is centered at about 26% of the frame width and the right basin at about 74%, both basin rims at about 60% of the frame height, a clear empty gap of floor between them in the middle; cream plastered stone wall behind with a round cream column at the far left edge and part of the big round stone bath tub rim visible in the far background; the floor in front of and between the basins is open and empty from about 66% to 92% of the frame height; warm afternoon sunlight. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_hai_chau.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Hai vũng nước dưới hai chậu — vũng của vương miện (trái) to hơn rõ. Chênh lệch trên hình được phóng đại; thật ra rất nhỏ [F11] (Galileo chê ở B16) · Kịch bản gợi ý: Archimedes chỉ vào hai vũng nước dưới hai chậu, vũng của vương miện to hơn; mắt sáng rực, giơ hai tay (quấn khăn tắm)"
+  },
+  {
+   "scene_id": "S018",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 1093,
+   "duration_frames": 35,
+   "start_sec": 36.433,
+   "duration_sec": 1.167,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/archi_eureka.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.58,
+      "role": "Archimedes"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 35,
+      "color": "#FFD54A"
+     },
+     {
+      "kind": "flash",
+      "from": 0,
+      "dur": 6,
+      "color": "#FFF4D6"
+     }
+    ],
+    "subtitles": false
+   },
+   "voice_text": "Eureka!",
+   "on_screen_text": "EUREKA!",
+   "visual_asset_prompt": "Closer view inside the same sunny ancient Greek bathhouse: two identical round bronze basins standing side by side on short round stone stands on a warm beige tiled floor, each basin filled exactly to the brim with clear turquoise water, small calm ripples; the left basin is centered at about 26% of the frame width and the right basin at about 74%, both basin rims at about 60% of the frame height, a clear empty gap of floor between them in the middle; cream plastered stone wall behind with a round cream column at the far left edge and part of the big round stone bath tub rim visible in the far background; the floor in front of and between the basins is open and empty from about 66% to 92% of the frame height; warm afternoon sunlight. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_hai_chau.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "eureka_chime",
+    "offset_frames": 0,
+    "gain_db": -9
+   },
+   "transition_in": "cut",
+   "notes": "Cú lật: Archimedes giơ hai tay vỡ òa · Kịch bản gợi ý: Archimedes chỉ vào hai vũng nước dưới hai chậu, vũng của vương miện to hơn; mắt sáng rực, giơ hai tay (quấn khăn tắm)"
+  },
+  {
+   "scene_id": "S019",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B13",
+   "start_frame": 1128,
+   "duration_frames": 112,
+   "start_sec": 37.6,
+   "duration_sec": 3.733,
+   "template_type": "split_compare",
+   "template_props": {
+    "left": {
+     "title": "GOLD",
+     "items": [
+      "1 kg",
+      "≈ 52 ml"
+     ]
+    },
+    "right": {
+     "title": "SILVER",
+     "items": [
+      "1 kg",
+      "≈ 95 ml"
+     ]
+    },
+    "verdict": "Same weight, more space"
+   },
+   "voice_text": "Pound for pound, silver takes more space than gold.",
+   "on_screen_text": null,
+   "visual_asset_prompt": null,
+   "asset": {
+    "kind": "text_only",
+    "generator": "none",
+    "file": null,
+    "status": "todo",
+    "negative_prompt": null,
+    "aspect_ratio": "9:16",
+    "source_license": null
+   },
+   "camera_motion": "static",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "\"Pound for pound, silver takes more space than gold.\" Cùng 1 kg: vàng ròng ~51,8 ml, bạc ròng ~95,3 ml [F9] (khối lượng riêng [F8]) · Kịch bản gợi ý: Hình giải thích (không nhân vật): hai cốc nước chia vạch; khối vàng 1 kg đẩy nước lên 51,8 ml, vương miện 1 kg pha 30% bạc đẩy lên 64,8 ml; mũi tên chênh lệch"
+  },
+  {
+   "scene_id": "S020",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B13",
+   "start_frame": 1240,
+   "duration_frames": 99,
+   "start_sec": 41.333,
+   "duration_sec": 3.3,
+   "template_type": "stat_callout",
+   "template_props": {
+    "value": 25,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "MORE WATER",
+    "source": "1 kg crown, 30% silver: 64.8 ml vs 51.8 ml (gold 19.3, silver 10.5 g/cm³)",
+    "fact_id": "F10"
+   },
+   "voice_text": "Thirty percent silver means a quarter more water.",
+   "on_screen_text": null,
+   "visual_asset_prompt": null,
+   "asset": {
+    "kind": "text_only",
+    "generator": "none",
+    "file": null,
+    "status": "todo",
+    "negative_prompt": null,
+    "aspect_ratio": "9:16",
+    "source_license": null
+   },
+   "camera_motion": "static",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "\"Thirty percent silver means a quarter more water.\" [F10] — kịch bản ghi chữ \"+25% WATER\" · Kịch bản gợi ý: Hình giải thích (không nhân vật): hai cốc nước chia vạch; khối vàng 1 kg đẩy nước lên 51,8 ml, vương miện 1 kg pha 30% bạc đẩy lên 64,8 ml; mũi tên chênh lệch"
+  },
+  {
+   "scene_id": "S021",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1339,
+   "duration_frames": 76,
+   "start_sec": 44.633,
+   "duration_sec": 2.533,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.42,
+       0.85
+      ],
+      "h": 0.44,
+      "role": "Mia"
+     }
+    ]
+   },
+   "voice_text": "But Archimedes never wrote it down.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia giảng giải — \"But Archimedes never wrote it down.\" [F4] · Kịch bản gợi ý: Cuộn giấy da cổ mở ra, chữ Latin mờ (không đọc được), bóng dáng một người La Mã cầm bút lông; Mia nhướng mày"
+  },
+  {
+   "scene_id": "S022",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1415,
+   "duration_frames": 121,
+   "start_sec": 47.167,
+   "duration_sec": 4.033,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "caption_position": "top"
+   },
+   "voice_text": "A Roman did, almost two hundred years after he died.",
+   "on_screen_text": "~200 YEARS AFTER HIS DEATH",
+   "visual_asset_prompt": "Close-up of an ancient Roman writer's desk at night: a long papyrus scroll unrolled across a wooden desk, covered in faint, blurry, unreadable brown ink scribbles that look like handwriting but contain no legible letters, a bronze writing stylus and a small round inkpot beside it, a small clay oil lamp with a warm glowing flame, a tall white marble column and a deep red curtain softly blurred in the background; warm lamplight, cozy and mysterious. Empty of people. Keep the top 20% of the frame calm and darker for a text box. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, empty scene with no people and no animals, vertical 9:16 portrait. No text, no legible letters, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N04_cuon_giay.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, legible text, readable letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cuộn giấy của một người La Mã (Vitruvius, De Architectura, ~25–15 TCN, cách lúc Archimedes mất ~187–197 năm [F3]); không vẽ người, chữ trên giấy mờ không đọc được · Kịch bản gợi ý: Cuộn giấy da cổ mở ra, chữ Latin mờ (không đọc được), bóng dáng một người La Mã cầm bút lông; Mia nhướng mày"
+  },
+  {
+   "scene_id": "S023",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B15",
+   "start_frame": 1536,
+   "duration_frames": 97,
+   "start_sec": 51.2,
+   "duration_sec": 3.233,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/vung_nuoc.png",
+      "at": [
+       0.42,
+       0.875
+      ],
+      "h": 0.05,
+      "shadow": false,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/oops_tu_tin.png",
+      "at": [
+       0.36,
+       0.85
+      ],
+      "h": 0.46,
+      "role": "Professor Oops",
+      "enter": "none",
+      "enter_at": 8
+     },
+     {
+      "file": "assets/cast/archi_eureka.png",
+      "at": [
+       0.7,
+       0.565
+      ],
+      "h": 0.12,
+      "path": [
+       [
+        0,
+        0.7,
+        0.565
+       ],
+       [
+        70,
+        0.82,
+        0.535
+       ]
+      ],
+      "bob": "run",
+      "exit": "fade",
+      "exit_at": 66,
+      "z": -2,
+      "scale": [
+       [
+        0,
+        1
+       ],
+       [
+        70,
+        0.55
+       ]
+      ]
+     },
+     {
+      "file": "assets/cast/oops_tu_tin_do.png",
+      "at": [
+       0.36,
+       0.85
+      ],
+      "h": 0.46,
+      "role": "Professor Oops",
+      "exit": "none",
+      "exit_at": 8
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 8,
+      "dur": 30,
+      "color": "#7CFFB2"
+     }
+    ]
+   },
+   "voice_text": "So technically, that Eureka was mine.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Thầy chống nạnh nhận công, máy chuyển lại xanh (tia xanh); xa xa Archimedes quấn khăn chạy ra phố qua cửa vòm · Kịch bản gợi ý: Thầy đứng giữa vũng nước, chống nạnh giơ máy (`oops_tu_tin`), máy chuyển lại xanh; phía xa Archimedes quấn khăn chạy ra phố"
+  },
+  {
+   "scene_id": "S024",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B16",
+   "start_frame": 1633,
+   "duration_frames": 84,
+   "start_sec": 54.433,
+   "duration_sec": 2.8,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/vung_nuoc.png",
+      "at": [
+       0.32,
+       0.875
+      ],
+      "h": 0.05,
+      "shadow": false,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/oops_tu_tin.png",
+      "at": [
+       0.26,
+       0.85
+      ],
+      "h": 0.44
+     },
+     {
+      "file": "assets/cast/mia_om_dau.png",
+      "at": [
+       0.66,
+       0.84
+      ],
+      "h": 0.39,
+      "role": "Mia"
+     }
+    ]
+   },
+   "voice_text": "Galileo called that method crude.",
+   "on_screen_text": "GALILEO, 1586",
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia ôm trán [F6] · Kịch bản gợi ý: Mia ôm trán (`mia_om_dau`); cạnh đó cây thước nhỏ đặt sát mép chậu cho thấy chênh lệch chỉ một vạch mỏng"
+  },
+  {
+   "scene_id": "S025",
+   "chapter": "Eureka — and the Truth",
+   "script_ref": "B17",
+   "start_frame": 1717,
+   "duration_frames": 58,
+   "start_sec": 57.233,
+   "duration_sec": 1.933,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.46,
+       0.99
+      ],
+      "h": 0.54,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/mia_om_dau.png",
+      "at": [
+       0.84,
+       0.84
+      ],
+      "h": 0.38,
+      "role": "Mia"
+     }
+    ],
+    "subtitle_y": 0.27
+   },
+   "voice_text": "Galileo wasn't there!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Interior of a sunny ancient Greek bathhouse in Syracuse, seen straight on like a theatre stage: warm cream plastered stone walls, one round cream stone column at the far left edge and one at the far right edge, a wide arched doorway in the back wall on the right third showing a bright sunny street with a small white stone house and an olive tree far away; a large round stone bath tub with a thick rounded rim, filled with clear turquoise water, stands in the middle of the room — the tub spans from about 25% to 75% of the frame width, the top of its front rim is at about 62% of the frame height and its base at about 72%; two identical round bronze basins filled to the brim with water stand on a low stone ledge against the back wall on the left; a stone floor of large warm beige tiles, open and empty in front of the tub from about 72% to 92% of the frame height and also open on both sides of the tub; warm afternoon sunlight from a high window. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals (characters are added later as separate layers); keep the top 12% of the frame calm (plain wall); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals, vertical 9:16 portrait. No text, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_nha_tam.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Punchline — cắt ngay khi dứt câu, không màn hình outro · Kịch bản gợi ý: Thầy cười trừ gãi đầu (`oops_cuoi_tru`), cắt ngay — không màn hình outro"
+  }
+ ]
+}

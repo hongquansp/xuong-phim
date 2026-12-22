@@ -84,8 +84,9 @@ Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa c�
 | Liệt kê 3–5 mục | `list_reveal` |
 | Mốc thời gian, diễn biến | `timeline` |
 | Thao tác phần mềm, web | `screen_demo` |
-| Bắt đầu chương mới | `chapter_card` (1–2 s, trước cảnh đầu của chương) |
+| Bắt đầu chương mới | `chapter_card` (1–2 s, trước cảnh đầu của chương; video dài: nằm trong khoảng lặng do `audio_sync.py --chapter-gap` tạo, không đè lời đọc — skill 05) |
 | Cảnh cuối, màn hình kết thúc | `outro_cta` |
+| Phim hoạt hình (`format_id: phim_hoat_hinh`), **hoặc** dự án có luật nhân vật tách lớp trên nền vẽ riêng (`rules.md` của dự án — kiểu phim nào cũng vậy, kể cả Short): nhân vật nói thoại, đi/chạy, lớn lên, vung vũ khí | `anim_scene` — 1 ảnh nền **không nhân vật** + nhân vật tách lớp (`assets/cast/`, vẽ trên nền magenta `#FF00FF` rồi tách bằng `pipelines/cutout.py`); mỗi lớp ghi `role` đúng tên vai để nhún khi nói; chuyển động bằng `path`/`scale`/`rotate` (skill 05). Dự án có **thư viện tư thế dùng chung** (kinh thánh nhân vật, mục ảnh tham chiếu) → lớp nhân vật cố định lấy từ thư viện (chép vào `assets/cast/` của tập, giữ tên file), chỉ viết prompt tờ tư thế cho nhân vật/tư thế mới của tập. Cảnh đông người/toàn cảnh vẫn dùng `broll_fullscreen`; cảnh then chốt cần chuyển động thật dùng clip Veo (`ai_video`, `assets/broll/Vxx.mp4`) |
 | Diễn biến trận đánh, đường tiến quân, vây/chặn (lịch sử, quân sự) | `battle_map` — cần 1 ảnh bản đồ nền không mũi tên/không chữ (prompt: "bird’s-eye folk-print map… absolutely no arrows, no text") đặt vị trí các mốc địa lý theo % khung; vẽ xong thì đo tọa độ trên ảnh rồi điền `arrows`/`marks`/`places` (skill 05) |
 
 - Giữ tỉ lệ gần `template_type_mix` của DNA (nếu có).
@@ -95,7 +96,7 @@ Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa c�
 
 ## Bước 5 — Chữ, camera, chuyển cảnh, SFX
 
-- **`on_screen_text`:** từ cột Chữ trên màn hình, ≤ 7 từ; `null` nếu không có. Chữ luôn do Remotion vẽ — **không** để AI vẽ chữ vào ảnh.
+- **`on_screen_text`:** từ cột Chữ trên màn hình, ≤ 7 từ; `null` nếu không có. Chữ luôn do Remotion vẽ — **không** để AI vẽ chữ vào ảnh. Kênh không nói tiếng Việt (brief `language`): chữ trên hình, `caption`, `title`, nhãn bản đồ… viết bằng ngôn ngữ của kênh, lấy từ cột Chữ trên màn hình (không lấy phần "· Chữ:" của cột `Dịch tiếng Việt`).
 - **`camera_motion`:** ảnh tĩnh **luôn có chuyển động** (`slow_zoom_in/out`, `ken_burns`, `pan_*`, `parallax`); đổi hướng xen kẽ giữa các cảnh liền nhau; `punch_in` cho từ khóa nhấn mạnh; video AI thường `static` (chuyển động đã có trong clip).
 - **`transition_in`:** mặc định `cut` (≥ 80% số cảnh). Chuyển cảnh đặc biệt chỉ ở ranh giới chương hoặc khoảnh khắc cảm xúc; tối đa 1 chuyển cảnh không-cut trong 5 cảnh liền.
 - **`sfx_cue`:** `whoosh_*` cho chuyển cảnh không-cut, `pop_*` khi chữ/số hiện ra, `riser_*` trước tiết lộ, `impact_*` cho hook. `gain_db` ≤ -6 (dưới giọng đọc). Mật độ theo `audio.sfx_density` của DNA; mặc định ≤ 1 SFX / 10 giây ở thân bài.
@@ -105,6 +106,8 @@ Gộp: hai khối rất ngắn có thể dùng chung một cảnh — **xóa c�
 **Chọn `asset.kind`:**
 - `ai_image` + camera_motion: mặc định (rẻ, nhanh).
 - `ai_video` (Veo/Flow): chỉ khi **chuyển động là nội dung** (nước chảy, người đi, máy chạy) — tốn credit; mỗi clip ≤ 8 s.
+  - Clip do chủ kênh tạo (kiểu phim `phim_hoat_hinh`): `visual_asset_prompt` = prompt **chuyển động**; ghi thêm `template_props.still_file` (`assets/broll/Vxx_start.png`) + `still_prompt` = ảnh khung đầu Claude vẽ sau G3. Chưa có clip thì bản dựng dùng ảnh khung đầu (skill 05).
+- Prompt các tờ tư thế nhân vật tách lớp (mọi tập dùng `anim_scene`) viết ở `03_cast_prompts.md`, nộp cùng chốt G3: mỗi tờ ghi tên ảnh gốc, số tư thế (`cutout.py --split --parts N`) và tên file `assets/cast/*.png` từng tư thế theo thứ tự trái → phải. Lớp lấy từ thư viện tư thế của dự án ghi đường dẫn nguồn, không viết prompt.
 - `screen_capture` / `own_footage`: thao tác thật, sản phẩm thật — prompt là mô tả cần quay gì.
 - `stock`: cần ảnh/clip thực tế không nên giả lập — prompt là từ khóa tìm kiếm; bắt buộc ghi `source_license` trước render.
 - `text_only`: template chữ/đồ họa thuần (`stat_callout`, `list_reveal`…), `visual_asset_prompt: null`.

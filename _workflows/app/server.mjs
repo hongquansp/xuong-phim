@@ -509,15 +509,16 @@ async function connectSimple({ id, key }) {
   updateConnection({ id, enabled: true, default_model: c.default_model || pick.text, ...(c.capabilities?.includes('sinh_anh') ? { image_model: c.image_model || pick.image } : {}) });
   return { ok: true, message: `Đã kết nối · model ${c.default_model || pick.text}${pick.image && c.capabilities?.includes('sinh_anh') ? ` · ảnh ${c.image_model || pick.image}` : ''}` };
 }
-async function voices() {
+async function voices(lang) {
+  const LANG_HINT = lang === 'en' ? /american|british|english|australian|\ben\b/i : /viet/i;
   const key = V.getKey('ELEVENLABS_API_KEY') || (read(path.join(P.ROOT, '.env')).match(/^\s*ELEVENLABS_API_KEY\s*=\s*['"]?([^'"\s#]+)/m)?.[1] ?? null);
   if (!key) return { ok: false, need_key: true, voices: [] };
   try {
     const r = await fetch((process.env.STUDIO_API_BASE_ELEVENLABS || 'https://api.elevenlabs.io') + '/v1/voices', { headers: { 'xi-api-key': key } });
     if (!r.ok) return { ok: false, message: `ElevenLabs báo lỗi ${r.status}`, voices: [] };
     const j = await r.json();
-    // giọng riêng của tài khoản (nhân bản/thư viện) và giọng tiếng Việt lên đầu
-    const rank = (v) => (v.category && v.category !== 'premade' ? 0 : 2) + (/viet/i.test(JSON.stringify(v.labels ?? {}) + (v.name ?? '')) ? 0 : 1);
+    // giọng riêng của tài khoản (nhân bản/thư viện) và giọng đúng ngôn ngữ của kênh lên đầu
+    const rank = (v) => (v.category && v.category !== 'premade' ? 0 : 2) + (LANG_HINT.test(JSON.stringify(v.labels ?? {}) + (v.name ?? '')) ? 0 : 1);
     return { ok: true, voices: (j.voices ?? []).map((v) => ({ id: v.voice_id, name: v.name, preview: v.preview_url ?? null, category: v.category ?? null, labels: v.labels ?? {}, description: v.description ?? v.labels?.description ?? '' })).sort((a, b) => rank(a) - rank(b)) };
   } catch (e) { return { ok: false, message: e.message, voices: [] }; }
 }
@@ -532,9 +533,12 @@ function createChannel(b) {
   if (!formats.length) bad('Chọn ít nhất một kiểu video');
   const v = b.voice ?? {};
   const tts = v.mode !== 'human';
+  // Ngôn ngữ lời thoại/phụ đề/gói đăng của kênh (lib/lang.mjs) — tiếng Anh cho khán giả nước ngoài
+  const language = b.language === 'en' ? 'en' : 'vi';
+  const en = language === 'en';
   const answers = {
     name,
-    channel: { niche: String(b.niche ?? '').trim() || '[ĐIỀN]', language: 'vi', audience: String(b.audience ?? '').trim() || '[ĐIỀN]', tone: String(b.tone ?? '').trim() || '[ĐIỀN]', address: String(b.address ?? '').trim() || 'mình – bạn', cta: String(b.cta ?? '').trim() || 'Theo dõi kênh để xem tập tiếp theo', schedule: String(b.schedule ?? '').trim() || 'Linh hoạt — đăng khi video xong', youtube_url: null },
+    channel: { niche: String(b.niche ?? '').trim() || '[ĐIỀN]', language, audience: String(b.audience ?? '').trim() || '[ĐIỀN]', tone: String(b.tone ?? '').trim() || '[ĐIỀN]', address: String(b.address ?? '').trim() || (en ? 'I – you' : 'mình – bạn'), cta: String(b.cta ?? '').trim() || (en ? 'Follow for the next episode!' : 'Theo dõi kênh để xem tập tiếp theo'), schedule: String(b.schedule ?? '').trim() || 'Linh hoạt — đăng khi video xong', youtube_url: null },
     formats,
     style: { visual: String(b.visual ?? '').trim() || '[ĐIỀN]', style_anchor: String(b.style_anchor ?? '').trim() || null, style_anchor_ref: null, theme: wizardMeta().themes.some((t) => t.id === b.theme) ? String(b.theme) : 'default', reference_images: [] },
     characters: [],
@@ -543,10 +547,19 @@ function createChannel(b) {
   };
   if (tts && !answers.voice.voice_id) bad('Chọn một giọng đọc (hoặc chọn "Tôi tự thu âm")');
   createProject({ id, name, formats, answers });
+  if (en && b.translate !== false) addTranslateRule(id);
   const r = G.decideP0({ project: id, action: 'approve', confirm: true, note: 'Chủ kênh tạo kênh bằng trình hướng dẫn đơn giản và bấm "Tạo kênh" sau khi xem lại hồ sơ (ứng dụng Xưởng Phim).' });
   if (!r.ok) return { ok: true, id, p0: false, warning: r.error };
   try { P.setCurrentProject(id); } catch { /* bỏ qua */ }
   return { ok: true, id, p0: true };
+}
+// Chủ kênh chọn "kèm bản dịch tiếng Việt" khi tạo kênh tiếng Anh → ghi thành luật riêng của dự án (skill 03/06 đọc luật này)
+function addTranslateRule(id) {
+  const f = path.join(P.projectDir(id), P.loadProject(id).rules_file || 'rules.md');
+  const t = read(f);
+  if (!t || /Duyệt bằng tiếng Việt/.test(t)) return;
+  const rule = `## 5. Ngôn ngữ & bản duyệt\n\n- **Duyệt bằng tiếng Việt** (chủ kênh chọn khi tạo kênh bằng ứng dụng, ${today()}): video làm bằng tiếng Anh (\`project.json → channel.language: en\`). Mọi file chủ kênh cần duyệt — brief, kịch bản, gói đăng — có **bản dịch tiếng Việt đặt cạnh từng câu tiếng Anh**, để chủ kênh hiểu hết trước khi duyệt.\n`;
+  fs.writeFileSync(f, `${t.replace(/\s*$/, '')}\n\n${rule}`, 'utf8');
 }
 function openFolder({ ep, sub }) {
   const hit = P.resolveEpisode(ep);
@@ -641,7 +654,7 @@ const routes = {
   'GET /api/simple/project': (q) => simpleProject(q.get('id')),
   'GET /api/simple/episode': (q) => A.simpleState(q.get('ep')),
   'GET /api/simple/team': () => simpleTeam(),
-  'GET /api/simple/voices': () => voices(),
+  'GET /api/simple/voices': (q) => voices(q.get('lang')),
   'POST /api/simple/channel': (b) => createChannel(b),
   'POST /api/simple/idea': (b) => A.submitIdea(b, { createEpisode }),
   'POST /api/simple/approve_script': (b) => A.approveScript(b.ep),

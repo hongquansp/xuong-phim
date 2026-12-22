@@ -2,31 +2,31 @@
 ep_id: ep04_tay_son_than_toc
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-05T01:01+07:00
+updated: 2026-12-17T14:59+07:00
 ---
 
 # Số liệu sau đăng — ep04_tay_son_than_toc
 
 - Video: [Quang Trung đại phá quân Thanh: Sao lại ăn Tết trước?](https://www.youtube.com/shorts/tFbIzf2BrgY) · đăng 2026-11-30 18:48 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-05T01:01+07:00 (video 102,2 giờ tuổi) · Analytics tính trong 2026-11-30 → 2026-12-04
+- Lần lấy gần nhất: 2026-12-17T14:59+07:00 (video 404,2 giờ tuổi) · Analytics tính trong 2026-11-30 → 2026-12-16
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 2.235 |
-| Lượt xem (Analytics) | 1.589 |
-| Lượt xem có tương tác (engaged) | 741 |
-| Giờ xem | 10,8 |
-| Thời lượng xem TB | 46 giây / 62 giây |
-| % xem TB | 74,3% |
-| Like · bình luận · chia sẻ | 18 · 2 · 1 |
-| Sub tăng / giảm | +1 / −0 |
-| Ở lại xem (Studio, ghi tay) | — (API không có — chụp Studio rồi: yt_analytics.py stayed ep04_tay_son_than_toc <số>) |
+| Lượt xem (tức thời) | 2.318 |
+| Lượt xem (Analytics) | 2.279 |
+| Lượt xem có tương tác (engaged) | 1.071 |
+| Giờ xem | 18,2 |
+| Thời lượng xem TB | 51 giây / 62 giây |
+| % xem TB | 83,2% |
+| Like · bình luận · chia sẻ | 24 · 2 · 1 |
+| Sub tăng / giảm | +2 / −0 |
+| Ở lại xem (Studio, ghi tay) | 55,6% (2026-12-14T19:07+07:00) |
 
-**Giữ chân theo % thời lượng:** 0%: 146% · 10%: 113% · 25%: 80% · 50%: 70% · 75%: 62% · 95%: 53%
+**Giữ chân theo % thời lượng:** 0%: 156% · 10%: 120% · 25%: 89% · 50%: 79% · 75%: 72% · 95%: 62%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 1.521 · Tìm kiếm YouTube 36 · Trang YouTube khác 16 · Thông báo 6 · Trang kênh 3 · Bên ngoài 3 · Trực tiếp / không rõ 2 · Người đăng ký 2
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 2.150 · Tìm kiếm YouTube 80 · Trang YouTube khác 25 · Trang kênh 11 · Thông báo 6 · Bên ngoài 3 · Trực tiếp / không rõ 2 · Người đăng ký 2
 
 ## Lịch sử các lần lấy
 
@@ -42,3 +42,15 @@ updated: 2026-12-05T01:01+07:00
 | 2026-12-01T19:25+07:00 | 24,6 | 1.348 | 14 | — | — | — |
 | 2026-12-04T22:47+07:00 | 100,0 | 2.231 | 22 | 1.589 | 74,3% | 1 |
 | 2026-12-05T01:01+07:00 | 102,2 | 2.235 | 22 | 1.589 | 74,3% | 1 |
+| 2026-12-05T14:16+07:00 | 115,5 | 2.237 | 22 | 2.196 | 83,3% | 2 |
+| 2026-12-07T14:11+07:00 | 163,4 | 2.242 | 22 | 2.237 | 83,6% | 2 |
+| 2026-12-07T19:33+07:00 | 168,7 | 2.245 | 22 | 2.237 | 83,6% | 2 |
+| 2026-12-09T22:15+07:00 | 219,4 | 2.256 | 23 | 2.245 | 83,5% | 2 |
+| 2026-12-11T18:33+07:00 | 263,8 | 2.263 | 24 | 2.256 | 83,5% | 2 |
+| 2026-12-12T01:44+07:00 | 270,9 | 2.266 | 24 | 2.256 | 83,5% | 2 |
+| 2026-12-12T11:34+07:00 | 280,8 | 2.266 | 24 | 2.260 | 83,5% | 2 |
+| 2026-12-12T11:38+07:00 | 280,8 | 2.266 | 24 | 2.260 | 83,5% | 2 |
+| 2026-12-12T16:13+07:00 | 285,4 | 2.268 | 24 | 2.260 | 83,5% | 2 |
+| 2026-12-14T13:15+07:00 | 330,5 | 2.275 | 24 | 2.272 | 83,4% | 2 |
+| 2026-12-17T09:53+07:00 | 399,1 | 2.318 | 23 | 2.279 | 83,2% | 2 |
+| 2026-12-17T14:59+07:00 | 404,2 | 2.318 | 23 | 2.279 | 83,2% | 2 |

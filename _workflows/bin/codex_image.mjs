@@ -50,9 +50,13 @@ function main() {
   const r = spawnSync(bin, ['exec', '--skip-git-repo-check', '--ephemeral', '-s', 'read-only', '-c', 'model_reasoning_effort="low"', ...refs.flatMap((x) => ['-i', path.resolve(P.ROOT, x)]), '-'], { input: prompt, encoding: 'utf8', cwd: P.ROOT, windowsHide: true, timeout: 15 * 60 * 1000, maxBuffer: 32 * 1024 * 1024 });
   const text = `${r.stdout ?? ''}\n${r.stderr ?? ''}`;
   if (/usage limit|rate limit|429|quota|too many requests/i.test(text) && r.status !== 0) return fail(`Codex hết hạn mức: ${text.trim().split('\n').slice(-3).join(' ')}`, 6);
-  // ảnh mới nhất tạo sau lúc bắt đầu
+  // ảnh mới nhất tạo sau lúc bắt đầu — chỉ trong thư mục của ĐÚNG phiên này (Codex in "session id: …"),
+  // để nhiều lượt chạy song song không lấy nhầm ảnh của nhau; không đọc được mã phiên thì quét cả thư mục
+  const sid = text.match(/session id:\s*([0-9a-f-]{36})/i)?.[1];
+  const own = sid && fs.existsSync(path.join(genRoot, sid)) ? path.join(genRoot, sid) : null;
   const found = [];
-  (function walk(d) { let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; } for (const e of es) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (/\.(png|jpe?g|webp)$/i.test(e.name)) { const m = fs.statSync(p).mtimeMs; if (m >= t0) found.push({ p, m }); } } })(genRoot);
+  (function walk(d) { let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; } for (const e of es) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (/\.(png|jpe?g|webp)$/i.test(e.name)) { const m = fs.statSync(p).mtimeMs; if (m >= t0) found.push({ p, m }); } } })(own ?? genRoot);
+  if (!own) say('Không đọc được mã phiên Codex — lấy ảnh mới nhất trong cả thư mục (đừng chạy song song)');
   found.sort((a, b) => b.m - a.m);
   if (!found.length) return fail(`Codex không trả ảnh (mã ${r.status}). ${text.trim().split('\n').slice(-4).join(' ')}`, 1);
   const src = found[0].p;

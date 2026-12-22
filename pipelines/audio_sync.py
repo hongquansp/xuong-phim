@@ -5,7 +5,7 @@
 """
 audio_sync.py — Đo thời lượng giọng đọc thật → audio_timing.json (source: measured).
 
-    uv run pipelines/audio_sync.py --ep <ep_id | thư mục tập> [--gap 0.25] [--no-trim]
+    uv run pipelines/audio_sync.py --ep <ep_id | thư mục tập> [--gap 0.25] [--no-trim] [--tempo 1.0] [--chapter-gap 0] [--pause B06=0.4,B11=1]
 
 Cách thu khuyến nghị: mỗi khối thoại một file, đặt đúng ID của kịch bản:
     <thư mục tập>/assets/voice/B01.wav, B02.wav, …   (wav/mp3/m4a/flac/ogg/aac)
@@ -14,7 +14,8 @@ Script sẽ:
   1. Cắt khoảng lặng đầu/cuối mỗi file (trừ khi --no-trim), chuẩn hóa 48 kHz mono.
   2. Nối các khối, chèn khoảng nghỉ --gap giây giữa hai khối → assets/voice/voice_full.wav
   3. Ghi <thư mục tập>/audio_timing.json (mốc khung hình 30 fps của từng khối).
-  4. Đo loudness, tốc độ đọc thật (âm tiết/giây), rồi kiểm schema bằng studio.mjs.
+  4. Đo loudness, tốc độ đọc thật (âm tiết/giây — đếm theo ngôn ngữ của tập: brief `language` → project.json
+     channel.language, xem pipelines/speech_lang.py), rồi kiểm schema bằng studio.mjs.
 
 Chưa hỗ trợ: tự căn một file thu liền (voice_full.wav) với kịch bản — hãy cắt theo khối.
 """
@@ -32,6 +33,8 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+from speech_lang import PAUSE_RE, language_of
+from speech_lang import syllables as count_syllables
 from studio_paths import StudioPathError, resolve_episode, schema_ref
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -79,10 +82,38 @@ def parse_script(md: str) -> list[tuple[str, str]]:
     return rows
 
 
-def syllables(text: str) -> int:
-    t = re.sub(r"\[ngừng\]", " ", norm(text))
-    toks = [x for x in re.sub(r"[^\w\s]", " ", t).split() if x]
-    return sum(max(1, 2 * len(x) - 1) if x.isdigit() else 1 for x in toks)
+def chapter_starts(md: str) -> set[str]:
+    """Khối mở một chương mới (cột 'Chương' đổi so với khối trước; không tính khối đầu tiên) — cho --chapter-gap."""
+    starts, cols, prev = set(), None, None
+    for line in md.replace("\r\n", "\n").split("\n"):
+        t = line.strip()
+        if not t.startswith("|"):
+            cols = None
+            continue
+        cells = [c.strip() for c in t.strip("|").split("|")]
+        if any(norm(c).startswith("thoại đọc") for c in cells):
+            cols = {"id": 0, "chap": None}
+            for i, c in enumerate(cells):
+                k = norm(c)
+                if k == "id":
+                    cols["id"] = i
+                elif k.startswith("chương"):
+                    cols["chap"] = i
+            continue
+        if not cols or cols["chap"] is None:
+            continue
+        bid = cells[cols["id"]] if cols["id"] < len(cells) else ""
+        if re.fullmatch(r"B\d{2,3}", bid):
+            chap = cells[cols["chap"]] if cols["chap"] < len(cells) else ""
+            if prev is not None and chap and chap != prev:
+                starts.add(bid)
+            prev = chap or prev
+    return starts
+
+
+def syllables(text: str, lang: str = "vi") -> int:
+    """Âm tiết của lời đọc theo ngôn ngữ (tiếng Việt: mỗi chữ một âm tiết; tiếng Anh: pipelines/speech_lang.py)."""
+    return count_syllables(text, lang)
 
 
 def lead_silence(path: Path, threshold: str) -> float:
@@ -115,7 +146,7 @@ def block_words(align_p: Path, audio_p: Path, voice: str, shift: float, tempo: f
     if cur:
         spans.append(cur)
     sent = ["".join(chars[a:b + 1]) for a, b in spans]
-    shown = re.sub(r"\[ngừng\]", " ", voice).split()
+    shown = PAUSE_RE.sub(" ", voice).split()
     if len(shown) != len(sent):
         print(f"  ⚠ {align_p.stem.split('.')[0]}: số từ kịch bản ({len(shown)}) ≠ số từ gửi TTS ({len(sent)}) — phụ đề dùng chữ đã gửi TTS")
         shown = sent
@@ -138,7 +169,8 @@ def load_compounds(ep: Path) -> list[list[str]]:
         return []
     out = []
     for line in p.read_text(encoding="utf-8").splitlines():
-        toks = norm(line.split("#", 1)[0]).split()
+        # bỏ dấu câu/gạch nối như mark_compounds làm với lời đọc — để tên riêng có gạch nối ("An-dát Lo-ren") cũng khớp
+        toks = [t for t in (re.sub(r"[^\w]", "", x) for x in norm(line.split("#", 1)[0]).split()) if t]
         if len(toks) >= 2:
             out.append(toks)
     return sorted(out, key=len, reverse=True)
@@ -162,6 +194,44 @@ def mark_compounds(words: list[dict], compounds: list[list[str]]) -> int:
     return found
 
 
+def loudness(path: Path) -> float | None:
+    """Âm lượng tích hợp (LUFS) của một file; None nếu quá ngắn/im lặng để đo."""
+    r = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", "ebur128", "-f", "null", "-"])
+    m = re.findall(r"I:\s+(-?\d+(?:\.\d+)?) LUFS", r.stderr)
+    return float(m[-1]) if m and float(m[-1]) > -69 else None
+
+
+def level_block(path: Path, target: float, keep: float = 1.5) -> float:
+    """Đưa một khối về target ± keep dB (giữ lại chút to/nhỏ của câu), chặn đỉnh ở -1,5 dB. Trả số dB đã bù."""
+    now = loudness(path)
+    if now is None:
+        return 0.0
+    diff = target - now
+    gain = diff - keep if diff > keep else diff + keep if diff < -keep else 0.0
+    if abs(gain) < 0.05:
+        return 0.0
+    tmp = path.with_name(path.stem + "_lv.wav")
+    r = run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(path),
+             "-af", f"volume={gain:.2f}dB,alimiter=limit=0.84:level=disabled:latency=1", "-ar", "48000", "-c:a", "pcm_s16le", str(tmp)])
+    if r.returncode != 0:
+        die(f"Cân âm lượng lỗi ở {path.name}: {r.stderr.strip()[-300:]}")
+    tmp.replace(path)
+    return gain
+
+
+def parse_pauses(items: list[str]) -> dict[str, float]:
+    """--pause B06=0.4,B11=1 → {"B06": 0.4, "B11": 1.0}: khoảng nghỉ thêm ngay SAU khối đó."""
+    out: dict[str, float] = {}
+    for part in (x.strip() for it in items for x in it.split(",")):
+        if not part:
+            continue
+        m = re.fullmatch(r"(B\d{2,3})=(\d+(?:\.\d+)?)", part)
+        if not m or not 0 < float(m.group(2)) <= 5:
+            die(f"--pause sai dạng: '{part}' (cần Bxx=giây, trong khoảng 0–5)", 2)
+        out[m.group(1)] = float(m.group(2))
+    return out
+
+
 def duration(path: Path) -> float:
     r = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=nw=1:nk=1", str(path)])
     try:
@@ -177,9 +247,20 @@ def main() -> None:
     ap.add_argument("--no-trim", action="store_true", help="Không cắt khoảng lặng đầu/cuối mỗi khối")
     ap.add_argument("--threshold", default="-45dB", help="Ngưỡng coi là im lặng khi cắt")
     ap.add_argument("--tempo", type=float, default=1.0, help="Tăng/giảm tốc giọng, giữ nguyên cao độ (ffmpeg atempo, 0.8–1.25)")
+    ap.add_argument("--chapter-gap", type=float, default=0.0,
+                    help="Nghỉ THÊM (giây) trước khối mở chương mới (cột Chương đổi) — chỗ cho thẻ chương của video dài, không đè lời đọc")
+    ap.add_argument("--pause", action="append", default=[], metavar="Bxx=GIÂY",
+                    help="Nghỉ THÊM (giây) ngay sau một khối, lặp lại được hoặc ngăn bằng dấu phẩy (vd: --pause B06=0.4,B11=1) — chỗ cho câu đùa, khoảng lặng")
+    ap.add_argument("--level", type=float, default=None, metavar="LUFS",
+                    help="Cân âm lượng từng khối về quanh mức này (vd -18), chừa ±1,5 dB cho câu to câu nhỏ tự nhiên — dùng khi nhiều vai hoặc có chỉ đạo diễn xuất")
     a = ap.parse_args()
+    if a.level is not None and not -30 <= a.level <= -12:
+        die("--level nên trong khoảng -30 đến -12 LUFS", 2)
+    pauses = parse_pauses(a.pause)
     if not 0.8 <= a.tempo <= 1.25:
         die("--tempo nên trong khoảng 0.8–1.25 để giọng còn tự nhiên")
+    if not 0.0 <= a.chapter_gap <= 5.0:
+        die("--chapter-gap nên trong khoảng 0–5 giây")
 
     for tool in ("ffmpeg", "ffprobe"):
         if not shutil.which(tool):
@@ -193,8 +274,12 @@ def main() -> None:
     if not script.exists():
         die(f"Không thấy {script}")
     blocks = parse_script(script.read_text(encoding="utf-8"))
+    cstarts = chapter_starts(script.read_text(encoding="utf-8")) if a.chapter_gap > 0 else set()
     if not blocks:
         die("Không thấy bảng kịch bản (cần cột 'Thoại đọc' và các dòng | B01 | …)")
+
+    if unknown := sorted(set(pauses) - {b for b, _ in blocks[:-1]}):
+        die(f"--pause: {', '.join(unknown)} không có trong kịch bản hoặc là khối cuối (không có khối nào đứng sau)", 2)
 
     vdir = ep / "assets" / "voice"
     found, missing = {}, []
@@ -222,6 +307,7 @@ def main() -> None:
         f"areverse,silenceremove=start_periods=1:start_threshold={a.threshold}:start_silence=0.08,areverse"
     )
     durs: dict[str, float] = {}
+    gains: dict[str, float] = {}
     for bid, _ in blocks:
         dst = work / f"{bid}.wav"
         cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(found[bid]), "-ac", "1", "-ar", "48000"]
@@ -231,6 +317,8 @@ def main() -> None:
         r = run(cmd + ["-c:a", "pcm_s16le", str(dst)])
         if r.returncode != 0:
             die(f"ffmpeg lỗi ở {found[bid].name}: {r.stderr.strip()[-300:]}")
+        if a.level is not None:
+            gains[bid] = level_block(dst, a.level)
         durs[bid] = duration(dst)
         if durs[bid] < 0.2:
             die(f"{bid}: sau khi cắt lặng chỉ còn {durs[bid]:.2f}s — file gần như im lặng? Thử --no-trim hoặc --threshold -55dB")
@@ -238,11 +326,19 @@ def main() -> None:
     gap = work / "_gap.wav"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono",
          "-t", f"{a.gap:.3f}", "-c:a", "pcm_s16le", str(gap)])
+    if cstarts:
+        run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono",
+             "-t", f"{a.gap + a.chapter_gap:.3f}", "-c:a", "pcm_s16le", str(work / "_cgap.wav")])
     lst = work / "concat.txt"
     parts = []
     for i, (bid, _) in enumerate(blocks):
         if i:
-            parts.append("file '_gap.wav'")
+            parts.append("file '_cgap.wav'" if bid in cstarts else "file '_gap.wav'")
+            if extra := pauses.get(blocks[i - 1][0]):
+                pw = work / f"_pause_{blocks[i - 1][0]}.wav"
+                run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono",
+                     "-t", f"{extra:.3f}", "-c:a", "pcm_s16le", str(pw)])
+                parts.append(f"file '{pw.name}'")
         parts.append(f"file '{bid}.wav'")
     lst.write_text("\n".join(parts) + "\n", encoding="utf-8")
     full = vdir / "voice_full.wav"
@@ -251,14 +347,15 @@ def main() -> None:
     if r.returncode != 0:
         die(f"Nối file lỗi: {r.stderr.strip()[-300:]}")
 
+    lang = language_of(ep)
     t = 0.0
     out_blocks, total_syl, n_words, n_comp = [], 0, 0, 0
     compounds = load_compounds(ep)
     for i, (bid, voice) in enumerate(blocks):
         if i:
-            t += a.gap
+            t += a.gap + (a.chapter_gap if bid in cstarts else 0.0) + pauses.get(blocks[i - 1][0], 0.0)
         sf, ef = round(t * FPS), round((t + durs[bid]) * FPS)
-        syl = syllables(voice)
+        syl = syllables(voice, lang)
         total_syl += syl
         blk = {"block_id": bid, "start_frame": sf, "end_frame": max(ef, sf + 1),
                "start_sec": round(sf / FPS, 3), "end_sec": round(max(ef, sf + 1) / FPS, 3), "syllables": syl}
@@ -280,7 +377,10 @@ def main() -> None:
         "$schema": schema_ref(ep, "audio_timing.schema.json"),
         "episode_id": ep.resolve().name,
         "source": "measured",
-        "method": "per_block_files+ffmpeg" + ("" if a.no_trim else "_trim") + (f"+atempo{a.tempo}" if a.tempo != 1.0 else ""),
+        "method": "per_block_files+ffmpeg" + ("" if a.no_trim else "_trim") + (f"+atempo{a.tempo}" if a.tempo != 1.0 else "")
+                  + (f"+chaptergap{a.chapter_gap}" if cstarts else "")
+                  + ("+pause(" + ",".join(f"{b}={v:g}" for b, v in pauses.items()) + ")" if pauses else "")
+                  + (f"+level{a.level:g}" if a.level is not None else ""),
         "speech_rate_sps": rate,
         "fps": FPS,
         "generated_at": date.today().isoformat(),
@@ -296,12 +396,15 @@ def main() -> None:
     lufs = float(m[-1]) if m else None
 
     mm, ss = divmod(total_frames / FPS, 60)
-    print(f"✓ {len(blocks)} khối · {int(mm):02d}:{ss:05.2f} ({total_frames} khung) · {total_syl} âm tiết · tốc độ đọc thật {rate} âm tiết/giây")
+    lang_note = "" if lang == "vi" else f" ({'tiếng Anh' if lang == 'en' else lang})"
+    print(f"✓ {len(blocks)} khối · {int(mm):02d}:{ss:05.2f} ({total_frames} khung) · {total_syl} âm tiết{lang_note} · tốc độ đọc thật {rate} âm tiết/giây")
     print(f"  → {ep / 'audio_timing.json'}  ·  {full}")
     with_w = sum(1 for b in out_blocks if b.get("words"))
     print(f"  Mốc từng từ (phụ đề): {with_w}/{len(out_blocks)} khối · {n_words} từ" + ("" if with_w else " — cần B01.align.json… từ elevenlabs_tts.py synth"))
-    if with_w:
+    if with_w and (lang == "vi" or compounds):  # tiếng Anh viết liền từng từ — chỉ báo khi tập có subtitle_compounds.txt (tên riêng nhiều chữ)
         print(f"  Từ ghép giữ liền trong phụ đề: {n_comp} chỗ" + (f" (từ {len(compounds)} mục trong subtitle_compounds.txt)" if compounds else " — chưa có subtitle_compounds.txt (phụ đề có thể ngắt đôi từ ghép)"))
+    if gains:
+        print("  Cân âm lượng từng khối (dB): " + " ".join(f"{b}{g:+.1f}" for b, g in gains.items()))
     if lufs is not None:
         note = "" if -20 <= lufs <= -12 else "  ⚠ khá lệch — kiểm mic/gain (bản cuối sẽ chuẩn hóa về -14 LUFS)"
         print(f"  Loudness giọng đọc: {lufs} LUFS{note}")

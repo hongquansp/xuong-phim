@@ -1,0 +1,3132 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep30_tau_san_bay_card",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1916,
+    "total_frames": 1937,
+    "total_duration_sec": 64.567,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-15",
+    "notes": "Chủ kênh duyệt trong hội thoại 2026-12-15, nguyên văn: \"ok\" — trả lời câu hỏi \"Bạn có duyệt G3 tập tàu sân bay Card, kèm hai chỗ chữ trên, để tôi vẽ khoảng 40 ảnh rồi dựng bản nháp không?\". Hai chỗ chữ kèm theo (từ lượt ChatGPT trả lời 3 câu phản biện): S003 thêm dòng nhỏ \"Theo lời ông Lâm Sơn Náo\"; S004–S005 \"Tàu Core · 12/1963\" (thay \"Tháng 12/1963\"); S009–S010 \"Tàu Card · 5/1964\". 44 cảnh, 1937 khung = 64,6 s (giọng 63,9 s + 0,7 s hình kết), timing measured: giọng ElevenLabs Tony Hoang, mỗi khối chọn bản tốt nhất trong 3–5 lượt (assets/voice/_takes/CHON.md), chưa có tai người nghe. Mốc mở đầu đo từng từ: \"Quả mìn gắn dưới tàu sân bay Mỹ không nổ\" từ khung 2 đến khung 76 = 2,5 s; \"Vì pin yếu\" xong ở khung 109 = 3,6 s. Hình: 0–1,7 s máy lao từ vỏ tàu khổng lồ vào cục pin đỏ; 1,7–2,8 s hai người nín thở nhìn nhau; từ 2,8 s cận pin đỏ. Từ khung 0 tới 2,7 s chỉ một dòng chữ \"PIN YẾU\", không phụ đề; dòng nguồn nhỏ chỉ hiện từ S003. Khoảnh khắc mạnh nhất: S036–S038 (48,8–52,6 s): tắt hẳn nhạc, chỉ tích tắc → \"Ba giờ sáng\" → 1,2 s im phăng phắc → cửa sổ lóe cam, tiếng nổ vọng xa. Cảnh hoành tráng nhất: S040, bình minh đỏ, tàu nghiêng chìm tại bến. Câu đáng kể lại: S043–S044, máy giật lùi lộ con tàu nghiêng đúng hai chữ \"Đi làm\". Cần vẽ: 28 nền + 12 tờ tư thế (29 hình tách lớp) = 40 lần vẽ bằng Codex. Kim đồng hồ do máy dựng. Tọa độ lớp là ước lượng, đo lại trên ảnh thật. Mọi cảnh là anim_scene có chủ ý (luật nhân vật tách lớp của kênh). Cảnh dưới 1 s (S007, S014, S019, S027, S031, S038) là cắt nhanh có chủ ý; S013–S014 cùng một nền, máy chạy liền. S043 máy đứng có chủ ý, để dành cú giật lùi ở S044. Không có outro_cta. Khác kịch bản: thêm dòng chữ nhỏ \"Thế chiến 2\" ở S039 [F9]; S012 không vẽ lính gác vì hồ sơ không ghi; S001–S002 người đi cùng lần đầu là nhân vật chung vì nguồn lệch nhau. An toàn: không cấu tạo mìn, không người bị nạn, tàu không số hiệu, không cờ, ông Náo không dựng giống mặt. Giọng AI + hình AI: bật khai báo nội dung tổng hợp khi đăng."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Pin yếu",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 52,
+      "start_sec": 0,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            12,
+            1.04,
+            0.5,
+            0.52
+          ],
+          [
+            50,
+            2.3,
+            0.66,
+            0.62
+          ]
+        ],
+        "ripple": {
+          "at": [
+            0.6,
+            0.81
+          ],
+          "beats": [
+            6,
+            30
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/hai_nin_tho.png",
+            "at": [
+              0.21,
+              0.655
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/khoi_min.png",
+            "at": [
+              0.66,
+              0.675
+            ],
+            "h": 0.075,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/pin_do.png",
+            "at": [
+              0.66,
+              0.6
+            ],
+            "h": 0.045,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                12,
+                1.14
+              ],
+              [
+                24,
+                1
+              ],
+              [
+                36,
+                1.14
+              ],
+              [
+                48,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Quả mìn gắn dưới tàu sân bay Mỹ",
+      "on_screen_text": "PIN YẾU",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: extreme LOW camera angle almost at the water surface, very wide-angle lens. The gigantic dark steel wall of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings. Only the hull side is visible: it fills the right 70% and the whole upper part of the frame, curving up and away, overwhelming in scale. On the left, a mossy stone quay wall with one round open SEWER MOUTH (a dark round hole with a concrete rim) centered at 20% of the width and 60% of the height, about 26% of the frame width wide, empty and ready for two small characters to be added. Dark rippling river water starts at 70% of the height and reaches both walls. The hull plate just above the waterline at 66% of the width is plain and smooth, ready for a small object to be added. Humid tropical night, deep teal-blue shadows with a few warm amber lamps reflected on the water; one single amber lamp far above, cool rim light along the hull. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_vo_tau_mieng_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ship_hum",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P01 · KHUNG 0, G-THẤP. Vỏ tàu choán gần hết khung; hai cái đầu nhô khỏi miệng cống nín thở; một khối bé tí có biểu tượng pin đỏ nhấp nháy. Máy lao từ toàn cảnh vào cục pin. Tắt tiếng vẫn hiểu [F2]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Pin yếu",
+      "script_ref": "B01",
+      "start_frame": 52,
+      "duration_frames": 31,
+      "start_sec": 1.733,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "layers": [
+          {
+            "file": "assets/cast/hai_nin_tho.png",
+            "at": [
+              0.5,
+              0.73
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false,
+            "exit": "none",
+            "exit_at": 14
+          },
+          {
+            "file": "assets/cast/hai_nhin_nhau.png",
+            "at": [
+              0.5,
+              0.73
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 14
+          }
+        ]
+      },
+      "voice_text": "không nổ.",
+      "on_screen_text": "PIN YẾU",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: close-up at eye level, frontal. The round concrete rim of a sewer mouth in a mossy stone quay wall fills the frame like a big circle (the circle spans from 8% to 92% of the width, centered at 48% of the height); inside it is deep soft darkness, empty and ready for two character busts to be added; drops of water hang from the upper rim; a dark water line lies under the rim at 74% of the height. Humid tropical night, deep teal-blue shadows with a few warm amber lamps reflected on the water, soft cool light from the front. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_trong_mieng_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "water_drip",
+        "offset_frames": 4,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P02 · G-CẬN. Hai người nín thở, rồi quay sang nhìn nhau: im re. Không làm mặt hài [F2]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Pin yếu",
+      "script_ref": "B01",
+      "start_frame": 83,
+      "duration_frames": 32,
+      "start_sec": 2.767,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "source_note_y": 0.2,
+        "layers": [
+          {
+            "file": "assets/cast/khoi_min.png",
+            "at": [
+              0.5,
+              0.68
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/pin_do.png",
+            "at": [
+              0.5,
+              0.42
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                1.1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                16,
+                1.08
+              ],
+              [
+                24,
+                0.96
+              ]
+            ],
+            "opacity": 1
+          }
+        ]
+      },
+      "voice_text": "Vì pin yếu.",
+      "on_screen_text": "PIN YẾU",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, straight on. A plain curved section of a pale steel-gray ship hull with large rivets and a few rust streaks, wet and shining, filling the whole frame; dark river water laps at the plate at 72% of the height. The center of the plate is completely empty, ready for an object to be added. Cool teal night light with one warm amber reflection. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_can_vo_tau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "battery_low",
+        "offset_frames": 6,
+        "gain_db": -20
+      },
+      "transition_in": "cut",
+      "notes": "P03 · G-VẬT. Trả lời ngay: biểu tượng pin đỏ chỉ còn một vạch, đúng chữ \"pin yếu\" [F2]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Pin yếu",
+      "script_ref": "B02",
+      "start_frame": 115,
+      "duration_frames": 41,
+      "start_sec": 3.833,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Tàu Core · 12/1963",
+        "layers": [
+          {
+            "file": "assets/cast/nao_dung.png",
+            "at": [
+              0.36,
+              0.74
+            ],
+            "h": 0.4,
+            "bob": "idle",
+            "shadow": true
+          }
+        ]
+      },
+      "voice_text": "Anh công nhân cảng Lâm Sơn Náo",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: LOW camera angle near the ground, wide-angle lens. A quiet corner of an old river port in Saigon, 1963: worn cobblestones, stacked wooden crates and rope coils on the left, a brick warehouse with a tin roof on the right, an open round MANHOLE in the ground at 62% of the width and 72% of the height with its iron lid pushed aside, and the dark silhouette of a huge ship hull towering far behind. Empty middle ground ready for a character. Humid tropical night, deep teal-blue shadows with a few warm amber lamps reflected on the water. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_nap_cong_ben_cang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "manhole_lid",
+        "offset_frames": 6,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P04 · G-THẤP. Lần đầu thấy rõ anh Náo: áo thợ xanh bạc, khăn vàng vắt cổ. Nắp cống mở sẵn bên cạnh [F4]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Pin yếu",
+      "script_ref": "B02",
+      "start_frame": 156,
+      "duration_frames": 45,
+      "start_sec": 5.2,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Tàu Core · 12/1963",
+        "layers": [
+          {
+            "file": "assets/cast/nao_bo.png",
+            "at": [
+              0.42,
+              0.78
+            ],
+            "h": 0.26,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.34,
+                0.8
+              ],
+              [
+                46,
+                0.52,
+                0.74
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1.1
+              ],
+              [
+                46,
+                0.82
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -2
+              ],
+              [
+                12,
+                2
+              ],
+              [
+                24,
+                -2
+              ],
+              [
+                36,
+                2
+              ],
+              [
+                46,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "phải chui cống quay lại,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: extreme LOW camera angle inside the pipe, very wide-angle lens, deep perspective. The inside of an old round brick-and-cement storm sewer pipe, about waist high, damp mossy walls, a shallow layer of dark muddy water on the floor, stretching away from the camera to a small bright round exit at 50% of the width and 40% of the height where teal moonlight and a sliver of a gray ship hull can be seen; concentric brick rings lead the eye; water drops fall; the floor in the foreground is wide and empty, ready for crawling characters. Dark, tense, with cool light from the exit and a faint warm glow from behind the camera. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_long_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "crawl_water",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P05 · G-THẤP trong lòng cống: bò về phía vòng sáng cuối đường, có mảng vỏ tàu [F3]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Pin yếu",
+      "script_ref": "B02",
+      "start_frame": 201,
+      "duration_frames": 32,
+      "start_sec": 6.7,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nao_go.png",
+            "at": [
+              0.46,
+              0.76
+            ],
+            "h": 0.44,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.5,
+                0.76
+              ],
+              [
+                30,
+                0.42,
+                0.76
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/pin_do.png",
+            "at": [
+              0.72,
+              0.3
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                9,
+                1.12
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                27,
+                1.12
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "gỡ mấy chục ký thuốc nổ",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, straight on. A plain curved section of a pale steel-gray ship hull with large rivets and a few rust streaks, wet and shining, filling the whole frame; dark river water laps at the plate at 72% of the height. The center of the plate is completely empty, ready for an object to be added. Cool teal night light with one warm amber reflection. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_can_vo_tau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "rope_strain",
+        "offset_frames": 2,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Ôm cả khối nặng, kéo từ từ ra khỏi vỏ tàu. Chỉ là bọc vải dầu buộc dây, không thấy cấu tạo [F3]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Pin yếu",
+      "script_ref": "B02",
+      "start_frame": 233,
+      "duration_frames": 29,
+      "start_sec": 7.767,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nao_vac.png",
+            "at": [
+              0.5,
+              0.79
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.56,
+                0.77
+              ],
+              [
+                28,
+                0.44,
+                0.8
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                0.9
+              ],
+              [
+                28,
+                1.1
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                1
+              ],
+              [
+                9,
+                -1.5
+              ],
+              [
+                18,
+                1.5
+              ],
+              [
+                28,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "mang về.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: extreme LOW camera angle inside the pipe, very wide-angle lens, deep perspective. The inside of an old round brick-and-cement storm sewer pipe, about waist high, damp mossy walls, a shallow layer of dark muddy water on the floor, stretching away from the camera to a small bright round exit at 50% of the width and 40% of the height where teal moonlight and a sliver of a gray ship hull can be seen; concentric brick rings lead the eye; water drops fall; the floor in the foreground is wide and empty, ready for crawling characters. Dark, tense, with cool light from the exit and a faint warm glow from behind the camera. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_long_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "heavy_step",
+        "offset_frames": 2,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P05 · Vác ngược trở ra, lưng còng xuống [F3]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Pin yếu",
+      "script_ref": "B02",
+      "start_frame": 262,
+      "duration_frames": 53,
+      "start_sec": 8.733,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 5,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.5,
+          0.5
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/khoi_min.png",
+            "at": [
+              0.66,
+              0.66
+            ],
+            "h": 0.24,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/pin_do.png",
+            "at": [
+              0.66,
+              0.4
+            ],
+            "h": 0.08,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                10,
+                1.25
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                34,
+                1
+              ],
+              [
+                40,
+                1.3
+              ],
+              [
+                46,
+                1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tay_run.png",
+            "at": [
+              0.22,
+              0.58
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.1,
+                0.58
+              ],
+              [
+                26,
+                0.26,
+                0.57
+              ],
+              [
+                60,
+                0.27,
+                0.575
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -1.2
+              ],
+              [
+                2,
+                1.2
+              ],
+              [
+                4,
+                -1.2
+              ],
+              [
+                6,
+                1.2
+              ],
+              [
+                8,
+                -1.2
+              ],
+              [
+                10,
+                1.2
+              ],
+              [
+                12,
+                -1.2
+              ],
+              [
+                14,
+                1.2
+              ],
+              [
+                16,
+                -1.2
+              ],
+              [
+                18,
+                1.2
+              ],
+              [
+                20,
+                -1.2
+              ],
+              [
+                22,
+                1.2
+              ],
+              [
+                24,
+                -1.2
+              ],
+              [
+                26,
+                1.2
+              ],
+              [
+                28,
+                -1.2
+              ],
+              [
+                30,
+                1.2
+              ],
+              [
+                32,
+                -1.2
+              ],
+              [
+                34,
+                1.2
+              ],
+              [
+                36,
+                -1.2
+              ],
+              [
+                38,
+                1.2
+              ],
+              [
+                40,
+                -1.2
+              ],
+              [
+                42,
+                1.2
+              ],
+              [
+                44,
+                -1.2
+              ],
+              [
+                46,
+                1.2
+              ],
+              [
+                48,
+                -1.2
+              ],
+              [
+                50,
+                1.2
+              ],
+              [
+                52,
+                -1.2
+              ],
+              [
+                54,
+                1.2
+              ],
+              [
+                56,
+                -1.2
+              ],
+              [
+                58,
+                1.2
+              ],
+              [
+                60,
+                -1.2
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Vừa gỡ, vừa sợ nó nổ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, straight on. A plain curved section of a pale steel-gray ship hull with large rivets and a few rust streaks, wet and shining, filling the whole frame; dark river water laps at the plate at 72% of the height. The center of the plate is completely empty, ready for an object to be added. Cool teal night light with one warm amber reflection. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_can_vo_tau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "heartbeat",
+        "offset_frames": 0,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P03 · G-VẬT. Bàn tay run bên khối thuốc nổ; biểu tượng pin chớp lên một cái đúng chữ \"nổ\" [F3]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 315,
+      "duration_frames": 47,
+      "start_sec": 10.5,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Tàu Card · 5/1964",
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0.01
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        }
+      },
+      "voice_text": "Bốn tháng sau, một tàu khác",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: very high aerial angle, wide establishing shot, dramatic scale. The wide brown Saigon River bending through a low 1964 city of red tile and tin roofs and palms, golden-orange dusk. a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, seen whole from high in front and slightly to the side, glides up the middle of the river pulled by two toy-like tugboats, its wake spreading; its flat deck is crowded with rows of small olive-green transport helicopters with folded blades. The ship is far larger than every building on the banks. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_song_sai_gon_tau_vao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "ship_horn",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "P06 · G-TOÀN từ trên cao: con tàu to hơn cả khu phố tiến vào. Đổi sang màu hoàng hôn để báo là chuyện khác, tàu khác [F10]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 362,
+      "duration_frames": 34,
+      "start_sec": 12.067,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Tàu Card · 5/1964",
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0.03
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "layers": [
+          {
+            "file": "assets/cast/nao_lung.png",
+            "at": [
+              0.36,
+              0.86
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "shadow": true
+          }
+        ]
+      },
+      "voice_text": "vào cảng Sài Gòn:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: worm's-eye LOW angle from the quay looking up. The immense steel bow and flat overhanging deck edge of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, moored with thick ropes at a stone quay, towering up to the very top of the frame against a purple-orange dusk sky. The quay pavement in the lower 25% is empty, ready for one tiny character standing with his back to the camera at 36% of the width. Awe-inspiring difference of scale. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_mui_tau_cap_ben.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "rope_creak",
+        "offset_frames": 4,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P07 · G-THẤP ngước lên: mũi tàu cao ngất, anh Náo bé xíu đứng nhìn từ sau lưng [F4][F10]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 396,
+      "duration_frames": 54,
+      "start_sec": 13.2,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0.12,
+            0
+          ],
+          "sway": 2
+        }
+      },
+      "voice_text": "tàu Card, chở máy bay.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high angle looking along the deck. The endless flat flight deck of an old aircraft transport ship, seen from above its stern: neat rows of simple olive-green 1960s transport helicopters and a few small propeller planes tied down, with no markings at all; beyond the deck edge the river port and the low roofs of Saigon look tiny. Warm last light of dusk, long shadows. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_boong_truc_thang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "rotor_soft",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P08 · G-CAO dọc boong: trực thăng xếp kín, đúng chữ \"chở máy bay\" [F9][F10]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 450,
+      "duration_frames": 51,
+      "start_sec": 15,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 20,
+            "dur": 5,
+            "color": "#FFFFFF"
+          }
+        ]
+      },
+      "voice_text": "Trên bến, đèn sáng choang.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: LOW camera angle, wide shot. A stone quay at night drenched in hard white light from four tall floodlight towers: every stone, crate and mooring post is brightly lit, with sharp black shadows; a wire fence in the foreground; the gray hull of a colossal ship behind, glowing in the light. Nobody is there, nowhere to hide. High contrast white and teal. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_ben_den_pha.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "floodlight_on",
+        "offset_frames": 20,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P09 · Đèn bật sáng lóa đúng chữ \"đèn\": không chỗ nấp. Không vẽ lính gác vì hồ sơ không có dòng nào ghi [F5]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 501,
+      "duration_frames": 35,
+      "start_sec": 16.7,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "cam": [
+          [
+            0,
+            1.35,
+            0.42,
+            0.24
+          ],
+          [
+            10,
+            1.35,
+            0.42,
+            0.24
+          ],
+          [
+            34,
+            1.3,
+            0.45,
+            0.58
+          ]
+        ]
+      },
+      "voice_text": "Nhưng dưới bến,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: straight side view. A cut-away CROSS-SECTION diorama like an educational science-museum model, very readable. The top 34% of the frame: a stone quay at night with three bright lamp posts on the left and center, and on the right the huge gray hull of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, floating in the river. Below the quay surface the ground is cut open and shows warm brown earth with small stones. Through this earth one single clean round SEWER PIPE runs almost horizontally from a manhole shaft at 16% of the width (the shaft goes straight up to a small round lid on the quay) along 58% of the height to an open outlet at 70% of the width, just beside the ship's hull at the waterline. The right 28% of the lower part is the cut-open river, clear teal water, with the bottom of the hull hanging in it. The inside of the pipe is lit softly and empty. No arrows. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_mat_cat_duong_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "dig_whoosh",
+        "offset_frames": 8,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P10 · Máy tụt từ mặt bến sáng đèn xuống lòng đất: trên sáng, dưới tối [F5]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 536,
+      "duration_frames": 19,
+      "start_sec": 17.867,
+      "duration_sec": 0.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "cam": [
+          [
+            0,
+            1.3,
+            0.45,
+            0.58
+          ],
+          [
+            18,
+            1.12,
+            0.52,
+            0.55
+          ]
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.12,
+              0.634
+            ],
+            "to": [
+              0.69,
+              0.634
+            ],
+            "at": 2,
+            "trace": true,
+            "color": "#E53935"
+          }
+        ]
+      },
+      "voice_text": "có đường cống",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: straight side view. A cut-away CROSS-SECTION diorama like an educational science-museum model, very readable. The top 34% of the frame: a stone quay at night with three bright lamp posts on the left and center, and on the right the huge gray hull of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, floating in the river. Below the quay surface the ground is cut open and shows warm brown earth with small stones. Through this earth one single clean round SEWER PIPE runs almost horizontally from a manhole shaft at 16% of the width (the shaft goes straight up to a small round lid on the quay) along 58% of the height to an open outlet at 70% of the width, just beside the ship's hull at the waterline. The right 28% of the lower part is the cut-open river, clear teal water, with the bottom of the hull hanging in it. The inside of the pipe is lit softly and empty. No arrows. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_mat_cat_duong_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pointer_draw",
+        "offset_frames": 2,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P10 · HÌNH PHẢI HIỂU NGAY: nét đỏ chạy dọc đường cống từ nắp cống ra sát mạn tàu [F5]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Đường cống",
+      "script_ref": "B03",
+      "start_frame": 555,
+      "duration_frames": 31,
+      "start_sec": 18.5,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/cha_chi.png",
+            "at": [
+              0.34,
+              0.78
+            ],
+            "h": 0.42,
+            "bob": "idle",
+            "shadow": true
+          },
+          {
+            "file": "assets/cast/nao_dung.png",
+            "at": [
+              0.78,
+              0.8
+            ],
+            "h": 0.38,
+            "bob": "none",
+            "shadow": true,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "cha anh từng chỉ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: eye level, medium wide. A sunny memory of the old Saigon port in the 1950s: a half-finished low brick wall, a heap of sand, a mortar trough, wooden scaffolding on the left, an open round manhole in the ground at 56% of the width and 76% of the height, the glittering river behind. Warm honey-gold light, slightly faded dreamy colors. Empty foreground ready for two characters. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_ngay_xua_cong_truong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "memory_chime",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P11 · Ký ức nắng vàng: người cha thợ hồ chỉ chiếc bay xuống nắp cống, anh Náo nhìn theo [F5]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Cảnh sát",
+      "script_ref": "B04",
+      "start_frame": 586,
+      "duration_frames": 58,
+      "start_sec": 19.533,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/xuong_cheo_a.png",
+            "at": [
+              0.4,
+              0.6
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.3,
+                0.6
+              ],
+              [
+                60,
+                0.46,
+                0.56
+              ]
+            ],
+            "file_talk": "assets/cast/xuong_cheo_b.png",
+            "talk_blocks": [
+              "B04"
+            ]
+          }
+        ]
+      },
+      "voice_text": "Đêm ấy, anh Náo cùng đồng đội tên Hùng",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: high angle, wide establishing shot. The wide dark Saigon River at night seen from above, black-teal water with long shimmering reflections of amber city lights from the far bank at the top 25% of the frame; on the left edge a dark bank with nipa palms; the middle of the river is empty and calm, ready for one tiny boat. Quiet and dangerous. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_song_dem_toan.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "oar_row",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P12 · G-TOÀN. Chiếc xuồng bé xíu giữa dòng sông đen [F1][F6]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Cảnh sát",
+      "script_ref": "B04",
+      "start_frame": 644,
+      "duration_frames": 46,
+      "start_sec": 21.467,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "ripple": {
+          "at": [
+            0.5,
+            0.72
+          ],
+          "beats": [
+            4,
+            20,
+            36
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/xuong_cheo_a.png",
+            "at": [
+              0.5,
+              0.725
+            ],
+            "h": 0.36,
+            "bob": "float",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.44,
+                0.725
+              ],
+              [
+                46,
+                0.54,
+                0.725
+              ]
+            ],
+            "file_talk": "assets/cast/xuong_cheo_b.png",
+            "talk_blocks": [
+              "B04"
+            ]
+          }
+        ]
+      },
+      "voice_text": "chèo xuồng chở mìn qua sông.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: very low side view just above the water. The surface of a wide river at night seen from the side, gentle waves in the lower 35% of the frame (water line at 68%), far bank with tiny amber lights and dark palms at 52% of the height, big teal night sky with a few soft clouds and a thin moon. The middle is empty, ready for a small wooden boat floating at the water line. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_mat_song_can.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "oar_row",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P13 · Sát mặt nước: anh Hùng chèo, anh Náo ngồi mũi, khối phủ bạt ở giữa [F1]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Cảnh sát",
+      "script_ref": "B04",
+      "start_frame": 690,
+      "duration_frames": 30,
+      "start_sec": 23,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 13,
+            "dur": 6,
+            "color": "#FFF6D8"
+          },
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "Tàu cảnh sát rọi đèn,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: LOW angle at the water surface, frontal. The sharp white bow of a small 1960s river patrol launch charging straight at the camera in the dark, splitting the water into two white waves; on its cabin roof one round searchlight blazes with a blinding white-yellow beam that fans over the whole frame. Only the boat, no crew visible, no markings. Dark teal night around, strong lens glow. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_den_pha_lao_toi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "patrol_engine",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "P14 · Mũi tàu lao thẳng vào mặt người xem, đèn lóa đúng chữ \"rọi đèn\" [F6]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Cảnh sát",
+      "script_ref": "B04",
+      "start_frame": 720,
+      "duration_frames": 21,
+      "start_sec": 24,
+      "duration_sec": 0.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "night": [
+          [
+            0,
+            0
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 20
+          },
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 20
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tau_cs.png",
+            "at": [
+              0.86,
+              0.71
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                1.15,
+                0.71
+              ],
+              [
+                19,
+                0.8,
+                0.71
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/xuong_cheo_a.png",
+            "at": [
+              0.3,
+              0.73
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.36,
+                0.73
+              ],
+              [
+                19,
+                0.26,
+                0.73
+              ]
+            ],
+            "z": 5,
+            "file_talk": "assets/cast/xuong_cheo_b.png",
+            "talk_blocks": [
+              "B04"
+            ]
+          }
+        ]
+      },
+      "voice_text": "đuổi tới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: very low side view just above the water. The surface of a wide river at night seen from the side, gentle waves in the lower 35% of the frame (water line at 68%), far bank with tiny amber lights and dark palms at 52% of the height, big teal night sky with a few soft clouds and a thin moon. The middle is empty, ready for a small wooden boat floating at the water line. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_mat_song_can.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "siren_short",
+        "offset_frames": 0,
+        "gain_db": -20
+      },
+      "transition_in": "cut",
+      "notes": "P13 · Hai con thuyền trong một khung: tàu cảnh sát ập sát mũi xuồng [F6]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Cảnh sát",
+      "script_ref": "B05",
+      "start_frame": 741,
+      "duration_frames": 36,
+      "start_sec": 24.7,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "bg_blur": 10,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.6
+        ],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 40,
+            "at": [
+              1,
+              0.3
+            ],
+            "color": "#FFF3C8"
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/nao_can.png",
+            "at": [
+              0.46,
+              0.76
+            ],
+            "h": 0.52,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Anh Náo nhanh trí:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: very low side view just above the water. The surface of a wide river at night seen from the side, gentle waves in the lower 35% of the frame (water line at 68%), far bank with tiny amber lights and dark palms at 52% of the height, big teal night sky with a few soft clouds and a thin moon. The middle is empty, ready for a small wooden boat floating at the water line. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_mat_song_can.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tension_hold",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P13 · G-CẬN. Mặt anh Náo sáng rực trong đèn pha, bình tĩnh; một bên mày nhướng lên đúng chữ \"nhanh trí\" [F6]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Cảnh sát",
+      "script_ref": "B05",
+      "start_frame": 777,
+      "duration_frames": 50,
+      "start_sec": 25.9,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 60,
+            "at": [
+              1,
+              0.3
+            ],
+            "color": "#FFF3C8"
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/xuong_noi.png",
+            "at": [
+              0.5,
+              0.735
+            ],
+            "h": 0.42,
+            "bob": "float",
+            "shadow": false,
+            "talk_blocks": [
+              "B05"
+            ]
+          }
+        ]
+      },
+      "voice_text": "\"Tụi tôi đi mua radio lậu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: very low side view just above the water. The surface of a wide river at night seen from the side, gentle waves in the lower 35% of the frame (water line at 68%), far bank with tiny amber lights and dark palms at 52% of the height, big teal night sky with a few soft clouds and a thin moon. The middle is empty, ready for a small wooden boat floating at the water line. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_mat_song_can.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P13 · Anh Náo ngửa tay nói nhẹ như không; anh Hùng ngồi đè lên tấm bạt. Người xem biết dưới bạt là gì, cảnh sát thì không [F6]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Cảnh sát",
+      "script_ref": "B05",
+      "start_frame": 827,
+      "duration_frames": 42,
+      "start_sec": 27.567,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "layers": [
+          {
+            "file": "assets/cast/cs_xoa_cam.png",
+            "at": [
+              0.56,
+              0.76
+            ],
+            "h": 0.46,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/bong_radio.png",
+            "at": [
+              0.3,
+              0.4
+            ],
+            "h": 0.16,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 10
+          },
+          {
+            "file": "assets/cast/bong_radio.png",
+            "at": [
+              0.8,
+              0.36
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 18
+          },
+          {
+            "file": "assets/cast/bong_radio.png",
+            "at": [
+              0.17,
+              0.6
+            ],
+            "h": 0.1,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 25
+          }
+        ]
+      },
+      "voice_text": "Lấy được thì chia cho mấy anh.\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. The small open deck of a white 1960s river patrol launch at night: a white cabin wall with a round window on the right, a low white railing running across at 70% of the height, a round searchlight on a post at the upper left, the dark river and faraway amber lights behind. The center is empty, ready for a character standing behind the railing. No markings. Warm lamp light on the white paint, teal shadows. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_boong_tau_canh_sat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "radio_pop",
+        "offset_frames": 10,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P15 · Viên cảnh sát xoa cằm, mắt sáng lên; bong bóng radio nảy ra một, hai, ba cái đúng chữ \"chia\" [F6]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Cảnh sát",
+      "script_ref": "B06",
+      "start_frame": 869,
+      "duration_frames": 42,
+      "start_sec": 28.967,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo"
+      },
+      "voice_text": "Sau này ông kể:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: close-up, slightly high angle. An old portable cassette recorder with two reels behind a clear window and a small silver microphone lying on a worn wooden table, next to a glass of pale tea, in warm afternoon light coming through a shutter; background softly out of focus. Nostalgic and calm. All buttons and the recorder are blank, with no letters or numbers. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_ban_ghi_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tape_click",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P16 · Máy ghi âm cũ: nhắc đây là lời ông kể lại. Không vẽ ông lúc già, không nói ông còn hay mất [F6]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Cảnh sát",
+      "script_ref": "B06",
+      "start_frame": 911,
+      "duration_frames": 34,
+      "start_sec": 30.367,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "layers": [
+          {
+            "file": "assets/cast/cs_phay_tay.png",
+            "at": [
+              0.56,
+              0.76
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                -3
+              ],
+              [
+                16,
+                2
+              ],
+              [
+                24,
+                -3
+              ],
+              [
+                32,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "cảnh sát cho qua,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. The small open deck of a white 1960s river patrol launch at night: a white cabin wall with a round window on the right, a low white railing running across at 70% of the height, a round searchlight on a post at the upper left, the dark river and faraway amber lights behind. The center is empty, ready for a character standing behind the railing. No markings. Warm lamp light on the white paint, teal shadows. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_boong_tau_canh_sat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "cloth_wave",
+        "offset_frames": 8,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P15 · Phẩy tay cho đi [F6]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Cảnh sát",
+      "script_ref": "B06",
+      "start_frame": 945,
+      "duration_frames": 44,
+      "start_sec": 31.5,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "ripple": {
+          "at": [
+            0.58,
+            0.7
+          ],
+          "beats": [
+            4,
+            24
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/tau_cs.png",
+            "at": [
+              0.55,
+              0.69
+            ],
+            "h": 0.2,
+            "bob": "float",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "rồi đậu luôn giữa sông,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: wide shot at eye level from a boat. The middle of a wide calm river at night under a big soft moon at 72% of the width and 18% of the height, a long silver path of moonlight on the water; far left, tiny, the lit quay with the huge dark silhouette of a flat-decked ship; water line of the near surface at 66% of the height. Empty water, ready for boats. Peaceful, slightly funny calm. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_giua_song_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "engine_off",
+        "offset_frames": 4,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P17 · G-TOÀN. Tắt máy, neo giữa sông trăng, viên cảnh sát gác chân. Nhạc hạ xuống [F6]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Cảnh sát",
+      "script_ref": "B06",
+      "start_frame": 989,
+      "duration_frames": 32,
+      "start_sec": 32.967,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.5,
+          0.6
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/xuong_cheo_a.png",
+            "at": [
+              0.2,
+              0.62
+            ],
+            "h": 0.11,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.12,
+                0.62
+              ],
+              [
+                30,
+                0.4,
+                0.61
+              ]
+            ],
+            "file_talk": "assets/cast/xuong_cheo_b.png",
+            "talk_blocks": [
+              "B06"
+            ]
+          },
+          {
+            "file": "assets/cast/cs_gac_chan.png",
+            "at": [
+              0.68,
+              0.82
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "shadow": false,
+            "z": 8
+          }
+        ]
+      },
+      "voice_text": "vô tình canh giúp.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: wide shot at eye level from a boat. The middle of a wide calm river at night under a big soft moon at 72% of the width and 18% of the height, a long silver path of moonlight on the water; far left, tiny, the lit quay with the huge dark silhouette of a flat-decked ship; water line of the near surface at 66% of the height. Empty water, ready for boats. Peaceful, slightly funny calm. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_giua_song_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "chair_creak",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P17 · HÌNH BUỒN CƯỜI NHẤT: viên cảnh sát quay lưng, gác chân ngắm trăng; chiếc xuồng chở mìn lướt qua ngay phía sau [F6]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Cảnh sát",
+      "script_ref": "B07",
+      "start_frame": 1021,
+      "duration_frames": 25,
+      "start_sec": 34.033,
+      "duration_sec": 0.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nao_bo.png",
+            "at": [
+              0.56,
+              0.72
+            ],
+            "h": 0.2,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.52,
+                0.73
+              ],
+              [
+                32,
+                0.6,
+                0.7
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/hung_bo.png",
+            "at": [
+              0.32,
+              0.8
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.26,
+                0.81
+              ],
+              [
+                32,
+                0.36,
+                0.79
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Hai người chui cống",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: extreme LOW camera angle inside the pipe, very wide-angle lens, deep perspective. The inside of an old round brick-and-cement storm sewer pipe, about waist high, damp mossy walls, a shallow layer of dark muddy water on the floor, stretching away from the camera to a small bright round exit at 50% of the width and 40% of the height where teal moonlight and a sliver of a gray ship hull can be seen; concentric brick rings lead the eye; water drops fall; the floor in the foreground is wide and empty, ready for crawling characters. Dark, tense, with cool light from the exit and a faint warm glow from behind the camera. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_long_cong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "crawl_water",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P05 · Cùng lòng cống của B02, lần này có hai người [F1][F5]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Cảnh sát",
+      "script_ref": "B07",
+      "start_frame": 1046,
+      "duration_frames": 56,
+      "start_sec": 34.867,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.6,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0.03
+          ],
+          "zoom": [
+            0.12,
+            0
+          ],
+          "sway": 2
+        },
+        "layers": [
+          {
+            "file": "assets/cast/hai_gan.png",
+            "at": [
+              0.56,
+              0.93
+            ],
+            "h": 0.17,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "ra sát thân tàu, gắn mìn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: worm's-eye view looking almost straight up. At the very foot of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings: the curved steel hull rises like a cliff and fills 85% of the frame up to a thin strip of night sky with hard white floodlight haze at the top; at the bottom a narrow band of black water beside the mossy quay wall and the round dark outlet of a sewer pipe on the left at 80% of the height. The waterline area at 56% of the width is empty, ready for two tiny characters. Overwhelming scale, cool teal light. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_duoi_chan_vo_tau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "metal_tap",
+        "offset_frames": 30,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P18 · G-NGƯỢC. Vách thép cao như núi, hai người bé xíu nâng bọc vải dầu lên. Không cho thấy cách gắn [F1]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Cảnh sát",
+      "script_ref": "B07",
+      "start_frame": 1102,
+      "duration_frames": 51,
+      "start_sec": 36.733,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_position": "top",
+        "layers": [
+          {
+            "file": "assets/cast/khoi_min.png",
+            "at": [
+              0.5,
+              0.68
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/pin_xanh.png",
+            "at": [
+              0.5,
+              0.42
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 18
+          }
+        ]
+      },
+      "voice_text": "Lần này, pin loại tốt.",
+      "on_screen_text": "PIN TỐT",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, straight on. A plain curved section of a pale steel-gray ship hull with large rivets and a few rust streaks, wet and shining, filling the whole frame; dark river water laps at the plate at 72% of the height. The center of the plate is completely empty, ready for an object to be added. Cool teal night light with one warm amber reflection. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_can_vo_tau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "battery_full",
+        "offset_frames": 18,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Cùng khung hình với \"PIN YẾU\" ở đầu phim, nhưng pin xanh đầy vạch bật lên đúng chữ \"pin\" [F2]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Cảnh sát",
+      "script_ref": "B07",
+      "start_frame": 1153,
+      "duration_frames": 52,
+      "start_sec": 38.433,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "layers": [
+          {
+            "file": "assets/cast/tau_cs.png",
+            "at": [
+              0.74,
+              0.69
+            ],
+            "h": 0.16,
+            "bob": "float",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/xuong_cheo_a.png",
+            "at": [
+              0.2,
+              0.72
+            ],
+            "h": 0.17,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.26,
+                0.72
+              ],
+              [
+                50,
+                0.38,
+                0.72
+              ]
+            ],
+            "z": 5,
+            "file_talk": "assets/cast/xuong_cheo_b.png",
+            "talk_blocks": [
+              "B07"
+            ]
+          }
+        ]
+      },
+      "voice_text": "Lúc về, cảnh sát vẫn đậu đó,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: wide shot at eye level from a boat. The middle of a wide calm river at night under a big soft moon at 72% of the width and 18% of the height, a long silver path of moonlight on the water; far left, tiny, the lit quay with the huge dark silhouette of a flat-decked ship; water line of the near surface at 66% of the height. Empty water, ready for boats. Peaceful, slightly funny calm. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_giua_song_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "oar_row",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P17 · Quay về, tàu cảnh sát vẫn nằm nguyên chỗ cũ [F6]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Cảnh sát",
+      "script_ref": "B07",
+      "start_frame": 1205,
+      "duration_frames": 24,
+      "start_sec": 40.167,
+      "duration_sec": 0.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Theo lời ông Lâm Sơn Náo",
+        "layers": [
+          {
+            "file": "assets/cast/cs_chia_tay.png",
+            "at": [
+              0.56,
+              0.76
+            ],
+            "h": 0.48,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/bong_radio.png",
+            "at": [
+              0.76,
+              0.32
+            ],
+            "h": 0.11,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 6
+          }
+        ]
+      },
+      "voice_text": "chờ chia phần.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium shot at eye level. The small open deck of a white 1960s river patrol launch at night: a white cabin wall with a round window on the right, a low white railing running across at 70% of the height, a round searchlight on a post at the upper left, the dark river and faraway amber lights behind. The center is empty, ready for a character standing behind the railing. No markings. Warm lamp light on the white paint, teal shadows. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_boong_tau_canh_sat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "comic_pluck",
+        "offset_frames": 4,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P15 · Chìa tay chờ phần radio [F6]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B08",
+      "start_frame": 1229,
+      "duration_frames": 72,
+      "start_sec": 40.967,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "low",
+        "layers": [
+          {
+            "file": "assets/cast/hai_ngoi.png",
+            "at": [
+              0.5,
+              0.76
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Về tới nhà, người đầy bùn,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium wide, slightly low angle. A tiny poor wooden room in a 1964 Saigon alley at night: plank walls, a woven reed mat on the floor, a low wooden table with a small oil lamp giving a warm pool of light, a small open window at the back showing a dark blue sky above tin roofs, a trail of wet muddy footprints leading in from the door on the left. The mat in the middle is empty, ready for two characters. Warm amber center, deep blue corners. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_can_phong_nho.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "door_close",
+        "offset_frames": 2,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P19 · Căn phòng nhỏ, dấu chân bùn từ cửa vào, hai người lấm bùn. Nhạc hạ xuống [F7]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B08",
+      "start_frame": 1301,
+      "duration_frames": 49,
+      "start_sec": 43.367,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "low",
+        "layers": [
+          {
+            "file": "assets/cast/hai_nam.png",
+            "at": [
+              0.5,
+              0.82
+            ],
+            "h": 0.6,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/kim_phut.png",
+            "at": [
+              0.5,
+              0.44
+            ],
+            "h": 0.5,
+            "bob": "none",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                -40
+              ],
+              [
+                50,
+                -14
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ],
+            "opacity": 0.35,
+            "z": 20
+          },
+          {
+            "file": "assets/cast/kim_gio.png",
+            "at": [
+              0.5,
+              0.44
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                84
+              ],
+              [
+                50,
+                87
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ],
+            "opacity": 0.35,
+            "z": 20
+          }
+        ]
+      },
+      "voice_text": "hai anh nằm nhìn đồng hồ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: directly overhead top-down view. A woven reed sleeping mat on a dark plank floor seen from straight above, filling the middle 80% of the frame; a small oil lamp at the upper left corner throws a warm circle of light; a pair of muddy sandals at the lower right corner. The mat is empty, ready for two characters lying on their backs. Quiet and tense. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_chieu_nhin_tu_tren.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "clock_tick",
+        "offset_frames": 0,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P20 · GÓC NHÌN CỦA CHIẾC ĐỒNG HỒ: hai người nằm nhìn thẳng lên mình, bóng kim lướt qua mặt họ [F7]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B08",
+      "start_frame": 1350,
+      "duration_frames": 40,
+      "start_sec": 45,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "low",
+        "smoke": {
+          "at": [
+            0.5,
+            0.36
+          ]
+        }
+      },
+      "voice_text": "Không ai dám ăn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, low angle. A round blackened aluminium cooking pot with its lid slightly open on a low wooden table, two clean empty ceramic bowls with two spoons laid across them in front of it, an oil lamp behind; the food itself is not visible. Warm amber light, dark blurred room behind. Nobody has touched anything. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_noi_va_hai_bat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pot_simmer",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P21 · Nồi bốc khói, hai cái bát sạch trơn, không ai động [F7]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B08",
+      "start_frame": 1390,
+      "duration_frames": 75,
+      "start_sec": 46.333,
+      "duration_sec": 2.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "low",
+        "night": [
+          [
+            0,
+            0.45
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/khoi_min.png",
+            "at": [
+              0.5,
+              0.68
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/pin_do.png",
+            "at": [
+              0.5,
+              0.42
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                9,
+                1.08
+              ],
+              [
+                18,
+                1
+              ],
+              [
+                27,
+                1.08
+              ],
+              [
+                36,
+                1
+              ],
+              [
+                45,
+                1.08
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Lần trước, mìn đã im re.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, straight on. A plain curved section of a pale steel-gray ship hull with large rivets and a few rust streaks, wet and shining, filling the whole frame; dark river water laps at the plate at 72% of the height. The center of the plate is completely empty, ready for an object to be added. Cool teal night light with one warm amber reflection. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_can_vo_tau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "battery_low",
+        "offset_frames": 24,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Nhớ lại đúng khung hình đầu phim, tối hơn: pin đỏ. Người xem hiểu ngay họ sợ gì [F2]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B09",
+      "start_frame": 1465,
+      "duration_frames": 53,
+      "start_sec": 48.833,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "off",
+        "layers": [
+          {
+            "file": "assets/cast/kim_gio.png",
+            "at": [
+              0.5,
+              0.477
+            ],
+            "h": 0.17,
+            "bob": "none",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                89
+              ],
+              [
+                36,
+                90
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "file": "assets/cast/kim_phut.png",
+            "at": [
+              0.5,
+              0.477
+            ],
+            "h": 0.25,
+            "bob": "none",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                -6
+              ],
+              [
+                14,
+                -6
+              ],
+              [
+                17,
+                -3
+              ],
+              [
+                22,
+                -3
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            "pivot": [
+              0.5,
+              1
+            ]
+          }
+        ]
+      },
+      "voice_text": "Ba giờ sáng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: macro close-up, frontal. The round cream-colored face of an old metal alarm clock filling the frame: the dial circle spans from 8% to 92% of the width, its center exactly at 50% of the width and 44% of the height; only twelve simple dark tick marks around the edge, NO numerals and NO hands (the hands will be added later), a small brass pin in the center, brass rim, two bells on top partly outside the frame. Dark room behind, warm lamp light from the left. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_mat_dong_ho.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "clock_tick",
+        "offset_frames": 0,
+        "gain_db": -4
+      },
+      "transition_in": "cut",
+      "notes": "P22 · Tắt hẳn nhạc, chỉ còn tích tắc. Kim phút nhích hai nấc, dừng đúng ba giờ ở chữ \"sáng\" [F1]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B09",
+      "start_frame": 1518,
+      "duration_frames": 36,
+      "start_sec": 50.6,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "off",
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.36
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/hai_nam.png",
+            "at": [
+              0.5,
+              1.08
+            ],
+            "h": 0.67,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: directly overhead top-down view. A woven reed sleeping mat on a dark plank floor seen from straight above, filling the middle 80% of the frame; a small oil lamp at the upper left corner throws a warm circle of light; a pair of muddy sandals at the lower right corner. The mat is empty, ready for two characters lying on their backs. Quiet and tense. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_chieu_nhin_tu_tren.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "deep_silence",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P20 · KHOẢNH KHẮC MẠNH NHẤT: hơn một giây im phăng phắc. Cận hai gương mặt, không ai chớp mắt [F7]"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B09",
+      "start_frame": 1554,
+      "duration_frames": 24,
+      "start_sec": 51.8,
+      "duration_sec": 0.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "music": "off",
+        "ripple": {
+          "at": [
+            0.5,
+            0.62
+          ],
+          "beats": [
+            3,
+            10,
+            18
+          ]
+        },
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 7,
+            "color": "#FFB347"
+          },
+          {
+            "kind": "shake",
+            "from": 1,
+            "dur": 22
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: medium close-up from inside the room. View from inside the dark wooden room toward a small open window that spans from 14% to 86% of the width and from 16% to 56% of the height: outside, above the dark tin roofs of the alley, a huge orange-gold glow blooms on the far horizon behind the silhouettes of port cranes, lighting the low clouds and the window frame. In the foreground on a wooden table at 66% of the height stands one ceramic bowl full of clear water, centered, its surface reflecting the orange light. No fire nearby, no debris. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P23_cua_so_loe_cam.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "distant_blast",
+        "offset_frames": 0,
+        "gain_db": -2
+      },
+      "transition_in": "cut",
+      "notes": "P23 · NỔ: cửa sổ lóe cam, cả phòng rung, nước trong bát gợn sóng. Tiếng nổ vọng từ xa, không thấy người [F1]"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B10",
+      "start_frame": 1578,
+      "duration_frames": 48,
+      "start_sec": 52.6,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Thế chiến 2",
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.03,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 40
+          }
+        ]
+      },
+      "voice_text": "Con tàu từng săn tàu ngầm Đức",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: split-level view, half above and half under the sea surface, wide epic shot. A stormy gray-green Atlantic Ocean in World War II: in the upper half a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, plowing heroically through gigantic waves toward the camera, spray flying, dramatic stormy sky with one shaft of light; in the lower half, under the surface, the long dark silhouette of a submarine fleeing into the deep. Epic, cinematic, immense scale. No markings on either vessel. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_dai_tay_duong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "ocean_storm",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P24 · Cắt sang quá khứ oai hùng: rẽ sóng Đại Tây Dương, tàu ngầm bỏ chạy bên dưới. Tương phản với cảnh kế [F9]"
+    },
+    {
+      "scene_id": "S040",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B10",
+      "start_frame": 1626,
+      "duration_frames": 55,
+      "start_sec": 54.2,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_position": "top",
+        "depth": {
+          "cuts": [
+            0.42
+          ],
+          "pan": [
+            0.02,
+            0.02
+          ],
+          "zoom": [
+            0.16,
+            0
+          ],
+          "sway": 2
+        },
+        "smoke": {
+          "at": [
+            0.5,
+            0.3
+          ]
+        }
+      },
+      "voice_text": "chìm ngay tại bến Sài Gòn.",
+      "on_screen_text": "2/5/1964",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: wide establishing shot from across the river, dramatic scale. Blood-orange sunrise over the old river port of Saigon, 1964: a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, has sunk where it was moored. It sits on the river bottom beside the stone quay, its stern under water up to the deck, the whole ship tilting heavily to the right, the flat deck still above the water at the bow, a broad column of dark smoke leaning across a glowing red-gold sky, the enormous reflection broken on the river. Tiny tugboats and tiny quay cranes show the scale. Majestic, still, silent. No people, no bodies, no debris in the foreground. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P25_tau_chim_binh_minh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "hull_groan",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P25 · CẢNH HOÀNH TRÁNG NHẤT: bình minh đỏ, con tàu khổng lồ nghiêng chìm ngay tại bến. Im lặng, không đùa, không thấy người [F1][F10][F11]"
+    },
+    {
+      "scene_id": "S041",
+      "chapter": "Ba giờ sáng",
+      "script_ref": "B10",
+      "start_frame": 1681,
+      "duration_frames": 71,
+      "start_sec": 56.033,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.02,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        }
+      },
+      "voice_text": "Hơn hai tuần sau, Mỹ mới kéo lên được.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: LOW angle from the water, wide-angle lens. Bright hazy tropical noon: the same tilted aircraft transport ship, a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, half sunk beside the quay and now surrounded by two floating cranes and four toy-like tugboats pulling on thick tight steel cables; hoses pour white jets of water out of its side; brown river water streams from the hull. Everything around it looks tiny and busy. No people visible. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P26_truc_vot.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "winch_cable",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P26 · Cần cẩu, tàu kéo, cáp căng: phải hơn hai tuần mới kéo lên [F11]"
+    },
+    {
+      "scene_id": "S042",
+      "chapter": "Sáng hôm sau",
+      "script_ref": "B11",
+      "start_frame": 1752,
+      "duration_frames": 57,
+      "start_sec": 58.4,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nao_di.png",
+            "at": [
+              0.5,
+              0.76
+            ],
+            "h": 0.36,
+            "bob": "walk",
+            "shadow": true,
+            "scale": [
+              [
+                0,
+                0.78
+              ],
+              [
+                56,
+                1.06
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Đánh chìm tàu sân bay Mỹ xong,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: eye level, deep perspective. A narrow Saigon alley in the early morning of 1964: small wooden and tin houses, laundry, potted plants, an old bicycle against a wall, a steaming street-food stove far away, fresh golden sunlight coming from the end of the alley at 50% of the width and 38% of the height. The pavement is empty, ready for one character walking. Fresh, ordinary, peaceful. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P27_hem_sang_som.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "morning_street",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P27 · Sáng hôm sau, con hẻm bình thường, anh Náo khoác túi đồ nghề ra khỏi nhà [F8]"
+    },
+    {
+      "scene_id": "S043",
+      "chapter": "Sáng hôm sau",
+      "script_ref": "B11",
+      "start_frame": 1809,
+      "duration_frames": 93,
+      "start_sec": 60.3,
+      "duration_sec": 3.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            2.5,
+            0.5,
+            0.8
+          ],
+          [
+            92,
+            2.4,
+            0.5,
+            0.79
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tho_a.png",
+            "at": [
+              0.37,
+              0.89
+            ],
+            "h": 0.14,
+            "bob": "walk",
+            "shadow": true,
+            "scale": [
+              [
+                0,
+                0.9
+              ],
+              [
+                92,
+                1.04
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tho_b.png",
+            "at": [
+              0.63,
+              0.885
+            ],
+            "h": 0.135,
+            "bob": "walk",
+            "shadow": true,
+            "scale": [
+              [
+                0,
+                0.9
+              ],
+              [
+                92,
+                1.04
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/nao_di.png",
+            "at": [
+              0.5,
+              0.92
+            ],
+            "h": 0.16,
+            "bob": "walk",
+            "shadow": true,
+            "scale": [
+              [
+                0,
+                0.9
+              ],
+              [
+                92,
+                1.06
+              ]
+            ],
+            "z": 6
+          }
+        ]
+      },
+      "voice_text": "sáng ra, anh Náo vẫn vào đúng cái cảng ấy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: wide frontal shot, dramatic scale. The open iron gate of the old river port of Saigon in the early morning of 1964: two plain brick gateposts at 14% and 86% of the width reaching from 48% to 74% of the height, a wide paved road running from the gate straight toward the camera, empty and ready for a crowd of workers. Right behind the gate and filling the whole upper half of the frame rises the gigantic tilted gray hull and flat deck of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, sunk at the quay and leaning to the right, thin smoke still drifting from it into a pale gold morning sky. The contrast between an ordinary workday road and the enormous defeated ship. No signs on the gate. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P28_cong_cang_tau_nghieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "gate_crowd",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P28 · CÂU ĐÁNG KỂ LẠI. Dòng thợ vào cổng, anh Náo đi giữa, bình thản. Khung hình cố ý che phần phía sau [F8]"
+    },
+    {
+      "scene_id": "S044",
+      "chapter": "Sáng hôm sau",
+      "script_ref": "B11",
+      "start_frame": 1902,
+      "duration_frames": 35,
+      "start_sec": 63.4,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.9,
+        "cam": [
+          [
+            0,
+            2.4,
+            0.5,
+            0.79
+          ],
+          [
+            20,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tho_a.png",
+            "at": [
+              0.37,
+              0.89
+            ],
+            "h": 0.1456,
+            "bob": "walk",
+            "shadow": true
+          },
+          {
+            "file": "assets/cast/tho_b.png",
+            "at": [
+              0.63,
+              0.885
+            ],
+            "h": 0.1404,
+            "bob": "walk",
+            "shadow": true
+          },
+          {
+            "file": "assets/cast/nao_di.png",
+            "at": [
+              0.5,
+              0.92
+            ],
+            "h": 0.1696,
+            "bob": "walk",
+            "shadow": true,
+            "z": 6
+          }
+        ]
+      },
+      "voice_text": "Đi làm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: wide frontal shot, dramatic scale. The open iron gate of the old river port of Saigon in the early morning of 1964: two plain brick gateposts at 14% and 86% of the width reaching from 48% to 74% of the height, a wide paved road running from the gate straight toward the camera, empty and ready for a crowd of workers. Right behind the gate and filling the whole upper half of the frame rises the gigantic tilted gray hull and flat deck of a colossal old World War II escort aircraft carrier used as an aircraft transport: a towering slab-sided pale steel-gray hull with riveted plates and a few rust streaks, a long perfectly flat flight deck on top, a line of open galleries and catwalks just under the deck edge, and one very small narrow island tower on its right side; no numbers, no flags, no markings, sunk at the quay and leaning to the right, thin smoke still drifting from it into a pale gold morning sky. The contrast between an ordinary workday road and the enormous defeated ship. No signs on the gate. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P28_cong_cang_tau_nghieng.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, hull numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, wounded people, wires, timers, explosive details",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "reveal_hit",
+        "offset_frames": 8,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P28 · Đúng hai chữ \"Đi làm\", máy giật lùi: ngay sau lưng anh là con tàu nghiêng khổng lồ. Nối về khung 0 cũng là vỏ tàu [F8][F10]"
+    }
+  ]
+}

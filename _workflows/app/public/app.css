@@ -301,10 +301,12 @@ section{margin-top:26px}
 .choice{display:flex;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
 .choice.on{border-color:var(--accent);background:var(--accent-soft)}
 .ct{flex:1;font-size:15px;font-weight:500}.cc{font-size:12px;color:var(--faint)}.cc.warn{color:var(--rev)}
+.dich{display:block;font-size:13px;font-weight:400;color:var(--muted);font-style:italic;margin-top:2px;white-space:pre-wrap}
+.dich-box{font-size:13px;color:var(--muted);font-style:italic;margin:-4px 0 10px;padding:0 4px;white-space:pre-wrap}
 .thumbs3{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 .tchoice{display:flex;flex-direction:column;border:2px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;position:relative}
 .tchoice input{position:absolute;top:10px;left:10px;width:18px;height:18px;z-index:1}
-.tchoice img{aspect-ratio:16/9;object-fit:cover;width:100%;display:block}
+.tchoice img{width:100%;height:auto;max-height:460px;object-fit:contain;background:#11141b;display:block} /* giữ tỉ lệ thật: Shorts 9:16, video dài 16:9 */
 .tchoice.on{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
 .tfoot{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;font-size:13px;font-weight:600}.tfoot .row{gap:4px}
 .desc{background:var(--panel2);border:1px solid var(--line2);font-family:var(--font);font-size:13.8px;line-height:1.6;max-height:340px}

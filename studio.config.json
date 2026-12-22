@@ -12,6 +12,7 @@
       "capabilities": [
         "van_ban",
         "viet_dai_vi",
+        "viet_dai_en",
         "doc_dai",
         "tim_web",
         "dan_nguon",
@@ -59,6 +60,7 @@
       "capabilities": [
         "van_ban",
         "viet_dai_vi",
+        "viet_dai_en",
         "doc_dai",
         "tim_web",
         "dan_nguon",
@@ -83,7 +85,7 @@
       "note": "Headless không chạy được lệnh shell; không sửa STATUS.md, luật, project.json."
     },
     "codex": {
-      "name": "Codex CLI (ChatGPT Plus) — vẽ ảnh dự phòng",
+      "name": "Codex CLI (ChatGPT Plus) — vẽ ảnh, soát chữ",
       "kind": "cli",
       "enabled": true,
       "runner": "codex",
@@ -91,14 +93,15 @@
       "capabilities": [
         "sinh_anh",
         "anh_tham_chieu",
-        "van_ban"
+        "van_ban",
+        "doc_dai"
       ],
       "models": [],
       "default_model": null,
       "quota_group": "openai_chatgpt",
       "quota_note": "Dùng hạn mức tạo ảnh của tài khoản ChatGPT Plus — ghi số ảnh vào Nhật ký.",
       "secret_ref": null,
-      "note": "Chỉ đọc; Claude chép ảnh vào assets/broll/_goc/ (STUDIO_RULES.md mục 3). Chỉ vẽ ảnh đã qua G3."
+      "note": "Chỉ đọc. Ảnh: codex_image.mjs (chỉ vẽ ảnh đã qua G3, Claude chép vào assets/broll/_goc/ — STUDIO_RULES.md mục 3). Chữ: codex_text.mjs, câu trả lời do Claude lưu. Không xem được video, không nghe được âm thanh."
     },
     "gemini_api": {
       "name": "Google Gemini API — khóa của bạn",
@@ -114,6 +117,7 @@
       "capabilities": [
         "van_ban",
         "viet_dai_vi",
+        "viet_dai_en",
         "doc_dai",
         "tim_web",
         "dan_nguon",
@@ -141,6 +145,7 @@
       "capabilities": [
         "van_ban",
         "viet_dai_vi",
+        "viet_dai_en",
         "doc_dai",
         "tim_web",
         "dan_nguon",
@@ -167,6 +172,7 @@
       "capabilities": [
         "van_ban",
         "viet_dai_vi",
+        "viet_dai_en",
         "doc_dai",
         "tim_web",
         "dan_nguon",

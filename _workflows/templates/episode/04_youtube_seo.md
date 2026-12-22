@@ -52,7 +52,7 @@ updated: {{CREATED}}
 [ĐIỀN ≤ 5 TỪ]
 ```
 - **Chủ thể & cảm xúc:**
-- **Bố cục** (vị trí chữ, chủ thể; tránh góc dưới phải — nơi hiện thời lượng):
+- **Bố cục** (vị trí chữ, chủ thể; tránh góc dưới phải — nơi hiện thời lượng; **Shorts: khung dọc 1080×1920**, chữ căn giữa ở phần trên, chủ thể nửa dưới):
 - **Màu & tương phản:**
 - **Phác thảo:**
   ```

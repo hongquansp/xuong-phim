@@ -9,8 +9,10 @@
 // =============================================================================
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 import * as P from '../lib/paths.mjs';
 import * as R from '../lib/roles.mjs';
+import * as L from '../lib/lang.mjs';
 import { validateSchema, clen, typeOk } from '../lib/schema.mjs';
 import { consentFor, assetCheck } from '../lib/autopilot.mjs';
 
@@ -125,14 +127,9 @@ function parseScript(md) {
   return rows;
 }
 
-const PAUSE_RE = /\[ngừng\]/giu;
-function speechTokens(text) {
-  return norm(text).replace(PAUSE_RE, ' ').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean);
-}
-// Số viết bằng chữ số đọc dài hơn 1 âm tiết: "2026" ≈ 7 âm tiết
-function syllableCount(text) {
-  return speechTokens(text).reduce((n, tok) => n + (/^\d+$/.test(tok) ? Math.max(1, 2 * tok.length - 1) : 1), 0);
-}
+// Dấu ngừng ([ngừng] / [pause]) và đếm âm tiết theo ngôn ngữ của tập: _workflows/lib/lang.mjs
+// (tiếng Việt: mỗi chữ một âm tiết, "2026" ≈ 7 âm tiết · tiếng Anh: đếm cụm nguyên âm, số đọc thành chữ)
+const PAUSE_RE = L.PAUSE_RE;
 
 // ------------------------------------------------- JSON Schema (tập con) ---
 // ------------------------------------------------------ kiểm ngữ nghĩa ---
@@ -249,6 +246,7 @@ function cmdEstimateTiming(epDir, flags) {
   const briefP = path.join(epDir, '00_input_brief.md');
   const brief = fs.existsSync(briefP) ? frontmatter(readText(briefP)) || {} : {};
   const rate = Number(flags.rate) || Number(brief.speech_rate_sps) || DEFAULT_RATE_SPS;
+  const lang = L.episodeLanguage(epDir);
   const outP = path.join(epDir, 'audio_timing.json');
   if (fs.existsSync(outP) && !flags.force && !flags.dry) {
     const cur = readJson(outP);
@@ -258,7 +256,7 @@ function cmdEstimateTiming(epDir, flags) {
   const blocks = [];
   const perChapter = new Map();
   for (const r of rows) {
-    const syl = syllableCount(r.voice);
+    const syl = L.syllableCount(r.voice, lang);
     const pauses = (r.voice.match(PAUSE_RE) || []).length;
     const ends = (r.voice.replace(PAUSE_RE, '').match(/[.!?…]+/g) || []).length;
     const dur = syl / rate + pauses * PAUSE_MARK_SEC + ends * SENTENCE_PAUSE_SEC;
@@ -274,7 +272,7 @@ function cmdEstimateTiming(epDir, flags) {
     episode_id: ep, source: 'estimated', method: 'syllable_estimate', speech_rate_sps: rate, fps: FPS,
     generated_at: today(), voice_file: null, total_frames: total, total_duration_sec: r3(total / FPS), blocks,
   };
-  out(`Ước lượng: ${blocks.length} khối · ${blocks.reduce((a, b) => a + b.syllables, 0)} âm tiết · ${rate} âm tiết/giây → ${fmtTs(total / FPS)} (${r3(total / FPS)}s)`);
+  out(`Ước lượng: ${blocks.length} khối · ${blocks.reduce((a, b) => a + b.syllables, 0)} âm tiết${lang !== 'vi' ? ` (${L.LANG_NAMES[lang] ?? lang})` : ''} · ${rate} âm tiết/giây → ${fmtTs(total / FPS)} (${r3(total / FPS)}s)`);
   for (const [c, f] of perChapter) out(`  · ${c}: ${r3(f / FPS)}s`);
   const target = Number(brief.target_duration_sec);
   if (target) {
@@ -443,9 +441,33 @@ function cmdChapters(file, flags) {
   else list.forEach((c) => out(`${c.ts} ${c.label}`));
 }
 
+// Tiếng Anh: từ không phải âm tiết → tìm chuỗi TỪ liên tiếp trùng transcript dài nhất ở mỗi vị trí,
+// báo khi tổng âm tiết của chuỗi đó ≥ n (giữ đúng luật lõi "≥ 8 âm tiết", không nới thành 8 từ)
+function overlapRunsByWeight(tok, refTok, n, weight) {
+  const M = refTok.length;
+  const best = new Array(tok.length).fill(0);
+  let next = new Uint32Array(M + 1);
+  for (let i = tok.length - 1; i >= 0; i--) {
+    const cur = new Uint32Array(M + 1);
+    for (let j = M - 1; j >= 0; j--) if (tok[i] === refTok[j]) { cur[j] = next[j + 1] + 1; if (cur[j] > best[i]) best[i] = cur[j]; }
+    next = cur;
+  }
+  const runs = [];
+  for (let s = 0; s < tok.length;) {
+    const len = best[s];
+    const syl = len ? tok.slice(s, s + len).reduce((a, x) => a + weight(x), 0) : 0;
+    if (len && syl >= n) { runs.push({ s, len, syl }); s += len; } else s++;
+  }
+  return runs;
+}
+
 function cmdOverlap(scriptP, refP, flags) {
-  if (!scriptP || !refP) die('Cách dùng: overlap <kịch_bản.md|file_bất_kỳ> <transcript_video_mẫu> [--n 8]');
+  if (!scriptP || !refP) die('Cách dùng: overlap <kịch_bản.md|file_bất_kỳ> <transcript_video_mẫu> [--n 8] [--lang vi|en]');
   const n = Number(flags.n) || 8;
+  // Ngôn ngữ: --lang → tập chứa kịch bản (brief / project.json) → vi
+  const lang = typeof flags.lang === 'string' ? flags.lang.slice(0, 2).toLowerCase() : L.episodeLanguage(path.dirname(path.resolve(scriptP)));
+  if (lang !== 'vi') return cmdOverlapWeighted(scriptP, refP, n, lang);
+  const speechTokens = (s) => L.speechTokens(s, 'vi');
   const ref = readText(refP)
     .split('\n')
     .filter((l) => !/^\s*\d+\s*$/.test(l) && !/-->/.test(l) && !/^WEBVTT/.test(l))
@@ -474,6 +496,63 @@ function cmdOverlap(scriptP, refP, flags) {
   }
   if (!hits) ok(`Không có chuỗi ≥ ${n} âm tiết trùng transcript (${units.length} đoạn, ${refTok.length} âm tiết tham chiếu)`);
   else out(`→ ${hits} đoạn trùng. Viết lại bằng lời của mình rồi kiểm lại.`);
+}
+
+function overlapRefText(refP) {
+  return readText(refP)
+    .split('\n')
+    .filter((l) => !/^\s*\d+\s*$/.test(l) && !/-->/.test(l) && !/^WEBVTT/.test(l))
+    .join(' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\[?\b\d{1,2}:\d{2}(:\d{2})?([.,]\d+)?\]?/g, ' ');
+}
+
+function cmdOverlapWeighted(scriptP, refP, n, lang) {
+  const refTok = L.speechTokens(overlapRefText(refP), lang);
+  const srcText = readText(scriptP);
+  const rows = parseScript(srcText);
+  const units = rows.length ? rows.map((r) => ({ id: r.id, text: r.voice })) : [{ id: path.basename(scriptP), text: srcText }];
+  let hits = 0;
+  for (const u of units) {
+    const tok = L.speechTokens(u.text, lang);
+    for (const r of overlapRunsByWeight(tok, refTok, n, (x) => L.wordSyllables(x, lang))) {
+      hits++;
+      bad(`${u.id}: trùng ${r.syl} âm tiết (${r.len} từ) liên tiếp với video mẫu → "${tok.slice(r.s, r.s + r.len).join(' ')}"`);
+    }
+  }
+  const name = L.LANG_NAMES[lang] ?? lang;
+  if (!hits) ok(`Không có chuỗi ≥ ${n} âm tiết trùng transcript (${name}; ${units.length} đoạn, ${refTok.length} từ tham chiếu)`);
+  else out(`→ ${hits} đoạn trùng. Viết lại bằng lời của mình rồi kiểm lại.`);
+}
+
+// Đếm âm tiết một câu / một kịch bản theo ngôn ngữ (giúp biên kịch giữ ngân sách lời); --selftest so bản Node với bản Python
+function cmdSyllables(arg, flags) {
+  if (flags.selftest) {
+    const js = L.SELFTEST.map((s) => [L.syllableCount(s, 'en'), L.syllableCount(s, 'vi')]);
+    const uvDirs = [path.join(process.env.LOCALAPPDATA ?? '', 'Microsoft', 'WinGet', 'Packages', 'astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe'), path.join(process.env.USERPROFILE ?? '', '.local', 'bin')];
+    const env = { ...process.env, PATH: [process.env.PATH ?? '', ...uvDirs].join(path.delimiter) };
+    const r = spawnSync('uv', ['run', '--quiet', path.join(P.ROOT, 'pipelines', 'speech_lang.py'), '--selftest'], { encoding: 'utf8', env });
+    let py = null;
+    try { py = JSON.parse(r.stdout.trim().split('\n').pop()); } catch { /* không chạy được Python */ }
+    L.SELFTEST.forEach((s, i) => out(`  ${py ? (JSON.stringify(py[i]) === JSON.stringify(js[i]) ? '✓' : '✗') : '·'} en ${js[i][0]} · vi ${js[i][1]}${py && JSON.stringify(py[i]) !== JSON.stringify(js[i]) ? `  (Python: en ${py[i][0]} · vi ${py[i][1]})` : ''} — ${s.slice(0, 60)}…`));
+    if (!py) { warn(`Không chạy được bản Python (uv run pipelines/speech_lang.py --selftest) — chỉ in kết quả bản Node`); return; }
+    if (py.length !== js.length || py.some((x, i) => JSON.stringify(x) !== JSON.stringify(js[i]))) bad('Bản Node (_workflows/lib/lang.mjs) và bản Python (pipelines/speech_lang.py) đếm khác nhau — sửa cho khớp');
+    else ok('Bản Node và bản Python đếm khớp nhau');
+    return;
+  }
+  if (!arg) die('Cách dùng: syllables "<câu>" [--lang vi|en] · syllables <tập> (đếm từng khối kịch bản) · syllables --selftest');
+  let epDir = null;
+  try { epDir = P.resolveEpisode(arg).dir; } catch { epDir = null; }
+  if (epDir) {
+    const lang = typeof flags.lang === 'string' ? flags.lang : L.episodeLanguage(epDir);
+    const rows = parseScript(readText(path.join(epDir, '02_script_voice.md')));
+    let total = 0;
+    for (const r of rows) { const s = L.syllableCount(r.voice, lang); total += s; out(`  ${r.id}  ${String(s).padStart(3)}  ${r.voice.slice(0, 70)}${r.voice.length > 70 ? '…' : ''}`); }
+    out(`Tổng: ${total} âm tiết (${L.LANG_NAMES[lang] ?? lang}, ${rows.length} khối)`);
+    return;
+  }
+  const lang = typeof flags.lang === 'string' ? flags.lang : 'vi';
+  out(String(L.syllableCount(arg, lang)));
 }
 
 function cmdExportPrompts(file, flags) {
@@ -513,10 +592,42 @@ function cmdExportPrompts(file, flags) {
     L.push(s.visual_asset_prompt || '');
     L.push('```');
     if (a.negative_prompt) { L.push(''); L.push(`Negative: \`${a.negative_prompt}\``); }
+    // clip Veo/Flow: ảnh khung đầu (Claude vẽ sau G3) — chủ kênh dùng làm khung đầu clip; chưa có clip thì bản dựng dùng ảnh này
+    const tp = s.template_props || {};
+    if (tp.still_file) {
+      L.push('');
+      L.push(`**Khung đầu (ảnh):** \`${tp.still_file}\` — vẽ trước, dùng làm khung đầu của clip; chưa có clip thì bản dựng dùng ảnh này.`);
+      if (tp.still_prompt) { L.push(''); L.push('```text'); L.push(tp.still_prompt); L.push('```'); }
+    }
+    L.push('');
+  }
+  // anim_scene: ảnh nhân vật / đồ vật tách lớp (vẽ theo tờ tư thế trên nền một màu rồi tách bằng pipelines/cutout.py)
+  const cast = new Map();
+  for (const s of sb.scenes) {
+    if (s.template_type !== 'anim_scene') continue;
+    for (const l of Array.isArray(s.template_props?.layers) ? s.template_props.layers : []) {
+      for (const p of [l?.file, l?.file_talk]) {
+        if (typeof p !== 'string' || !p) continue;
+        if (!cast.has(p)) cast.set(p, []);
+        if (!cast.get(p).includes(s.scene_id)) cast.get(p).push(s.scene_id);
+      }
+    }
+  }
+  if (cast.size) {
+    const castDoc = path.join(path.dirname(file), '03_cast_prompts.md');
+    L.push(`## Nhân vật & đồ vật tách lớp (anim_scene) — ${cast.size} ảnh`);
+    L.push('');
+    L.push(fs.existsSync(castDoc)
+      ? '> Prompt các tờ tư thế (vẽ trên nền một màu rồi tách bằng `pipelines/cutout.py`): xem `03_cast_prompts.md`.'
+      : '> ⚠ Chưa có `03_cast_prompts.md` (prompt các tờ tư thế).');
+    L.push('');
+    L.push('| Ảnh | Dùng ở cảnh |');
+    L.push('|---|---|');
+    for (const [p, ids] of [...cast].sort((x, y) => x[0].localeCompare(y[0]))) L.push(`| \`${p}\` | ${ids.join(', ')} |`);
     L.push('');
   }
   fs.writeFileSync(outP, L.join('\n'), 'utf8');
-  ok(`Đã xuất ${byFile.size} prompt → ${outP}`);
+  ok(`Đã xuất ${byFile.size} prompt${cast.size ? ` + ${cast.size} ảnh tách lớp` : ''} → ${outP}`);
 }
 
 function cmdMergePrompts(file, patchP) {
@@ -734,6 +845,9 @@ function fmInsertAfter(text, afterKey, line) {
 function prefillBrief(t, project, pj, formatId, fj) {
   t = fmSet(t, 'format', fj.storyboard_format);
   t = /^format_id:/m.test(t) ? fmSet(t, 'format_id', formatId) : fmInsertAfter(t, 'format', `format_id: ${formatId}`);
+  // Ngôn ngữ lời thoại theo hồ sơ kênh (công cụ lồng tiếng, đếm âm tiết, phụ đề, skill 03/06 đọc khóa này)
+  const lang = L.projectLanguage(project);
+  t = /^language:/m.test(t) ? fmSet(t, 'language', lang) : fmInsertAfter(t, 'format_id', `language: ${lang}`);
   if (fj.duration_sec?.default) t = fmSet(t, 'target_duration_sec', fj.duration_sec.default);
   if (pj.dna_default) t = fmSet(t, 'dna_ref', pj.dna_default);
   if (pj.characters?.length) t = fmInsertAfter(t, 'dna_ref', `char_ref: projects/${project}/${pj.characters[0]}`);
@@ -742,6 +856,8 @@ function prefillBrief(t, project, pj, formatId, fj) {
   if (v.mode === 'tts') {
     const lines = [['tts_provider', v.provider], ['tts_voice_id', v.voice_id], ['tts_voice_name', v.voice_name], ['tts_model', v.model]]
       .filter(([, x]) => x).map(([k, x]) => `${k}: ${fmVal(x)}`);
+    // Kênh nhiều vai: dàn giọng cố định của kênh → tts_voices (vai riêng của tập: skill 03 ghi ở frontmatter kịch bản)
+    if (v.cast_voices) lines.push(`tts_voices: ${JSON.stringify(String(v.cast_voices))}`);
     if (lines.length) t = fmInsertAfter(t, 'voice', lines.join('\n'));
   }
   if (v.speech_rate_sps) t = fmSet(t, 'speech_rate_sps', v.speech_rate_sps);
@@ -1104,6 +1220,9 @@ const HELP = `studio.mjs — công cụ dùng chung của xưởng phim (chạy 
   export-prompts <storyboard|tập>             Xuất 03_broll_prompts.md để copy vào Nano Banana 2 / Veo / Flow
   merge-prompts <storyboard|tập> <patch.json> Gộp prompt đã tối ưu (từ agy) vào storyboard — chỉ 3 trường được phép
   overlap <kịch_bản.md> <transcript> [--n 8]  Tìm chuỗi ≥ n âm tiết trùng transcript video mẫu (chống đạo lời thoại)
+                                              [--lang vi|en] — mặc định theo ngôn ngữ của tập (tiếng Anh: so theo từ, tính âm tiết)
+  syllables "<câu>" [--lang en] | <tập>       Đếm âm tiết theo ngôn ngữ (một câu, hoặc từng khối kịch bản của tập)
+  syllables --selftest                        So bộ đếm âm tiết bản Node (_workflows/lib/lang.mjs) với bản Python (pipelines/speech_lang.py)
   seo-check <04_youtube_seo.md|tập>           Đếm ký tự tiêu đề/mô tả/tags, kiểm chapters, hashtag, chữ thumbnail
 `;
 
@@ -1131,6 +1250,7 @@ switch (cmd) {
   case 'export-prompts': cmdExportPrompts(epFileArg(pos[0], '03_storyboard.json'), flags); break;
   case 'merge-prompts': cmdMergePrompts(epFileArg(pos[0], '03_storyboard.json'), pos[1]); break;
   case 'overlap': cmdOverlap(pos[0], pos[1], flags); break;
+  case 'syllables': cmdSyllables(pos[0], flags); break;
   case 'seo-check': cmdSeoCheck(epFileArg(pos[0], '04_youtube_seo.md'), flags); break;
   case undefined: case 'help': case '--help': case '-h': out(HELP); break;
   default: die(`Lệnh không rõ: ${cmd}\n\n${HELP}`);

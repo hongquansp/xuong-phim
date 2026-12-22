@@ -1,0 +1,1571 @@
+{
+ "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+ "schema_version": "1.0",
+ "episode_id": "ep03_prehistoric_fire",
+ "mode": "B_original",
+ "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+ "format": "short",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "theme": "keo_ngot",
+ "subtitle_style": "karaoke",
+ "timing_source": "measured",
+ "audio": {
+  "voice_file": "assets/voice/voice_full.wav",
+  "voice_frames": 1879,
+  "total_frames": 1879,
+  "total_duration_sec": 62.633,
+  "music_file": "assets/music/bed.mp3",
+  "lufs_target": -14
+ },
+ "gate": {
+  "gate": "G3",
+  "status": "review",
+  "approved_by": null,
+  "approved_at": null,
+  "notes": "Claude dựng (skill 04, 2026-12-06) sau G2, theo ủy quyền trước của chủ kênh tới bản nháp — G3 chờ chủ kênh duyệt (lệnh dựng bản cuối cần G3 approved). 26 cảnh (TB 2,4 s), 62,6 s, timing measured (ElevenLabs eleven_v4, 4 vai: Professor Oops, Mia, Leo, Fire Keeper). Hook 0–3 s (formats/short_giai_thich/rules.md mục 1): \"I just put out their only fire.\" khung 0–67 = 0–2,23 s, measured. Khung 0: thầy dốc chai nước xối vào đống lửa trong hang (anim_scene), khung 18 lửa tắt bốc khói; nhãn nhỏ \"~400,000 YEARS AGO\" + phụ đề karaoke, không headline. Kiểu chữ Shorts mới (rules.md mục 1, áp từ tập này): phụ đề karaoke; FIX 1/2/3 sticker hồng → xanh dương → xanh lá; \"FIRE: GONE FOREVER\" dạng alert (nhịp 4, một lần); \"FIRE!\" sticker cam. Khuôn: 22 anim_scene + 4 broll_fullscreen (N02 đá lửa + pyrit ×2 — hình giải thích không nhân vật; N04 hố khảo cổ Barnham ×2). Ảnh: 8 lượt Codex (4 nền + 4 tờ tách lớp: người giữ lửa 4 tư thế, thầy 4 tư thế mới, Leo 2 tư thế mới, 6 đồ vật) — phiên agy headless không lưu được ảnh (mã 4). Số liệu trên hình: \"~400,000 YEARS AGO\", \"ENGLAND, ~400,000 YEARS AGO\" [F5, B11 hồ sơ — \"oldest evidence we've found\"]. Đèn máy: xanh B01–B05, đỏ B06 và B10 (bản *_do.png), xanh lại B15–B16. Lửa luôn ở tâm bếp đá [0,5; 0,6] ở mọi cảnh trong hang sau khi nhóm lại. Cảnh báo giữ lại: anim_scene liền nhau (luật kênh) · cảnh cuối không phải outro_cta (rules.md mục 4 nhịp 8). Shorts không hiện chapters. — Bản nháp v1→v3: AI xem/nghe kiểm v1 (agy, Gemini Hydrogen high): CẦN SỬA — 8 điểm → sửa 6: phụ đề karaoke dính chữ (khuôn Subtitles.tsx: lề từ đang đọc nới theo phần chữ phình), sticker rơi nhanh hơn (~0,4 s), cú đập FIX 3 trúng cục pyrit trên tay Leo + tia lửa tại điểm chạm, tay người giữ lửa tách khỏi đống lửa, cảnh \"kept fires\" thành Mia giảng bên bếp lửa, lửa không nhảy chỗ ở câu cuối; giữ nguyên 2 điểm (máy Clicker hiện lại ở tư thế hoảng hốt dùng chung; nhịp nối liền trước \"We can make fire!\"). AI kiểm v2: 5/6 ĐÃ HẾT, còn lửa lệch tâm bếp ở S017/S022/S026 → đặt lửa đúng tâm ở mọi cảnh, câu cuối đổi sang cỡ trung (thầy trái, lửa giữa, người giữ lửa phải). 0–3 s đạt cả có tiếng và tắt tiếng; \"pyrite\" và \"four hundred thousand\" đọc đúng."
+ },
+ "scenes": [
+  {
+   "scene_id": "S001",
+   "chapter": "Fire Gone",
+   "script_ref": "B01",
+   "start_frame": 0,
+   "duration_frames": 34,
+   "start_sec": 0,
+   "duration_sec": 1.133,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.17,
+    "layers": [
+     {
+      "file": "assets/cast/oops_do_nuoc.png",
+      "at": [
+       0.47,
+       0.625
+      ],
+      "h": 0.37,
+      "role": "Professor Oops",
+      "z": 1
+     },
+     {
+      "file": "assets/cast/lua_trai.png",
+      "at": [
+       0.5,
+       0.605
+      ],
+      "h": 0.16,
+      "shadow": false,
+      "bob": "float",
+      "exit": "none",
+      "exit_at": 18,
+      "z": 3
+     },
+     {
+      "file": "assets/cast/khoi.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.24,
+      "shadow": false,
+      "enter": "pop",
+      "enter_at": 18,
+      "bob": "float",
+      "z": 3
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 18,
+      "dur": 4
+     }
+    ]
+   },
+   "voice_text": "I just put out their",
+   "on_screen_text": "~400,000 YEARS AGO",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": {
+    "name": "fire_hiss",
+    "offset_frames": 16,
+    "gain_db": -9
+   },
+   "transition_in": "cut",
+   "notes": "Hook khung 0: thầy dốc chai nước xối thẳng vào đống lửa trong hang (hành động rõ khi tắt tiếng); khung 18 lửa tắt, khói bốc. Nhãn \"~400,000 YEARS AGO\" hộp chữ thường ở đỉnh khung + phụ đề karaoke · Kịch bản gợi ý: Nền: trong hang đá thời đồ đá, ánh chiều ngoài cửa hang. Thầy (tư thế mới) dốc ngược chai nước xối xuống bếp lửa; khói trắng bốc lên; người giữ lửa đứng sững phía sau"
+  },
+  {
+   "scene_id": "S002",
+   "chapter": "Fire Gone",
+   "script_ref": "B01",
+   "start_frame": 34,
+   "duration_frames": 40,
+   "start_sec": 1.133,
+   "duration_sec": 1.333,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/khoi.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.24,
+      "shadow": false,
+      "bob": "float",
+      "z": 2
+     },
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.2,
+       0.86
+      ],
+      "h": 0.42,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/fk_soc.png",
+      "at": [
+       0.8,
+       0.86
+      ],
+      "h": 0.414,
+      "role": "Fire Keeper",
+      "bob": "none"
+     }
+    ]
+   },
+   "voice_text": "only fire.",
+   "on_screen_text": "~400,000 YEARS AGO",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Bếp bốc khói; thầy cười trừ bên trái, người giữ lửa sững sờ bên phải · Kịch bản gợi ý: Nền: trong hang đá thời đồ đá, ánh chiều ngoài cửa hang. Thầy (tư thế mới) dốc ngược chai nước xối xuống bếp lửa; khói trắng bốc lên; người giữ lửa đứng sững phía sau"
+  },
+  {
+   "scene_id": "S003",
+   "chapter": "Fire Gone",
+   "script_ref": "B02",
+   "start_frame": 74,
+   "duration_frames": 80,
+   "start_sec": 2.467,
+   "duration_sec": 2.667,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/fk_gian_du.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Fire Keeper"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 8
+     }
+    ]
+   },
+   "voice_text": "That fire came from lightning!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận người giữ lửa giận dữ chỉ xuống bếp tắt [F1, F2 — chi tiết hư cấu khớp hồ sơ] · Kịch bản gợi ý: Người giữ lửa (tư thế giận dữ) chỉ vào bếp than tắt; ngoài cửa hang tuyết bắt đầu rơi"
+  },
+  {
+   "scene_id": "S004",
+   "chapter": "Fire Gone",
+   "script_ref": "B02",
+   "start_frame": 154,
+   "duration_frames": 53,
+   "start_sec": 5.133,
+   "duration_sec": 1.767,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/mia_hot_hoang.png",
+      "at": [
+       0.3,
+       0.85
+      ],
+      "h": 0.391
+     },
+     {
+      "file": "assets/cast/leo_giat_minh.png",
+      "at": [
+       0.62,
+       0.86
+      ],
+      "h": 0.386
+     }
+    ]
+   },
+   "voice_text": "Tonight we freeze!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_right",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia và Leo hoảng — ngoài cửa hang tuyết rơi (đêm nay chết cóng) · Kịch bản gợi ý: Người giữ lửa (tư thế giận dữ) chỉ vào bếp than tắt; ngoài cửa hang tuyết bắt đầu rơi"
+  },
+  {
+   "scene_id": "S005",
+   "chapter": "Fire Gone",
+   "script_ref": "B03",
+   "start_frame": 207,
+   "duration_frames": 71,
+   "start_sec": 6.9,
+   "duration_sec": 2.367,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_bat_lua.png",
+      "at": [
+       0.42,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     }
+    ]
+   },
+   "voice_text": "Relax. I brought a lighter.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Thầy tự tin giơ bật lửa (không logo) · Kịch bản gợi ý: Thầy tự tin giơ cái bật lửa nhỏ (không logo)"
+  },
+  {
+   "scene_id": "S006",
+   "chapter": "Fire Gone",
+   "script_ref": "B04",
+   "start_frame": 278,
+   "duration_frames": 80,
+   "start_sec": 9.267,
+   "duration_sec": 2.667,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/mia_to_bo.png",
+      "at": [
+       0.72,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/oops_bat_lua.png",
+      "at": [
+       0.28,
+       0.86
+      ],
+      "h": 0.44
+     }
+    ]
+   },
+   "voice_text": "A lighter. In the Stone Age.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia khoanh tay tỉnh bơ · Kịch bản gợi ý: Mia khoanh tay tỉnh bơ (`mia_to_bo`)"
+  },
+  {
+   "scene_id": "S007",
+   "chapter": "Fire Gone",
+   "script_ref": "B05",
+   "start_frame": 358,
+   "duration_frames": 62,
+   "start_sec": 11.933,
+   "duration_sec": 2.067,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/leo_vang.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Leo"
+     }
+    ]
+   },
+   "voice_text": "And I found gold!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Leo giơ cao hòn đá vàng óng (pyrit) — cài sẵn cho cú lật · Kịch bản gợi ý: Leo giơ cao một hòn đá vàng óng lấp lánh (quặng pyrit — \"vàng của kẻ ngốc\"), mặt sung sướng"
+  },
+  {
+   "scene_id": "S008",
+   "chapter": "Fire Gone",
+   "script_ref": "B06",
+   "start_frame": 420,
+   "duration_frames": 43,
+   "start_sec": 14,
+   "duration_sec": 1.433,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_bat_lua.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 4,
+      "dur": 6
+     }
+    ]
+   },
+   "voice_text": "It's empty!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "lighter_click",
+    "offset_frames": 0,
+    "gain_db": -10
+   },
+   "transition_in": "cut",
+   "notes": "Bật lửa bấm tách tách — hết ga · Kịch bản gợi ý: Bật lửa bấm tách tách không ra lửa; cận máy Chrono-Clicker: đèn ăng-ten ĐỎ; thầy hoảng (`oops_hoang`, bản đèn đỏ)"
+  },
+  {
+   "scene_id": "S009",
+   "chapter": "Fire Gone",
+   "script_ref": "B06",
+   "start_frame": 463,
+   "duration_frames": 84,
+   "start_sec": 15.433,
+   "duration_sec": 2.8,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.32,
+    "caption_style": "alert",
+    "layers": [
+     {
+      "file": "assets/cast/oops_hoang_do.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 12
+     },
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 84,
+      "color": "#FF3B30"
+     }
+    ]
+   },
+   "voice_text": "My Clicker says fire is gone forever!",
+   "on_screen_text": "FIRE: GONE FOREVER",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "shake_light",
+   "sfx_cue": {
+    "name": "alarm_beep",
+    "offset_frames": 4,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Bằng chứng giả: máy Clicker đèn ĐỎ, thầy hoảng — băng cảnh báo alert (1 lần/tập, rules.md mục 1) · Kịch bản gợi ý: Bật lửa bấm tách tách không ra lửa; cận máy Chrono-Clicker: đèn ăng-ten ĐỎ; thầy hoảng (`oops_hoang`, bản đèn đỏ)"
+  },
+  {
+   "scene_id": "S010",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B07",
+   "start_frame": 547,
+   "duration_frames": 41,
+   "start_sec": 18.233,
+   "duration_sec": 1.367,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "caption_style": "sticker",
+    "sticker_tone": "pink",
+    "layers": [
+     {
+      "file": "assets/cast/oops_dap_da.png",
+      "at": [
+       0.42,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     }
+    ]
+   },
+   "voice_text": "Fix one:",
+   "on_screen_text": "FIX 1",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Thầy cầm hai hòn đá lửa — FIX 1 sticker hồng · Kịch bản gợi ý: Thầy đập hai hòn đá lửa xám vào nhau — chỉ lóe một chớp sáng nhỏ, không tia lửa nào bay ra"
+  },
+  {
+   "scene_id": "S011",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B07",
+   "start_frame": 588,
+   "duration_frames": 74,
+   "start_sec": 19.6,
+   "duration_sec": 2.467,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_dap_da.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        -3
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        15,
+        -3
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        25,
+        -3
+       ],
+       [
+        30,
+        0
+       ],
+       [
+        35,
+        -3
+       ],
+       [
+        40,
+        0
+       ],
+       [
+        45,
+        -3
+       ],
+       [
+        50,
+        0
+       ],
+       [
+        55,
+        -3
+       ],
+       [
+        60,
+        0
+       ],
+       [
+        65,
+        -3
+       ],
+       [
+        70,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "kind": "flash",
+      "from": 30,
+      "dur": 3,
+      "color": "#CFE8FF"
+     },
+     {
+      "kind": "flash",
+      "from": 52,
+      "dur": 3,
+      "color": "#CFE8FF"
+     }
+    ]
+   },
+   "voice_text": "I bang two flint rocks together.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "stone_clack",
+    "offset_frames": 29,
+    "gain_db": -9
+   },
+   "transition_in": "cut",
+   "notes": "Cận thầy đập hai hòn đá — chỉ lóe chớp nhạt, không tia lửa [F8] · Kịch bản gợi ý: Thầy đập hai hòn đá lửa xám vào nhau — chỉ lóe một chớp sáng nhỏ, không tia lửa nào bay ra"
+  },
+  {
+   "scene_id": "S012",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B08",
+   "start_frame": 662,
+   "duration_frames": 112,
+   "start_sec": 22.067,
+   "duration_sec": 3.733,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.3,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/da_lua.png",
+      "at": [
+       0.66,
+       0.7
+      ],
+      "h": 0.07,
+      "shadow": false,
+      "bob": "float"
+     },
+     {
+      "file": "assets/cast/da_lua.png",
+      "at": [
+       0.78,
+       0.7
+      ],
+      "h": 0.07,
+      "shadow": false,
+      "bob": "float",
+      "flip": true
+     }
+    ],
+    "fx": [
+     {
+      "kind": "flash",
+      "from": 60,
+      "dur": 3,
+      "color": "#BFE3FF"
+     }
+    ]
+   },
+   "voice_text": "Flint on flint? Just a cold little flash.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia giảng: đá lửa đập đá lửa chỉ lóe chớp lạnh [F8] · Kịch bản gợi ý: Phóng to chỗ hai hòn đá va nhau: chớp sáng xanh nhạt rồi tắt ngay"
+  },
+  {
+   "scene_id": "S013",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B09",
+   "start_frame": 774,
+   "duration_frames": 50,
+   "start_sec": 25.8,
+   "duration_sec": 1.667,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "caption_style": "sticker",
+    "sticker_tone": "blue",
+    "layers": [
+     {
+      "file": "assets/cast/leo_co_que.png",
+      "at": [
+       0.5,
+       0.86
+      ],
+      "h": 0.34,
+      "role": "Leo",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        -2
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        9,
+        -2
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        15,
+        -2
+       ],
+       [
+        18,
+        0
+       ],
+       [
+        21,
+        -2
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        27,
+        -2
+       ],
+       [
+        30,
+        0
+       ],
+       [
+        33,
+        -2
+       ],
+       [
+        36,
+        0
+       ],
+       [
+        39,
+        -2
+       ],
+       [
+        42,
+        0
+       ],
+       [
+        45,
+        -2
+       ],
+       [
+        48,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     }
+    ]
+   },
+   "voice_text": "I'll rub two sticks!",
+   "on_screen_text": "FIX 2",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "stick_rub",
+    "offset_frames": 6,
+    "gain_db": -10
+   },
+   "transition_in": "cut",
+   "notes": "Leo cọ hai que củi ướt nhỏ nước — FIX 2 sticker xanh dương [F10] · Kịch bản gợi ý: Leo hì hục cọ hai que củi — que ướt nhỏ nước tong tong"
+  },
+  {
+   "scene_id": "S014",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B10",
+   "start_frame": 824,
+   "duration_frames": 60,
+   "start_sec": 27.467,
+   "duration_sec": 2,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_hoang_do.png",
+      "at": [
+       0.32,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/leo_co_que.png",
+      "at": [
+       0.74,
+       0.86
+      ],
+      "h": 0.3
+     }
+    ]
+   },
+   "voice_text": "Those are wet!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_right",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Thầy kêu que ướt — gỗ ướt không cọ ra lửa [F10] · Kịch bản gợi ý: Thầy bực mình đập hòn đá lửa xuống hòn đá vàng óng trên tay Leo"
+  },
+  {
+   "scene_id": "S015",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B10",
+   "start_frame": 884,
+   "duration_frames": 121,
+   "start_sec": 29.467,
+   "duration_sec": 4.033,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "caption_style": "sticker",
+    "sticker_tone": "green",
+    "layers": [
+     {
+      "file": "assets/cast/oops_dap_manh.png",
+      "at": [
+       0.38,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        -3
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        18,
+        -3
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        30,
+        -3
+       ],
+       [
+        36,
+        0
+       ],
+       [
+        42,
+        -3
+       ],
+       [
+        48,
+        0
+       ],
+       [
+        54,
+        -3
+       ],
+       [
+        60,
+        0
+       ],
+       [
+        66,
+        -3
+       ],
+       [
+        72,
+        0
+       ],
+       [
+        78,
+        -3
+       ],
+       [
+        84,
+        0
+       ],
+       [
+        92,
+        0
+       ],
+       [
+        100,
+        -6
+       ],
+       [
+        104,
+        13
+       ],
+       [
+        121,
+        13
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     },
+     {
+      "file": "assets/cast/leo_vang.png",
+      "at": [
+       0.76,
+       0.86
+      ],
+      "h": 0.46,
+      "flip": true
+     },
+     {
+      "file": "assets/cast/tia_lua.png",
+      "at": [
+       0.6,
+       0.45
+      ],
+      "h": 0.2,
+      "shadow": false,
+      "enter": "pop",
+      "enter_at": 104,
+      "z": 5
+     }
+    ],
+    "fx": [
+     {
+      "kind": "flash",
+      "from": 104,
+      "dur": 4,
+      "color": "#FFE8B0"
+     },
+     {
+      "kind": "shake",
+      "from": 104,
+      "dur": 8
+     }
+    ]
+   },
+   "voice_text": "Fix three: I smash the flint on Leo's gold.",
+   "on_screen_text": "FIX 3",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "spark_ignite",
+    "offset_frames": 103,
+    "gain_db": -8
+   },
+   "transition_in": "cut",
+   "notes": "Thầy cáu, đập hòn đá lửa xuống cục \"vàng\" của Leo — khung 104 tóe tia lửa. FIX 3 sticker xanh lá · Kịch bản gợi ý: Thầy bực mình đập hòn đá lửa xuống hòn đá vàng óng trên tay Leo"
+  },
+  {
+   "scene_id": "S016",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B11",
+   "start_frame": 1005,
+   "duration_frames": 86,
+   "start_sec": 33.5,
+   "duration_sec": 2.867,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/fk_thoi_lua.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.56,
+      "role": "Fire Keeper"
+     },
+     {
+      "file": "assets/cast/tia_lua.png",
+      "at": [
+       0.62,
+       0.42
+      ],
+      "h": 0.16,
+      "shadow": false,
+      "exit": "fade",
+      "exit_at": 18,
+      "z": 5
+     }
+    ]
+   },
+   "voice_text": "Sparks! Quick, the dry fungus!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "fire_crackle",
+    "offset_frames": 40,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Cú lật: tia lửa rơi vào miếng nấm khô trên tay người giữ lửa — cô thổi nhẹ thành than hồng [F7, F9] · Kịch bản gợi ý: Một chùm tia lửa vàng cam bắn ra, rơi vào miếng nấm khô trên tay người giữ lửa — đốm than hồng, rồi thổi bùng thành ngọn lửa nhỏ"
+  },
+  {
+   "scene_id": "S017",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B11",
+   "start_frame": 1091,
+   "duration_frames": 41,
+   "start_sec": 36.367,
+   "duration_sec": 1.367,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.34,
+    "caption_style": "sticker",
+    "sticker_tone": "orange",
+    "layers": [
+     {
+      "file": "assets/cast/lua_trai.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.14,
+      "shadow": false,
+      "bob": "float",
+      "enter": "pop",
+      "enter_at": 2
+     },
+     {
+      "file": "assets/cast/fk_chien_thang.png",
+      "at": [
+       0.79,
+       0.86
+      ],
+      "h": 0.33,
+      "role": "Fire Keeper"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 41,
+      "color": "#FFB547"
+     }
+    ]
+   },
+   "voice_text": "We can make fire!",
+   "on_screen_text": "FIRE!",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": {
+    "name": "eureka_chime",
+    "offset_frames": 2,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Lửa bùng trên bếp; người giữ lửa giơ đá lửa + pyrit đắc thắng — \"FIRE!\" sticker cam · Kịch bản gợi ý: Một chùm tia lửa vàng cam bắn ra, rơi vào miếng nấm khô trên tay người giữ lửa — đốm than hồng, rồi thổi bùng thành ngọn lửa nhỏ"
+  },
+  {
+   "scene_id": "S018",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 1132,
+   "duration_frames": 81,
+   "start_sec": 37.733,
+   "duration_sec": 2.7,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.26,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/pyrit.png",
+      "at": [
+       0.68,
+       0.66
+      ],
+      "h": 0.16,
+      "shadow": false,
+      "bob": "float"
+     }
+    ]
+   },
+   "voice_text": "That's not gold. It's pyrite.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia chỉ hòn pyrit — không phải vàng [F7] · Kịch bản gợi ý: Hình giải thích (không nhân vật): phóng to — mép đá lửa cạo vào pyrit, các hạt nhỏ bắn ra sáng rực; tia lửa rơi vào thớ nấm khô thành đốm than hồng"
+  },
+  {
+   "scene_id": "S019",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 1213,
+   "duration_frames": 94,
+   "start_sec": 40.433,
+   "duration_sec": 3.133,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "caption_position": "top",
+    "subtitle_y": 0.27
+   },
+   "voice_text": "Flint shaves off tiny bits that burn in the air.",
+   "on_screen_text": "FLINT + PYRITE = SPARKS",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A friendly stylized 3D science close-up illustration on a dark warm-brown background: in the middle of the frame, the sharp edge of a grey flint stone scraping against a shiny brassy-gold pyrite nugget with cubic crystal faces, both resting on a flat rock, NO hands; a bright burst of tiny orange-white sparks flies from the contact point down onto a piece of dry brown bracket-fungus tinder lying below, which has one small glowing orange ember in its fibres. Keep the top 15% of the frame plain dark for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_dan_lua.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, hands, text, letters, numbers, arrows, labels, watermark, logo",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Hình giải thích, không nhân vật: đá lửa cạo vào pyrit, hạt nhỏ bắn ra cháy sáng [F7] — không nói số độ · Kịch bản gợi ý: Hình giải thích (không nhân vật): phóng to — mép đá lửa cạo vào pyrit, các hạt nhỏ bắn ra sáng rực; tia lửa rơi vào thớ nấm khô thành đốm than hồng"
+  },
+  {
+   "scene_id": "S020",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 1307,
+   "duration_frames": 73,
+   "start_sec": 43.567,
+   "duration_sec": 2.433,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "subtitle_y": 0.27
+   },
+   "voice_text": "The dry fungus catches the spark.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A friendly stylized 3D science close-up illustration on a dark warm-brown background: in the middle of the frame, the sharp edge of a grey flint stone scraping against a shiny brassy-gold pyrite nugget with cubic crystal faces, both resting on a flat rock, NO hands; a bright burst of tiny orange-white sparks flies from the contact point down onto a piece of dry brown bracket-fungus tinder lying below, which has one small glowing orange ember in its fibres. Keep the top 15% of the frame plain dark for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_dan_lua.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, hands, text, letters, numbers, arrows, labels, watermark, logo",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_down",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Máy lia xuống miếng nấm khô có đốm than hồng [F9] · Kịch bản gợi ý: Hình giải thích (không nhân vật): phóng to — mép đá lửa cạo vào pyrit, các hạt nhỏ bắn ra sáng rực; tia lửa rơi vào thớ nấm khô thành đốm than hồng"
+  },
+  {
+   "scene_id": "S021",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B13",
+   "start_frame": 1380,
+   "duration_frames": 71,
+   "start_sec": 46,
+   "duration_sec": 2.367,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.32,
+    "layers": [],
+    "fx": [
+     {
+      "kind": "flash",
+      "from": 0,
+      "dur": 4,
+      "color": "#F3EDFF"
+     }
+    ]
+   },
+   "voice_text": "Humans kept fires from lightning",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A wide grassy savanna at stormy dusk: one lone flat-topped acacia tree in the middle distance has just been struck by lightning — a bright zig-zag bolt in the dark purple storm clouds above it, and a small contained fire burning on one broken branch of the tree (no wildfire spreading, the grass around is green and wet); soft rain streaks; empty open grass in the lower-middle foreground from about 70% to 92% of the frame height. Background plate: COMPLETELY EMPTY of people and animals. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N03_set_danh.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Sét đánh cháy một cành cây (lửa nhỏ, không cháy lan) [F1, F2 + B5] · Kịch bản gợi ý: Đồng cỏ: sét đánh cháy một thân cây; bóng người cầm cành lửa đưa vào hang; dải thời gian kéo dài"
+  },
+  {
+   "scene_id": "S022",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B13",
+   "start_frame": 1451,
+   "duration_frames": 82,
+   "start_sec": 48.367,
+   "duration_sec": 2.733,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/lua_trai.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.14,
+      "shadow": false,
+      "bob": "float"
+     },
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.24,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     }
+    ]
+   },
+   "voice_text": "long before our earliest evidence of making one.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Trong hang, ngọn lửa được giữ cháy trên bếp; Mia giảng — rất lâu trước dấu vết tự tạo lửa [F4, F5] · Kịch bản gợi ý: Đồng cỏ: sét đánh cháy một thân cây; bóng người cầm cành lửa đưa vào hang; dải thời gian kéo dài"
+  },
+  {
+   "scene_id": "S023",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1533,
+   "duration_frames": 70,
+   "start_sec": 51.1,
+   "duration_sec": 2.333,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "caption_position": "top",
+    "subtitle_y": 0.27
+   },
+   "voice_text": "The oldest evidence we've found:",
+   "on_screen_text": "ENGLAND, ~400,000 YEARS AGO",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A neat archaeological excavation trench in pale clay soil seen from slightly above in soft daylight: in the trench floor a patch of reddened, baked earth (an ancient hearth), next to it two small brassy-gold pyrite fragments and a cracked grey flint hand axe lying exposed; a small mason's trowel and a soft brush rest on the trench edge; string grid lines pegged across the trench. The finds sit in the middle of the frame from about 40% to 75% of the frame height; calm area in the top 20% for on-screen text added later. No people, no hands, no text, no letters, no numbers, no labels or tags with writing, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N04_ho_khao_co.png",
+    "status": "generated",
+    "negative_prompt": "people, hands, text, letters, numbers, labels or tags with writing, watermark, logo",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Hố khảo cổ: nền đất nung đỏ, 2 mảnh pyrit, rìu đá nứt vì lửa — Barnham, Nature 12/2025 [F5, B11 hồ sơ] · Kịch bản gợi ý: Hố khảo cổ: hai mảnh pyrit nhỏ nằm cạnh nền đất nung đỏ và rìu đá nứt vì lửa (không chữ, không biển hiệu)"
+  },
+  {
+   "scene_id": "S024",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1603,
+   "duration_frames": 136,
+   "start_sec": 53.433,
+   "duration_sec": 4.533,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "subtitle_y": 0.27
+   },
+   "voice_text": "pyrite at a hearth in England, about four hundred thousand years ago.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A neat archaeological excavation trench in pale clay soil seen from slightly above in soft daylight: in the trench floor a patch of reddened, baked earth (an ancient hearth), next to it two small brassy-gold pyrite fragments and a cracked grey flint hand axe lying exposed; a small mason's trowel and a soft brush rest on the trench edge; string grid lines pegged across the trench. The finds sit in the middle of the frame from about 40% to 75% of the frame height; calm area in the top 20% for on-screen text added later. No people, no hands, no text, no letters, no numbers, no labels or tags with writing, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N04_ho_khao_co.png",
+    "status": "generated",
+    "negative_prompt": "people, hands, text, letters, numbers, labels or tags with writing, watermark, logo",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Máy đẩy vào hai mảnh pyrit cạnh nền đất nung · Kịch bản gợi ý: Hố khảo cổ: hai mảnh pyrit nhỏ nằm cạnh nền đất nung đỏ và rìu đá nứt vì lửa (không chữ, không biển hiệu)"
+  },
+  {
+   "scene_id": "S025",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B15",
+   "start_frame": 1739,
+   "duration_frames": 81,
+   "start_sec": 57.967,
+   "duration_sec": 2.7,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/lua_trai.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.14,
+      "shadow": false,
+      "bob": "float"
+     },
+     {
+      "file": "assets/cast/oops_tu_tin.png",
+      "at": [
+       0.23,
+       0.86
+      ],
+      "h": 0.44
+     },
+     {
+      "file": "assets/cast/mia_om_dau.png",
+      "at": [
+       0.8,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 36,
+      "color": "#7CFFB2"
+     }
+    ]
+   },
+   "voice_text": "You smashed rocks in a tantrum.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia ôm trán; thầy chống nạnh bên đống lửa, máy chuyển lại XANH (tia xanh) — đóng vòng lặp L2 · Kịch bản gợi ý: Thầy chống nạnh bên đống lửa vừa nhóm (`oops_tu_tin`), máy chuyển lại XANH; Mia ôm trán (`mia_om_dau`)"
+  },
+  {
+   "scene_id": "S026",
+   "chapter": "Sparks — and the Truth",
+   "script_ref": "B16",
+   "start_frame": 1820,
+   "duration_frames": 59,
+   "start_sec": 60.667,
+   "duration_sec": 1.967,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/lua_trai.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.14,
+      "shadow": false,
+      "bob": "float"
+     },
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.2,
+       0.9
+      ],
+      "h": 0.48,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/fk_chien_thang.png",
+      "at": [
+       0.78,
+       0.86
+      ],
+      "h": 0.31
+     }
+    ]
+   },
+   "voice_text": "A historic tantrum.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. Inside a cozy Stone Age cave, seen straight on like a theatre stage: rounded warm-brown stone walls and a low rocky ceiling; in the lower-middle of the frame a round fire pit ringed with smooth stones containing only grey ash and a few charred sticks (NO fire, no flames, no smoke); on the right third the wide cave mouth opens to a snowy hillside at blue dusk with falling snowflakes; a few rolled animal-hide bedding bundles and a woven basket near the left wall; smooth packed-earth floor, open and empty in front of the fire pit from about 68% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% calm (plain rock ceiling); no cave paintings, no symbols. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_hang_da.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Punchline: thầy cười trừ bên trái; đống lửa vẫn cháy giữa bếp như S025; người giữ lửa giơ hai hòn đá đánh lửa bên phải — cắt ngay khi dứt câu · Kịch bản gợi ý: Thầy cười trừ (`oops_cuoi_tru`); người giữ lửa phía sau giơ hai hòn đá đánh lửa lia lịa, cả nhóm sưởi ấm — cắt ngay, không màn hình outro"
+  }
+ ]
+}

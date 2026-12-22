@@ -12,6 +12,7 @@
 | `node scripts/render.mjs <ep_id> --still 120` | Ảnh kiểm tại một khung |
 | `node scripts/render.mjs <ep_id>` | Bản **nháp** → `episodes/<ep_id>/renders/<ep_id>_draft_vN.mp4` (có nhãn NHÁP, asset thiếu hiện ô sọc) |
 | `node scripts/render.mjs <ep_id> --final` | Bản **cuối** → `<ep_id>_vN.mp4` + `<ep_id>_vN_master.mp4` (-14 LUFS). Chỉ chạy khi: timing `measured`, đủ asset, có giọng đọc, G3 đã duyệt |
+| `node scripts/master.mjs <vào.mp4> <ra_master.mp4> [--target -14]` | Chuẩn hóa âm lượng một file có sẵn (bước master của `--final` dùng chung mã này): đo → tăng/giảm âm + limiter → đo lại, bù tới khi lệch ≤ 0,3 LU |
 | `npm run gallery` | Remotion Studio với composition **Gallery** — 11 template trên dữ liệu mẫu |
 | `npm run check` | Kiểm kiểu TypeScript |
 

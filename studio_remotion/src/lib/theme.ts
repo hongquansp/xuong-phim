@@ -1,9 +1,13 @@
 import {loadFont} from '@remotion/google-fonts/BeVietnamPro';
+import {loadFont as loadDisplayFont} from '@remotion/google-fonts/Baloo2';
 import THEMES_FILE from './themes.json';
 import type {Storyboard} from './types';
 
 // Be Vietnam Pro: đủ dấu tiếng Việt
 const {fontFamily} = loadFont('normal', {weights: ['400', '600', '800'], subsets: ['vietnamese', 'latin']});
+
+/** Font chữ trang trí tròn, đậm (Baloo 2, có dấu tiếng Việt) — chỉ dùng cho kiểu chữ "sticker" (components/StyledCaption.tsx) */
+export const displayFont = loadDisplayFont('normal', {weights: ['800'], subsets: ['vietnamese', 'latin']}).fontFamily;
 
 /** Font đã nạp sẵn — themes.json chỉ được chọn font trong bảng này */
 const FONTS: Record<string, string> = {BeVietnamPro: fontFamily};

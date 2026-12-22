@@ -1,0 +1,1324 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep21_viet_nam_1_sao",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1562,
+    "total_frames": 1592,
+    "total_duration_sec": 53.067,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-11",
+    "notes": "14 cảnh / 53.1 giây (TB 3.8 giây/cảnh). Cụm gây tò mò \"Sông Bạch Đằng. Một sao.\": khung 4–61 = 0.13–2.03 giây, đo theo mốc từng ký tự của ElevenLabs (measured), chưa có tai người kiểm. Cảnh 5–7 dùng chung một sân khấu mặt cắt sông, mực nước do máy vẽ và tụt thật. Chưa vẽ ảnh nào ngoài 4 hình chính đã xem; sau G3 cần 12 ảnh cảnh + 3 tờ tách lớp."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Một sao",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 98,
+      "start_sec": 0,
+      "duration_sec": 3.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.42
+          ],
+          [
+            46,
+            1.04,
+            0.5,
+            0.42
+          ],
+          [
+            47,
+            1.09,
+            0.5,
+            0.42
+          ],
+          [
+            98,
+            1.13,
+            0.5,
+            0.42
+          ]
+        ],
+        "review": {
+          "place": "Sông Bạch Đằng",
+          "y": 0.072,
+          "star_at": 47,
+          "note": "Đánh giá hư cấu · sự kiện có thật",
+          "scale": 0.86
+        },
+        "pose": [
+          {
+            "file": "assets/broll/P01b_xua_tay.png",
+            "from": 67
+          }
+        ],
+        "drip": [
+          [
+            0.135,
+            0.31
+          ],
+          [
+            0.177,
+            0.31
+          ],
+          [
+            0.21,
+            0.45
+          ]
+        ],
+        "phone": {
+          "at": [
+            0.776,
+            0.42
+          ],
+          "w": 0.088,
+          "h": 0.1,
+          "rot": 7,
+          "star_at": 47,
+          "until": 67
+        },
+        "ripple_mask": "assets/broll/_mat_na/P01_khach_uot.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Sông Bạch Đằng. Một sao. Đừng ai đến!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(ĐÃ VẼ — assets/style_test/ke_lai/K1.png, chép sang, không vẽ lại) the same enemy general water puppet as in the reference: dark purple lacquered armour, dark helmet with a big red plume, thick angry eyebrows, round vermilion cheeks, soaking wet, sits cross-legged on the wreck of his boat among wooden stakes, glaring at the viewer and tapping a blank phone. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_khach_uot.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "ting_sao",
+        "offset_frames": 47,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Viên tướng ướt sũng gõ điện thoại ngay từ khung 0. Tấm thẻ \"Sông Bạch Đằng\" có sẵn 5 sao trống; đúng chữ \"sao\" thì MỘT ngôi rơi xuống, ting; màn hình điện thoại cũng hiện tấm thẻ ấy. Tới \"Đừng ai đến!\" đổi sang tư thế xua tay (ảnh P01b, cùng góc máy)."
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Năm 938",
+      "script_ref": "B02",
+      "start_frame": 98,
+      "duration_frames": 131,
+      "start_sec": 3.267,
+      "duration_sec": 4.367,
+      "template_type": "battle_map",
+      "template_props": {
+        "title": "938 · Quân Nam Hán sang đánh",
+        "safe_top": 0.09,
+        "legend_dich": "Quân Nam Hán",
+        "legend_pos": "bl",
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.97,
+                0.27
+              ],
+              [
+                0.78,
+                0.36
+              ],
+              [
+                0.58,
+                0.47
+              ],
+              [
+                0.3,
+                0.523
+              ]
+            ],
+            "from": 50,
+            "dur": 53,
+            "width": 34
+          }
+        ],
+        "places": [
+          {
+            "text": "Nam Hán",
+            "at": [
+              0.74,
+              0.175
+            ],
+            "from": 51
+          },
+          {
+            "text": "Nước ta",
+            "at": [
+              0.17,
+              0.4
+            ],
+            "from": 30
+          },
+          {
+            "text": "Sông Bạch Đằng",
+            "at": [
+              0.27,
+              0.605
+            ],
+            "from": 6
+          }
+        ],
+        "subtitle_y": 0.78
+      },
+      "voice_text": "Năm chín trăm ba mươi tám, quân Nam Hán kéo thuyền chiến sang đánh nước ta.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Bird's-eye relief map carved from lacquered painted wood, like a handmade wooden toy map seen from straight above, warm daylight. Layout (must be exact): the upper half and the whole left side is green carved land with low hills; the right side and the lower right is emerald sea with gentle carved waves. One clear wide river runs from the left third of the land to the east and opens into the sea at about 38 percent from the left and 60 percent from the top; small limestone islets sit just outside this river mouth. In the upper right corner the coast of another land bends away to the north-east. Simple big shapes, very few details, clean empty sea so that arrows can be drawn on top later. Absolutely no arrows, no ships, no people, no borders, no text. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "mui_ten_luot",
+        "offset_frames": 50,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Bản đồ gỗ khắc. Mũi tên xanh đi đường biển vào sông Bạch Đằng, chạy đúng lúc đọc \"quân Nam Hán kéo thuyền chiến…\". Tọa độ mũi tên đo lại sau khi vẽ bản đồ. [F1]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Năm 938",
+      "script_ref": "B02",
+      "start_frame": 229,
+      "duration_frames": 81,
+      "start_sec": 7.633,
+      "duration_sec": 2.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.6,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.36
+          ],
+          [
+            81,
+            1.1,
+            0.5,
+            0.36
+          ]
+        ],
+        "review": {
+          "place": "Sông Bạch Đằng",
+          "y": 0.68,
+          "from": 6,
+          "when": "Đang viết…",
+          "note": "Đánh giá hư cấu · sự kiện có thật"
+        },
+        "ripple_mask": "assets/broll/_mat_na/P03_doan_thuyen.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Nếu họ viết được đánh giá, chắc sẽ thế này.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "WIDE establishing shot from just above the water: a fleet of five big dark purple wooden warships with plain dark purple sails sails straight TOWARDS the viewer through a wide river mouth between two limestone islands. The leading ship is in the centre, its bow big and clear; at the bow stands the same enemy general water puppet as in the reference: dark purple lacquered armour, dark helmet with a big red plume, thick angry eyebrows, round vermilion cheeks, dry, chin up, arms folded, very proud. No small boats, no stakes. Picture centre of interest between 25 and 58 percent of the height; the lower 40 percent is calm empty green water. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_doan_thuyen.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "the_bat_len",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Đoàn thuyền tím tiến thẳng về phía người xem. Tấm thẻ đánh giá TRỐNG bật lên, \"Đang viết…\": từ đây là lời vị khách."
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Năm 938",
+      "script_ref": "B03",
+      "start_frame": 310,
+      "duration_frames": 123,
+      "start_sec": 10.333,
+      "duration_sec": 4.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1.16,
+            0.5,
+            0.34
+          ],
+          [
+            99,
+            1,
+            0.5,
+            0.45
+          ],
+          [
+            100,
+            1.2,
+            0.5,
+            0.33
+          ],
+          [
+            123,
+            1.24,
+            0.5,
+            0.33
+          ]
+        ],
+        "ripple_mask": "assets/broll/_mat_na/P04_khach_ngam_canh.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Lúc tới nơi, nước đang lên, mênh mông. Đẹp!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Medium shot over the bow of the purple warship: the same enemy general water puppet as in the reference: dark purple lacquered armour, dark helmet with a big red plume, thick angry eyebrows, round vermilion cheeks, completely dry and delighted like a tourist on holiday, stands at the bow with both arms spread wide and eyes closed, breathing in deeply, big satisfied smile. Around him a WIDE full river at high tide, sparkling green water to the horizon, limestone islands far away, two white herons flying. He fills the middle of the picture, face at about 40 percent of the height. No stakes, no other boats. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_khach_ngam_canh.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "gio_song_chim",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "Như khách đi nghỉ mát: dang tay hít thở. Máy lùi ra cho thấy sông đầy nước, tới \"Đẹp!\" chụp lại gần mặt. [F3]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Nhử giặc",
+      "script_ref": "B04",
+      "start_frame": 433,
+      "duration_frames": 144,
+      "start_sec": 14.433,
+      "duration_sec": 4.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "cutaway": {
+          "level": [
+            [
+              0,
+              0.535
+            ]
+          ],
+          "clear": [
+            [
+              0,
+              0
+            ]
+          ],
+          "top": 0.515,
+          "murk": "assets/broll/N02_mat_nuoc.png",
+          "light": "assets/broll/N03_van_sang.png",
+          "splash": [
+            [
+              87,
+              0.36
+            ]
+          ]
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1.45,
+            0.75,
+            0.5
+          ],
+          [
+            87,
+            1.45,
+            0.75,
+            0.5
+          ],
+          [
+            144,
+            1.4,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/thuyen_khach_cuoi.png",
+            "h": 0.288,
+            "on_water": true,
+            "draft": 0.035,
+            "foam": 0.62,
+            "z": 10,
+            "path": [
+              [
+                0,
+                1.06
+              ],
+              [
+                52,
+                0.96
+              ],
+              [
+                110,
+                0.95
+              ],
+              [
+                144,
+                0.74
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/thuyen_ta_toi.png",
+            "h": 0.122,
+            "on_water": true,
+            "draft": 0.016,
+            "foam": 0.9,
+            "rock": 2.4,
+            "row": true,
+            "z": 12,
+            "path": [
+              [
+                0,
+                0.14
+              ],
+              [
+                56,
+                0.4
+              ]
+            ],
+            "exit_at": 87
+          },
+          {
+            "file": "assets/cast/thuyen_ta_toi.png",
+            "h": 0.1,
+            "on_water": true,
+            "draft": 0.004,
+            "foam": 0.9,
+            "rock": 2.4,
+            "row": true,
+            "z": 8,
+            "path": [
+              [
+                0,
+                -0.16
+              ],
+              [
+                56,
+                0.12
+              ]
+            ],
+            "exit_at": 91
+          },
+          {
+            "file": "assets/cast/thuyen_ta_chay.png",
+            "h": 0.122,
+            "on_water": true,
+            "draft": 0.016,
+            "foam": 0.9,
+            "rock": 2.4,
+            "row": true,
+            "z": 12,
+            "path": [
+              [
+                87,
+                0.4
+              ],
+              [
+                144,
+                0.2
+              ]
+            ],
+            "enter_at": 87
+          },
+          {
+            "file": "assets/cast/thuyen_ta_chay.png",
+            "h": 0.1,
+            "on_water": true,
+            "draft": 0.004,
+            "foam": 0.9,
+            "rock": 2.4,
+            "row": true,
+            "z": 8,
+            "path": [
+              [
+                91,
+                0.12
+              ],
+              [
+                144,
+                -0.06
+              ]
+            ],
+            "enter_at": 91
+          }
+        ],
+        "vignette": 0.34
+      },
+      "voice_text": "Chủ nhà chèo mấy chiếc thuyền con ra chặn, thấy tôi là bỏ chạy. Tôi đuổi luôn!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Repaint the attached cutaway picture as an EMPTY SET with NO WATER AT ALL, same camera, same sky, same islands, same light: the river has been drained. Upper part: warm plain sky, limestone islands and a low sandy far shore whose base line is at 47 percent of the picture height. Below it: damp sandy far bank, then the whole FOREST of thick straight vertical wooden stakes standing on the sandy river bed, tips at about 61 percent of the height, river bed at about 90 percent, everything clearly visible in plain air. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. Absolutely no water, no ships, no boats, no people, no puppets. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_long_song.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "cheo_thuyen",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Nhìn ngang mặt sông, nước đục chưa thấy gì bên dưới. Hai thuyền con cờ đỏ chèo thẳng tới trước mũi thuyền lớn; tới \"bỏ chạy\" thì quay ngoắt, người chèo ngoái lại cười. Tới \"Tôi đuổi luôn!\" thuyền lớn lao theo. [F3]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Cái bẫy",
+      "script_ref": "B05",
+      "start_frame": 577,
+      "duration_frames": 200,
+      "start_sec": 19.233,
+      "duration_sec": 6.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "cutaway": {
+          "level": [
+            [
+              0,
+              0.535
+            ]
+          ],
+          "clear": [
+            [
+              0,
+              0
+            ],
+            [
+              72,
+              0
+            ],
+            [
+              109,
+              1
+            ]
+          ],
+          "top": 0.515,
+          "murk": "assets/broll/N02_mat_nuoc.png",
+          "light": "assets/broll/N03_van_sang.png",
+          "front": [
+            [
+              0.073,
+              0.575,
+              0.142,
+              0.81
+            ],
+            [
+              0.226,
+              0.573,
+              0.302,
+              0.835
+            ],
+            [
+              0.427,
+              0.572,
+              0.511,
+              0.855
+            ],
+            [
+              0.662,
+              0.572,
+              0.744,
+              0.855
+            ],
+            [
+              0.852,
+              0.572,
+              0.93,
+              0.835
+            ]
+          ]
+        },
+        "subtitle_y": 0.215,
+        "cam": [
+          [
+            0,
+            1.4,
+            0.5,
+            0.5
+          ],
+          [
+            70,
+            1.34,
+            0.5,
+            0.5
+          ],
+          [
+            115,
+            1.1,
+            0.5,
+            0.5
+          ],
+          [
+            200,
+            1.13,
+            0.5,
+            0.5
+          ]
+        ],
+        "label": {
+          "text": "Bãi cọc của Ngô Quyền",
+          "at": 136,
+          "y": 0.115
+        },
+        "layers": [
+          {
+            "file": "assets/cast/thuyen_khach_cuoi.png",
+            "h": 0.288,
+            "on_water": true,
+            "draft": 0.035,
+            "foam": 0.62,
+            "z": 10,
+            "path": [
+              [
+                0,
+                0.74
+              ],
+              [
+                200,
+                0.5
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/thuyen_ta_chay.png",
+            "h": 0.122,
+            "on_water": true,
+            "draft": 0.016,
+            "foam": 0.9,
+            "rock": 2.4,
+            "row": true,
+            "z": 12,
+            "path": [
+              [
+                0,
+                0.2
+              ],
+              [
+                110,
+                -0.3
+              ]
+            ]
+          }
+        ],
+        "vignette": 0.34
+      },
+      "voice_text": "Họ đâu biết đó là mồi nhử. Dưới nước là cả một bãi cọc nhọn, Ngô Quyền đã cho cắm từ trước.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Repaint the attached cutaway picture as an EMPTY SET with NO WATER AT ALL, same camera, same sky, same islands, same light: the river has been drained. Upper part: warm plain sky, limestone islands and a low sandy far shore whose base line is at 47 percent of the picture height. Below it: damp sandy far bank, then the whole FOREST of thick straight vertical wooden stakes standing on the sandy river bed, tips at about 61 percent of the height, river bed at about 90 percent, everything clearly visible in plain air. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. Absolutely no water, no ships, no boats, no people, no puppets. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_long_song.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": {
+        "name": "nhac_lang_hoi_hop",
+        "offset_frames": 70,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "HÌNH QUAN TRỌNG NHẤT, 6,7 giây liền một cú máy, không cắt. Máy hạ xuống, nước đục trong dần, lộ ra cả rừng cọc ngay dưới đáy thuyền; viên tướng vẫn cười. Lời dứt, giữ thêm gần 1 giây im lặng cho người xem kịp sợ giùm. [F2][F3]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Nước rút",
+      "script_ref": "B06",
+      "start_frame": 777,
+      "duration_frames": 141,
+      "start_sec": 25.9,
+      "duration_sec": 4.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "cutaway": {
+          "level": [
+            [
+              0,
+              0.535
+            ],
+            [
+              29,
+              0.535
+            ],
+            [
+              56,
+              0.61
+            ],
+            [
+              72,
+              0.79
+            ]
+          ],
+          "clear": [
+            [
+              0,
+              1
+            ]
+          ],
+          "top": 0.515,
+          "murk": "assets/broll/N02_mat_nuoc.png",
+          "light": "assets/broll/N03_van_sang.png",
+          "front": [
+            [
+              0.073,
+              0.575,
+              0.142,
+              0.81
+            ],
+            [
+              0.226,
+              0.573,
+              0.302,
+              0.835
+            ],
+            [
+              0.427,
+              0.572,
+              0.511,
+              0.855
+            ],
+            [
+              0.662,
+              0.572,
+              0.744,
+              0.855
+            ],
+            [
+              0.852,
+              0.572,
+              0.93,
+              0.835
+            ]
+          ],
+          "splash": [
+            [
+              56,
+              0.5
+            ]
+          ]
+        },
+        "subtitle_y": 0.215,
+        "shake": [
+          56,
+          68
+        ],
+        "cam": [
+          [
+            0,
+            1.13,
+            0.5,
+            0.5
+          ],
+          [
+            10,
+            1.1,
+            0.5,
+            0.5
+          ],
+          [
+            69,
+            1.1,
+            0.5,
+            0.5
+          ],
+          [
+            70,
+            1.42,
+            0.57,
+            0.5
+          ],
+          [
+            141,
+            1.5,
+            0.57,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/thuyen_khach_cuoi.png",
+            "h": 0.288,
+            "on_water": true,
+            "draft": 0.035,
+            "foam": 0.62,
+            "z": 10,
+            "at": [
+              0.5
+            ],
+            "stop_y": 0.645,
+            "exit_at": 56
+          },
+          {
+            "file": "assets/cast/thuyen_khach_mac_coc.png",
+            "h": 0.288,
+            "on_water": true,
+            "draft": 0.035,
+            "foam": 0.62,
+            "z": 10,
+            "at": [
+              0.5
+            ],
+            "stop_y": 0.645,
+            "enter_at": 56,
+            "tilt": [
+              [
+                56,
+                0
+              ],
+              [
+                65,
+                -7
+              ]
+            ]
+          }
+        ],
+        "vignette": 0.34
+      },
+      "voice_text": "Đang đuổi thì nước rút. Ơ, cọc ở đâu ra thế này!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Repaint the attached cutaway picture as an EMPTY SET with NO WATER AT ALL, same camera, same sky, same islands, same light: the river has been drained. Upper part: warm plain sky, limestone islands and a low sandy far shore whose base line is at 47 percent of the picture height. Below it: damp sandy far bank, then the whole FOREST of thick straight vertical wooden stakes standing on the sandy river bed, tips at about 61 percent of the height, river bed at about 90 percent, everything clearly visible in plain air. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. Absolutely no water, no ships, no boats, no people, no puppets. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_long_song.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "nuoc_rut_cop",
+        "offset_frames": 27,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Cùng góc máy với cảnh trước: mực nước TỤT XUỐNG thật, đầu cọc nhô lên, thuyền hạ theo rồi \"cộp\" một cái, khựng và nghiêng. Máy KHÓA YÊN suốt lúc nước rút để thấy rõ cả ba việc: nước hạ, thuyền hạ theo, cọc lộ ra. Lặng một nhịp. Đúng chữ \"Ơ\" máy chụp lại gần một lần duy nhất: thấy cả mặt viên tướng lẫn đầu cọc. [F4]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Nước rút",
+      "script_ref": "B07",
+      "start_frame": 918,
+      "duration_frames": 38,
+      "start_sec": 30.6,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.45
+          ],
+          [
+            38,
+            1.06,
+            0.5,
+            0.45
+          ]
+        ],
+        "ripple_mask": "assets/broll/_mat_na/P08_mac_coc.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Thuyền mắc cọc hết rồi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide shot from slightly above the water at low tide: THREE big dark purple warships, one near and two behind, are stuck fast and tilted at different angles among a huge field of upright wooden stakes; we clearly see where the near hull is caught on the stakes. All sails are torn in the same way as in the reference, little enemy puppets in purple armour hold on to the masts with shocked faces. Nobody is hurt, nobody is in the water. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. Clear simple silhouettes, big shapes. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_mac_coc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "go_rang",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Không chỉ một mà cả đoàn: ba thuyền tím nghiêng ngả giữa bãi cọc, thấy rõ chỗ vướng. [F4]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Nước rút",
+      "script_ref": "B07",
+      "start_frame": 956,
+      "duration_frames": 75,
+      "start_sec": 31.867,
+      "duration_sec": 2.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.79,
+        "cam": [
+          [
+            0,
+            2.2,
+            1,
+            0.14
+          ],
+          [
+            31,
+            2.3,
+            1,
+            0.14
+          ],
+          [
+            43,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            75,
+            1.06,
+            0.45,
+            0.55
+          ]
+        ],
+        "ripple_mask": "assets/broll/_mat_na/P09_quay_lai.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Mấy chiếc thuyền con… đang quay lại!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Same place, light and style as the attached picture, new composition: THE TWO BAIT BOATS TURN BACK. In the foreground exactly two small plain brown rowing boats with plain red flags race towards the purple warship on the upper right; in the nearest boat sit the same three laughing rowers as in the reference (indigo, brown and indigo headscarves). Right behind them, in the middle of the picture, Ngo Quyen as a water puppet exactly as in the reference: black helmet, indigo scale armour, brown cloak, small black goatee, calm confident smile, dignified, never clownish. To tell the two sides apart at a glance his armour and helmet have only plain thin bronze trim: NO golden cloud ornaments, no purple, no crown, stands in his own slightly bigger brown boat and raises his open hand as a signal. Behind him six more small brown boats with red flags come out from both banks. The purple warship on the upper right is stuck and tilted on stakes with the same badly TORN purple sail as in the second reference, the shocked general on board. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_quay_lai.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "trong_tran",
+        "offset_frames": 35,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Bắt đầu ở viên tướng hốt hoảng trên thuyền rách buồm; đúng chữ \"đang quay lại\" máy lùi phắt ra: ĐÚNG HAI THUYỀN MỒI ở cảnh 5 dẫn đầu lao tới, Ngô Quyền đứng thuyền sau giơ tay ra hiệu, thuyền ta từ hai bờ túa ra. Trống trận vào. [F4]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Chiến thắng",
+      "script_ref": "B08",
+      "start_frame": 1031,
+      "duration_frames": 147,
+      "start_sec": 34.367,
+      "duration_sec": 4.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1.34,
+            0.46,
+            0.36
+          ],
+          [
+            46,
+            1.28,
+            0.46,
+            0.38
+          ],
+          [
+            114,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            147,
+            1.02,
+            0.5,
+            0.5
+          ]
+        ],
+        "ripple_mask": "assets/broll/_mat_na/P10_chien_thang.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Ngô Quyền thắng lớn. Hơn một nghìn năm Bắc thuộc chấm dứt.",
+      "on_screen_text": "938 · Chiến thắng Bạch Đằng",
+      "visual_asset_prompt": "VICTORY at sunrise, the most beautiful picture of the film: Ngo Quyen as a water puppet exactly as in the reference: black helmet, indigo scale armour, brown cloak, small black goatee, calm confident smile, dignified, never clownish. To tell the two sides apart at a glance his armour and helmet have only plain thin bronze trim: NO golden cloud ornaments, no purple, no crown, stands tall in the middle on his small brown boat, one hand on his belt, looking to the horizon, the rising golden sun exactly behind him like a halo. All around him dozens of small brown boats full of cheering defender puppets in brown and indigo clothes wave plain red flags. Far behind, small and dark, a few purple warships lie tilted among stakes. Golden light on emerald water. His face at about 38 percent of the height, empty warm sky in the top 25 percent. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_chien_thang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "reo_mung",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "Hình đẹp nhất phim, mặt trời mọc sau lưng Ngô Quyền. Máy lùi dần cho thấy dân quân reo mừng. Nhạc lên cao nhất, giữ 1 giây sau lời cho ngấm. [F5][F6]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Năm 1288",
+      "script_ref": "B09",
+      "start_frame": 1178,
+      "duration_frames": 123,
+      "start_sec": 39.267,
+      "duration_sec": 4.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1.02,
+            0.5,
+            0.45
+          ],
+          [
+            123,
+            1.12,
+            0.62,
+            0.42
+          ]
+        ],
+        "ripple_mask": "assets/broll/_mat_na/P11_doan_thuyen_1288.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Ba trăm năm mươi năm sau, đến lượt quân Nguyên kéo thuyền vào sông Bạch Đằng.",
+      "on_screen_text": "1288 · Quân Nguyên",
+      "visual_asset_prompt": "A DIFFERENT river bend from the earlier pictures: grey misty morning, taller cliffs on the left, low mangrove bank on the right, camera from the side and slightly above. Another, later enemy fleet: four heavy steel-grey and blue warships with plain GREY square sails come down the river out of the inland hills on the left. On the leading ship stands a DIFFERENT enemy general water puppet, clearly not the one in the reference: rounder face, short grey beard, steel-blue and grey lacquered armour, pointed steel-grey helmet with a soft brown fur rim and a small black tassel, round vermilion cheeks, confident, hands on hips. No purple ships, no stakes, no small boats. Centre of interest between 30 and 60 percent of the height. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_doan_thuyen_1288.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "lat_trang",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "whip",
+      "notes": "Khúc sông khác, trời khác, thuyền khác màu, viên tướng khác hẳn → không lẫn với khách trước. Nhạc reo mừng tắt phụt, chữ \"1288\" hiện ngay khung đầu, đúng chỗ chữ \"938\" vừa đứng. [F7][F8]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Năm 1288",
+      "script_ref": "B09",
+      "start_frame": 1301,
+      "duration_frames": 93,
+      "start_sec": 43.367,
+      "duration_sec": 3.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1.2,
+            1,
+            0.36
+          ],
+          [
+            24,
+            1.18,
+            1,
+            0.36
+          ],
+          [
+            58,
+            1.02,
+            0.5,
+            0.45
+          ],
+          [
+            93,
+            1.05,
+            0.5,
+            0.45
+          ]
+        ],
+        "label": {
+          "text": "Trước trận",
+          "at": 4,
+          "y": 0.115
+        },
+        "ripple_mask": "assets/broll/_mat_na/P12_tran_hung_dao.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Trần Hưng Đạo lại cho cắm cọc, dùng đúng kế ấy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Low tide on the same grey misty river bend with the mangrove bank: cheerful Vietnamese villagers and soldiers (water puppets in brown and indigo clothes, headscarves) hammer NEW upright wooden stakes into the shallow river bed with big wooden mallets, a row of fresh pale stakes already standing. In the foreground on the bank stands Tran Hung Dao as a water puppet: vermilion red lacquered armour with gold trim, simple dark helmet, long greying beard, calm, wise and dignified, watching the water level, one hand stroking his beard. His face at about 38 percent of the height. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_tran_hung_dao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "dong_coc",
+        "offset_frames": 23,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Dân quân đang ĐÓNG CỌC MỚI, Trần Hưng Đạo điềm tĩnh nhìn con nước. [F7]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Năm 1288",
+      "script_ref": "B10",
+      "start_frame": 1394,
+      "duration_frames": 93,
+      "start_sec": 46.467,
+      "duration_sec": 3.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.765,
+        "shake": [
+          2,
+          12
+        ],
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            18,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            19,
+            1.42,
+            0.66,
+            0.42
+          ],
+          [
+            93,
+            1.5,
+            0.66,
+            0.42
+          ]
+        ],
+        "label": {
+          "text": "Quân Nguyên cũng thua",
+          "at": 60,
+          "y": 0.115
+        },
+        "ripple_mask": "assets/broll/_mat_na/P13_khach_moi_mac_coc.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Ơ, cọc ở đâu ra thế này!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Same composition as the attached picture of the stuck warship, but a different ship and a different general: a steel-grey and blue warship with a torn GREY sail is stuck and tilted on wooden stakes at low tide on the grey misty river bend. a DIFFERENT enemy general water puppet, clearly not the one in the reference: rounder face, short grey beard, steel-blue and grey lacquered armour, pointed steel-grey helmet with a soft brown fur rim and a small black tassel, round vermilion cheeks, clings to the mast with one arm and stares down at the stakes with exactly the same comic shock as in the reference: round eyes, open mouth. The wooden stakes are plain raw timber sharpened to a point: tips are the same pale wood colour, NO metal, NO gold, NO iron caps. No purple anywhere. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_khach_moi_mac_coc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "cop_go",
+        "offset_frames": 2,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Lặp y cảnh 7: cùng tiếng \"cộp\", cùng cú chụp sát mặt, cùng câu nói. Người xem nhận ra ngay và bật cười. [F7]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Năm 1288",
+      "script_ref": "B11",
+      "start_frame": 1487,
+      "duration_frames": 105,
+      "start_sec": 49.567,
+      "duration_sec": 3.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.2,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            105,
+            1.07,
+            0.6,
+            0.42
+          ]
+        ],
+        "review": {
+          "place": "Sông Bạch Đằng",
+          "y": 0.655,
+          "drift": [
+            [
+              0,
+              -0.75
+            ],
+            [
+              38,
+              0
+            ]
+          ],
+          "stars": 1,
+          "wet": true,
+          "when": "938",
+          "note": "Đánh giá hư cấu · sự kiện có thật",
+          "scale": 0.95
+        },
+        "ripple_mask": "assets/broll/_mat_na/P14_khach_moi_doc.png",
+        "vignette": 0.34
+      },
+      "voice_text": "Ai bảo không đọc đánh giá trước!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Repaint the attached picture (grey-blue warship stuck on stakes): exactly the same camera, ship, stakes, sail and light. ONLY CHANGE: the general now leans over the bow and looks down at the water right in front of the ship with a completely blank, deadpan, \"I should have known\" face, mouth a flat line, eyelids half closed, arms hanging. Leave the calm water in front of the bow (62 to 80 percent of the height) EMPTY: a card will be added there later. STYLE (keep exactly like the attached reference pictures): \"Vietnamese water-puppet cinema\". Every character, boat and prop is a hand-carved, hand-painted LACQUERED WOODEN WATER PUPPET: chunky toy-like proportions, HUGE round head, big carved expressive eyes, thick painted eyebrows, round vermilion cheeks, visible wood grain, tiny paint chips, glossy wet varnish. REAL emerald-green water with ripples. Cinematic macro photography, premium stop-motion film look. BRIGHT, CLEAR and easy to read at phone size: strong golden daylight, warm light sky, simple uncluttered background, very clear silhouettes, big simple shapes. COLOUR CODE: the invading fleet is always dark purple and steel-grey with plain dark purple sails. The defenders always have small plain brown wooden boats with plain solid RED flags. Vertical 9:16 full-bleed image, no border, no frame. Keep the lower fifth of the picture calm (subtitles go there).",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_khach_moi_doc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, logo, watermark, user-interface elements, stars, symbols on flags, Chinese or Japanese lanterns, metal-tipped stakes, golden stake tips, bent stakes, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT qua Codex)"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "ting_sao",
+        "offset_frames": 44,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Tấm thẻ một sao của khách năm 938, đúng hình tấm thẻ ở cảnh 1, ướt nhẹp trôi tới trước mũi thuyền. Viên tướng mới nhìn xuống, đờ mặt. Giữ 1 giây rồi lặp lại từ đầu."
+    }
+  ]
+}

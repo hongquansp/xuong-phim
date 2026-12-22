@@ -11,7 +11,7 @@
 
 ## Mục tiêu
 
-Viết một kịch bản **để nghe**, không phải để đọc: người xem không thể bỏ đi vì luôn có một câu hỏi đang treo, mỗi câu đọc trôi trong một hơi, và mọi khẳng định đều đứng trên số liệu đã kiểm chứng. Giọng văn là **tiếng Việt nói tự nhiên** — không mùi dịch máy, không sáo rỗng.
+Viết một kịch bản **để nghe**, không phải để đọc: người xem không thể bỏ đi vì luôn có một câu hỏi đang treo, mỗi câu đọc trôi trong một hơi, và mọi khẳng định đều đứng trên số liệu đã kiểm chứng. Giọng văn là **tiếng Việt nói tự nhiên** — không mùi dịch máy, không sáo rỗng. Kênh nói ngôn ngữ khác (brief `language`, vd `en`): viết thẳng bằng ngôn ngữ đó như người bản xứ nói — xem mục **"Kênh không nói tiếng Việt"** cuối file.
 
 ---
 
@@ -160,6 +160,30 @@ Ghi `02_script_voice.md` theo đúng khuôn (bảng cột: `ID | Chương | Tho�
 **Có phụ đề từng cụm** (brief `voice: tts`): ghi thêm `<thư_mục_tập>/subtitle_compounds.txt` — mỗi dòng một từ ghép / tên riêng / cụm cố định có trong cột Thoại đọc mà phụ đề **không được ngắt đôi** (vd `hạm đội`, `Trần Hưng Đạo`, `chìm nghỉm`; cụm dài nhất 4 âm tiết). `audio_sync.py` dùng file này để đánh dấu `join_next` (xem `pipelines/README.md`). Sửa lời kịch bản thì cập nhật file này.
 
 Đánh dấu **từng ô** của mục "Tự kiểm" sau khi thật sự kiểm — ô nào không đạt thì sửa, không được đánh dấu bừa.
+
+## Kênh không nói tiếng Việt (brief `language` ≠ `vi`, vd `en`)
+
+Ngôn ngữ lời thoại: brief `language` → `project.json → channel.language` → `vi`. Mọi bước ở trên vẫn áp dụng, với các điểm thay/thêm sau:
+
+| Bước | Thay đổi |
+|---|---|
+| Mục tiêu | Viết **thẳng** bằng ngôn ngữ của kênh, giọng người bản xứ nói (tiếng Anh: giọng Mỹ, trừ khi hồ sơ kênh ghi khác). Không viết tiếng Việt rồi dịch. |
+| 2, 6, 11 | Vẫn đo bằng **âm tiết** — công cụ tự đếm âm tiết tiếng Anh: `studio.mjs syllables "<câu>" --lang en`, `studio.mjs syllables <ep_id>` (từng khối). Giữ nguyên giới hạn: câu đầu ≤ 12 âm tiết, câu trung bình ≤ 20, không câu nào > 30, khối ≤ 60. Tốc độ mặc định 3,8 âm tiết/giây; sau tập đầu lấy tốc độ thật `audio_sync.py` in ra. |
+| 6 | Dấu ngừng `[pause]` (công cụ hiểu cả `[ngừng]`). Ví dụ đời sống lấy theo khán giả của kênh (`channel.audience`), không mặc định Việt Nam. Năm để dạng số (1666); phần trăm, đơn vị viết bằng chữ ("percent"). Dùng dạng rút gọn tự nhiên của văn nói ("I'm", "didn't"). Tên riêng khó đọc ghi cách đọc ở cột Ghi chú. |
+| 6 — danh sách cấm thêm (tiếng Anh) | "Hey guys, welcome back…" trước hook · "Have you ever wondered…", "Did you know…" làm câu mở · "In today's (fast-paced) world" · "Let's dive in", "Buckle up", "Without further ado" · "game-changer", "revolutionary", "the secret behind", "journey" · "It's important to note", "Interestingly," lặp lại · "In conclusion", "To sum up" ở đoạn kết · "Smash that like button" đọc liền một hơi. |
+| 7 | Chữ trên màn hình bằng ngôn ngữ của kênh, ≤ 7 từ. Cột Gợi ý hình ảnh và Ghi chú viết tiếng Việt được (cho chủ kênh và storyboard). |
+| 9 | `studio.mjs overlap` tự so theo **từ** và tính **âm tiết** tiếng Anh — ngưỡng vẫn là 8 âm tiết của luật lõi. |
+| 12 | `subtitle_compounds.txt` không bắt buộc (tiếng Anh đã viết tách từng từ). Chỉ cần khi có tên riêng nhiều chữ không được ngắt dòng phụ đề (vd `Isaac Newton`). |
+
+**Bản dịch cho chủ kênh duyệt** (khi `rules.md` của dự án yêu cầu duyệt bằng tiếng Việt):
+- Bảng kịch bản thêm cột **`Dịch tiếng Việt`** ngay sau `Thoại đọc`: `| ID | Chương | Vai | Thoại đọc | Dịch tiếng Việt | Gợi ý hình ảnh | Chữ trên màn hình | Ghi chú |` (bỏ cột `Vai` nếu cả bài một giọng). Công cụ lồng tiếng, đo giọng và dựng chỉ đọc cột `Thoại đọc`; tên cột dịch không được bắt đầu bằng "Thoại".
+- Dịch **đúng nghĩa từng câu**, tự nhiên, không tóm tắt, không bỏ câu. Chơi chữ, thành ngữ, miếng hài khó dịch: dịch nghĩa rồi giải thích ngắn trong ngoặc, vd "(chơi chữ: …)". Chữ trên màn hình dịch trong cùng ô, sau dấu "· Chữ: …".
+- Các mục khác của file (lời hứa, kế hoạch 0–3 giây, vòng lặp tò mò, hook dự phòng, câu hỏi cho chủ kênh) viết tiếng Việt; câu tiếng Anh trích trong đó kèm nghĩa trong ngoặc.
+
+**Thoại nhiều vai** (kiểu phim hoạt hình, hoặc `rules.md` của dự án yêu cầu): thêm cột `Vai` trước `Thoại đọc`. Mỗi khối một người nói; tên vai viết đúng như trong `tts_voices` của brief (công cụ lồng tiếng chọn giọng theo tên vai). Vai `Narrator` / `Người dẫn` là người dẫn — phụ đề không gắn nhãn tên.
+- **Vai chỉ có trong tập này** (vd nhân vật lịch sử, không có trong `tts_voices` của brief): chọn giọng trong kho `project.json → voice.guest_voices` theo tuổi, giới, tính cách của vai, rồi ghi vào frontmatter kịch bản một dòng `tts_voices: "Archimedes=<voice_id>; King Hiero=<voice_id>"` (cùng dạng của brief; không sửa brief). Hai vai cùng xuất hiện không dùng chung một giọng. Kho trống thì chọn bằng `uv run pipelines/elevenlabs_tts.py voices --mine` và ghi rõ giả định. Mọi tên trong cột `Vai` phải có giọng ở brief hoặc ở dòng này — thiếu là công cụ lồng tiếng dừng.
+
+**Chỉ đạo diễn xuất** (không bắt buộc; giọng ElevenLabs `eleven_v3`/`eleven_v4`): thêm cột `Diễn` ngay trước `Thoại đọc`, mỗi khối một chỉ dẫn ngắn bằng tiếng Anh, không ngoặc vuông (vd `deadpan, dry comedic narrator` · `grumpy, whining like an annoyed customer` · `proud, heroic, powerful voice` · `soft, warm, slow`); không cần thì ghi `—`. Đổi cách diễn giữa chừng → tách khối. Công cụ gửi chỉ dẫn cho máy đọc nhưng không đưa vào phụ đề và không tính âm tiết. **Không viết chỉ dẫn vào cột `Thoại đọc`.** Tránh chỉ dẫn dạng câu nối ("sighs, then deadpan"): máy có lúc đọc to cả chỉ dẫn; tiếng thở dài dễ nuốt mất chữ cuối câu ngắn (ep21: "Vẫn còn cọc" nghe thành "cao") → câu ngắn mà chữ cuối là ý chính thì dùng chỉ dẫn nói rõ chữ (`flat, disappointed, clear enunciation`). Ghép giọng bằng `audio_sync.py --level -18` (và `--pause Bxx=giây` cho khoảng lặng).
 
 ## Bàn giao
 

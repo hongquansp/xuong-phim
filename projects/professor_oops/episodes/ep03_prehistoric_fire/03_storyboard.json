@@ -1,0 +1,1715 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep03_prehistoric_fire",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "keo_ngot",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1862,
+    "total_frames": 1862,
+    "total_duration_sec": 62.067,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-07",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-07): \"duyệt\" — sau khi Claude báo bản nháp v10 đã sửa phụ đề che mặt (S002, S009, S016, S019)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "One Fire",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 46,
+      "start_sec": 0,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_dap_da.png",
+            "at": [
+              0.42,
+              0.88
+            ],
+            "h": 0.6,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.57,
+              0.7
+            ],
+            "h": 0.1,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 3,
+            "exit": "fade",
+            "exit_at": 13
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.56,
+              0.69
+            ],
+            "h": 0.09,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 17,
+            "exit": "fade",
+            "exit_at": 27
+          }
+        ]
+      },
+      "voice_text": "For thirty nights,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Extreme LOW camera angle with a very wide-angle lens placed right at the edge of a flat snowy rock ledge: the ledge fills the lower third of the frame in sharp focus (empty, ready for a character to be added later), and a deep perspective leads past it down into a snowy prehistoric valley at dusk — dark pine trees, a winding frozen river, distant mountains glowing orange and pink under a purple sky with the first stars. Far away on the opposite slope, a small cave mouth with a tiny warm orange campfire glow. Atmospheric haze, strong depth of field (the far valley slightly soft). No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_mom_da.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stone_clack_twice",
+        "offset_frames": 1,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Hook khung 0 — góc thấp, cận: cậu bé quỳ trên mỏm đá đập đá lửa vào hòn đá vàng, tia lửa tóe; sau lưng là thung lũng tuyết chạng vạng và đốm lửa của bộ lạc xa xa · Kịch bản gợi ý: (1) Góc thấp cận cảnh sát tay: đá lửa xám đập vào hòn đá vàng óng, tia lửa tóe; hậu cảnh sâu là thung lũng tuyết chạng vạng và cửa hang có đốm lửa xa. (2) Lia nhanh sang trung cảnh cậu bé quỳ trên mỏm đá, mặt bình thản. (3) Cận vật thể: tia lửa rơi xuống đá lạnh, lụi dần. (4) Toàn cảnh góc cao: đêm trăng, cậu bé nhỏ xíu trên mỏm đá giữa thung lũng tuyết"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "One Fire",
+      "script_ref": "B01",
+      "start_frame": 46,
+      "duration_frames": 57,
+      "start_sec": 1.533,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_dap_da.png",
+            "at": [
+              0.5,
+              0.7
+            ],
+            "h": 0.28,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.565,
+              0.616
+            ],
+            "h": 0.047,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 10,
+            "exit": "fade",
+            "exit_at": 20
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.565,
+              0.616
+            ],
+            "h": 0.047,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 34,
+            "exit": "fade",
+            "exit_at": 44
+          }
+        ]
+      },
+      "voice_text": "he strikes this yellow rock,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Extreme LOW camera angle with a very wide-angle lens placed right at the edge of a flat snowy rock ledge: the ledge fills the lower third of the frame in sharp focus (empty, ready for a character to be added later), and a deep perspective leads past it down into a snowy prehistoric valley at dusk — dark pine trees, a winding frozen river, distant mountains glowing orange and pink under a purple sky with the first stars. Far away on the opposite slope, a small cave mouth with a tiny warm orange campfire glow. Atmospheric haze, strong depth of field (the far valley slightly soft). No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_mom_da.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Lia nhanh ra trung cảnh: cậu bé nhỏ trên mỏm đá tuyết, vẫn đập đá, tia lửa lóe · Kịch bản gợi ý: (1) Góc thấp cận cảnh sát tay: đá lửa xám đập vào hòn đá vàng óng, tia lửa tóe; hậu cảnh sâu là thung lũng tuyết chạng vạng và cửa hang có đốm lửa xa. (2) Lia nhanh sang trung cảnh cậu bé quỳ trên mỏm đá, mặt bình thản. (3) Cận vật thể: tia lửa rơi xuống đá lạnh, lụi dần. (4) Toàn cảnh góc cao: đêm trăng, cậu bé nhỏ xíu trên mỏm đá giữa thung lũng tuyết · 2026-12-07 (kiểm bản cuối v9): dời nhân vật để phụ đề không che mặt."
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "One Fire",
+      "script_ref": "B01",
+      "start_frame": 103,
+      "duration_frames": 58,
+      "start_sec": 3.433,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "and every night, the sparks die.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. MACRO close-up, camera right at the surface: a cold dark grey stone surface with frost crystals at night, lit by cool moonlight, a few tiny dying orange sparks just fading out on the rock, very shallow depth of field (background a soft dark blue blur). The upper half of the frame is soft empty blur. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_da_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận mặt đá lạnh đóng sương: tia lửa rơi xuống rồi tắt [F9] · Kịch bản gợi ý: (1) Góc thấp cận cảnh sát tay: đá lửa xám đập vào hòn đá vàng óng, tia lửa tóe; hậu cảnh sâu là thung lũng tuyết chạng vạng và cửa hang có đốm lửa xa. (2) Lia nhanh sang trung cảnh cậu bé quỳ trên mỏm đá, mặt bình thản. (3) Cận vật thể: tia lửa rơi xuống đá lạnh, lụi dần. (4) Toàn cảnh góc cao: đêm trăng, cậu bé nhỏ xíu trên mỏm đá giữa thung lũng tuyết"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "One Fire",
+      "script_ref": "B02",
+      "start_frame": 161,
+      "duration_frames": 49,
+      "start_sec": 5.367,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tribe_ngoi_am.png",
+            "at": [
+              0.46,
+              0.62
+            ],
+            "h": 0.2,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "His tribe's only fire",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Trong hang ấm: đống lửa lớn, cả bộ lạc ngồi sưởi, mặt mãn nguyện · Kịch bản gợi ý: (1) Máy bay vòng quanh đống lửa lớn trong cửa hang, cả bộ lạc ngồi sưởi. (2) Chớp nhoáng: sét đánh cháy một cành cây. (3) Cận mặt người giữ lửa sáng ánh lửa"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "One Fire",
+      "script_ref": "B02",
+      "start_frame": 210,
+      "duration_frames": 37,
+      "start_sec": 7,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 6,
+            "color": "#F3EDFF"
+          }
+        ]
+      },
+      "voice_text": "came from lightning.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A wide grassy savanna at stormy dusk: one lone flat-topped acacia tree in the middle distance has just been struck by lightning — a bright zig-zag bolt in the dark purple storm clouds above it, and a small contained fire burning on one broken branch of the tree (no wildfire spreading, the grass around is green and wet); soft rain streaks; empty open grass in the lower-middle foreground from about 70% to 92% of the frame height. Background plate: COMPLETELY EMPTY of people and animals. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N05_set_danh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "thunder",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "Sét đánh cháy cành cây — nguồn lửa của bộ lạc [F1, F2 — B5 hiểu lầm 2] · Kịch bản gợi ý: (1) Máy bay vòng quanh đống lửa lớn trong cửa hang, cả bộ lạc ngồi sưởi. (2) Chớp nhoáng: sét đánh cháy một cành cây. (3) Cận mặt người giữ lửa sáng ánh lửa"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "One Fire",
+      "script_ref": "B02",
+      "start_frame": 247,
+      "duration_frames": 57,
+      "start_sec": 8.233,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/keeper_tu_dac.png",
+            "at": [
+              0.47,
+              1
+            ],
+            "h": 0.68,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 8
+      },
+      "voice_text": "If it goes out, it's gone.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận người giữ lửa tự đắc ném củi vào lửa (xóa phông) — người giữ ngọn lửa duy nhất · Kịch bản gợi ý: (1) Máy bay vòng quanh đống lửa lớn trong cửa hang, cả bộ lạc ngồi sưởi. (2) Chớp nhoáng: sét đánh cháy một cành cây. (3) Cận mặt người giữ lửa sáng ánh lửa"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "One Fire",
+      "script_ref": "B03",
+      "start_frame": 304,
+      "duration_frames": 54,
+      "start_sec": 10.133,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/keeper_cuoi.png",
+            "at": [
+              0.38,
+              1
+            ],
+            "h": 0.72,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 3
+      },
+      "voice_text": "The fire keeper laughs:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "man_laugh",
+        "offset_frames": 4,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Góc thấp: người giữ lửa cười ngửa cổ, sừng sững · Kịch bản gợi ý: (1) Góc thấp: người giữ lửa cao lớn chống gậy đuốc, cười ngửa cổ. (2) Cận mặt cậu bé tỉnh bơ, vẫn cầm hòn đá vàng"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "One Fire",
+      "script_ref": "B03",
+      "start_frame": 358,
+      "duration_frames": 72,
+      "start_sec": 11.933,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_to_bo.png",
+            "at": [
+              0.5,
+              0.96
+            ],
+            "h": 0.66,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "\"Rocks don't make fire, kid.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận cậu bé tỉnh bơ, tay vẫn cầm hòn đá vàng — câu chế giễu (DNA quy tắc 3) · Kịch bản gợi ý: (1) Góc thấp: người giữ lửa cao lớn chống gậy đuốc, cười ngửa cổ. (2) Cận mặt cậu bé tỉnh bơ, vẫn cầm hòn đá vàng"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "One Fire",
+      "script_ref": "B03",
+      "start_frame": 430,
+      "duration_frames": 32,
+      "start_sec": 14.333,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tribe_a_cuoi.png",
+            "at": [
+              0.3,
+              0.9
+            ],
+            "h": 0.56,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/tribe_b_cuoi.png",
+            "at": [
+              0.7,
+              0.88
+            ],
+            "h": 0.5,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 6
+      },
+      "voice_text": "Lightning does.\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "crowd_laugh",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Cả bộ lạc cười theo, chỉ trỏ · Kịch bản gợi ý: (1) Góc thấp: người giữ lửa cao lớn chống gậy đuốc, cười ngửa cổ. (2) Cận mặt cậu bé tỉnh bơ, vẫn cầm hòn đá vàng · 2026-12-07 (kiểm bản cuối v9): dời nhân vật để phụ đề không che mặt."
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Winter",
+      "script_ref": "B04",
+      "start_frame": 462,
+      "duration_frames": 82,
+      "start_sec": 15.4,
+      "duration_sec": 2.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tribe_da_lua.png",
+            "at": [
+              0.45,
+              0.88
+            ],
+            "h": 0.62,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/chop_lanh.png",
+            "at": [
+              0.45,
+              0.74
+            ],
+            "h": 0.12,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 54,
+            "exit": "fade",
+            "exit_at": 72
+          }
+        ],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 55,
+            "dur": 5,
+            "color": "#CFE8FF"
+          }
+        ]
+      },
+      "voice_text": "Flint on flint makes a cold flash.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a prehistoric cave near its wide entrance in AUTUMN, medium-wide shot at eye level: rough warm-brown rock walls, a woven basket and a pile of sticks on the floor, through the cave mouth autumn rain falls on orange and yellow trees, grey cool daylight mixing with the warm cave. The lower half of the frame is empty cave floor, ready for two characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N06_hang_mua_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "cold_flash",
+        "offset_frames": 54,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Người trong bộ lạc đập hai hòn đá lửa: chỉ lóe chớp xanh trắng lạnh, không bén [F8]. Ngoài hang mưa thu · Kịch bản gợi ý: (1) Một người trong bộ lạc đập hai hòn đá lửa — lóe chớp xanh trắng lạnh, không bén. (2) Người khác cọ hai que ướt nhỏ nước — không có gì"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Winter",
+      "script_ref": "B04",
+      "start_frame": 544,
+      "duration_frames": 49,
+      "start_sec": 18.133,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tribe_que_uot.png",
+            "at": [
+              0.5,
+              0.86
+            ],
+            "h": 0.52,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Wet sticks, nothing.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a prehistoric cave near its wide entrance in AUTUMN, medium-wide shot at eye level: rough warm-brown rock walls, a woven basket and a pile of sticks on the floor, through the cave mouth autumn rain falls on orange and yellow trees, grey cool daylight mixing with the warm cave. The lower half of the frame is empty cave floor, ready for two characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N06_hang_mua_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "stick_rub",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Người khác cọ que ướt nhỏ nước — không có gì [F10] · Kịch bản gợi ý: (1) Một người trong bộ lạc đập hai hòn đá lửa — lóe chớp xanh trắng lạnh, không bén. (2) Người khác cọ hai que ướt nhỏ nước — không có gì"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Winter",
+      "script_ref": "B05",
+      "start_frame": 593,
+      "duration_frames": 48,
+      "start_sec": 19.767,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_ngoi.png",
+            "at": [
+              0.36,
+              0.63
+            ],
+            "h": 0.06,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Then winter comes.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. HIGH ANGLE looking down from far above: a vast snowy prehistoric valley at night under a big full moon and stars, deep blue and violet tones, dark pine forests, a frozen river; in the center of the frame a small flat rock ledge sticking out of the slope, empty (a tiny character will be added later). Far away on the opposite slope, a small cave mouth with a tiny warm orange glow. Strong sense of scale and loneliness. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N03_thung_lung_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Góc cao toàn cảnh: thung lũng tuyết dưới trăng, cậu bé nhỏ xíu ngồi một mình trên mỏm đá · Kịch bản gợi ý: (1) Tuyết đổ xuống cửa hang. (2) Đống củi ướt sũng nhỏ nước. (3) Cận vật thể: ngọn lửa co lại còn một cục than hồng"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Winter",
+      "script_ref": "B05",
+      "start_frame": 641,
+      "duration_frames": 55,
+      "start_sec": 21.367,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Day one, snow.",
+      "on_screen_text": "DAY 1",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. WIDE establishing shot from outside and slightly below: a big cave mouth in a tall rocky cliff in a prehistoric winter landscape, heavy snow starting to fall, snow piling on the rocks and pine trees, cold blue daylight, a small warm orange glow of a fire deep inside the cave. Dramatic scale. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N07_vach_tuyet.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Toàn cảnh cửa hang giữa vách đá, tuyết bắt đầu đổ — mốc 1 · Kịch bản gợi ý: (1) Tuyết đổ xuống cửa hang. (2) Đống củi ướt sũng nhỏ nước. (3) Cận vật thể: ngọn lửa co lại còn một cục than hồng"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Winter",
+      "script_ref": "B05",
+      "start_frame": 696,
+      "duration_frames": 65,
+      "start_sec": 23.2,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Day three, soaked wood.",
+      "on_screen_text": "DAY 3",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. CLOSE-UP at ground level: a pile of firewood logs beside a cave wall, completely soaked, dark and wet, water dripping from the logs into small puddles, melting snow drips from above, cold grey-blue light, shallow depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N08_cui_uot.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận đống củi ướt sũng nhỏ nước — mốc 2 · Kịch bản gợi ý: (1) Tuyết đổ xuống cửa hang. (2) Đống củi ướt sũng nhỏ nước. (3) Cận vật thể: ngọn lửa co lại còn một cục than hồng"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Winter",
+      "script_ref": "B05",
+      "start_frame": 761,
+      "duration_frames": 61,
+      "start_sec": 25.367,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Day five, one ember.",
+      "on_screen_text": "DAY 5",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. MACRO close-up from a low angle: a ring of smooth stones forming a hearth on a cave floor, the fire almost dead — only grey ash and ONE small glowing orange ember in the center, a thin wisp of smoke, darkness around, cold blue light from the side, very shallow depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N09_than_hong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận bếp đá: chỉ còn một cục than hồng — mốc 3 · Kịch bản gợi ý: (1) Tuyết đổ xuống cửa hang. (2) Đống củi ướt sũng nhỏ nước. (3) Cận vật thể: ngọn lửa co lại còn một cục than hồng"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Winter",
+      "script_ref": "B06",
+      "start_frame": 822,
+      "duration_frames": 61,
+      "start_sec": 27.4,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/keeper_run.png",
+            "at": [
+              0.27,
+              0.8
+            ],
+            "h": 0.44,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/tribe_run.png",
+            "at": [
+              0.66,
+              0.74
+            ],
+            "h": 0.3,
+            "bob": "idle"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 61,
+            "color": "#EAF4FF"
+          },
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 14
+          }
+        ]
+      },
+      "voice_text": "That night, a blizzard hits,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "blizzard",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "Bão tuyết quét vào hang, cả bộ lạc run cầm cập, tông xanh lạnh · Kịch bản gợi ý: (1) Toàn cảnh: bão tuyết quét vào cửa hang, vệt tuyết bay ngang. (2) Cục than tắt, sợi khói mảnh, cả hang chuyển tông xanh lạnh · 2026-12-07 (kiểm bản cuối v9): dời nhân vật để phụ đề không che mặt."
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Winter",
+      "script_ref": "B06",
+      "start_frame": 883,
+      "duration_frames": 20,
+      "start_sec": 29.433,
+      "duration_sec": 0.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "and the fire",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. MACRO close-up from a low angle: a ring of smooth stones forming a hearth on a cave floor, the fire almost dead — only grey ash and ONE small glowing orange ember in the center, a thin wisp of smoke, darkness around, cold blue light from the side, very shallow depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N09_than_hong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_hiss",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Cục than cuối cùng còn đỏ, sợi khói mảnh · Kịch bản gợi ý: (1) Toàn cảnh: bão tuyết quét vào cửa hang, vệt tuyết bay ngang. (2) Cục than tắt, sợi khói mảnh, cả hang chuyển tông xanh lạnh"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Winter",
+      "script_ref": "B06",
+      "start_frame": 903,
+      "duration_frames": 21,
+      "start_sec": 30.1,
+      "duration_sec": 0.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "goes out.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the attached reference image exactly (same stones, same camera angle, same framing). MACRO close-up from a low angle: the same ring of smooth stones forming a hearth on a cave floor, but now the fire is COMPLETELY OUT — only cold grey ash in the center, NO glowing ember, NO orange light at all, one last thin wisp of grey smoke, darkness around, cold blue light from the side, very shallow depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N09B_bep_tat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Bếp tắt hẳn: chỉ còn tro xám, khói mảnh, tối và lạnh · Kịch bản gợi ý: (1) Toàn cảnh: bão tuyết quét vào cửa hang, vệt tuyết bay ngang. (2) Cục than tắt, sợi khói mảnh, cả hang chuyển tông xanh lạnh"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Sparks",
+      "script_ref": "B07",
+      "start_frame": 924,
+      "duration_frames": 49,
+      "start_sec": 30.8,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tribe_quay_dau.png",
+            "at": [
+              0.68,
+              0.8
+            ],
+            "h": 0.27,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/keeper_run.png",
+            "at": [
+              0.19,
+              0.94
+            ],
+            "h": 0.5,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "Everyone looks at the keeper,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cả bộ lạc quay phắt sang nhìn người giữ lửa · Kịch bản gợi ý: (1) Cả nhóm cùng quay đầu nhìn người giữ lửa. (2) Góc thấp: người giữ lửa ngước nhìn qua cửa hang. (3) Trời xám, tuyết rơi, không một tia sét · 2026-12-07 (kiểm bản cuối v9): dời nhân vật để phụ đề không che mặt và tách người giữ lửa khỏi nhóm bộ lạc."
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Sparks",
+      "script_ref": "B07",
+      "start_frame": 973,
+      "duration_frames": 58,
+      "start_sec": 32.433,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/keeper_nhin_troi.png",
+            "at": [
+              0.5,
+              1.05
+            ],
+            "h": 0.58,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "and he looks at the sky.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. WORM'S-EYE VIEW looking straight up from the cave floor through a wide prehistoric cave mouth at a heavy, flat, grey winter sky full of falling snowflakes — no lightning, no sun, dull and empty sky; the rough dark rock edges of the cave mouth frame the top and sides. Cold grey-blue tones. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N11_troi_xam.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Góc dưới lên: người giữ lửa ngước nhìn trời qua cửa hang, ngọn đuốc đã tắt · Kịch bản gợi ý: (1) Cả nhóm cùng quay đầu nhìn người giữ lửa. (2) Góc thấp: người giữ lửa ngước nhìn qua cửa hang. (3) Trời xám, tuyết rơi, không một tia sét"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Sparks",
+      "script_ref": "B07",
+      "start_frame": 1031,
+      "duration_frames": 27,
+      "start_sec": 34.367,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "No lightning.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. WORM'S-EYE VIEW looking straight up from the cave floor through a wide prehistoric cave mouth at a heavy, flat, grey winter sky full of falling snowflakes — no lightning, no sun, dull and empty sky; the rough dark rock edges of the cave mouth frame the top and sides. Cold grey-blue tones. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N11_troi_xam.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Trời xám, tuyết rơi, không một tia sét — nối lại câu chế giễu ở B03 · Kịch bản gợi ý: (1) Cả nhóm cùng quay đầu nhìn người giữ lửa. (2) Góc thấp: người giữ lửa ngước nhìn qua cửa hang. (3) Trời xám, tuyết rơi, không một tia sét"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Sparks",
+      "script_ref": "B08",
+      "start_frame": 1058,
+      "duration_frames": 83,
+      "start_sec": 35.267,
+      "duration_sec": 2.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_buoc_toi.png",
+            "at": [
+              0.46,
+              0.96
+            ],
+            "h": 0.68,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "The kid grabs flint, the yellow rock,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Góc thấp: cậu bé bước ra giữa hang, giơ hòn đá vàng, tay kia cầm đá lửa · Kịch bản gợi ý: (1) Góc thấp: cậu bé bước ra giữa hang, một tay cầm đá lửa xám, một tay giơ hòn đá vàng. (2) Cận tay: rút mẩu nấm khô màu nâu từ túi da"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Sparks",
+      "script_ref": "B08",
+      "start_frame": 1141,
+      "duration_frames": 41,
+      "start_sec": 38.033,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_rut_nam.png",
+            "at": [
+              0.5,
+              0.96
+            ],
+            "h": 0.66,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "and dry fungus.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận cậu bé rút mẩu nấm khô từ túi da [F9] · Kịch bản gợi ý: (1) Góc thấp: cậu bé bước ra giữa hang, một tay cầm đá lửa xám, một tay giơ hòn đá vàng. (2) Cận tay: rút mẩu nấm khô màu nâu từ túi da"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Sparks",
+      "script_ref": "B09",
+      "start_frame": 1182,
+      "duration_frames": 34,
+      "start_sec": 39.4,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_dap_da.png",
+            "at": [
+              0.42,
+              0.88
+            ],
+            "h": 0.6,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.57,
+              0.7
+            ],
+            "h": 0.11,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 1,
+            "exit": "fade",
+            "exit_at": 9
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.56,
+              0.69
+            ],
+            "h": 0.13,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 10,
+            "exit": "fade",
+            "exit_at": 22
+          }
+        ],
+        "bg_blur": 8,
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 1,
+            "dur": 4,
+            "color": "#FFE8B0"
+          },
+          {
+            "kind": "flash",
+            "from": 10,
+            "dur": 4,
+            "color": "#FFE8B0"
+          },
+          {
+            "kind": "shake",
+            "from": 10,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Strike, strike.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stone_clack_twice",
+        "offset_frames": 0,
+        "gain_db": -7
+      },
+      "transition_in": "whip",
+      "notes": "Cận cậu bé trong hang lạnh: đập hai lần, tia lửa bắn ra [F7] · Kịch bản gợi ý: (1) Cận vật thể: đá lửa đập vào pyrit hai lần, tia lửa rơi lên nấm khô, đốm than hồng. (2) Cậu bé chu miệng thổi. (3) Lửa bùng lên, ánh cam tràn khắp hang (đổi tông ấm)"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Sparks",
+      "script_ref": "B09",
+      "start_frame": 1216,
+      "duration_frames": 44,
+      "start_sec": 40.533,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nam_kho.png",
+            "at": [
+              0.5,
+              0.62
+            ],
+            "h": 0.14,
+            "shadow": false,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/tia_lua.png",
+            "at": [
+              0.5,
+              0.56
+            ],
+            "h": 0.07,
+            "shadow": false,
+            "bob": "none",
+            "path": [
+              [
+                0,
+                0.44,
+                0.3
+              ],
+              [
+                14,
+                0.5,
+                0.56
+              ]
+            ],
+            "exit": "fade",
+            "exit_at": 20
+          },
+          {
+            "file": "assets/cast/than_hong.png",
+            "at": [
+              0.5,
+              0.575
+            ],
+            "h": 0.05,
+            "shadow": false,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 15,
+            "glow": true
+          }
+        ],
+        "bg_blur": 16
+      },
+      "voice_text": "A spark lands.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "spark_ignite",
+        "offset_frames": 14,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "Tia lửa rơi trúng mẩu nấm khô, đốm than hồng [F9] · Kịch bản gợi ý: (1) Cận vật thể: đá lửa đập vào pyrit hai lần, tia lửa rơi lên nấm khô, đốm than hồng. (2) Cậu bé chu miệng thổi. (3) Lửa bùng lên, ánh cam tràn khắp hang (đổi tông ấm)"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Sparks",
+      "script_ref": "B09",
+      "start_frame": 1260,
+      "duration_frames": 43,
+      "start_sec": 42,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_thoi.png",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "h": 0.64,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "He blows,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Inside a big prehistoric cave at night AFTER the fire died, camera LOW near the floor with a wide-angle lens: a dark cold stone hearth with only grey ash in the middle ground, fur rugs and baskets on the floor, a blizzard blowing in through the wide cave mouth behind — snow streaks flying sideways into the cave, everything lit in cold blue and grey tones, no warm light at all. The foreground floor is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_hang_lanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận cậu bé thổi nhẹ vào nấm khô · Kịch bản gợi ý: (1) Cận vật thể: đá lửa đập vào pyrit hai lần, tia lửa rơi lên nấm khô, đốm than hồng. (2) Cậu bé chu miệng thổi. (3) Lửa bùng lên, ánh cam tràn khắp hang (đổi tông ấm)"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Sparks",
+      "script_ref": "B09",
+      "start_frame": 1303,
+      "duration_frames": 31,
+      "start_sec": 43.433,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tribe_ngoi_am.png",
+            "at": [
+              0.7,
+              0.66
+            ],
+            "h": 0.2,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/kid_buoc_toi.png",
+            "at": [
+              0.34,
+              0.97
+            ],
+            "h": 0.6,
+            "bob": "idle"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 31,
+            "color": "#FFB547"
+          },
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 5,
+            "color": "#FFD08A"
+          }
+        ]
+      },
+      "voice_text": "and there's fire.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "fire_whoosh",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Lửa bùng lên, cả hang chuyển tông ấm — cậu bé giơ cao hòn đá vàng, bộ lạc sưởi ấm phía sau (cú lật) · Kịch bản gợi ý: (1) Cận vật thể: đá lửa đập vào pyrit hai lần, tia lửa rơi lên nấm khô, đốm than hồng. (2) Cậu bé chu miệng thổi. (3) Lửa bùng lên, ánh cam tràn khắp hang (đổi tông ấm)"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Sparks",
+      "script_ref": "B10",
+      "start_frame": 1334,
+      "duration_frames": 58,
+      "start_sec": 44.467,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_buoc_toi.png",
+            "at": [
+              0.46,
+              0.96
+            ],
+            "h": 0.66,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 8
+      },
+      "voice_text": "That yellow rock was pyrite,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận cậu bé tự hào giơ hòn pyrit bên đống lửa [F7] · Kịch bản gợi ý: Hình giải thích, không nhân vật: (1) cận cảnh đá lửa cạo vào pyrit, những hạt nhỏ bắn ra cháy sáng. (2) Máy lia xuống: tia lửa rơi trên miếng nấm khô, đốm than hồng lan ra"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Sparks",
+      "script_ref": "B10",
+      "start_frame": 1392,
+      "duration_frames": 36,
+      "start_sec": 46.4,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/kid_to_bo.png",
+            "at": [
+              0.5,
+              0.96
+            ],
+            "h": 0.66,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 10,
+        "caption_position": "top"
+      },
+      "voice_text": "fool's gold.",
+      "on_screen_text": "PYRITE = FOOL'S GOLD",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận cậu bé tỉnh bơ — \"vàng của kẻ ngốc\" [D1] · Kịch bản gợi ý: Hình giải thích, không nhân vật: (1) cận cảnh đá lửa cạo vào pyrit, những hạt nhỏ bắn ra cháy sáng. (2) Máy lia xuống: tia lửa rơi trên miếng nấm khô, đốm than hồng lan ra"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Sparks",
+      "script_ref": "B10",
+      "start_frame": 1428,
+      "duration_frames": 52,
+      "start_sec": 47.6,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 6,
+            "dur": 5,
+            "color": "#FFD08A"
+          },
+          {
+            "kind": "flash",
+            "from": 28,
+            "dur": 5,
+            "color": "#FFD08A"
+          }
+        ]
+      },
+      "voice_text": "Flint scrapes off tiny flecks of it",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A friendly stylized 3D science close-up illustration on a dark warm-brown background: in the middle of the frame, the sharp edge of a grey flint stone scraping against a shiny brassy-gold pyrite nugget with cubic crystal faces, both resting on a flat rock, NO hands; a bright burst of tiny orange-white sparks flies from the contact point down onto a piece of dry brown bracket-fungus tinder lying below, which has one small glowing orange ember in its fibres. Keep the top 15% of the frame plain dark for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N12_dan_lua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "spark_ignite",
+        "offset_frames": 6,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Hình giải thích, không nhân vật: đá lửa cạo vào pyrit, hạt bắn ra [F7] · Kịch bản gợi ý: Hình giải thích, không nhân vật: (1) cận cảnh đá lửa cạo vào pyrit, những hạt nhỏ bắn ra cháy sáng. (2) Máy lia xuống: tia lửa rơi trên miếng nấm khô, đốm than hồng lan ra"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Sparks",
+      "script_ref": "B10",
+      "start_frame": 1480,
+      "duration_frames": 44,
+      "start_sec": 49.333,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 4,
+            "dur": 5,
+            "color": "#FFD08A"
+          },
+          {
+            "kind": "flash",
+            "from": 24,
+            "dur": 5,
+            "color": "#FFD08A"
+          }
+        ]
+      },
+      "voice_text": "that burn in the air,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A friendly stylized 3D science close-up illustration on a dark warm-brown background: in the middle of the frame, the sharp edge of a grey flint stone scraping against a shiny brassy-gold pyrite nugget with cubic crystal faces, both resting on a flat rock, NO hands; a bright burst of tiny orange-white sparks flies from the contact point down onto a piece of dry brown bracket-fungus tinder lying below, which has one small glowing orange ember in its fibres. Keep the top 15% of the frame plain dark for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N12_dan_lua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Hạt pyrit cháy sáng trong không khí — không nói số độ (B11 hồ sơ) · Kịch bản gợi ý: Hình giải thích, không nhân vật: (1) cận cảnh đá lửa cạo vào pyrit, những hạt nhỏ bắn ra cháy sáng. (2) Máy lia xuống: tia lửa rơi trên miếng nấm khô, đốm than hồng lan ra"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Sparks",
+      "script_ref": "B10",
+      "start_frame": 1524,
+      "duration_frames": 50,
+      "start_sec": 50.8,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "and dry fungus catches them.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A friendly stylized 3D science close-up illustration on a dark warm-brown background: in the middle of the frame, the sharp edge of a grey flint stone scraping against a shiny brassy-gold pyrite nugget with cubic crystal faces, both resting on a flat rock, NO hands; a bright burst of tiny orange-white sparks flies from the contact point down onto a piece of dry brown bracket-fungus tinder lying below, which has one small glowing orange ember in its fibres. Keep the top 15% of the frame plain dark for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N12_dan_lua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Máy lia xuống miếng nấm khô bắt tia lửa [F9] · Kịch bản gợi ý: Hình giải thích, không nhân vật: (1) cận cảnh đá lửa cạo vào pyrit, những hạt nhỏ bắn ra cháy sáng. (2) Máy lia xuống: tia lửa rơi trên miếng nấm khô, đốm than hồng lan ra"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Sparks",
+      "script_ref": "B11",
+      "start_frame": 1574,
+      "duration_frames": 33,
+      "start_sec": 52.467,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "In real life,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A neat archaeological excavation trench in pale clay soil seen from slightly above in soft daylight: in the trench floor a patch of reddened, baked earth (an ancient hearth), next to it two small brassy-gold pyrite fragments and a cracked grey flint hand axe lying exposed; a small mason's trowel and a soft brush rest on the trench edge; string grid lines pegged across the trench. The finds sit in the middle of the frame from about 40% to 75% of the frame height; calm area in the top 20% for on-screen text added later. No people, no hands, no text, no letters, no numbers, no labels or tags with writing, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N13_ho_khao_co.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Toàn cảnh hố khảo cổ — chuyển sang sự thật · Kịch bản gợi ý: Hố khảo cổ: nền đất nung đỏ, hai mảnh pyrit, rìu đá nứt vì lửa"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Sparks",
+      "script_ref": "B11",
+      "start_frame": 1607,
+      "duration_frames": 64,
+      "start_sec": 53.567,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.45,
+          0.42
+        ]
+      },
+      "voice_text": "the oldest evidence we've found:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A neat archaeological excavation trench in pale clay soil seen from slightly above in soft daylight: in the trench floor a patch of reddened, baked earth (an ancient hearth), next to it two small brassy-gold pyrite fragments and a cracked grey flint hand axe lying exposed; a small mason's trowel and a soft brush rest on the trench edge; string grid lines pegged across the trench. The finds sit in the middle of the frame from about 40% to 75% of the frame height; calm area in the top 20% for on-screen text added later. No people, no hands, no text, no letters, no numbers, no labels or tags with writing, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N13_ho_khao_co.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Chuyển sang sự thật: hố khảo cổ Barnham — nền đất nung, 2 mảnh pyrit, rìu đá nứt vì lửa [F5, B11 hồ sơ] · Kịch bản gợi ý: Hố khảo cổ: nền đất nung đỏ, hai mảnh pyrit, rìu đá nứt vì lửa"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Sparks",
+      "script_ref": "B11",
+      "start_frame": 1671,
+      "duration_frames": 56,
+      "start_sec": 55.7,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 2.1,
+        "bg_focus": [
+          0.3,
+          0.5
+        ]
+      },
+      "voice_text": "pyrite at a hearth in England,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A neat archaeological excavation trench in pale clay soil seen from slightly above in soft daylight: in the trench floor a patch of reddened, baked earth (an ancient hearth), next to it two small brassy-gold pyrite fragments and a cracked grey flint hand axe lying exposed; a small mason's trowel and a soft brush rest on the trench edge; string grid lines pegged across the trench. The finds sit in the middle of the frame from about 40% to 75% of the frame height; calm area in the top 20% for on-screen text added later. No people, no hands, no text, no letters, no numbers, no labels or tags with writing, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N13_ho_khao_co.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Máy lia xuống nền đất nung đỏ và hai mảnh pyrit · Kịch bản gợi ý: Hố khảo cổ: nền đất nung đỏ, hai mảnh pyrit, rìu đá nứt vì lửa"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Sparks",
+      "script_ref": "B11",
+      "start_frame": 1727,
+      "duration_frames": 65,
+      "start_sec": 57.567,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.6,
+          0.45
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "about four hundred thousand years ago.",
+      "on_screen_text": "ENGLAND, ~400,000 YEARS AGO",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A neat archaeological excavation trench in pale clay soil seen from slightly above in soft daylight: in the trench floor a patch of reddened, baked earth (an ancient hearth), next to it two small brassy-gold pyrite fragments and a cracked grey flint hand axe lying exposed; a small mason's trowel and a soft brush rest on the trench edge; string grid lines pegged across the trench. The finds sit in the middle of the frame from about 40% to 75% of the frame height; calm area in the top 20% for on-screen text added later. No people, no hands, no text, no letters, no numbers, no labels or tags with writing, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N13_ho_khao_co.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Đẩy máy vào hai mảnh pyrit cạnh nền đất nung — \"the oldest evidence we've found\", không nói \"lần đầu tiên\" [F5] · Kịch bản gợi ý: Hố khảo cổ: nền đất nung đỏ, hai mảnh pyrit, rìu đá nứt vì lửa"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Sparks",
+      "script_ref": "B12",
+      "start_frame": 1792,
+      "duration_frames": 70,
+      "start_sec": 59.733,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/keeper_xin.png",
+            "at": [
+              0.5,
+              1.02
+            ],
+            "h": 0.7,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "The keeper whispers: \"Got another one?\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). Inside a big prehistoric cave entrance at night, camera very LOW near the stone floor looking slightly UP with a wide-angle lens, dramatic perspective: a large crackling campfire in a ring of stones on the right side of the middle ground throws warm orange light up the rough cave walls and ceiling; through the wide cave mouth behind, a snowy blue evening landscape and falling snow; fur rugs, a woven basket and a pile of firewood on the floor. The left half of the foreground is empty floor, ready for a tall character to be added later. Strong warm/cold contrast, light depth of field. No people, no characters, no animals, no text, no letters, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_hang_am.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, watermark, logo, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Khung phản ứng: người giữ lửa ghé tới, chìa tay xin hòn đá — cắt ngay khi dứt câu (DNA quy tắc 8) · Kịch bản gợi ý: Cận mặt người giữ lửa há hốc nhìn hòn đá vàng, rồi chìa tay xin — cắt ngay khi dứt câu"
+    }
+  ],
+  "subtitle_style": "phrase"
+}

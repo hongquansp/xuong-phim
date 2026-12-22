@@ -24,7 +24,8 @@ Mỗi file JSON ở đây là **công thức nhịp độ & bố cục** bóc t�
 | File | Ngách | Định dạng | Video nguồn | Tin cậy | Đã dùng ở tập |
 |---|---|---|---|---|---|
 | [dna_khampha_doi_goc_nhin_short.json](dna_khampha_doi_goc_nhin_short.json) | Khám phá / "đổi góc nhìn" | Short 54 s | [Hà Mã Nũng Nịu](https://www.youtube.com/shorts/_nM_kaAX28Q) · 19,8 triệu lượt xem | high | ep01_mui_mua *(✅ G1 duyệt 2026-11-26 — tập đã xóa 2026-12-05 theo yêu cầu chủ kênh; DNA vẫn dùng được)* |
-| [dna_kechuyen_nghichly_nhanvat_short.json](dna_kechuyen_nghichly_nhanvat_short.json) | Kể chuyện cơ chế qua nhân vật (lịch sử / khoa học) | Short 65 s | [Ricks Clips](https://www.youtube.com/shorts/7xS87iActkU) · 31,8 triệu lượt xem | medium | ep02_coc_bach_dang *(⏳ chờ G1)* |
+| [dna_kechuyen_nghichly_nhanvat_short.json](dna_kechuyen_nghichly_nhanvat_short.json) | Kể chuyện cơ chế qua nhân vật (lịch sử / khoa học) | Short 65 s | [Ricks Clips](https://www.youtube.com/shorts/7xS87iActkU) · 33,1 triệu lượt xem | high (2026-12-06: Antigravity xem trực tiếp video, cập nhật ở ep02_golf_ball_dimples) | ep02_coc_bach_dang · ep02_golf_ball_dimples *(⏳ chờ G1)* — DNA mặc định của `meo_ham_hoc` và `professor_oops` |
+| [dna_kechuyen_phanthuong_cuolat_nhanh_short.json](dna_kechuyen_phanthuong_cuolat_nhanh_short.json) | Kể chuyện tình huống có phần thưởng + cú lật, kể rất nhanh trên cận cảnh đồ vật | Short 21 s | [Thế Giới Có Gì Hay?](https://www.youtube.com/shorts/Fh61X4g-68A) · 4,67 triệu lượt xem | medium (Claude: số đo cơ học + khung hình + phụ đề, không xem/nghe trực tiếp) | ep42_meo_nho_cung_dien *(✅ G1 duyệt 2026-12-17)* · ep43_rubik_mot_goc_lech *(cùng video mẫu)* |
 
 **Tài liệu chung kèm thư viện** (không phải DNA): [khảo sát giờ đăng Shorts kênh Việt](2026-11-28_khao-sat-gio-dang-shorts-vn.md).
 

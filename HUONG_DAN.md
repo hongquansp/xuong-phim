@@ -36,7 +36,7 @@ Mở trang **Tài khoản AI**. Phần trên chọn ai làm việc gì:
 ## 3. Tạo kênh
 
 Trang chủ → **Tạo kênh**. Có 5 bước ngắn, mỗi ô có gợi ý bấm-là-điền:
-1. **Kênh:** tên, chủ đề, khán giả, giọng điệu, cách xưng hô.
+1. **Kênh:** tên, **video nói tiếng gì** (Tiếng Việt hoặc Tiếng Anh), chủ đề, khán giả, giọng điệu, cách xưng hô. Chọn Tiếng Anh: lời đọc, phụ đề, tiêu đề, mô tả làm bằng tiếng Anh; kịch bản và gói đăng có kèm **bản dịch tiếng Việt** để bạn duyệt.
 2. **Kiểu video:** Short dọc 9:16, video dài 16:9, hoặc cả hai.
 3. **Hình ảnh:** phong cách vẽ và bảng màu chữ.
 4. **Giọng đọc:** chọn giọng AI (nghe thử được), hoặc *Tôi tự thu âm*.
@@ -61,6 +61,7 @@ Trang kênh → **Video mới**.
 - **Kênh tự thu âm:** sau khi duyệt kịch bản, trang hiện ô tải file thu âm (.wav, .mp3, .m4a, .flac). Đọc đúng thứ tự kịch bản, tải lên là xưởng làm tiếp.
 - **Dừng / Tiếp tục:** nút *Dừng* giữ lại phần đã xong. Bấm *Tiếp tục* khi muốn làm nốt.
 - **Gặp lỗi:** trang ghi bước nào chưa xong và cách xử lý. Thường là hết lượt AI: đợi rồi bấm **Thử lại**.
+- **Video quay lại bước Bản nháp sau khi đã Xuất bản:** xảy ra khi kịch bản hoặc phân cảnh được sửa sau lần bạn bấm *Xuất bản* (vd sửa ở chế độ chuyên gia hay nhờ Claude). Lần duyệt cũ áp cho bản cũ, nên trang báo rõ và mời bạn xem bản nháp mới; ưng thì bấm **Xuất bản** lần nữa.
 
 **Mỗi nút là quyết định của bạn.** *Gửi ý tưởng*, *Duyệt kịch bản*, *Xuất bản*, *Chốt gói đăng* là các lần duyệt. Mỗi lần bấm cũng cho phép xưởng tự làm chặng tiếp theo, đến lần duyệt sau. AI không bao giờ tự duyệt thay bạn. Luật đầy đủ: `STUDIO_RULES.md` mục 4.1.
 

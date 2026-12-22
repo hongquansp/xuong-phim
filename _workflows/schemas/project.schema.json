@@ -95,6 +95,8 @@
         "voice_id": { "type": ["string", "null"], "description": "Mã giọng trong thư viện của nhà cung cấp — chọn bằng lệnh nghe thử (pipelines/elevenlabs_tts.py audition)." },
         "voice_name": { "type": ["string", "null"], "description": "Tên giọng trong thư viện của nhà cung cấp (để người đọc nhận ra)." },
         "model": { "type": ["string", "null"], "description": "Model chuyển văn bản thành giọng.", "examples": ["eleven_v4"] },
+        "cast_voices": { "type": ["string", "null"], "pattern": "^[^=;]+=[^=;@]+(@[0-9.]+)?(;\\s*[^=;]+=[^=;@]+(@[0-9.]+)?)*;?\\s*$", "description": "Kênh nhiều vai: giọng cố định của dàn nhân vật, cùng dạng tts_voices của brief (\"Vai=voice_id[@hệ số cao độ]; …\"). /new-ep chép vào tts_voices của brief từng tập.", "examples": ["Thầy giáo=<voice_id>; Học trò=<voice_id>@1.12"] },
+        "guest_voices": { "type": ["string", "null"], "pattern": "^[^=;]+=[^=;@]+(@[0-9.]+)?(;\\s*[^=;]+=[^=;@]+(@[0-9.]+)?)*;?\\s*$", "description": "Kênh nhiều vai: kho giọng cho vai chỉ có trong một tập (vd nhân vật lịch sử), dạng \"Nhãn=voice_id; …\". Skill 03 chọn từ đây và ghi vai mới vào tts_voices ở frontmatter kịch bản.", "examples": ["Ông già, Mỹ=<voice_id>; Vua, Anh=<voice_id>"] },
         "speech_rate_sps": { "type": "number", "minimum": 2, "maximum": 7, "description": "Âm tiết/giây để ước lượng thời lượng; đo lại sau tập đầu.", "examples": [3.8] }
       }
     },

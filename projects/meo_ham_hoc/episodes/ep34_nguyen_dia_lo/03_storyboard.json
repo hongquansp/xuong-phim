@@ -1,0 +1,2456 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep34_nguyen_dia_lo",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1907,
+    "total_frames": 1919,
+    "total_duration_sec": 63.967,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-16",
+    "notes": "Chủ kênh duyệt trong hội thoại 2026-12-16, nguyên văn: \"duyệt G3, vẽ ảnh và dựng bản nháp đi\" — trả lời câu hỏi \"Anh/chị có duyệt G3 storyboard tập Nguyễn Địa Lô để tôi vẽ 31 ảnh bằng ChatGPT, tạo 4 tiếng động mới, làm nhạc nền rồi dựng bản nháp không?\" (Claude ghi kèm nguyên văn). 37 cảnh · 1.919 khung = 63,97 giây (giọng 1.907 khung + 12 khung lặng cuối) · timing measured (giọng Tony Hoang eleven_v4 đo thật; B01 lượt r11 đọc liền \"cháu vua Trần theo giặc Nguyên\"; chưa có tai người nghe). Mở đầu: \"cháu vua Trần, theo giặc Nguyên\" từ khung 31 đến 86 (1,03–2,87 s); khung 0 = hẻm núi đêm, dòng đuốc giặc, ông hoàng áo đỏ ngựa trắng, bóng người cầm cung trên vách đá; chữ CHÁU VUA THEO GIẶC từ khung 0. Vẽ sau G3 bằng Codex: 30 tranh sử thi + 1 bản đồ nền (3 cảnh battle_map: chấm xanh, đường nét đứt, biên giới đỏ nháy, vòng vây). Hai cảnh chữ dựng bằng mã: cột chữ Hán trang sử (B11), TRẦN → MAI (B12). Tiếng động mới: bow_draw, bow_twang, bow_drop, arrow_hit_target. Thêm so với kịch bản G2 (đã nói khi trình G3): \"Năm 1289\", \"Tranh minh họa\" ở cảnh vách đá, dải lụa đỏ trong chồng sách, chữ lớn thay phụ đề ở hai cảnh cùng lời. Giọng AI + hình AI: bật khai báo nội dung tổng hợp khi đăng."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 30,
+      "start_sec": 0,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0.02,
+            0.03
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 70,
+          "haze": 0.35,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Trần Kiện,",
+      "on_screen_text": "CHÁU VUA THEO GIẶC",
+      "visual_asset_prompt": "Create one image. OPENING IMAGE, must be understood with the sound off: night in a deep narrow mountain gorge, seen from a slightly high angle. A long column of Yuan cavalry with burning torches winds through the gorge from the lower left to the middle right like a river of fire. In the MIDDLE of the column, clearly the centre of attention at 50% of the width and 44% of the height, THE PRINCE in crimson brocade rides a white horse, head bowed, surrounded by grey riders with lowered spears. HIGH on the top edge of the left limestone cliff, at 22% of the width and 18% of the height, a tiny dark silhouette of a man holding a long bow stands against a huge pale moon, looking down at the column. Cold steel-blue night, warm orange torchlight, one crimson figure. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_khung_0.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu K1, K2, P02, P17) · KHUNG 0, tắt tiếng vẫn hiểu: dòng đuốc giặc trong hẻm núi, ông hoàng áo đỏ ngựa trắng cúi đầu giữa đoàn, trên vách đá bóng người cầm cung ngược trăng [F1][F2]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B01",
+      "start_frame": 30,
+      "duration_frames": 27,
+      "start_sec": 1,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 40,
+          "haze": 0.25,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "cháu vua Trần,",
+      "on_screen_text": "CHÁU VUA THEO GIẶC",
+      "visual_asset_prompt": "Create one image. CLOSE-UP, the anchor portrait of THE PRINCE: chest-up, his face at 50% of the width and 38% of the height, head slightly bowed, eyes lowered, jaw tight, lit from below by a torch on one side and cold moonlight on the other; on both sides, out of focus, grey riders, the tips of spears and plain grey pennants. He is a royal captive guest of the enemy, ashamed and afraid, but still elegant. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_ong_hoang_cui_mat.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P02 (tham chiếu K1, K2) · Cận mặt ông hoàng cúi đầu, giáo và cờ xám của giặc hai bên, đúng chữ \"cháu vua Trần\" [F9]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B01",
+      "start_frame": 57,
+      "duration_frames": 36,
+      "start_sec": 1.9,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            -0.04
+          ],
+          "zoom": [
+            0.16,
+            0
+          ],
+          "sway": 2
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 30,
+          "haze": 0.3,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "theo giặc Nguyên.",
+      "on_screen_text": "CHÁU VUA THEO GIẶC",
+      "visual_asset_prompt": "Create one image. From the top of the left limestone cliff at night, seen from BEHIND and slightly below a lone man: the dark silhouette of THE ARCHER standing on the edge, at 40% of the width, from 20% to 62% of the height, his long bow in one hand, his face NOT visible; far below him the river of torches winds through the gorge; a huge pale moon behind him at the upper right. Silent, patient, waiting. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_bong_cung_thu.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu P01, K1) · Máy vút lên đỉnh vách: sau lưng một bóng người cầm cung nhìn xuống dòng đuốc — có kẻ đang bị chờ. Chưa thấy mặt"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B02",
+      "start_frame": 93,
+      "duration_frames": 23,
+      "start_sec": 3.1,
+      "duration_sec": 0.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.05,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 60,
+          "haze": 0.35,
+          "color": "#E8D2A8"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 20
+          }
+        ]
+      },
+      "voice_text": "Quân Nguyên đưa hắn",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Low ground-level close shot on a stony mountain road at night: heavy hooves of grey Yuan war horses strike the stones, sparks and dust flying, torchlight flickering; in the middle at 50% of the width the white legs and crimson saddle cloth of the prince's white horse among the dark grey horses. Motion, weight, the march going north. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_vo_ngua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "horse_gallop",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "P04 (tham chiếu K1, K2) · Vó ngựa giặc nện trên đường đá, chân ngựa trắng ở giữa; phụ đề bắt đầu từ đây [F2]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B02",
+      "start_frame": 116,
+      "duration_frames": 59,
+      "start_sec": 3.867,
+      "duration_sec": 1.967,
+      "template_type": "battle_map",
+      "template_props": {
+        "safe_top": 0.09,
+        "legend_pos": "tl",
+        "legend_dich": "Đoàn giải Trần Kiện",
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.45,
+                0.68
+              ],
+              [
+                0.465,
+                0.59
+              ],
+              [
+                0.486,
+                0.49
+              ],
+              [
+                0.483,
+                0.39
+              ],
+              [
+                0.49,
+                0.29
+              ],
+              [
+                0.48,
+                0.21
+              ],
+              [
+                0.503,
+                0.146
+              ],
+              [
+                0.52,
+                0.1
+              ]
+            ],
+            "dash": true,
+            "from": 1,
+            "dur": 26,
+            "width": 14
+          }
+        ],
+        "dots": [
+          {
+            "side": "dich",
+            "path": [
+              [
+                0,
+                0.45,
+                0.675
+              ]
+            ]
+          }
+        ],
+        "borders": [
+          {
+            "pts": [
+              [
+                0,
+                0.205
+              ],
+              [
+                0.15,
+                0.188
+              ],
+              [
+                0.3,
+                0.2
+              ],
+              [
+                0.5,
+                0.205
+              ],
+              [
+                0.68,
+                0.19
+              ],
+              [
+                0.85,
+                0.2
+              ],
+              [
+                1,
+                0.195
+              ]
+            ],
+            "blink": 24,
+            "from": 11
+          }
+        ],
+        "places": [
+          {
+            "text": "Ải Chi Lăng",
+            "at": [
+              0.24,
+              0.47
+            ],
+            "from": 12
+          },
+          {
+            "text": "Biên giới",
+            "at": [
+              0.8,
+              0.245
+            ],
+            "from": 27
+          }
+        ]
+      },
+      "voice_text": "lên phía bắc để vào chầu Hốt Tất Liệt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A bird's-eye RELIEF MAP seen straight from above, like a beautifully painted sand-table model of mountains, of the land between the northern plains of Dai Viet and its northern frontier, in 1285, at NIGHT under cool moonlight but clearly readable. LAYOUT, must be exact, vertical portrait 9:16: from 70% to 100% of the height, low flat lowland with faint rice-field patterns, calm and dark (subtitles go there). From 30% to 70% of the height a mountain region: at 46% to 52% of the height the valley narrows into ONE tight GORGE about 12% of the image width wide, centred at 50% of the width, between a range of tall grey limestone karst cliffs on the LEFT and a range of steep rounded dark-green forested earthen mountains on the RIGHT. A thin pale dirt road and a small river run from the bottom centre (47% of the width, 68% of the height) north up the valley, through the gorge, and on up to the top edge. From 22% to 27% of the height a continuous chain of high dark mountains crosses the WHOLE width like a wall (the frontier); above it, from 8% to 22% of the height, the land beyond fades into cold misty blue highlands; the top 8% is dark haze. Big simple readable shapes, few details, no towns, no camps, no people, no armies. Absolutely NO arrows, no lines drawn on the map, no borders drawn, no dots, no text, no labels, no compass, no frame. STYLE: painterly realism with rich brushwork matching the colours of the attached paintings: deep teal shadows, moonlit silver highlights, warm bronze touches on the cliff tops. Original design.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/M01_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "mui_ten_luot",
+        "offset_frames": 1,
+        "gain_db": -18
+      },
+      "transition_in": "cut",
+      "notes": "M01 (tham chiếu K1) · BẢN ĐỒ 1 (sa bàn đêm): chấm xanh của đoàn ở phía nam; đường nét đứt chạy lên phía bắc qua Chi Lăng, vượt vạch biên giới đỏ đang nháy. Không ghi điểm xuất phát, không ghi số km [F2][F6]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B03",
+      "start_frame": 175,
+      "duration_frames": 58,
+      "start_sec": 5.833,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.05,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.15,
+          "color": "#FFD9A0"
+        },
+        "sfx_extra": [
+          {
+            "name": "time_whoosh",
+            "offset_frames": 0,
+            "gain_db": -10
+          },
+          {
+            "name": "arrow_hit_target",
+            "offset_frames": 39,
+            "gain_db": -8
+          }
+        ]
+      },
+      "voice_text": "Hắn giỏi cưỡi ngựa bắn cung.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. FLASHBACK in bright warm daylight, a few years earlier: THE PRINCE gallops on his white horse across a green training field and shoots: his gold-inlaid bow fully drawn, his face at 42% of the width and 32% of the height, focused and confident; in the right background a round straw archery target with an arrow already in the very centre. Golden sunlight, dust, banners without symbols; joyful, admired skill. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_phi_ngua_ban_cung.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "mui_ten_luot",
+        "offset_frames": 30,
+        "gain_db": -13
+      },
+      "transition_in": "crossfade",
+      "notes": "P05 (tham chiếu P02, K3) · HỒI TƯỞNG, ánh ngày: ông hoàng phi ngựa giương cung chạm vàng, tên trúng hồng tâm — cài cho B09 [F10]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B03",
+      "start_frame": 233,
+      "duration_frames": 47,
+      "start_sec": 7.767,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "1285",
+        "air": {
+          "embers": 40,
+          "haze": 0.45,
+          "color": "#E8D2A8"
+        }
+      },
+      "voice_text": "Khi giặc Nguyên tràn sang,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Daylight, from high on a mountain pass: an endless Yuan army pours down from the northern mountains into the green valleys of Dai Viet, columns of grey cavalry and infantry, dust clouds and grey pennants without symbols, filling the valley from 28% to 70% of the height; small Vietnamese villages and rice fields below in their path. Overwhelming, cold grey flood into a warm green land. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_giac_tran_sang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "distant_rumble",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P06 (tham chiếu K2, K3) · Quân Nguyên tràn xuống các thung lũng Đại Việt; chữ nhỏ \"1285\" [F1][F11]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B03",
+      "start_frame": 280,
+      "duration_frames": 46,
+      "start_sec": 9.333,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "source_note": "1285",
+        "air": {
+          "embers": 15,
+          "haze": 0.3,
+          "color": "#E8D2A8"
+        }
+      },
+      "voice_text": "hắn dẫn cả nhà ra hàng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Daylight in a Yuan army camp of grey felt tents: THE PRINCE kneels on one knee before the entrance of a large grey command tent, head bowed, his gold-inlaid bow laid on the ground in front of him, at 46% of the width, his face at 46% of the height; the Yuan commander is only a dark shape inside the shadow of the tent, face not visible. Behind the prince, his whole household waits: women and children in Tran clothes, servants, loaded ox carts with chests and bundles, surrounded by grey guards. Heavy, shameful silence. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_ca_nha_ra_hang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "gong_low",
+        "offset_frames": 4,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P07 (tham chiếu P02, K2) · Ông hoàng quỳ trước lều tướng Nguyên (tướng chỉ là bóng tối trong lều), cung đặt xuống đất; sau lưng cả nhà, xe hòm. Lạnh, không chê bai [F1]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Cuộc giải người",
+      "script_ref": "B04",
+      "start_frame": 326,
+      "duration_frames": 67,
+      "start_sec": 10.867,
+      "duration_sec": 2.233,
+      "template_type": "battle_map",
+      "template_props": {
+        "safe_top": 0.09,
+        "legend_pos": "tl",
+        "legend_dich": "Đoàn giải Trần Kiện",
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.45,
+                0.68
+              ],
+              [
+                0.465,
+                0.59
+              ],
+              [
+                0.486,
+                0.49
+              ],
+              [
+                0.483,
+                0.39
+              ],
+              [
+                0.49,
+                0.29
+              ],
+              [
+                0.48,
+                0.21
+              ],
+              [
+                0.503,
+                0.146
+              ],
+              [
+                0.52,
+                0.1
+              ]
+            ],
+            "dash": true,
+            "from": -100,
+            "dur": 1,
+            "width": 14
+          }
+        ],
+        "dots": [
+          {
+            "side": "dich",
+            "path": [
+              [
+                0,
+                0.45,
+                0.675
+              ],
+              [
+                12,
+                0.45,
+                0.675
+              ],
+              [
+                29,
+                0.467,
+                0.585
+              ]
+            ]
+          }
+        ],
+        "borders": [
+          {
+            "pts": [
+              [
+                0,
+                0.205
+              ],
+              [
+                0.15,
+                0.188
+              ],
+              [
+                0.3,
+                0.2
+              ],
+              [
+                0.5,
+                0.205
+              ],
+              [
+                0.68,
+                0.19
+              ],
+              [
+                0.85,
+                0.2
+              ],
+              [
+                1,
+                0.195
+              ]
+            ],
+            "blink": 10,
+            "from": -100
+          }
+        ],
+        "places": [
+          {
+            "text": "Ải Chi Lăng",
+            "at": [
+              0.24,
+              0.47
+            ],
+            "from": -100
+          },
+          {
+            "text": "Biên giới",
+            "at": [
+              0.8,
+              0.245
+            ],
+            "from": -100
+          }
+        ]
+      },
+      "voice_text": "Qua được ải Chi Lăng là gần tới biên giới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A bird's-eye RELIEF MAP seen straight from above, like a beautifully painted sand-table model of mountains, of the land between the northern plains of Dai Viet and its northern frontier, in 1285, at NIGHT under cool moonlight but clearly readable. LAYOUT, must be exact, vertical portrait 9:16: from 70% to 100% of the height, low flat lowland with faint rice-field patterns, calm and dark (subtitles go there). From 30% to 70% of the height a mountain region: at 46% to 52% of the height the valley narrows into ONE tight GORGE about 12% of the image width wide, centred at 50% of the width, between a range of tall grey limestone karst cliffs on the LEFT and a range of steep rounded dark-green forested earthen mountains on the RIGHT. A thin pale dirt road and a small river run from the bottom centre (47% of the width, 68% of the height) north up the valley, through the gorge, and on up to the top edge. From 22% to 27% of the height a continuous chain of high dark mountains crosses the WHOLE width like a wall (the frontier); above it, from 8% to 22% of the height, the land beyond fades into cold misty blue highlands; the top 8% is dark haze. Big simple readable shapes, few details, no towns, no camps, no people, no armies. Absolutely NO arrows, no lines drawn on the map, no borders drawn, no dots, no text, no labels, no compass, no frame. STYLE: painterly realism with rich brushwork matching the colours of the attached paintings: deep teal shadows, moonlit silver highlights, warm bronze touches on the cliff tops. Original design.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/M01_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "heartbeat",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "M01 (tham chiếu K1) · BẢN ĐỒ 2: chấm xanh trườn tới sát Chi Lăng đúng \"Qua được ải Chi Lăng\"; vạch biên giới nháy nhanh gấp đôi bản đồ 1 [F6][F19]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B05",
+      "start_frame": 393,
+      "duration_frames": 31,
+      "start_sec": 13.1,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            0.03
+          ],
+          "zoom": [
+            0,
+            0.14
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "air": {
+          "embers": 30,
+          "haze": 0.4,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Tới trại Chi Lăng,",
+      "on_screen_text": "ẢI CHI LĂNG",
+      "visual_asset_prompt": "Create one image. Dusk turning to night, high wide view: the torch column of Yuan cavalry enters a long narrow valley between two mountain ranges; on the valley floor a small wooden stockade camp with a few watch fires sits beside the road at 50% of the width and 50% of the height. Left: towering grey limestone cliffs; right: dark forested earthen mountains. The sky is deep blue with the last red light on the peaks. The trap feeling of a narrow place. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_trai_chi_lang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_low",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P08 (tham chiếu P01, K1) · Đoàn đuốc vào thung lũng hẹp, trại gỗ ở lòng thung; chữ ẢI CHI LĂNG [F3][F6][F7]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B05",
+      "start_frame": 424,
+      "duration_frames": 32,
+      "start_sec": 14.133,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            -0.03
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.35,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "giữa hai dãy núi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. LOW ANGLE from the valley floor at night: the two mountain walls tower up on both sides like the walls of a giant corridor, grey limestone cliffs on the left, dark forested slopes on the right, a narrow strip of starry sky between them; far below, small and fragile, the torch column on the road at 52% of the width and 62% of the height. Oppressive, enclosed. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_hai_day_nui.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P09 (tham chiếu P08) · Góc thấp: vách đá vôi bên trái, núi đất rừng rậm bên phải, đoàn giặc bé nhỏ ở giữa — đúng \"giữa hai dãy núi\" [F19]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B05",
+      "start_frame": 456,
+      "duration_frames": 47,
+      "start_sec": 15.2,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 120,
+          "haze": 0.35,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 10,
+            "dur": 18
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "army_cheer",
+            "offset_frames": 2,
+            "gain_db": -13
+          }
+        ]
+      },
+      "voice_text": "người Lạng Giang kéo ra đánh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night attack: all over the slopes on both sides torches flare up at once; in the foreground at the right, LANG GIANG FIGHTERS rush down the slope, a man in front at 64% of the width raising a crossbow, others pushing boulders that bounce down; below, at the lower left, grey Yuan riders rein in, a plain grey pennant topples. Warm bronze-gold firelight on the Vietnamese, cold steel-grey on the enemy. Nobody hurt on screen. LANG GIANG FIGHTERS: local Vietnamese mountain men in dark brown and indigo homespun tunics, head wraps or wide bamboo hats, with crossbows, spears and torches, lit by warm bronze-gold firelight. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_nguoi_lang_giang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "dirt_slide",
+        "offset_frames": 6,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P10 (tham chiếu P09, K1) · Đuốc bùng khắp hai sườn núi, người Lạng Giang áo nâu ào xuống, đá lăn, cờ xám đổ. Ánh vàng đồng bên ta, xám lạnh bên giặc. Sử không nói \"phục sẵn\" [F3]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B05",
+      "start_frame": 503,
+      "duration_frames": 52,
+      "start_sec": 16.767,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.15
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0.14,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 60,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Đoàn bị vây suốt ngày đêm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. High view at night: the small stockade camp on the valley floor at 50% of the width and 52% of the height is completely ENCIRCLED by a ring of hundreds of torches on all the slopes around it, a closed circle of fire; the camp's own fires look small. The sky shows a thin pale dawn line on one side and the moon on the other (days and nights of siege). Trapped. LANG GIANG FIGHTERS: local Vietnamese mountain men in dark brown and indigo homespun tunics, head wraps or wide bamboo hats, with crossbows, spears and torches, lit by warm bronze-gold firelight. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_doan_bi_vay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P11 (tham chiếu P08, P10) · Vòng đuốc vây kín trại; trời một bên rạng đông, một bên trăng — \"suốt ngày đêm\" [F6]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B06",
+      "start_frame": 555,
+      "duration_frames": 77,
+      "start_sec": 18.5,
+      "duration_sec": 2.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0.03
+          ],
+          "zoom": [
+            0,
+            0.18
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 140,
+          "haze": 0.4,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          },
+          {
+            "kind": "shake",
+            "from": 40,
+            "dur": 20
+          }
+        ]
+      },
+      "voice_text": "Giặc đánh trong đêm để phá vây.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night, inside the valley: the Yuan cavalry has formed a tight wedge and charges up the road to break out, torches swinging, horses at full gallop toward the viewer at a low angle, the leading rider at 50% of the width and 40% of the height; dust and sparks; at the edges Vietnamese fighters' torches on the slopes. Violent motion, cold grey steel lit orange. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_pha_vay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "horse_gallop",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P12 (tham chiếu P10, K2) · Kỵ binh giặc dồn thành mũi nhọn lao lên phá vây trong đêm [F6]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B06",
+      "start_frame": 632,
+      "duration_frames": 76,
+      "start_sec": 21.067,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 50,
+          "haze": 0.5,
+          "color": "#C8C0B0"
+        }
+      },
+      "voice_text": "Gần một nửa số thuộc hạ của Kiện bị giết.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Aftermath of chaos on the dark road: dropped torches lying on the stones and sputtering, a fallen crimson pennant without symbols half in the mud, scattered bundles, two riderless horses galloping away into the dark, smoke drifting; no person, no body anywhere. The prince's retinue is breaking apart. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_co_duoc_do.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "cloth_flop",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P13 (tham chiếu P12, K1) · Đuốc rơi, cờ đỏ đổ xuống bùn, ngựa không người chạy tán loạn: không thấy xác, không máu — \"gần một nửa thuộc hạ bị giết\" [F5]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B06",
+      "start_frame": 708,
+      "duration_frames": 58,
+      "start_sec": 23.6,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.14
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 120,
+          "haze": 0.35,
+          "color": "#FFB060"
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 6,
+            "dur": 14
+          }
+        ]
+      },
+      "voice_text": "Còn hắn ngồi trên lưng ngựa,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE PRINCE in the middle of the battle at night: his white horse rears up, he hauls on the reins with one hand and clutches his gold-inlaid bow with the other, his face at 48% of the width and 30% of the height, eyes wide with fear; around him a wall of grey Yuan riders with torches and spears pressing in, sparks and dust. He is exposed: the crimson and white is the brightest thing in the picture. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_ong_hoang_giua_tran.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "horse_neigh_fire",
+        "offset_frames": 2,
+        "gain_db": -24
+      },
+      "transition_in": "cut",
+      "notes": "P14 (tham chiếu P02, K2) · Ông hoàng ghì cương, ngựa trắng chồm lên giữa khối giáp xám; \"Còn hắn\" dừng một nhịp [F6]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B06",
+      "start_frame": 766,
+      "duration_frames": 36,
+      "start_sec": 25.533,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.15
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.16
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 60,
+          "haze": 0.35,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "ngay giữa trận.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Seen from high above, almost from the top of the cliff: the battle in the valley below is a swirling storm of torches and grey riders, and in its very centre, at 50% of the width and 50% of the height, ONE small crimson rider on a white horse stands out clearly, like a target. Dark cliff edge in the foreground at the bottom left. Night, smoke, orange points. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_giua_tran_nhin_tu_cao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tension_hold",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P15 (tham chiếu P14, P11) · Nhìn từ trên cao: chấm áo đỏ ngựa trắng nổi bật giữa trận — như một cái đích [F6]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B07",
+      "start_frame": 802,
+      "duration_frames": 36,
+      "start_sec": 26.733,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.15
+          ],
+          "pan": [
+            0,
+            -0.06
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "source_note": "Tranh minh họa",
+        "music": "low",
+        "air": {
+          "embers": 10,
+          "haze": 0.35,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Trong bóng tối,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Night: the camera rises along a dark wet limestone cliff face, rough rock, hanging roots and ferns filling most of the frame; far below at the bottom the glow of the battle; at the very top of the cliff edge, at 55% of the width and 18% of the height, a crouching dark human shape with the curve of a long bow, barely visible against the moonlit sky. Mystery. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_vach_da_toi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "wind_ascend",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P16 (tham chiếu P03, P15) · Máy rời trận, lướt lên vách đá tối; trên đỉnh thấp thoáng một bóng người cầm cung. Dòng nhỏ: sử không chép ông đứng đâu, vách đá là tranh minh họa [F4]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B07",
+      "start_frame": 838,
+      "duration_frames": 54,
+      "start_sec": 27.933,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "music": "low",
+        "air": {
+          "embers": 30,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "có một người hầu của Trần Hưng Đạo.",
+      "on_screen_text": "NGƯỜI HẦU CỦA TRẦN HƯNG ĐẠO",
+      "visual_asset_prompt": "Create one image. HERO REVEAL, the anchor portrait of THE ARCHER: he crouches on one knee on the edge of the cliff at night, medium shot, his face at 50% of the width and 36% of the height, HALF in deep shadow and half lit warm orange from the fires below, the other half rimmed by cold moonlight; his large wooden bow held upright beside him, the quiver on his back; his eyes look down steadily at the valley. Silent, patient, absolutely calm. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_dia_lo.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P17 (tham chiếu K1, K3) · Lần đầu thấy mặt: người đàn ông rắn rỏi, áo nâu, khăn quấn, cung gỗ lớn, nửa mặt trong bóng. Chữ thay phụ đề (cùng một câu) [F4]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B08",
+      "start_frame": 892,
+      "duration_frames": 36,
+      "start_sec": 29.733,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "music": "off",
+        "air": {
+          "embers": 8,
+          "haze": 0.2,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Ông tên là",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. EXTREME CLOSE-UP of THE ARCHER's eyes and brow, filling the width, at 36% of the height: dark steady eyes, the brown head wrap above; in his eyes tiny reflections of a line of torches and one red point. Moonlight, a strand of wind-blown cloth. Absolute focus. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_can_mat.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "heartbeat",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P18 (tham chiếu P17) · Cận đôi mắt, dòng đuốc phản chiếu. Nhạc tắt [F4]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B08",
+      "start_frame": 928,
+      "duration_frames": 65,
+      "start_sec": 30.933,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0.015,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "music": "off",
+        "air": {
+          "embers": 10,
+          "haze": 0.25,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Nguyễn Địa Lô.",
+      "on_screen_text": "NGUYỄN ĐỊA LÔ",
+      "visual_asset_prompt": "Create one image. THE ARCHER stands on the cliff edge in profile, facing right, and draws his large wooden bow to full draw, the string touching his cheek, an arrow nocked, at 46% of the width, his face at 30% of the height; the bow arc frames the moon behind; wind pulls at his tunic and head wrap; far below at the lower right the torch-lit valley. Total stillness and tension. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_keo_cung.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "bow_draw",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P19 (tham chiếu P17, P18) · KHOẢNH KHẮC MẠNH NHẤT: tên ông, dây cung căng dần, mọi tiếng ồn tắt, chỉ còn gió; lặng ~1,2 giây sau chữ \"Lô\" [F4]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B08",
+      "start_frame": 993,
+      "duration_frames": 15,
+      "start_sec": 33.1,
+      "duration_sec": 0.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "music": "off",
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 4,
+            "dur": 4,
+            "color": "#E8F4FF"
+          },
+          {
+            "kind": "shake",
+            "from": 4,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE INSTANT OF RELEASE, close shot on THE ARCHER's hands and the bow: the fingers have just opened, the string snaps forward and vibrates, the arrow has just left, a faint streak of moonlight along its path toward the lower right; his face in soft focus at the left edge. Night, cold light, tiny dust shaken from the bow. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_buong_day.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "bow_twang",
+        "offset_frames": 4,
+        "gain_db": -4
+      },
+      "transition_in": "cut",
+      "notes": "P20 (tham chiếu P19) · Tiếng dây cung \"phựt\" (hiệu ứng, không lời) khoảng 1 giây sau chữ \"Lô\": dây cung bật về, mũi tên vừa rời [F4]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B09",
+      "start_frame": 1008,
+      "duration_frames": 39,
+      "start_sec": 33.6,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.05,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 60,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Ông hoàng giỏi bắn cung",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A single arrow flies in slow motion across the dark from the upper left toward the lower right, crossing the glow of the torches, sharp in focus at 50% of the width and 40% of the height, with a faint motion trail; behind it, blurred, the battle and grey riders. Where it lands is NOT shown. Breath held. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_mui_ten_bay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "mui_ten_luot",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P21 (tham chiếu P20, P14) · Mũi tên bay chậm qua ánh đuốc, không thấy chỗ trúng; nhạc vào lại [F4]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B09",
+      "start_frame": 1047,
+      "duration_frames": 42,
+      "start_sec": 34.9,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            -0.05,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 70,
+          "haze": 0.45,
+          "color": "#E8D2A8"
+        }
+      },
+      "voice_text": "chết ngay trên lưng ngựa,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The prince's WHITE horse gallops past across the frame from left to right through torchlit dust, its crimson saddle cloth and saddle EMPTY, the reins flying loose, the stirrups swinging, at 50% of the width and 44% of the height; grey riders blurred behind. No person on it, no body anywhere. Sudden emptiness. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_ngua_trang_yen_trong.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "horse_gallop",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P22 (tham chiếu P14) · Ngựa trắng phi vụt qua, yên trống, dây cương bay — đúng \"chết ngay trên lưng ngựa\"; không máu [F6]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B09",
+      "start_frame": 1089,
+      "duration_frames": 23,
+      "start_sec": 36.3,
+      "duration_sec": 0.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.2,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "vì cung tên",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Close, low on the ground: the slim gold-inlaid bow of the prince lies on dark wet stones of the road, one end raised, a gold ornament catching torchlight, an ember drifting past; boots and hooves blurred far behind. Only the bow, nobody. A fallen pride. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P23_cung_vang_roi.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "bow_drop",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P23 (tham chiếu P14, P05) · Cây cung chạm vàng rơi trên đất đá — người \"giỏi bắn cung\" [F10]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B09",
+      "start_frame": 1112,
+      "duration_frames": 39,
+      "start_sec": 37.067,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 10,
+          "haze": 0.25,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "của một người hầu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE ARCHER on the cliff edge slowly lowers his plain wooden bow, seen from slightly below, at 50% of the width, his face at 32% of the height, calm, no triumph, moonlight on his face and the faint orange of the valley under his chin; the bow is simple, worn wood. Quiet duty done. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_dia_lo_ha_cung.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -18
+      },
+      "transition_in": "cut",
+      "notes": "P24 (tham chiếu P17, P19) · Đối lại: Nguyễn Địa Lô hạ cây cung gỗ mộc, điềm tĩnh — \"một người hầu\" [F4]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B10",
+      "start_frame": 1151,
+      "duration_frames": 83,
+      "start_sec": 38.367,
+      "duration_sec": 2.767,
+      "template_type": "battle_map",
+      "template_props": {
+        "safe_top": 0.09,
+        "legend_pos": "tl",
+        "legend_dich": "Đoàn giải Trần Kiện",
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.45,
+                0.68
+              ],
+              [
+                0.465,
+                0.59
+              ],
+              [
+                0.486,
+                0.49
+              ],
+              [
+                0.483,
+                0.39
+              ],
+              [
+                0.49,
+                0.29
+              ],
+              [
+                0.48,
+                0.21
+              ],
+              [
+                0.503,
+                0.146
+              ],
+              [
+                0.52,
+                0.1
+              ]
+            ],
+            "dash": true,
+            "from": -100,
+            "dur": 1,
+            "width": 14,
+            "fade": [
+              57,
+              20,
+              0.3
+            ]
+          }
+        ],
+        "dots": [
+          {
+            "side": "dich",
+            "path": [
+              [
+                0,
+                0.467,
+                0.585
+              ],
+              [
+                40,
+                0.487,
+                0.48
+              ]
+            ],
+            "fade": [
+              64,
+              16
+            ]
+          }
+        ],
+        "borders": [
+          {
+            "pts": [
+              [
+                0,
+                0.205
+              ],
+              [
+                0.15,
+                0.188
+              ],
+              [
+                0.3,
+                0.2
+              ],
+              [
+                0.5,
+                0.205
+              ],
+              [
+                0.68,
+                0.19
+              ],
+              [
+                0.85,
+                0.2
+              ],
+              [
+                1,
+                0.195
+              ]
+            ],
+            "blink": 20,
+            "blink_until": 40,
+            "from": -100
+          }
+        ],
+        "marks": [
+          {
+            "kind": "siege",
+            "at": [
+              0.487,
+              0.48
+            ],
+            "r": 0.1,
+            "from": 40,
+            "label": "Người Lạng Giang vây đánh"
+          }
+        ],
+        "places": [
+          {
+            "text": "Ải Chi Lăng",
+            "at": [
+              0.24,
+              0.47
+            ],
+            "from": -100
+          },
+          {
+            "text": "Biên giới",
+            "at": [
+              0.8,
+              0.245
+            ],
+            "from": -100
+          }
+        ]
+      },
+      "voice_text": "Chuyến vào chầu Hốt Tất Liệt dừng lại ở Chi Lăng,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A bird's-eye RELIEF MAP seen straight from above, like a beautifully painted sand-table model of mountains, of the land between the northern plains of Dai Viet and its northern frontier, in 1285, at NIGHT under cool moonlight but clearly readable. LAYOUT, must be exact, vertical portrait 9:16: from 70% to 100% of the height, low flat lowland with faint rice-field patterns, calm and dark (subtitles go there). From 30% to 70% of the height a mountain region: at 46% to 52% of the height the valley narrows into ONE tight GORGE about 12% of the image width wide, centred at 50% of the width, between a range of tall grey limestone karst cliffs on the LEFT and a range of steep rounded dark-green forested earthen mountains on the RIGHT. A thin pale dirt road and a small river run from the bottom centre (47% of the width, 68% of the height) north up the valley, through the gorge, and on up to the top edge. From 22% to 27% of the height a continuous chain of high dark mountains crosses the WHOLE width like a wall (the frontier); above it, from 8% to 22% of the height, the land beyond fades into cold misty blue highlands; the top 8% is dark haze. Big simple readable shapes, few details, no towns, no camps, no people, no armies. Absolutely NO arrows, no lines drawn on the map, no borders drawn, no dots, no text, no labels, no compass, no frame. STYLE: painterly realism with rich brushwork matching the colours of the attached paintings: deep teal shadows, moonlit silver highlights, warm bronze touches on the cliff tops. Original design.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/M01_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "gong_low",
+        "offset_frames": 40,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "M01 (tham chiếu K1) · BẢN ĐỒ 3: chấm xanh dừng ở Chi Lăng đúng chữ \"dừng\", vòng vây đỏ khép lại, chấm tắt; vạch biên giới vẫn ở phía trên, thôi nháy [F3][F6][F7][F8][F12]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Ải Chi Lăng",
+      "script_ref": "B10",
+      "start_frame": 1234,
+      "duration_frames": 56,
+      "start_sec": 41.133,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            -0.02
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.7,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "khi còn chưa ra khỏi nước.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Cold dawn: from inside the valley, an EMPTY dirt road climbs north through misty mountains toward a high frontier pass far away between two peaks at 54% of the width and 30% of the height; no one on the road, no horse, only mist, cold blue light and the first pale gold on the peaks. The road he never finished. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P25_duong_bien_gioi_vang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_cold",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P25 (tham chiếu P08, K3) · Rạng đông: con đường lên biên giới vắng tanh — \"khi còn chưa ra khỏi nước\" [F12]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Một câu sử",
+      "script_ref": "B11",
+      "start_frame": 1290,
+      "duration_frames": 82,
+      "start_sec": 43,
+      "duration_sec": 2.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.15
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "source_note": "Đại Việt sử ký toàn thư",
+        "air": {
+          "embers": 15,
+          "haze": 0.25,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Đại Việt sử ký toàn thư chép:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Indoors at night: a dark wooden scholar's desk lit by a small bronze oil lamp at the left; in the centre an old thread-bound Vietnamese book lies open, its aged ivory pages blank; at the right a TALL STACK of about thirty old thread-bound volumes in faded indigo covers, and from ONE volume in the middle of the stack a single thin RED silk ribbon bookmark hangs out, catching the lamplight. Warm amber light, deep brown shadows, dust in the air. Solemn, scholarly. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P26_ban_sach_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "lat_trang",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "crossfade",
+      "notes": "P26 (tham chiếu K3) · Bàn sách dưới đèn dầu; dòng nhỏ \"Đại Việt sử ký toàn thư\" [F4]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Một câu sử",
+      "script_ref": "B11",
+      "start_frame": 1372,
+      "duration_frames": 117,
+      "start_sec": 45.733,
+      "duration_sec": 3.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Đại Việt sử ký toàn thư",
+        "math": {
+          "items": [
+            {
+              "type": "lines",
+              "at": [
+                0.483,
+                0.19
+              ],
+              "size": 0.038,
+              "gap": 1.12,
+              "font": "SimSun, 'Microsoft JhengHei', serif",
+              "lines": [
+                {
+                  "t": "興",
+                  "at": 1,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "道",
+                  "at": 11,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "家",
+                  "at": 20,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "奴",
+                  "at": 28,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "阮",
+                  "at": 46,
+                  "c": "#B3261E",
+                  "glow": "rgba(255,196,96,0.85)"
+                },
+                {
+                  "t": "地",
+                  "at": 53,
+                  "c": "#B3261E",
+                  "glow": "rgba(255,196,96,0.85)"
+                },
+                {
+                  "t": "爐",
+                  "at": 61,
+                  "c": "#B3261E",
+                  "glow": "rgba(255,196,96,0.85)"
+                },
+                {
+                  "t": "射",
+                  "at": 75,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "鍵",
+                  "at": 83,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "殺",
+                  "at": 90,
+                  "c": "#2A1A0E"
+                },
+                {
+                  "t": "之",
+                  "at": 96,
+                  "c": "#2A1A0E"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "voice_text": "Gia nô của Trần Hưng Đạo là Nguyễn Địa Lô bắn chết Kiện.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. TOP-DOWN close view of an old open thread-bound book on a dark wooden desk, warm oil-lamp light from the upper left: the RIGHT-HAND page fills the centre of the frame from 14% to 72% of the height and from 22% to 82% of the width; it is aged ivory paper with faint thin vertical printed column rules and NO characters at all, completely blank between the rules; the left page and the desk edges in soft shadow. (A line of characters will be added later by the editor.) SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P27_trang_sach_mo.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "shimmer",
+        "offset_frames": 46,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P27 (tham chiếu P26) · Trang sử: cột chữ Hán 興道家奴阮地爐射鍵殺之 (dựng bằng mã, chữ đúng) hiện dần theo lời; ba chữ 阮地爐 (Nguyễn Địa Lô) đỏ son, sáng lên đúng lúc đọc tên [F4]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Một câu sử",
+      "script_ref": "B11",
+      "start_frame": 1489,
+      "duration_frames": 72,
+      "start_sec": 49.633,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.74,
+          0.46
+        ],
+        "caption_position": "top",
+        "air": {
+          "embers": 10,
+          "haze": 0.2,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Cả bộ sử chỉ nhắc tên ông đúng một lần.",
+      "on_screen_text": "CHỈ MỘT LẦN",
+      "visual_asset_prompt": "Create one image. Indoors at night: a dark wooden scholar's desk lit by a small bronze oil lamp at the left; in the centre an old thread-bound Vietnamese book lies open, its aged ivory pages blank; at the right a TALL STACK of about thirty old thread-bound volumes in faded indigo covers, and from ONE volume in the middle of the stack a single thin RED silk ribbon bookmark hangs out, catching the lamplight. Warm amber light, deep brown shadows, dust in the air. Solemn, scholarly. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P26_ban_sach_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 20,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P26 (tham chiếu K3) · Chồng sách cả bộ sử, máy tiến dần vào dải lụa đỏ thò ra từ đúng một cuốn — chữ CHỈ MỘT LẦN [F15]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Một câu sử",
+      "script_ref": "B12",
+      "start_frame": 1561,
+      "duration_frames": 49,
+      "start_sec": 52.033,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "source_note": "Năm 1289",
+        "air": {
+          "embers": 10,
+          "haze": 0.3,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "Bốn năm sau khi Kiện chết,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Daylight, year 1289 after the victory: a grand Tran court hall with red lacquered wooden columns and a tiled floor, rows of court officials in dark blue and black robes with black gauze caps standing on both sides, seen from the back of the hall; at the far end a raised throne platform in warm light, the figures there small and seen from afar, faces not visible. Calm, orderly, victorious, solemn. SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P28_trieu_dinh.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "temple_bell",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P28 (tham chiếu K3, P26) · Triều đình nhà Trần năm 1289, sau khi thắng giặc; dòng nhỏ \"Năm 1289\" (bốn năm sau 1285) [F13]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Một câu sử",
+      "script_ref": "B12",
+      "start_frame": 1610,
+      "duration_frames": 50,
+      "start_sec": 53.667,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "air": {
+          "embers": 5,
+          "haze": 0.15,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "triều đình còn đổi họ hắn:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. CLOSE-UP on a court register: an official's hand in a dark sleeve holds a calligraphy brush above a large open register page of aged ivory paper lying on a red lacquered table, the page fills the frame from 22% to 68% of the height and is BLANK, an ink stone and a small red ink dish beside it; warm daylight from a window. (Names will be added later by the editor.) SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P29_so_va_but.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "brush_stroke",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P29 (tham chiếu P27, P28) · Bàn tay quan triều cầm bút lông trên trang sổ [F13]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Một câu sử",
+      "script_ref": "B12",
+      "start_frame": 1660,
+      "duration_frames": 68,
+      "start_sec": 55.333,
+      "duration_sec": 2.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.5,
+          0.45
+        ],
+        "caption_hidden": true,
+        "math": {
+          "items": [
+            {
+              "type": "label",
+              "text": "TRẦN",
+              "at": [
+                0.32,
+                0.53
+              ],
+              "size": 0.062,
+              "color": "#2A1A0E",
+              "bg": "rgba(0,0,0,0)",
+              "fade": [
+                25,
+                10
+              ]
+            },
+            {
+              "type": "label",
+              "text": "MAI",
+              "at": [
+                0.32,
+                0.53
+              ],
+              "size": 0.062,
+              "color": "#B3261E",
+              "bg": "rgba(0,0,0,0)",
+              "from": 33
+            },
+            {
+              "type": "label",
+              "text": "KIỆN",
+              "at": [
+                0.7,
+                0.53
+              ],
+              "size": 0.062,
+              "color": "#2A1A0E",
+              "bg": "rgba(0,0,0,0)"
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "brush_stroke",
+            "offset_frames": 33,
+            "gain_db": -8
+          }
+        ]
+      },
+      "voice_text": "Trần Kiện thành Mai Kiện.",
+      "on_screen_text": "TRẦN KIỆN → MAI KIỆN",
+      "visual_asset_prompt": "Create one image. CLOSE-UP on a court register: an official's hand in a dark sleeve holds a calligraphy brush above a large open register page of aged ivory paper lying on a red lacquered table, the page fills the frame from 22% to 68% of the height and is BLANK, an ink stone and a small red ink dish beside it; warm daylight from a window. (Names will be added later by the editor.) SETTING: 13th-century Dai Viet (northern Vietnam), Tran dynasty: limestone karst mountains, silty rivers, bamboo. Clothing and buildings read as Vietnamese of that time, never Japanese, never Chinese opera costume, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P29_so_va_but.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pen_strike",
+        "offset_frames": 25,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P29 (tham chiếu P27, P28) · Trên trang sổ (chữ dựng bằng mã): \"TRẦN KIỆN\" — đúng chữ \"thành\" chữ \"TRẦN\" mờ đi, chữ \"MAI\" đỏ son hiện lên thay [F13]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Một câu sử",
+      "script_ref": "B13",
+      "start_frame": 1728,
+      "duration_frames": 70,
+      "start_sec": 57.6,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2,
+          "view": [
+            [
+              0,
+              0,
+              0.6,
+              1.9
+            ],
+            [
+              70,
+              0,
+              0.6,
+              2
+            ]
+          ]
+        },
+        "bg_zoom": 1.8,
+        "bg_focus": [
+          0.2,
+          0.55
+        ],
+        "air": {
+          "embers": 5,
+          "haze": 0.6,
+          "color": "#D8DCE0"
+        }
+      },
+      "voice_text": "Ông hoàng theo giặc mất cả họ vua,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. GRAND FINALE, the most majestic image of the film, sunrise in the Chi Lang valley, one continuous picture with two halves: on the LEFT half, low on the misty valley floor at 26% of the width and 52% of the height, the prince's WHITE horse stands alone with its empty crimson saddle, head down, in cold blue morning mist; on the RIGHT half, high on a sunlit cliff at 72% of the width, THE ARCHER stands tall with his plain wooden bow over his shoulder, face at 30% of the height, looking south over the valley, bathed in warm bronze-gold sunlight. Mist and light rays between them; the left cold and empty, the right warm and proud. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P30_cau_ket.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "dawn_birds",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P30 (tham chiếu P22, P24, K3) · CÂU ĐÁNG KỂ LẠI, vế 1: con ngựa trắng yên trống đứng một mình trong sương sớm — \"mất cả họ vua\" [F13]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Một câu sử",
+      "script_ref": "B13",
+      "start_frame": 1798,
+      "duration_frames": 85,
+      "start_sec": 59.933,
+      "duration_sec": 2.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            -0.08,
+            0
+          ],
+          "zoom": [
+            0.3,
+            0.04
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 40,
+          "haze": 0.35,
+          "color": "#FFD9A0"
+        }
+      },
+      "voice_text": "còn người hầu bắn chết hắn được sử ghi tên:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. GRAND FINALE, the most majestic image of the film, sunrise in the Chi Lang valley, one continuous picture with two halves: on the LEFT half, low on the misty valley floor at 26% of the width and 52% of the height, the prince's WHITE horse stands alone with its empty crimson saddle, head down, in cold blue morning mist; on the RIGHT half, high on a sunlit cliff at 72% of the width, THE ARCHER stands tall with his plain wooden bow over his shoulder, face at 30% of the height, looking south over the valley, bathed in warm bronze-gold sunlight. Mist and light rays between them; the left cold and empty, the right warm and proud. THE ARCHER (Nguyen Dia Lo as imagined by an artist): a Vietnamese household retainer of about thirty-five, lean, wiry and strong, sun-browned weathered skin, short trimmed black beard and moustache, deep-set calm dark eyes, a dark BROWN cloth head wrap tied at the back of the head, a plain knee-length brown hemp tunic with a dark sash, dark trousers bound at the shins, straw sandals; he carries a LARGE PLAIN WOODEN LONGBOW as tall as his chest and a bamboo quiver of dark-feathered arrows on his back. Humble clothes, noble bearing; always calm, focused and dignified, never comic. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P30_cau_ket.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "hero_rise",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P30 (tham chiếu P22, P24, K3) · Vế 2: máy lia sang phải và lùi ra cả bức tranh: Nguyễn Địa Lô đứng trên vách đá trong nắng vàng đồng, cung trên vai, nhìn về phía nam — \"được sử ghi tên\" [F4]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Một câu sử",
+      "script_ref": "B13",
+      "start_frame": 1883,
+      "duration_frames": 36,
+      "start_sec": 62.767,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0.02,
+            0.03
+          ],
+          "zoom": [
+            0.12,
+            0
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 70,
+          "haze": 0.35,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Nguyễn Địa Lô.",
+      "on_screen_text": "NGUYỄN ĐỊA LÔ",
+      "visual_asset_prompt": "Create one image. OPENING IMAGE, must be understood with the sound off: night in a deep narrow mountain gorge, seen from a slightly high angle. A long column of Yuan cavalry with burning torches winds through the gorge from the lower left to the middle right like a river of fire. In the MIDDLE of the column, clearly the centre of attention at 50% of the width and 44% of the height, THE PRINCE in crimson brocade rides a white horse, head bowed, surrounded by grey riders with lowered spears. HIGH on the top edge of the left limestone cliff, at 22% of the width and 18% of the height, a tiny dark silhouette of a man holding a long bow stands against a huge pale moon, looking down at the column. Cold steel-blue night, warm orange torchlight, one crimson figure. THE PRINCE (Tran Kien as imagined by an artist): a young Vietnamese prince of the Tran royal family in his mid-twenties, handsome and proud, fair-tan skin, thin moustache, hair in a neat topknot held by a small plain gold pin, a deep CRIMSON silk brocade riding robe with subtle gold cloud patterns (no characters, no symbols), black belt with small gold plaques, black riding boots; his weapon is a slim composite bow decorated with GOLD inlay; he rides a WHITE horse with a crimson saddle cloth. Drawn with dignity, never ugly, never mocked: he looks tense and ashamed, not villainous. YUAN CAVALRY: riders in fur-trimmed conical hats and SLATE STEEL-GREY lamellar armour coats on sturdy steppe horses, plain grey pennants without any symbol, drawn as worthy, dangerous opponents, never caricatured. SETTING: the Chi Lang pass, northern Dai Viet (Vietnam), year 1285: a long narrow valley; on the LEFT (west) side towering grey limestone karst cliffs, on the RIGHT (east) side steep rounded earthen mountains covered in dark forest; a small river and a pale dirt road run along the valley floor. Everything reads as 13th-century Vietnamese, never Japanese, never Chinese opera, never European. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important face and action between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky, darkness or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scenery, not an empty black band. STYLE (match the attached style references exactly): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, heroic but anatomically correct adult proportions, dramatic low angles, golden rim light, volumetric haze, floating embers and dust. COLOUR CODE: the Yuan enemy is always cold slate steel-grey and blue-grey; the Vietnamese defenders are warm brown and bronze-gold in firelight; the prince's crimson brocade is the only strong red among the enemy; deep teal shadows. Original design, not based on any film, television series, cai luong or opera stage play, game, artist or real person. FORBIDDEN: any text, letters, Chinese characters, seals, signatures, logos, flags or banners with symbols, blood, wounds, an arrow hitting or sticking in anybody, corpses, people being hit, modern objects, cartoon or chibi look, big anime eyes, extra fingers or limbs, plastic 3D-render skin, samurai or Japanese armour, Chinese opera costume, European armour.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_khung_0.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, chinese characters, calligraphy, seals, signature, watermark, logo, flags with symbols, blood, wounds, gore, corpses, arrow in body, person being shot, cartoon, chibi, anime eyes, 3D render skin, samurai armour, opera costume, european armour, modern objects, extra fingers, extra limbs",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu K1, K2, P02, P17) · Đúng tên Nguyễn Địa Lô: máy hạ về hẻm núi, lùi ra đúng khung 0 (bóng cung thủ trên vách) để Short vòng lại liền mạch [F4]"
+    }
+  ]
+}

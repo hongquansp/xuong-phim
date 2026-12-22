@@ -32,7 +32,7 @@ npm run check
 node scripts/render.mjs <EP> --stills
 ```
 
-- **Tự xem từng ảnh kiểm** trong `<D>/renders/stills/`: chữ tràn/bị cắt, sai dấu tiếng Việt, chữ ngoài vùng an toàn, chữ đè lên chủ thể, asset sai cảnh. Lỗi do dữ liệu → sửa `template_props`/`on_screen_text` trong storyboard theo skill 04 (storyboard đã duyệt sẽ về `review` — báo chủ kênh); lỗi do template → sửa component, chạy lại `npm run check` và ảnh kiểm.
+- **Tự xem từng ảnh kiểm** trong `<D>/renders/stills/`: chữ tràn/bị cắt, sai dấu tiếng Việt (kênh tiếng Anh: sai chính tả, chữ cố định của khuôn còn tiếng Việt), chữ ngoài vùng an toàn, chữ đè lên chủ thể, asset sai cảnh. Lỗi do dữ liệu → sửa `template_props`/`on_screen_text` trong storyboard theo skill 04 (storyboard đã duyệt sẽ về `review` — báo chủ kênh); lỗi do template → sửa component, chạy lại `npm run check` và ảnh kiểm.
 - Render (`timeout: 600000`; video > 3 phút → `run_in_background: true`):
 
 ```bash

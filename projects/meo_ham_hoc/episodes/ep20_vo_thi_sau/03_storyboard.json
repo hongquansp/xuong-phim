@@ -1,0 +1,1815 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep20_vo_thi_sau",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1250,
+    "total_frames": 1322,
+    "total_duration_sec": 44.067,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-10",
+    "notes": "Claude dựng 2026-12-10 (skill 04): 32 cảnh (31 anim_scene + 1 list_reveal thẻ \"nhớ nhanh\"), 1322 khung = 44,07 s (giọng 41,67 s + thẻ 2,4 s), timing measured — audio_sync trên giọng ElevenLabs Tony Hoang eleven_v4 (8 khối, 618 ký tự, 3,53 âm tiết/giây, không cần --tempo). Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): điểm neo \"Võ Thị Sáu\" hết khung 36 = 1,20 s; cụm gây tò mò \"Bia mộ chị Võ Thị Sáu từng bị đập nát.\" từ khung 0, hết \"nát\" khung 72 = 2,40 s. Hình 0–3 s: S001 tấm bia có tên chị, bóng búa trượt lên → S002 (khung 49, đúng chữ \"đập\") cùng góc, bia vỡ, bụi bung → S003 (khung 77) chị đứng trên đường đất đỏ; chỉ phụ đề. Hình: 19 nền 3D + 5 tờ nhân vật/đồ vật (03_cast_prompts.md), vẽ sau G3. Prompt do Claude viết: vai trò prompt_hinh (agy) hết hạn mức tới khoảng 14/12. An toàn: không trói, còng, súng, xử bắn, máu; không vẽ lựu đạn; không vẽ tỉnh trưởng, chúa đảo; hy sinh kể bằng bình minh, đàn chim, cành mai nụ. Chữ trên bia, bảng tên đường, tờ lịch là lớp chữ dựng bằng máy. Cảnh báo validate giữ lại có lý do: 7 cảnh < 1 s là cắt nhanh theo câu ngắn (S021 và S022 giữ nguyên khung nên nhìn như một cảnh 2 s); anim_scene lặp là phong cách kênh; kết bằng thẻ rồi cắt, không outro_cta (rules.md mục 5). SFX 9 tiếng dùng lại thư viện ep13, ep18, ep19; nhạc nền làm sau G3. Chưa ai nghe kiểm phát âm giọng đọc. · Chủ kênh gõ /approve ep20_vo_thi_sau G3 (2026-12-10). Chỉnh khi dựng (sau G3): đo lại vị trí lớp trên ảnh thật (G3 đã nói vị trí là dự kiến); S008 thay phap_khoanh_tay bằng 2 lính gác mũ cối chung (tránh bị hiểu là tỉnh trưởng); S014, S021–S022 dùng tư thế vẽ lại C6; S016 thêm chữ \"THÁNG 1 · 1952\" trên nẹp lịch; S032 nền đổi P20 → P16, chữ thẻ gọn cho vừa dòng; audio.music_file = assets/music/bed.mp3."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Tấm bia bị đập",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 49,
+      "start_sec": 0,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ten_tren_bia.png",
+            "at": [
+              0.488,
+              0.475
+            ],
+            "h": 0.142,
+            "bob": "none",
+            "shadow": false,
+            "opacity": 0.9
+          },
+          {
+            "file": "assets/cast/bong_bua.png",
+            "at": [
+              0.83,
+              0.66
+            ],
+            "h": 0.52,
+            "bob": "none",
+            "shadow": false,
+            "opacity": 0.72,
+            "rotate": [
+              [
+                0,
+                24
+              ],
+              [
+                24,
+                13
+              ],
+              [
+                39,
+                20
+              ],
+              [
+                48,
+                -10
+              ]
+            ],
+            "pivot": [
+              0.8,
+              0.9
+            ]
+          }
+        ]
+      },
+      "voice_text": "Bia mộ chị Võ Thị Sáu từng bị",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera angle close to the ground with a shallow depth of field: one rough hand-made upright cement gravestone slab, a simple thick rectangle with slightly rounded top corners and an uneven pale-grey surface, its face completely smooth and blank with nothing written on it, stands perfectly frontal in the horizontal center of the frame, filling about half of the frame width, its top edge at about 24% and its base at about 64% of the frame height; a low mound of pale sand and small beach stones around its foot; behind it, strongly blurred, tall feathery casuarina trees and a calm grey-blue tropical sea on a Vietnamese island. Cool overcast early-morning light, quiet, solemn, slightly tense mood. The lower quarter of the frame is plain sand. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bia_nguyen.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_gust",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Khung 0 — G-THAP sát đất: tấm bia xi măng, chữ \"VÕ THỊ SÁU\" là lớp chữ dựng bằng máy; chỉ thấy BÓNG chiếc búa trượt lên mặt bia, không thấy người. Điểm neo = tên chị [F13, F16]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Tấm bia bị đập",
+      "script_ref": "B01",
+      "start_frame": 49,
+      "duration_frames": 28,
+      "start_sec": 1.633,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 5
+          },
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 12
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 28,
+            "at": [
+              0.5,
+              0.6
+            ]
+          }
+        ]
+      },
+      "voice_text": "đập nát.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Use the attached picture of the intact cement slab as the exact reference: the SAME camera position, the SAME framing, the SAME beach, trees, sea and light — but now the slab has just been smashed: only a low jagged stump of it still stands in the sand, several thick angular blank cement chunks lie around it, and a soft cloud of pale cement dust hangs in the air at the center. Nothing is written on any piece. Cool overcast light, shocked, solemn mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bia_vo.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 1,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P02 · Cùng góc với P01 (cắt khớp hình): bia vỡ, bụi xi măng bung ra đúng chữ \"đập\" [F13]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Tấm bia bị đập",
+      "script_ref": "B01",
+      "start_frame": 77,
+      "duration_frames": 27,
+      "start_sec": 2.567,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_dung.png",
+            "at": [
+              0.49,
+              0.73
+            ],
+            "h": 0.36,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Người nằm đó",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low eye-level view down a straight country road of bright red earth in a southern Vietnamese village in the 1940s, deep perspective: green rice fields and tall coconut palms on both sides, two small thatched-roof houses in the distance, soft distant hills. The red road in the lower half is wide, flat and empty, ready for a character to be added later. Warm golden late-afternoon light, gentle dust in the air, calm, open, hopeful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_duong_dat_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · G-TOAN: Võ Thị Sáu (áo bà ba trắng ngà, quần đen, khăn rằn) đứng giữa con đường đất đỏ, bình thản"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Tấm bia bị đập",
+      "script_ref": "B01",
+      "start_frame": 104,
+      "duration_frames": 43,
+      "start_sec": 3.467,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_dung.png",
+            "at": [
+              0.5,
+              0.99
+            ],
+            "h": 0.74,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 8,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "voice_text": "chưa đầy hai mươi tuổi.",
+      "on_screen_text": "CHƯA ĐẦY 20 TUỔI",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low eye-level view down a straight country road of bright red earth in a southern Vietnamese village in the 1940s, deep perspective: green rice fields and tall coconut palms on both sides, two small thatched-roof houses in the distance, soft distant hills. The red road in the lower half is wide, flat and empty, ready for a character to be added later. Warm golden late-afternoon light, gentle dust in the air, calm, open, hopeful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_duong_dat_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · G-CAN: cùng nền, xóa phông, mặt chị nằm trên dải phụ đề [F3]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B02",
+      "start_frame": 147,
+      "duration_frames": 37,
+      "start_sec": 4.9,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_xach_gio.png",
+            "at": [
+              0.4,
+              0.73
+            ],
+            "h": 0.36,
+            "bob": "walk",
+            "path": [
+              [
+                0,
+                0.3,
+                0.73
+              ],
+              [
+                37,
+                0.54,
+                0.73
+              ]
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "voice_text": "Khoảng mười bốn tuổi,",
+      "on_screen_text": "ĐẤT ĐỎ · 1947",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot of a small rural market in southern Vietnam in the 1940s in the early morning: two rows of simple bamboo stalls with thatched palm-leaf roofs, baskets of green vegetables, fruit and clay pots on woven mats, a parked empty wooden horse cart without a horse at the left edge, a red-earth lane running through the middle toward the background. The lane in the lower center is empty, ready for a walking character to be added later. Fresh warm morning sunlight with light mist, lively but quiet mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_cho_que.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P04 · G-TOAN chợ quê buổi sớm: chị xách giỏ đi qua [F2]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B02",
+      "start_frame": 184,
+      "duration_frames": 59,
+      "start_sec": 6.133,
+      "duration_sec": 1.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/doi_nam.png",
+            "at": [
+              0.165,
+              0.715
+            ],
+            "h": 0.32,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/doi_nu.png",
+            "at": [
+              0.845,
+              0.715
+            ],
+            "h": 0.31,
+            "bob": "none",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/sau_dung.png",
+            "at": [
+              0.5,
+              0.735
+            ],
+            "h": 0.34,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "chị vào đội công an xung phong Đất Đỏ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Interior of a simple thatched-roof bamboo house in southern Vietnam in the 1940s at night, eye-level medium-wide view: a low bamboo table in the middle distance with one small clay oil lamp glowing warm amber, woven palm-leaf walls, a small open window showing a deep-blue starry night and dark bamboo outside. The packed-earth floor in front of the table is empty, ready for three characters to be added later. Warm lamplight against deep blue shadows, secret, trusting, determined mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_nha_la_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P05 · Trung cảnh: đêm, đèn dầu, chị đứng giữa hai đồng đội chung (không ai là người thật có tên) [F2]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B03",
+      "start_frame": 243,
+      "duration_frames": 37,
+      "start_sec": 8.1,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Ngày quốc khánh Pháp,",
+      "on_screen_text": "14/7 · QUỐC KHÁNH PHÁP",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking slightly down at a small market square in a southern Vietnamese town in the 1940s on a bright morning: a newly built low wooden grandstand with a plain canopy stands in the upper middle of the frame, decorated with strings of small plain triangular pennants in blue, white and red with no symbols; two rows of empty wooden chairs on the stand; a wide empty red-earth square in front of it, ready for characters to be added later; thatched stalls at the sides. Crisp, stiff, formal mood, clear light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_khan_dai_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 · G-CAO: khán đài treo cờ dây xanh–trắng–đỏ trơn (không quốc kỳ, không biểu tượng), chưa có người [F4]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B03",
+      "start_frame": 280,
+      "duration_frames": 52,
+      "start_sec": 9.333,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/linh_gac_1.png",
+            "at": [
+              0.22,
+              0.73
+            ],
+            "h": 0.34,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/linh_gac_2.png",
+            "at": [
+              0.79,
+              0.73
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "flip": true
+          }
+        ],
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.5,
+          0.42
+        ]
+      },
+      "voice_text": "tỉnh trưởng mở mít tinh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking slightly down at a small market square in a southern Vietnamese town in the 1940s on a bright morning: a newly built low wooden grandstand with a plain canopy stands in the upper middle of the frame, decorated with strings of small plain triangular pennants in blue, white and red with no symbols; two rows of empty wooden chairs on the stand; a wide empty red-earth square in front of it, ready for characters to be added later; thatched stalls at the sides. Crisp, stiff, formal mood, clear light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_khan_dai_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 · Hai lính gác Pháp khoanh tay trước khán đài (dùng lại từ ep13, xám thép + tím than); không vẽ tỉnh trưởng (người thật) [F4]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B03",
+      "start_frame": 332,
+      "duration_frames": 41,
+      "start_sec": 11.067,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_quy.png",
+            "at": [
+              0.3,
+              0.705
+            ],
+            "h": 0.33,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Chị giấu lựu đạn ở góc chợ",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Night, low close view of a dark corner of a southern Vietnamese market in the 1940s: under a simple bamboo stall in the right half of the frame, a round woven bamboo basket completely covered with folded green banana leaves sits half hidden in the shadow, its content not visible; on the left, an empty patch of red earth, ready for a kneeling character to be added later; far behind, blurred, the dark outline of a wooden grandstand with strings of small pennants under a thin moon. Deep indigo moonlight with one faint warm glow, hushed, suspenseful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_goc_cho_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P07 · Góc chợ nửa đêm: chị quỳ thấp, tay đặt lên chiếc giỏ phủ lá chuối. KHÔNG vẽ lựu đạn [F5]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B03",
+      "start_frame": 373,
+      "duration_frames": 31,
+      "start_sec": 12.433,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.7,
+          0.58
+        ]
+      },
+      "voice_text": "từ nửa đêm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Night, low close view of a dark corner of a southern Vietnamese market in the 1940s: under a simple bamboo stall in the right half of the frame, a round woven bamboo basket completely covered with folded green banana leaves sits half hidden in the shadow, its content not visible; on the left, an empty patch of red earth, ready for a kneeling character to be added later; far behind, blurred, the dark outline of a wooden grandstand with strings of small pennants under a thin moon. Deep indigo moonlight with one faint warm glow, hushed, suspenseful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_goc_cho_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P07 · G-VAT: phóng vào chiếc giỏ phủ lá chuối khuất dưới sạp, trăng mờ [F5]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Cô gái Đất Đỏ",
+      "script_ref": "B03",
+      "start_frame": 404,
+      "duration_frames": 57,
+      "start_sec": 13.467,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/mu_coi.png",
+            "at": [
+              0.2,
+              0.68
+            ],
+            "h": 0.065,
+            "bob": "none",
+            "shadow": true,
+            "path": [
+              [
+                0,
+                -0.08,
+                0.66
+              ],
+              [
+                55,
+                0.7,
+                0.69
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                55,
+                540
+              ]
+            ],
+            "pivot": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 10
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 40,
+            "at": [
+              0.5,
+              0.55
+            ]
+          }
+        ]
+      },
+      "voice_text": "Sáng ra, buổi lễ tan tác.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW camera angle with a wide lens on the same small 1940s southern Vietnamese market square moments after a ceremony has broken up: soft white smoke drifts across the empty wooden grandstand, strings of small plain blue, white and red pennants have come loose and hang down to the ground, a few wooden chairs are tipped over, several plain hats lie on the red earth. No fire, no damage to buildings, no wounded, nobody in sight. Bright morning light through the smoke, sudden, dynamic mood. The middle of the red-earth foreground is clear. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_khan_dai_tan.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P08 · G-THAP: khói trắng, cờ dây rơi, ghế đổ, mũ lăn; không người, không ai bị thương, không nêu thương vong [F4]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Án tử hình",
+      "script_ref": "B04",
+      "start_frame": 461,
+      "duration_frames": 65,
+      "start_sec": 15.367,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.605,
+        "layers": []
+      },
+      "voice_text": "Chưa tròn mười tám, chị bị bắt.",
+      "on_screen_text": "BỊ BẮT ĐẦU NĂM 1950",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down at a corner of a southern Vietnamese market just before the Lunar New Year in 1950: a bamboo flower stall has tipped over, yellow apricot blossoms and marigolds are scattered over the red-earth ground, two baskets lie on their sides, and in the lower center a black-and-white checkered cotton scarf lies alone on the red earth. Nobody in sight. Cold dusk light, long shadows, a sudden sad silence. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_cho_tet_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P09 · G-CAO chợ Tết: sạp hoa đổ, khăn rằn của chị nằm lại trên đất đỏ. Không vẽ cảnh bắt, trói [F6]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Án tử hình",
+      "script_ref": "B04",
+      "start_frame": 526,
+      "duration_frames": 47,
+      "start_sec": 17.533,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.72,
+          0.3
+        ]
+      },
+      "voice_text": "Rồi án tử hình.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Interior of a plain old stone prison room, medium-wide view: thick rough grey stone walls, one small high window with simple vertical bars in the upper right, a single narrow beam of warm sunlight falling diagonally across the room onto a woven straw mat on the stone floor in the lower middle. The mat is empty, ready for a seated character to be added later. No chains, no shackles, no weapons. Cool blue-grey shadows and one warm ray, quiet, patient, dignified mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_o_cua_so.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_rumble",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P10 · G-VAT: ô cửa sổ nhỏ trên tường đá; không cảnh tòa [F7]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Án tử hình",
+      "script_ref": "B05",
+      "start_frame": 573,
+      "duration_frames": 43,
+      "start_sec": 19.1,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_ngoi.png",
+            "at": [
+              0.46,
+              0.725
+            ],
+            "h": 0.34,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Giam gần hai năm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Interior of a plain old stone prison room, medium-wide view: thick rough grey stone walls, one small high window with simple vertical bars in the upper right, a single narrow beam of warm sunlight falling diagonally across the room onto a woven straw mat on the stone floor in the lower middle. The mat is empty, ready for a seated character to be added later. No chains, no shackles, no weapons. Cool blue-grey shadows and one warm ray, quiet, patient, dignified mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_o_cua_so.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P10 · Chị ngồi thẳng trong vệt nắng, bình thản; không xiềng, không còng [F8]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Án tử hình",
+      "script_ref": "B05",
+      "start_frame": 616,
+      "duration_frames": 51,
+      "start_sec": 20.533,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Pháp đưa chị ra Côn Đảo.",
+      "on_screen_text": "CÔN ĐẢO · 1/1952",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very wide establishing shot from high above: one small old grey steamship of the early 1950s, seen from behind, crosses a huge empty grey-blue sea toward a distant mountainous green island half hidden in mist on the upper third of the frame; a thin white wake trails behind the ship. Overcast sky, muted cold colors, lonely, heavy mood. No flag on the ship. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_tau_ra_dao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P11 · G-TOAN từ trên cao: con tàu nhỏ giữa biển xám, đảo trong sương [F8]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Án tử hình",
+      "script_ref": "B05",
+      "start_frame": 667,
+      "duration_frames": 37,
+      "start_sec": 22.233,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/lich_thang_1.png",
+            "at": [
+              0.507,
+              0.293
+            ],
+            "h": 0.026,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/so_21.png",
+            "at": [
+              0.5,
+              0.595
+            ],
+            "h": 0.2,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "exit": "none",
+            "exit_at": 12
+          },
+          {
+            "file": "assets/cast/so_22.png",
+            "at": [
+              0.5,
+              0.595
+            ],
+            "h": 0.2,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 12,
+            "exit": "none",
+            "exit_at": 24
+          },
+          {
+            "file": "assets/cast/so_23.png",
+            "at": [
+              0.5,
+              0.597
+            ],
+            "h": 0.204,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 24
+          }
+        ]
+      },
+      "voice_text": "Chưa đầy hai ngày sau,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up with a shallow depth of field: an old tear-off block calendar hangs on a rough whitewashed wall, seen straight from the front and centered, filling about 60% of the frame width between 22% and 66% of the frame height; the thick stack of thin paper pages has a plain red band at the top and a completely blank cream page with nothing printed on it; one loose blank page curls at a corner. Dim cold dawn light from the left, tense, silent mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_lich_treo.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "paper_swish",
+        "offset_frames": 10,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P12 · G-VAT: tờ lịch lật 21 → 22 → 23 (số là lớp chữ dựng bằng máy) [F8, F9]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Án tử hình",
+      "script_ref": "B05",
+      "start_frame": 704,
+      "duration_frames": 39,
+      "start_sec": 23.467,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "chị ra pháp trường.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide eye-level view of a quiet beach on a Vietnamese island at sunrise: the sun is just rising over the calm sea on the RIGHT side of the horizon and fills the sky with gold, orange and soft peach light; tall feathery casuarina trees frame the left edge and the far right edge; the smooth golden sand in the lower half is empty, ready for a standing character to be added later; large open glowing sky in the upper half. Serene, bright, noble, very calm mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_bien_binh_minh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 · G-TOAN: bãi biển rạng sáng vắng người, hàng dương — không nêu nơi bắn, không súng, không lính [F9]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Án tử hình",
+      "script_ref": "B05",
+      "start_frame": 743,
+      "duration_frames": 44,
+      "start_sec": 24.767,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Còn bốn ngày nữa là Tết.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up with a shallow depth of field: one slender branch of a yellow apricot tree, the southern Vietnamese Lunar New Year flower, crosses the frame from the lower left to the upper right, covered with tight green-gold buds that have NOT opened yet, with only one bud just beginning to show yellow; behind it, strongly blurred, a calm sea and the first pale gold line of dawn. Tender, quiet, sad mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_canh_mai_nu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P14 · G-VAT: cành mai còn nguyên nụ, biển phía sau [F11]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Án tử hình",
+      "script_ref": "B06",
+      "start_frame": 787,
+      "duration_frames": 48,
+      "start_sec": 26.233,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nguoi_tu_gia.png",
+            "at": [
+              0.52,
+              0.73
+            ],
+            "h": 0.37,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Người chôn cất chị kể:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Interior of a large old stone prison hall at night, eye-level view: long low stone sleeping platforms run along both walls into the darkness, a small clay oil lamp burns on the floor at the center left, a bamboo broom and an old shovel lean against the wall on the right. The floor near the lamp is empty, ready for a seated character to be added later. No chains, no shackles. Warm small pool of lamplight in deep blue darkness, intimate, remembering mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_phong_giam_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P15 · Người tù già (khuôn chung, không dựng giống ai) ngồi bên đèn dầu kể chuyện; chiếc xẻng dựa tường [F14]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Án tử hình",
+      "script_ref": "B06",
+      "start_frame": 835,
+      "duration_frames": 43,
+      "start_sec": 27.833,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dai_vai.png",
+            "at": [
+              0.6,
+              0.66
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "z": -1,
+            "path": [
+              [
+                0,
+                0.64,
+                0.64
+              ],
+              [
+                43,
+                0.95,
+                0.17
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -10
+              ],
+              [
+                43,
+                -34
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/sau_nhin.png",
+            "at": [
+              0.42,
+              0.99
+            ],
+            "h": 0.74,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 6,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.6,
+          0.45
+        ]
+      },
+      "voice_text": "chị không chịu bịt mắt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide eye-level view of a quiet beach on a Vietnamese island at sunrise: the sun is just rising over the calm sea on the RIGHT side of the horizon and fills the sky with gold, orange and soft peach light; tall feathery casuarina trees frame the left edge and the far right edge; the smooth golden sand in the lower half is empty, ready for a standing character to be added later; large open glowing sky in the upper half. Serene, bright, noble, very calm mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_bien_binh_minh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 · G-CAN: chị nhìn thẳng về phía mặt trời, điềm tĩnh; dải vải xanh thẫm bay đi theo gió (biểu tượng, không khẳng định chị không bị bịt mắt) [F14]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Án tử hình",
+      "script_ref": "B06",
+      "start_frame": 878,
+      "duration_frames": 23,
+      "start_sec": 29.267,
+      "duration_sec": 0.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_hat.png",
+            "at": [
+              0.4,
+              0.735
+            ],
+            "h": 0.37,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/chim_bien.png",
+            "at": [
+              0.6,
+              0.44
+            ],
+            "h": 0.05,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.6,
+                0.44
+              ],
+              [
+                23,
+                0.69,
+                0.36
+              ]
+            ],
+            "ease": "linear"
+          },
+          {
+            "file": "assets/cast/chim_bien.png",
+            "at": [
+              0.74,
+              0.47
+            ],
+            "h": 0.038,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.74,
+                0.47
+              ],
+              [
+                23,
+                0.8,
+                0.4
+              ]
+            ],
+            "ease": "linear"
+          },
+          {
+            "file": "assets/cast/chim_bien.png",
+            "at": [
+              0.16,
+              0.42
+            ],
+            "h": 0.032,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.16,
+                0.42
+              ],
+              [
+                23,
+                0.27,
+                0.34
+              ]
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "voice_text": "Chị hát.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide eye-level view of a quiet beach on a Vietnamese island at sunrise: the sun is just rising over the calm sea on the RIGHT side of the horizon and fills the sky with gold, orange and soft peach light; tall feathery casuarina trees frame the left edge and the far right edge; the smooth golden sand in the lower half is empty, ready for a standing character to be added later; large open glowing sky in the upper half. Serene, bright, noble, very calm mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_bien_binh_minh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 · G-TOAN: chị nhỏ giữa bình minh, hát; đàn chim vút lên. Không tên bài, không nốt nhạc, không trích lời [F15]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B07",
+      "start_frame": 901,
+      "duration_frames": 36,
+      "start_sec": 30.033,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/sau_hat.png",
+            "at": [
+              0.4,
+              0.735
+            ],
+            "h": 0.37,
+            "bob": "none",
+            "exit": "fade",
+            "exit_at": 10
+          },
+          {
+            "file": "assets/cast/chim_bien.png",
+            "at": [
+              0.69,
+              0.36
+            ],
+            "h": 0.05,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.69,
+                0.36
+              ],
+              [
+                36,
+                0.84,
+                0.22
+              ]
+            ],
+            "ease": "linear"
+          },
+          {
+            "file": "assets/cast/chim_bien.png",
+            "at": [
+              0.8,
+              0.4
+            ],
+            "h": 0.038,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.8,
+                0.4
+              ],
+              [
+                36,
+                0.9,
+                0.29
+              ]
+            ],
+            "ease": "linear"
+          },
+          {
+            "file": "assets/cast/chim_bien.png",
+            "at": [
+              0.27,
+              0.34
+            ],
+            "h": 0.032,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.27,
+                0.34
+              ],
+              [
+                36,
+                0.45,
+                0.2
+              ]
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "voice_text": "Tù nhân kể:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide eye-level view of a quiet beach on a Vietnamese island at sunrise: the sun is just rising over the calm sea on the RIGHT side of the horizon and fills the sky with gold, orange and soft peach light; tall feathery casuarina trees frame the left edge and the far right edge; the smooth golden sand in the lower half is empty, ready for a standing character to be added later; large open glowing sky in the upper half. Serene, bright, noble, very calm mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_bien_binh_minh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 · Giữ nguyên khung của cảnh trước cho lắng: chị mờ dần vào nắng, đàn chim bay tiếp (cái chết kể bằng hình biểu tượng)"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B07",
+      "start_frame": 937,
+      "duration_frames": 53,
+      "start_sec": 31.233,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tay_bay.png",
+            "at": [
+              0.74,
+              0.5
+            ],
+            "h": 0.14,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.82,
+                0.51
+              ],
+              [
+                16,
+                0.7,
+                0.48
+              ],
+              [
+                32,
+                0.8,
+                0.5
+              ],
+              [
+                53,
+                0.69,
+                0.47
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "họ lén đúc bia cho chị.",
+      "on_screen_text": "LỜI KỂ CỦA TÙ NHÂN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle close view looking down at the ground of a small hidden work corner at night: a simple wooden frame mold filled with fresh wet grey cement, its surface completely smooth and blank, lies in the center of the frame; beside it a battered metal bucket with leftover cement, a small pile of sand, and a clay oil lamp glowing warm amber at the upper left. The lower right corner is empty, ready for a hand with a trowel to be added later. Deep blue night shadows, secret, careful, tender mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_duc_bia_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P17 · G-CAO: đêm, đèn dầu, bàn tay trát xi măng lên tấm bia; chỉ thấy bàn tay [F13]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B07",
+      "start_frame": 990,
+      "duration_frames": 19,
+      "start_sec": 33,
+      "duration_sec": 0.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ten_tren_bia.png",
+            "at": [
+              0.486,
+              0.479
+            ],
+            "h": 0.163,
+            "bob": "none",
+            "shadow": false,
+            "opacity": 0.9
+          },
+          {
+            "file": "assets/cast/bong_bua.png",
+            "at": [
+              0.83,
+              0.68
+            ],
+            "h": 0.58,
+            "bob": "none",
+            "shadow": false,
+            "opacity": 0.72,
+            "rotate": [
+              [
+                0,
+                24
+              ],
+              [
+                8,
+                19
+              ],
+              [
+                18,
+                -10
+              ]
+            ],
+            "pivot": [
+              0.8,
+              0.9
+            ]
+          }
+        ],
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "voice_text": "Chúa đảo",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera angle close to the ground with a shallow depth of field: one rough hand-made upright cement gravestone slab, a simple thick rectangle with slightly rounded top corners and an uneven pale-grey surface, its face completely smooth and blank with nothing written on it, stands perfectly frontal in the horizontal center of the frame, filling about half of the frame width, its top edge at about 24% and its base at about 64% of the frame height; a low mound of pale sand and small beach stones around its foot; behind it, strongly blurred, tall feathery casuarina trees and a calm grey-blue tropical sea on a Vietnamese island. Cool overcast early-morning light, quiet, solemn, slightly tense mood. The lower quarter of the frame is plain sand. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bia_nguyen.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 · Bóng búa trở lại — người xem nhận ra hình mở đầu; không vẽ chúa đảo (người thật) [F13]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B07",
+      "start_frame": 1009,
+      "duration_frames": 19,
+      "start_sec": 33.633,
+      "duration_sec": 0.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 10
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 19,
+            "at": [
+              0.5,
+              0.6
+            ]
+          }
+        ]
+      },
+      "voice_text": "cho đập.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Use the attached picture of the intact cement slab as the exact reference: the SAME camera position, the SAME framing, the SAME beach, trees, sea and light — but now the slab has just been smashed: only a low jagged stump of it still stands in the sand, several thick angular blank cement chunks lie around it, and a soft cloud of pale cement dust hangs in the air at the center. Nothing is written on any piece. Cool overcast light, shocked, solemn mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bia_vo.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 2,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P02 · Bia vỡ lần một [F13]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B07",
+      "start_frame": 1028,
+      "duration_frames": 34,
+      "start_sec": 34.267,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ten_tren_bia.png",
+            "at": [
+              0.5,
+              0.55
+            ],
+            "h": 0.092,
+            "bob": "none",
+            "shadow": false,
+            "opacity": 0.9
+          }
+        ],
+        "bg_zoom": 2,
+        "bg_focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "voice_text": "Họ dựng lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide shot at first light on a sandy cemetery clearing between tall casuarina trees on a Vietnamese island: one NEW upright pale cement slab, blank with nothing written on it, stands straight in the center of the frame on a neat low mound of sand and small stones, about a quarter of the frame height; a few old broken cement chunks lie beside it; the sea glows behind the trees and the first golden sunbeam touches the slab. Quiet, stubborn, hopeful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_bia_moi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P18 · G-TOAN rạng sáng: bia mới đứng đúng chỗ cũ, mảnh bia cũ bên cạnh [F13]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B07",
+      "start_frame": 1062,
+      "duration_frames": 24,
+      "start_sec": 35.4,
+      "duration_sec": 0.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.5,
+          0.55
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 2,
+            "dur": 10
+          },
+          {
+            "kind": "dust",
+            "from": 2,
+            "dur": 22,
+            "at": [
+              0.5,
+              0.58
+            ]
+          },
+          {
+            "kind": "flash",
+            "from": 16,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Lại bị đập.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Use the attached picture of the intact cement slab as the exact reference: the SAME camera position, the SAME framing, the SAME beach, trees, sea and light — but now the slab has just been smashed: only a low jagged stump of it still stands in the sand, several thick angular blank cement chunks lie around it, and a soft cloud of pale cement dust hangs in the air at the center. Nothing is written on any piece. Cool overcast light, shocked, solemn mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bia_vo.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P02 · Vỡ lần hai, cận hơn, màn hình trắng bụi. Không nêu số lần [F13]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B08",
+      "start_frame": 1086,
+      "duration_frames": 41,
+      "start_sec": 36.2,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.785,
+        "layers": [],
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          1
+        ]
+      },
+      "voice_text": "Bia thì đập được.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close low view: several broken blank pieces of a pale cement slab rest quietly on smooth sand in the lower half of the frame, and one small fresh white frangipani flower lies beside them; the upper half is open, soft and out of focus — pale sea and gentle morning sky with floating dust lit by the sun, left empty for lettering to be added later. Still, tender, peaceful mood, warm soft light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_manh_bia_hoa.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P19 · G-VAT: mảnh bia nằm yên trên cát, một bông hoa trắng; bụi lắng xuống [F13]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B08",
+      "start_frame": 1127,
+      "duration_frames": 41,
+      "start_sec": 37.567,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.785,
+        "layers": [
+          {
+            "file": "assets/cast/ten_sang.png",
+            "at": [
+              0.5,
+              0.6
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "glow": "#FFD54A",
+            "enter": "fade",
+            "path": [
+              [
+                0,
+                0.5,
+                0.6
+              ],
+              [
+                24,
+                0.5,
+                0.34
+              ],
+              [
+                41,
+                0.499,
+                0.327
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                28,
+                1
+              ],
+              [
+                41,
+                0.63
+              ]
+            ]
+          }
+        ],
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          1
+        ]
+      },
+      "voice_text": "Cái tên thì không.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close low view: several broken blank pieces of a pale cement slab rest quietly on smooth sand in the lower half of the frame, and one small fresh white frangipani flower lies beside them; the upper half is open, soft and out of focus — pale sea and gentle morning sky with floating dust lit by the sun, left empty for lettering to be added later. Still, tender, peaceful mood, warm soft light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_manh_bia_hoa.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P19 · Ba chữ \"VÕ THỊ SÁU\" (lớp chữ dựng bằng máy) sáng lên từ mảnh bia, bay tới đúng vị trí bảng tên đường ở cảnh sau [F16]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B08",
+      "start_frame": 1168,
+      "duration_frames": 55,
+      "start_sec": 38.933,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ten_bang_duong.png",
+            "at": [
+              0.499,
+              0.3235
+            ],
+            "h": 0.052,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/hs_nam_xe.png",
+            "at": [
+              0,
+              0.7
+            ],
+            "h": 0.26,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                -0.22,
+                0.7
+              ],
+              [
+                55,
+                0.36,
+                0.7
+              ]
+            ],
+            "ease": "linear"
+          },
+          {
+            "file": "assets/cast/hs_nu_xe.png",
+            "at": [
+              0.2,
+              0.72
+            ],
+            "h": 0.27,
+            "bob": "float",
+            "path": [
+              [
+                0,
+                0.14,
+                0.72
+              ],
+              [
+                55,
+                0.74,
+                0.72
+              ]
+            ],
+            "ease": "linear"
+          }
+        ]
+      },
+      "voice_text": "Hôm nay, nhiều con đường mang tên",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Sunny present-day street in a Vietnamese city, low camera angle: in the foreground upper center, a large clean rectangular BLUE street-name sign with a thin white border on a grey metal pole, its face completely blank with nothing written on it, seen straight from the front, filling about 62% of the frame width between 22% and 34% of the frame height; behind it, softly blurred, a leafy tree-lined street with colorful narrow shophouses without any signs; the clean asphalt road in the lower half is empty, ready for cyclists to be added later. Bright warm morning light, fresh green leaves, hopeful, proud mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_pho_hom_nay.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "P20 · G-THAP phố nắng hôm nay: bảng tên đường xanh mang tên chị, học sinh đạp xe qua [F16]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B08",
+      "start_frame": 1223,
+      "duration_frames": 27,
+      "start_sec": 40.767,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ten_bang_duong.png",
+            "at": [
+              0.499,
+              0.343
+            ],
+            "h": 0.0755,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "bg_zoom": 1.45,
+        "bg_focus": [
+          0.5,
+          0.28
+        ]
+      },
+      "voice_text": "Võ Thị Sáu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Sunny present-day street in a Vietnamese city, low camera angle: in the foreground upper center, a large clean rectangular BLUE street-name sign with a thin white border on a grey metal pole, its face completely blank with nothing written on it, seen straight from the front, filling about 62% of the frame width between 22% and 34% of the frame height; behind it, softly blurred, a leafy tree-lined street with colorful narrow shophouses without any signs; the clean asphalt road in the lower half is empty, ready for cyclists to be added later. Bright warm morning light, fresh green leaves, hopeful, proud mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_pho_hom_nay.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P20 · Phóng vào tấm bảng; tên chị nối thẳng về câu mở để xem lại [F16]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Cái tên ở lại",
+      "script_ref": "B08",
+      "start_frame": 1250,
+      "duration_frames": 72,
+      "start_sec": 41.667,
+      "duration_sec": 2.4,
+      "template_type": "list_reveal",
+      "template_props": {
+        "title": "Nhớ nhanh",
+        "items": [
+          "Võ Thị Sáu · quê Đất Đỏ",
+          "Hy sinh 23/1/1952, Côn Đảo",
+          "1993 · Anh hùng LLVTND"
+        ],
+        "numbered": false,
+        "reveal_frames": [
+          3,
+          13,
+          23
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide eye-level view of a quiet beach on a Vietnamese island at sunrise: the sun is just rising over the calm sea on the RIGHT side of the horizon and fills the sky with gold, orange and soft peach light; tall feathery casuarina trees frame the left edge and the far right edge; the smooth golden sand in the lower half is empty, ready for a standing character to be added later; large open glowing sky in the upper half. Serene, bright, noble, very calm mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_bien_binh_minh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, inscriptions, engraved writing, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, weapons, chains, shackles",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P20 · Thẻ \"nhớ nhanh\" — tập thử 2/3 (rules.md mục 5): trên ảnh phố làm tối, chỉ nhạc nền, ~2,4 s rồi cắt, không CTA. ① [F1] ② [F9, F10] ③ [F17]"
+    }
+  ],
+  "subtitle_style": "phrase"
+}

@@ -33,6 +33,7 @@
 
 # --- Media theo tập (asset tạo ra, video mẫu tải về, bản render) ---
 projects/*/episodes/*/assets/
+projects/*/research/**/assets/
 projects/*/episodes/*/raw_ref/
 projects/*/episodes/*/renders/
 

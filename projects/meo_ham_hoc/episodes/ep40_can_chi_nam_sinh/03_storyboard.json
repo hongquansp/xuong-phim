@@ -1,0 +1,1823 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep40_can_chi_nam_sinh",
+  "mode": "B_original",
+  "dna_ref": null,
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1055,
+    "total_frames": 1055,
+    "total_duration_sec": 35.167,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-17",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-17): \"ok\" — trả lời câu hỏi \"Anh/chị có duyệt G3 storyboard ep40 (14 cảnh dựng bằng máy, 35,2 giây) để tôi vẽ 2 tờ hình con giáp và dựng bản nháp không?\". Claude 2026-12-17: 14 cảnh · 1055 khung = 35,17 giây · timing measured (giọng Tony Hoang eleven_v4, cả 7 khối lượt seed 11; cắt tiếng thở ở đầu B03 0,84 s và B04 0,72 s — assets/_cong_cu/cat_dau.mjs, mốc từng từ khớp Whisper trong 1–2 khung). Mở đầu: cụm gây tò mò \"Năm tận cùng số bốn là năm Giáp\" từ khung 5 đến khung 59 (xong ở giây 1,97, đo bằng words[]); khung 0 = nhãn CAN CHI NĂM SINH + số 2004 với chữ số 4 nổi màu. Mọi hình dựng bằng mã (thêm vào AnimMath.tsx: tiles — bảng thẻ, wheel — vòng con giáp, calendar — tờ lịch, path — chữ số bay); chỉ cần vẽ sau G3: 2 tờ con giáp (12 hình, Codex, ~2 lượt) — chưa có ảnh thì vòng chỉ hiện chữ (như ảnh kiểm). Tiếng động dùng lại của ep33; nhạc nền ghép từ nhạc ep33 (am40.py). Khai báo nội dung tổng hợp: Có (giọng AI + hình AI). Còn 2 cảnh báo validate giữ có lý do: anim_scene lặp (cả tập dựng bằng mã, đổi hình bằng nội dung), cảnh cuối không phải outro (Short không có outro)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Mở đầu",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 65,
+      "start_sec": 0,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "CAN CHI NĂM SINH",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.034,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "digits",
+              "text": "200",
+              "at": [
+                0.4,
+                0.29
+              ],
+              "size": 0.14,
+              "style": "ink"
+            },
+            {
+              "type": "digits",
+              "text": "4",
+              "size": 0.14,
+              "style": "plain",
+              "colorize": true,
+              "path": [
+                [
+                  0,
+                  0.745,
+                  0.29
+                ],
+                [
+                  26,
+                  0.745,
+                  0.29
+                ],
+                [
+                  43,
+                  0.5,
+                  0.5
+                ]
+              ],
+              "until": 49
+            },
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "4",
+                  "bottom": "GIÁP"
+                }
+              ],
+              "cols": 1,
+              "cw": 0.34,
+              "ch": 0.4,
+              "gap": 0.018,
+              "size": 0.1,
+              "at": [
+                0.5,
+                0.52
+              ],
+              "from": 46
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "whoosh_fast",
+            "offset_frames": 28,
+            "gain_db": -10
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Năm tận cùng số bốn là năm Giáp.",
+      "on_screen_text": "CAN CHI NĂM SINH",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "sparkle_pop",
+        "offset_frames": 48,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · KHUNG 0: nhãn CAN CHI NĂM SINH; số 2004 to (ba số đầu màu mực, chữ số 4 màu cam); đúng chữ \"bốn\" số 4 bay xuống, đúng chữ \"Giáp\" bật ô 4 / GIÁP [F5]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Số cuối là can",
+      "script_ref": "B02",
+      "start_frame": 65,
+      "duration_frames": 117,
+      "start_sec": 2.167,
+      "duration_sec": 3.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "SỐ CUỐI = CAN",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "4",
+                  "bottom": "GIÁP"
+                },
+                {
+                  "top": "5",
+                  "bottom": "ẤT"
+                },
+                {
+                  "top": "6",
+                  "bottom": "BÍNH"
+                },
+                {
+                  "top": "7",
+                  "bottom": "ĐINH"
+                },
+                {
+                  "top": "8",
+                  "bottom": "MẬU"
+                },
+                {
+                  "top": "9",
+                  "bottom": "KỶ"
+                },
+                {
+                  "top": "0",
+                  "bottom": "CANH"
+                },
+                {
+                  "top": "1",
+                  "bottom": "TÂN"
+                },
+                {
+                  "top": "2",
+                  "bottom": "NHÂM"
+                },
+                {
+                  "top": "3",
+                  "bottom": "QUÝ"
+                }
+              ],
+              "cols": 5,
+              "cw": 0.148,
+              "ch": 0.19,
+              "gap": 0.018,
+              "size": 0.048,
+              "at": [
+                0.5,
+                0.38
+              ],
+              "from": 0,
+              "stagger": 2,
+              "dim": 0.5,
+              "lit": [
+                [
+                  -30,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  31,
+                  2
+                ],
+                [
+                  53,
+                  3
+                ],
+                [
+                  74,
+                  4
+                ],
+                [
+                  94,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 7,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 31,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 53,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 74,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 94,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Số năm là Ất, sáu Bính, bảy Đinh, tám Mậu, chín Kỷ,",
+      "on_screen_text": "SỐ CUỐI = CAN",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "MÃ · Bảng 10 ô (4 5 6 7 8 / 9 0 1 2 3): đọc tới số nào, ô đó sáng; ô 4 GIÁP đã sáng sẵn [F1][F5]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Số cuối là can",
+      "script_ref": "B02",
+      "start_frame": 182,
+      "duration_frames": 107,
+      "start_sec": 6.067,
+      "duration_sec": 3.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "SỐ CUỐI = CAN",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "4",
+                  "bottom": "GIÁP"
+                },
+                {
+                  "top": "5",
+                  "bottom": "ẤT"
+                },
+                {
+                  "top": "6",
+                  "bottom": "BÍNH"
+                },
+                {
+                  "top": "7",
+                  "bottom": "ĐINH"
+                },
+                {
+                  "top": "8",
+                  "bottom": "MẬU"
+                },
+                {
+                  "top": "9",
+                  "bottom": "KỶ"
+                },
+                {
+                  "top": "0",
+                  "bottom": "CANH"
+                },
+                {
+                  "top": "1",
+                  "bottom": "TÂN"
+                },
+                {
+                  "top": "2",
+                  "bottom": "NHÂM"
+                },
+                {
+                  "top": "3",
+                  "bottom": "QUÝ"
+                }
+              ],
+              "cols": 5,
+              "cw": 0.148,
+              "ch": 0.19,
+              "gap": 0.018,
+              "size": 0.048,
+              "at": [
+                0.5,
+                0.38
+              ],
+              "dim": 0.5,
+              "lit": [
+                [
+                  -60,
+                  0
+                ],
+                [
+                  -50,
+                  1
+                ],
+                [
+                  -40,
+                  2
+                ],
+                [
+                  -30,
+                  3
+                ],
+                [
+                  -20,
+                  4
+                ],
+                [
+                  -10,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  32,
+                  7
+                ],
+                [
+                  53,
+                  8
+                ],
+                [
+                  73,
+                  9
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 5,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 32,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 53,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 73,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "số không là Canh, một Tân, hai Nhâm, ba Quý.",
+      "on_screen_text": "SỐ CUỐI = CAN",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "ding_soft",
+        "offset_frames": 80,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Tiếp hàng dưới: 0 CANH, 1 TÂN, 2 NHÂM, 3 QUÝ; đọc xong cả bảng đứng yên ~0,9 giây để người xem dừng hình dò số của mình [F1][F5]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Con giáp",
+      "script_ref": "B03",
+      "start_frame": 289,
+      "duration_frames": 60,
+      "start_sec": 9.633,
+      "duration_sec": 2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "NĂM TÝ: 1984 · 1996 · 2008 · 2020",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#D8392C",
+              "from": 30
+            },
+            {
+              "type": "wheel",
+              "nodes": [
+                {
+                  "label": "Tý",
+                  "img": "assets/cast/cg01_ty.png"
+                },
+                {
+                  "label": "Sửu",
+                  "img": "assets/cast/cg02_suu.png"
+                },
+                {
+                  "label": "Dần",
+                  "img": "assets/cast/cg03_dan.png"
+                },
+                {
+                  "label": "Mão",
+                  "img": "assets/cast/cg04_mao.png"
+                },
+                {
+                  "label": "Thìn",
+                  "img": "assets/cast/cg05_thin.png"
+                },
+                {
+                  "label": "Tỵ",
+                  "img": "assets/cast/cg06_ti.png"
+                },
+                {
+                  "label": "Ngọ",
+                  "img": "assets/cast/cg07_ngo.png"
+                },
+                {
+                  "label": "Mùi",
+                  "img": "assets/cast/cg08_mui.png"
+                },
+                {
+                  "label": "Thân",
+                  "img": "assets/cast/cg09_than.png"
+                },
+                {
+                  "label": "Dậu",
+                  "img": "assets/cast/cg10_dau.png"
+                },
+                {
+                  "label": "Tuất",
+                  "img": "assets/cast/cg11_tuat.png"
+                },
+                {
+                  "label": "Hợi",
+                  "img": "assets/cast/cg12_hoi.png"
+                }
+              ],
+              "at": [
+                0.5,
+                0.46
+              ],
+              "r": 0.29,
+              "node": 0.075,
+              "from": 0,
+              "stagger": 2,
+              "hl": [
+                [
+                  30,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "card_flip",
+            "offset_frames": 2,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Con giáp thì chọn năm Tý gần nhất,",
+      "on_screen_text": "NĂM TÝ: 1984 · 1996 · 2008 · 2020",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) + 12 hình con giáp tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "ding_soft",
+        "offset_frames": 30,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ + 12 hình con giáp (Codex) · Vòng 12 con giáp (Mão là con mèo), con chuột Tý ở đỉnh sáng lên đúng chữ \"Tý\"; dải năm Tý hiện trên đầu [F1][F3][F7]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Con giáp",
+      "script_ref": "B03",
+      "start_frame": 349,
+      "duration_frames": 62,
+      "start_sec": 11.633,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "NĂM TÝ: 1984 · 1996 · 2008 · 2020",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.026,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "wheel",
+              "nodes": [
+                {
+                  "label": "Tý",
+                  "img": "assets/cast/cg01_ty.png"
+                },
+                {
+                  "label": "Sửu",
+                  "img": "assets/cast/cg02_suu.png"
+                },
+                {
+                  "label": "Dần",
+                  "img": "assets/cast/cg03_dan.png"
+                },
+                {
+                  "label": "Mão",
+                  "img": "assets/cast/cg04_mao.png"
+                },
+                {
+                  "label": "Thìn",
+                  "img": "assets/cast/cg05_thin.png"
+                },
+                {
+                  "label": "Tỵ",
+                  "img": "assets/cast/cg06_ti.png"
+                },
+                {
+                  "label": "Ngọ",
+                  "img": "assets/cast/cg07_ngo.png"
+                },
+                {
+                  "label": "Mùi",
+                  "img": "assets/cast/cg08_mui.png"
+                },
+                {
+                  "label": "Thân",
+                  "img": "assets/cast/cg09_than.png"
+                },
+                {
+                  "label": "Dậu",
+                  "img": "assets/cast/cg10_dau.png"
+                },
+                {
+                  "label": "Tuất",
+                  "img": "assets/cast/cg11_tuat.png"
+                },
+                {
+                  "label": "Hợi",
+                  "img": "assets/cast/cg12_hoi.png"
+                }
+              ],
+              "at": [
+                0.5,
+                0.46
+              ],
+              "r": 0.29,
+              "node": 0.075,
+              "hl": [
+                [
+                  -10,
+                  0
+                ]
+              ],
+              "run": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  18,
+                  0
+                ],
+                [
+                  26,
+                  1
+                ],
+                [
+                  37,
+                  1
+                ],
+                [
+                  43,
+                  0
+                ],
+                [
+                  45,
+                  0
+                ],
+                [
+                  51,
+                  -1
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 24,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 42,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 50,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "rồi tiến hoặc lùi từng năm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) + 12 hình con giáp tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "MÃ + 12 hình con giáp (Codex) · Kim đỏ từ tâm: đúng chữ \"tiến\" chạy sang Sửu, đúng chữ \"lùi\" quay về Tý rồi sang Hợi — nối thẳng vào ví dụ (chỗ dễ lướt giây 7–10) [F1][F7]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Ví dụ",
+      "script_ref": "B04",
+      "start_frame": 411,
+      "duration_frames": 53,
+      "start_sec": 13.7,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "2007",
+              "at": [
+                0.5,
+                0.13
+              ],
+              "size": 0.065,
+              "style": "ink",
+              "from": 7
+            },
+            {
+              "type": "wheel",
+              "nodes": [
+                {
+                  "label": "Tý",
+                  "img": "assets/cast/cg01_ty.png"
+                },
+                {
+                  "label": "Sửu",
+                  "img": "assets/cast/cg02_suu.png"
+                },
+                {
+                  "label": "Dần",
+                  "img": "assets/cast/cg03_dan.png"
+                },
+                {
+                  "label": "Mão",
+                  "img": "assets/cast/cg04_mao.png"
+                },
+                {
+                  "label": "Thìn",
+                  "img": "assets/cast/cg05_thin.png"
+                },
+                {
+                  "label": "Tỵ",
+                  "img": "assets/cast/cg06_ti.png"
+                },
+                {
+                  "label": "Ngọ",
+                  "img": "assets/cast/cg07_ngo.png"
+                },
+                {
+                  "label": "Mùi",
+                  "img": "assets/cast/cg08_mui.png"
+                },
+                {
+                  "label": "Thân",
+                  "img": "assets/cast/cg09_than.png"
+                },
+                {
+                  "label": "Dậu",
+                  "img": "assets/cast/cg10_dau.png"
+                },
+                {
+                  "label": "Tuất",
+                  "img": "assets/cast/cg11_tuat.png"
+                },
+                {
+                  "label": "Hợi",
+                  "img": "assets/cast/cg12_hoi.png"
+                }
+              ],
+              "at": [
+                0.5,
+                0.46
+              ],
+              "r": 0.29,
+              "node": 0.075,
+              "hl": [
+                [
+                  -10,
+                  0
+                ]
+              ],
+              "run": [
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "2008 = "
+                },
+                {
+                  "t": "TÝ",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.5
+              ],
+              "size": 0.03,
+              "style": "card",
+              "from": 17
+            }
+          ]
+        },
+        "caption_hidden": true
+      },
+      "voice_text": "Thử năm hai nghìn lẻ bảy:",
+      "on_screen_text": "2007",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) + 12 hình con giáp tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 7,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ + 12 hình con giáp (Codex) · Số 2007 hiện trên cùng; kim chỉ con chuột Tý; giữa vòng: thẻ 2008 = TÝ (mốc xuất phát, AI soát lượt 2) [F7]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Ví dụ",
+      "script_ref": "B04",
+      "start_frame": 464,
+      "duration_frames": 54,
+      "start_sec": 15.467,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "2007",
+              "at": [
+                0.5,
+                0.13
+              ],
+              "size": 0.065,
+              "style": "ink"
+            },
+            {
+              "type": "wheel",
+              "nodes": [
+                {
+                  "label": "Tý",
+                  "img": "assets/cast/cg01_ty.png"
+                },
+                {
+                  "label": "Sửu",
+                  "img": "assets/cast/cg02_suu.png"
+                },
+                {
+                  "label": "Dần",
+                  "img": "assets/cast/cg03_dan.png"
+                },
+                {
+                  "label": "Mão",
+                  "img": "assets/cast/cg04_mao.png"
+                },
+                {
+                  "label": "Thìn",
+                  "img": "assets/cast/cg05_thin.png"
+                },
+                {
+                  "label": "Tỵ",
+                  "img": "assets/cast/cg06_ti.png"
+                },
+                {
+                  "label": "Ngọ",
+                  "img": "assets/cast/cg07_ngo.png"
+                },
+                {
+                  "label": "Mùi",
+                  "img": "assets/cast/cg08_mui.png"
+                },
+                {
+                  "label": "Thân",
+                  "img": "assets/cast/cg09_than.png"
+                },
+                {
+                  "label": "Dậu",
+                  "img": "assets/cast/cg10_dau.png"
+                },
+                {
+                  "label": "Tuất",
+                  "img": "assets/cast/cg11_tuat.png"
+                },
+                {
+                  "label": "Hợi",
+                  "img": "assets/cast/cg12_hoi.png"
+                }
+              ],
+              "at": [
+                0.5,
+                0.46
+              ],
+              "r": 0.29,
+              "node": 0.075,
+              "hl": [
+                [
+                  -10,
+                  0
+                ],
+                [
+                  36,
+                  11
+                ]
+              ],
+              "run": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  24,
+                  -1
+                ]
+              ]
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "2008 = "
+                },
+                {
+                  "t": "TÝ",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.5
+              ],
+              "size": 0.03,
+              "style": "card",
+              "until": 36
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "2007 = "
+                },
+                {
+                  "t": "HỢI",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.5
+              ],
+              "size": 0.03,
+              "style": "card",
+              "from": 36
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "whoosh_soft",
+            "offset_frames": 14,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "từ Tý lùi một là Hợi,",
+      "on_screen_text": "2007 = HỢI",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) + 12 hình con giáp tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 36,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ + 12 hình con giáp (Codex) · Đúng chữ \"lùi\" kim lùi một nấc từ Tý sang con lợn Hợi; đúng chữ \"Hợi\" thẻ giữa đổi thành 2007 = HỢI [F6][F7]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Ví dụ",
+      "script_ref": "B04",
+      "start_frame": 518,
+      "duration_frames": 72,
+      "start_sec": 17.267,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "digits",
+              "text": "2007",
+              "at": [
+                0.5,
+                0.13
+              ],
+              "size": 0.065,
+              "style": "ink",
+              "hl": [
+                {
+                  "start": 3,
+                  "len": 1,
+                  "at": 13,
+                  "color": "rgba(216,57,44,0.3)"
+                }
+              ]
+            },
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "4",
+                  "bottom": "GIÁP"
+                },
+                {
+                  "top": "5",
+                  "bottom": "ẤT"
+                },
+                {
+                  "top": "6",
+                  "bottom": "BÍNH"
+                },
+                {
+                  "top": "7",
+                  "bottom": "ĐINH"
+                },
+                {
+                  "top": "8",
+                  "bottom": "MẬU"
+                },
+                {
+                  "top": "9",
+                  "bottom": "KỶ"
+                },
+                {
+                  "top": "0",
+                  "bottom": "CANH"
+                },
+                {
+                  "top": "1",
+                  "bottom": "TÂN"
+                },
+                {
+                  "top": "2",
+                  "bottom": "NHÂM"
+                },
+                {
+                  "top": "3",
+                  "bottom": "QUÝ"
+                }
+              ],
+              "cols": 5,
+              "cw": 0.148,
+              "ch": 0.19,
+              "gap": 0.018,
+              "size": 0.048,
+              "at": [
+                0.5,
+                0.37
+              ],
+              "pick": [
+                [
+                  13,
+                  3
+                ]
+              ]
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "2007 = "
+                },
+                {
+                  "t": "ĐINH HỢI",
+                  "c": "#D8392C"
+                }
+              ],
+              "at": [
+                0.5,
+                0.62
+              ],
+              "size": 0.048,
+              "style": "card",
+              "from": 44
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 13,
+            "gain_db": -10
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "số cuối bảy là Đinh, Đinh Hợi.",
+      "on_screen_text": "2007 = ĐINH HỢI",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "sparkle_pop",
+        "offset_frames": 44,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Bảng can: đúng chữ \"bảy\" ô 7 ĐINH khoanh đỏ, số 7 trong 2007 tô; đúng chữ \"Đinh Hợi\" thẻ 2007 = ĐINH HỢI [F5]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Cú lật",
+      "script_ref": "B05",
+      "start_frame": 590,
+      "duration_frames": 119,
+      "start_sec": 19.667,
+      "duration_sec": 3.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "calendar",
+              "title": "THÁNG 2 · 2008 · DƯƠNG LỊCH",
+              "first": 4,
+              "days": 29,
+              "at": [
+                0.5,
+                0.37
+              ],
+              "w": 0.8,
+              "size": 0.026,
+              "marks": [
+                {
+                  "day": 1,
+                  "at": 58,
+                  "ring": "#D8392C"
+                }
+              ]
+            },
+            {
+              "type": "label",
+              "text": "TUỔI TÝ?",
+              "at": [
+                0.5,
+                0.665
+              ],
+              "size": 0.034,
+              "color": "#1B1F27",
+              "bg": "#FFE066",
+              "from": 103
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 58,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "Lạ ở chỗ: sinh ngày một tháng Hai năm hai nghìn lẻ tám",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_flip",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Tờ lịch tháng 2/2008 (dương lịch), đúng chữ \"một\" khoanh đỏ ngày 1; đúng chữ \"tám\" hiện câu hỏi TUỔI TÝ? [F11]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Cú lật",
+      "script_ref": "B05",
+      "start_frame": 709,
+      "duration_frames": 48,
+      "start_sec": 23.633,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "calendar",
+              "title": "THÁNG 2 · 2008 · DƯƠNG LỊCH",
+              "first": 4,
+              "days": 29,
+              "at": [
+                0.5,
+                0.37
+              ],
+              "w": 0.8,
+              "size": 0.026,
+              "marks": [
+                {
+                  "day": 1,
+                  "at": -30,
+                  "ring": "#D8392C"
+                }
+              ]
+            },
+            {
+              "type": "label",
+              "text": "TUỔI TÝ?",
+              "at": [
+                0.5,
+                0.665
+              ],
+              "size": 0.034,
+              "color": "#1B1F27",
+              "bg": "#FFE066",
+              "until": 13
+            },
+            {
+              "type": "stamp",
+              "text": "ĐINH HỢI",
+              "at": [
+                0.5,
+                0.665
+              ],
+              "size": 0.055,
+              "rot": -6,
+              "from": 13
+            }
+          ]
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 13,
+            "dur": 8
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "cũng là Đinh Hợi.",
+      "on_screen_text": "ĐINH HỢI",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 13,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · KHOẢNH KHẮC MẠNH NHẤT: lặng sau \"tám\", đúng chữ \"Đinh\" con dấu đỏ ĐINH HỢI đập xuống thay cho TUỔI TÝ?, khung rung nhẹ [F9][F11]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Cú lật",
+      "script_ref": "B06",
+      "start_frame": 757,
+      "duration_frames": 57,
+      "start_sec": 25.233,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "calendar",
+              "title": "THÁNG 2 · 2008 · DƯƠNG LỊCH",
+              "first": 4,
+              "days": 29,
+              "at": [
+                0.5,
+                0.37
+              ],
+              "w": 0.8,
+              "size": 0.026,
+              "marks": [
+                {
+                  "day": 1,
+                  "at": -30,
+                  "ring": "#D8392C"
+                },
+                {
+                  "day": 7,
+                  "at": 40,
+                  "fill": "#D8392C",
+                  "text": "TẾT"
+                }
+              ]
+            },
+            {
+              "type": "stamp",
+              "text": "ĐINH HỢI",
+              "at": [
+                0.5,
+                0.665
+              ],
+              "size": 0.042,
+              "rot": -6,
+              "from": -30
+            }
+          ]
+        },
+        "caption_hidden": true
+      },
+      "voice_text": "Vì năm can chi bắt đầu từ Tết,",
+      "on_screen_text": "TẾT",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "ding_soft",
+        "offset_frames": 40,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · Đúng chữ \"Tết\" ô ngày 7 tô đỏ chữ TẾT [F9][F11]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Cú lật",
+      "script_ref": "B06",
+      "start_frame": 814,
+      "duration_frames": 89,
+      "start_sec": 27.133,
+      "duration_sec": 2.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "calendar",
+              "title": "THÁNG 2 · 2008 · DƯƠNG LỊCH",
+              "first": 4,
+              "days": 29,
+              "at": [
+                0.5,
+                0.37
+              ],
+              "w": 0.8,
+              "size": 0.026,
+              "marks": [
+                {
+                  "day": 1,
+                  "at": -30,
+                  "ring": "#D8392C"
+                },
+                {
+                  "day": 7,
+                  "at": -20,
+                  "fill": "#D8392C",
+                  "text": "TẾT"
+                }
+              ],
+              "split": {
+                "day": 7,
+                "at": 43,
+                "a": {
+                  "text": "TRƯỚC TẾT: ĐINH HỢI",
+                  "color": "#9EC9FF"
+                },
+                "b": {
+                  "text": "TỪ TẾT: MẬU TÝ",
+                  "color": "#FFC48A"
+                }
+              }
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "whoosh_soft",
+            "offset_frames": 43,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "mà Tết năm ấy là ngày bảy tháng Hai dương lịch.",
+      "on_screen_text": "TẾT 2008: 7/2 DƯƠNG LỊCH",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "MÃ · Đúng chữ \"bảy\" tờ lịch chia hai màu: trước ngày 7 = ĐINH HỢI (xanh), từ ngày 7 = MẬU TÝ (cam); dải chú thích dưới lịch [F9][F11]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Kết",
+      "script_ref": "B07",
+      "start_frame": 903,
+      "duration_frames": 57,
+      "start_sec": 30.1,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "SINH TRƯỚC TẾT → LÙI 1 NĂM",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "eq",
+              "parts": [
+                {
+                  "t": "2008"
+                },
+                {
+                  "t": " → ",
+                  "at": 28
+                },
+                {
+                  "t": "2007",
+                  "c": "#D8392C",
+                  "at": 32
+                }
+              ],
+              "at": [
+                0.5,
+                0.38
+              ],
+              "size": 0.06,
+              "style": "card",
+              "max_w": 0.78
+            }
+          ]
+        },
+        "caption_hidden": true
+      },
+      "voice_text": "Sinh trước Tết thì lùi một năm,",
+      "on_screen_text": "SINH TRƯỚC TẾT: LÙI 1 NĂM",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 28,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ · CÂU ĐÁNG KỂ LẠI (vế 1). Dòng SINH TRƯỚC TẾT → LÙI 1 NĂM hiện trước; đúng chữ \"lùi\" 2008 → 2007 [F9]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Kết",
+      "script_ref": "B07",
+      "start_frame": 960,
+      "duration_frames": 95,
+      "start_sec": 32,
+      "duration_sec": 3.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "math": {
+          "bg": "paper",
+          "items": [
+            {
+              "type": "label",
+              "text": "SINH TRƯỚC TẾT → LÙI 1 NĂM",
+              "at": [
+                0.5,
+                0.125
+              ],
+              "size": 0.03,
+              "color": "#FFFFFF",
+              "bg": "#D8392C"
+            },
+            {
+              "type": "tiles",
+              "cells": [
+                {
+                  "top": "4",
+                  "bottom": "GIÁP"
+                },
+                {
+                  "top": "5",
+                  "bottom": "ẤT"
+                },
+                {
+                  "top": "6",
+                  "bottom": "BÍNH"
+                },
+                {
+                  "top": "7",
+                  "bottom": "ĐINH"
+                },
+                {
+                  "top": "8",
+                  "bottom": "MẬU"
+                },
+                {
+                  "top": "9",
+                  "bottom": "KỶ"
+                },
+                {
+                  "top": "0",
+                  "bottom": "CANH"
+                },
+                {
+                  "top": "1",
+                  "bottom": "TÂN"
+                },
+                {
+                  "top": "2",
+                  "bottom": "NHÂM"
+                },
+                {
+                  "top": "3",
+                  "bottom": "QUÝ"
+                }
+              ],
+              "cols": 5,
+              "cw": 0.15,
+              "ch": 0.15,
+              "gap": 0.02,
+              "size": 0.04,
+              "at": [
+                0.5,
+                0.3
+              ],
+              "from": 0,
+              "stagger": 1,
+              "lit": [
+                [
+                  34,
+                  0
+                ],
+                [
+                  36,
+                  1
+                ],
+                [
+                  38,
+                  2
+                ],
+                [
+                  40,
+                  3
+                ],
+                [
+                  42,
+                  4
+                ],
+                [
+                  44,
+                  5
+                ],
+                [
+                  46,
+                  6
+                ],
+                [
+                  48,
+                  7
+                ],
+                [
+                  50,
+                  8
+                ],
+                [
+                  52,
+                  9
+                ]
+              ]
+            },
+            {
+              "type": "wheel",
+              "nodes": [
+                {
+                  "label": "Tý",
+                  "img": "assets/cast/cg01_ty.png"
+                },
+                {
+                  "label": "Sửu",
+                  "img": "assets/cast/cg02_suu.png"
+                },
+                {
+                  "label": "Dần",
+                  "img": "assets/cast/cg03_dan.png"
+                },
+                {
+                  "label": "Mão",
+                  "img": "assets/cast/cg04_mao.png"
+                },
+                {
+                  "label": "Thìn",
+                  "img": "assets/cast/cg05_thin.png"
+                },
+                {
+                  "label": "Tỵ",
+                  "img": "assets/cast/cg06_ti.png"
+                },
+                {
+                  "label": "Ngọ",
+                  "img": "assets/cast/cg07_ngo.png"
+                },
+                {
+                  "label": "Mùi",
+                  "img": "assets/cast/cg08_mui.png"
+                },
+                {
+                  "label": "Thân",
+                  "img": "assets/cast/cg09_than.png"
+                },
+                {
+                  "label": "Dậu",
+                  "img": "assets/cast/cg10_dau.png"
+                },
+                {
+                  "label": "Tuất",
+                  "img": "assets/cast/cg11_tuat.png"
+                },
+                {
+                  "label": "Hợi",
+                  "img": "assets/cast/cg12_hoi.png"
+                }
+              ],
+              "at": [
+                0.5,
+                0.555
+              ],
+              "r": 0.19,
+              "node": 0.056,
+              "from": 48,
+              "stagger": 1,
+              "hl": [
+                [
+                  68,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "card_flip",
+            "offset_frames": 48,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "rồi lấy số cuối ra can, đếm từ năm Tý ra con giáp.",
+      "on_screen_text": "SINH TRƯỚC TẾT: LÙI 1 NĂM",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "approved",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Dựng bằng mã (Remotion) + 12 hình con giáp tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "memory_chime",
+        "offset_frames": 82,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "MÃ + 12 hình con giáp (Codex) · CÂU ĐÁNG KỂ LẠI (vế 2). Bảng can (sáng lượt theo chữ \"can\") + vòng con giáp (con chuột Tý sáng ở chữ \"Tý\"); khung cuối đứng yên đủ cả hai bảng để chụp màn hình [F5][F7]"
+    }
+  ]
+}

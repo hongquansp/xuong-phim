@@ -1,0 +1,59 @@
+{
+  "$schema": "../../_workflows/schemas/project.schema.json",
+  "schema_version": "1.0",
+  "project_id": "professor_oops",
+  "name": "Professor Oops",
+  "status": "active",
+  "created": "2026-12-06",
+  "gate": {
+    "gate": "P0",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-07",
+    "notes": "Chủ kênh gõ /approve professor_oops P0 (2026-12-07; gõ \"P0ư\" — chữ \"ư\" thừa do bộ gõ). Duyệt hồ sơ đã đổi sang phong cách kênh mẫu. Trước đó: Đã duyệt 2026-12-06 (nút \"Xác nhận hồ sơ\" ở chế độ đơn giản). Sửa theo lời chủ kênh — Chủ kênh 2026-12-06: \"Video làm kiểu này hơi chán. Bây giờ làm đúng theo phong cách kênh mẫu tôi gửi, từ góc máy, cách tạo hình ảnh, nhân vật.... Không giữ nhân vật như hiện tại nữa, cũng bỏ qua vấn đề xuyên không hay 3 nhân vật.\" Claude đổi: ngách/giọng điệu/xưng hô/CTA (bỏ thầy Oops), phong cách hình (nhân vật 2D trong cảnh 3D, mỗi cảnh một góc máy), nhân vật (kinh thánh mới, nhân vật chỉ thuộc từng tập), giọng (một người kể — Liam, đề xuất). CTA là đề xuất của Claude. Tên kênh \"Professor Oops\" giữ nguyên chờ chủ kênh quyết."
+  },
+  "channel": {
+    "niche": "Lịch sử phát minh & khoa học kể thành truyện hoạt hình ngắn theo phong cách kênh mẫu: một nhân vật làm điều trông như sai lầm, bị chê cười, rồi chính điều đó cứu cả nhóm; mỗi tập một kiến thức thật.",
+    "language": "en",
+    "audience": "Người xem nói tiếng Anh (Mỹ, Anh, Canada, Úc), 13–34 tuổi, thích hoạt hình hài và 'fun facts' lịch sử – khoa học; không cần nền khoa học. Đăng với khai báo KHÔNG dành cho trẻ em; miếng hài viết cho tuổi teen và người lớn.",
+    "tone": "Kể chuyện nhanh, kịch tính, hài nhẹ; một người kể ngôi thứ ba; kiến thức thật nói gọn, phần nào hư cấu thì nói rõ; tiếng Anh tự nhiên (giọng Mỹ).",
+    "address": "Người kể ngôi thứ ba (\"he\", \"she\", \"the kid\"), không xưng \"I\"; ít khi gọi thẳng người xem.",
+    "cta": "Follow for more history where the \"wrong\" idea wins.",
+    "schedule": "1 Short mỗi ngày (giờ đăng chưa chốt — đề xuất 19:00 giờ New York = 7:00 sáng hôm sau giờ Việt Nam).",
+    "youtube_url": null
+  },
+  "formats": [
+    "short_giai_thich",
+    "video_dai",
+    "phim_hoat_hinh"
+  ],
+  "style": {
+    "visual": "Theo phong cách kênh mẫu (chủ kênh yêu cầu 2026-12-06): nhân vật 2D phẳng nét đậm, rất đơn giản, nhận ra bằng trang phục + đạo cụ, vẽ trên nền magenta rồi tách lớp; đặt vào bối cảnh 3D cách điệu rực màu kiểu game (không nhân vật); MỖI CẢNH MỘT GÓC MÁY (góc thấp phối cảnh sâu, cận cảnh xóa phông, toàn cảnh choáng ngợp, góc cao, cận vật thể); máy quay luôn chuyển động, các lớp trượt lệch nhau, lia nhanh nối cảnh. Nhân vật chỉ thuộc từng tập — khác dấu hiệu nhận diện của kênh mẫu (kinh thánh mục 2).",
+    "style_anchor": null,
+    "style_anchor_ref": "characters/char_2d_trong_3d.md#STYLE_ANCHOR",
+    "theme": "keo_ngot",
+    "reference_images": [
+      "episodes/ep03_prehistoric_fire/assets/cast/_goc/T_C2_to_nhan_vat_thu.png"
+    ]
+  },
+  "characters": [
+    "characters/char_2d_trong_3d.md"
+  ],
+  "voice": {
+    "mode": "tts",
+    "provider": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam — người kể chuyện duy nhất (Claude đề xuất 2026-12-06, chờ chủ kênh nghe thử)",
+    "model": "eleven_v4",
+    "cast_voices": null,
+    "guest_voices": "Ông già thông thái, Mỹ=pqHfZKP75CvOlQylNhV4; Người kể chuyện lớn tuổi, Anh=JBFqnCBsd6RMkjVDRZzb; Vua hay quan uy nghiêm, Anh=onwK4e9ZLuTAKqWW03F9; Đàn ông giọng trầm, Mỹ=nPczCjzI2devNBz1zQrb; Thanh niên, Mỹ=bIHbv24MWmeRgasZH58o; Phụ nữ, Anh=pFZP5JQG7iQjIQuC4Bku; Phụ nữ, Mỹ=XrExE9yKIg1WjnnlVkGX",
+    "speech_rate_sps": 4
+  },
+  "dna_default": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "youtube": {
+    "analytics": false,
+    "token_file": null
+  },
+  "rules_file": "rules.md",
+  "roles": {}
+}

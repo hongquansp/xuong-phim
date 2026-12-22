@@ -1,0 +1,844 @@
+{
+  "$schema": "../../../../_workflows/schemas/audio_timing.schema.json",
+  "episode_id": "ep04_falkirk_wheel",
+  "source": "measured",
+  "method": "per_block_files+ffmpeg_trim",
+  "speech_rate_sps": 3.54,
+  "fps": 30,
+  "generated_at": "2026-12-07",
+  "voice_file": "assets/voice/voice_full.wav",
+  "total_frames": 1633,
+  "total_duration_sec": 54.433,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "start_frame": 0,
+      "end_frame": 125,
+      "start_sec": 0.0,
+      "end_sec": 4.167,
+      "syllables": 13,
+      "words": [
+        {
+          "text": "A",
+          "start_frame": 0,
+          "end_frame": 4
+        },
+        {
+          "text": "Ferris",
+          "start_frame": 6,
+          "end_frame": 16
+        },
+        {
+          "text": "wheel",
+          "start_frame": 18,
+          "end_frame": 25
+        },
+        {
+          "text": "that",
+          "start_frame": 28,
+          "end_frame": 30
+        },
+        {
+          "text": "lifts",
+          "start_frame": 33,
+          "end_frame": 42
+        },
+        {
+          "text": "boats",
+          "start_frame": 45,
+          "end_frame": 57
+        },
+        {
+          "text": "eighty",
+          "start_frame": 59,
+          "end_frame": 70
+        },
+        {
+          "text": "feet.",
+          "start_frame": 73,
+          "end_frame": 97
+        },
+        {
+          "text": "That's",
+          "start_frame": 100,
+          "end_frame": 105
+        },
+        {
+          "text": "her",
+          "start_frame": 107,
+          "end_frame": 109
+        },
+        {
+          "text": "plan.",
+          "start_frame": 115,
+          "end_frame": 125
+        }
+      ]
+    },
+    {
+      "block_id": "B02",
+      "start_frame": 129,
+      "end_frame": 282,
+      "start_sec": 4.3,
+      "end_sec": 9.4,
+      "syllables": 19,
+      "words": [
+        {
+          "text": "Two",
+          "start_frame": 129,
+          "end_frame": 136
+        },
+        {
+          "text": "Scottish",
+          "start_frame": 139,
+          "end_frame": 151
+        },
+        {
+          "text": "canals",
+          "start_frame": 153,
+          "end_frame": 165
+        },
+        {
+          "text": "lost",
+          "start_frame": 170,
+          "end_frame": 175
+        },
+        {
+          "text": "their",
+          "start_frame": 177,
+          "end_frame": 179
+        },
+        {
+          "text": "link",
+          "start_frame": 182,
+          "end_frame": 189
+        },
+        {
+          "text": "in",
+          "start_frame": 191,
+          "end_frame": 194
+        },
+        {
+          "text": "1933.",
+          "start_frame": 196,
+          "end_frame": 242
+        },
+        {
+          "text": "Her",
+          "start_frame": 244,
+          "end_frame": 247
+        },
+        {
+          "text": "wheel",
+          "start_frame": 249,
+          "end_frame": 259
+        },
+        {
+          "text": "could",
+          "start_frame": 261,
+          "end_frame": 263
+        },
+        {
+          "text": "join",
+          "start_frame": 266,
+          "end_frame": 271
+        },
+        {
+          "text": "them.",
+          "start_frame": 273,
+          "end_frame": 282
+        }
+      ]
+    },
+    {
+      "block_id": "B03",
+      "start_frame": 286,
+      "end_frame": 451,
+      "start_sec": 9.533,
+      "end_sec": 15.033,
+      "syllables": 16,
+      "words": [
+        {
+          "text": "The",
+          "start_frame": 286,
+          "end_frame": 288
+        },
+        {
+          "text": "canal",
+          "start_frame": 291,
+          "end_frame": 300
+        },
+        {
+          "text": "boss",
+          "start_frame": 303,
+          "end_frame": 310
+        },
+        {
+          "text": "laughs:",
+          "start_frame": 315,
+          "end_frame": 336
+        },
+        {
+          "text": "\"Boats",
+          "start_frame": 344,
+          "end_frame": 356
+        },
+        {
+          "text": "weigh",
+          "start_frame": 359,
+          "end_frame": 363
+        },
+        {
+          "text": "tons.",
+          "start_frame": 368,
+          "end_frame": 390
+        },
+        {
+          "text": "That",
+          "start_frame": 396,
+          "end_frame": 401
+        },
+        {
+          "text": "thing'll",
+          "start_frame": 404,
+          "end_frame": 408
+        },
+        {
+          "text": "need",
+          "start_frame": 411,
+          "end_frame": 413
+        },
+        {
+          "text": "its",
+          "start_frame": 416,
+          "end_frame": 418
+        },
+        {
+          "text": "own",
+          "start_frame": 420,
+          "end_frame": 423
+        },
+        {
+          "text": "power",
+          "start_frame": 425,
+          "end_frame": 435
+        },
+        {
+          "text": "plant.\"",
+          "start_frame": 437,
+          "end_frame": 451
+        }
+      ]
+    },
+    {
+      "block_id": "B04",
+      "start_frame": 455,
+      "end_frame": 577,
+      "start_sec": 15.167,
+      "end_sec": 19.233,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "So",
+          "start_frame": 455,
+          "end_frame": 460
+        },
+        {
+          "text": "the",
+          "start_frame": 461,
+          "end_frame": 462
+        },
+        {
+          "text": "council",
+          "start_frame": 465,
+          "end_frame": 474
+        },
+        {
+          "text": "picks",
+          "start_frame": 477,
+          "end_frame": 484
+        },
+        {
+          "text": "the",
+          "start_frame": 485,
+          "end_frame": 486
+        },
+        {
+          "text": "old",
+          "start_frame": 489,
+          "end_frame": 493
+        },
+        {
+          "text": "way:",
+          "start_frame": 496,
+          "end_frame": 515
+        },
+        {
+          "text": "eleven",
+          "start_frame": 519,
+          "end_frame": 527
+        },
+        {
+          "text": "locks,",
+          "start_frame": 534,
+          "end_frame": 549
+        },
+        {
+          "text": "no",
+          "start_frame": 551,
+          "end_frame": 553
+        },
+        {
+          "text": "power",
+          "start_frame": 556,
+          "end_frame": 563
+        },
+        {
+          "text": "needed.",
+          "start_frame": 565,
+          "end_frame": 577
+        }
+      ]
+    },
+    {
+      "block_id": "B05",
+      "start_frame": 581,
+      "end_frame": 787,
+      "start_sec": 19.367,
+      "end_sec": 26.233,
+      "syllables": 19,
+      "words": [
+        {
+          "text": "Still,",
+          "start_frame": 581,
+          "end_frame": 603
+        },
+        {
+          "text": "she",
+          "start_frame": 605,
+          "end_frame": 610
+        },
+        {
+          "text": "tests",
+          "start_frame": 616,
+          "end_frame": 622
+        },
+        {
+          "text": "her",
+          "start_frame": 624,
+          "end_frame": 627
+        },
+        {
+          "text": "model:",
+          "start_frame": 631,
+          "end_frame": 651
+        },
+        {
+          "text": "one",
+          "start_frame": 653,
+          "end_frame": 655
+        },
+        {
+          "text": "boat,",
+          "start_frame": 658,
+          "end_frame": 677
+        },
+        {
+          "text": "then",
+          "start_frame": 679,
+          "end_frame": 682
+        },
+        {
+          "text": "two,",
+          "start_frame": 684,
+          "end_frame": 706
+        },
+        {
+          "text": "then",
+          "start_frame": 709,
+          "end_frame": 713
+        },
+        {
+          "text": "four.",
+          "start_frame": 715,
+          "end_frame": 739
+        },
+        {
+          "text": "The",
+          "start_frame": 741,
+          "end_frame": 742
+        },
+        {
+          "text": "boss",
+          "start_frame": 744,
+          "end_frame": 751
+        },
+        {
+          "text": "waits",
+          "start_frame": 756,
+          "end_frame": 763
+        },
+        {
+          "text": "for",
+          "start_frame": 765,
+          "end_frame": 766
+        },
+        {
+          "text": "it",
+          "start_frame": 768,
+          "end_frame": 771
+        },
+        {
+          "text": "to",
+          "start_frame": 773,
+          "end_frame": 775
+        },
+        {
+          "text": "tip.",
+          "start_frame": 780,
+          "end_frame": 787
+        }
+      ]
+    },
+    {
+      "block_id": "B06",
+      "start_frame": 791,
+      "end_frame": 906,
+      "start_sec": 26.367,
+      "end_sec": 30.2,
+      "syllables": 14,
+      "words": [
+        {
+          "text": "It",
+          "start_frame": 791,
+          "end_frame": 796
+        },
+        {
+          "text": "never",
+          "start_frame": 801,
+          "end_frame": 808
+        },
+        {
+          "text": "tips.",
+          "start_frame": 813,
+          "end_frame": 832
+        },
+        {
+          "text": "The",
+          "start_frame": 837,
+          "end_frame": 839
+        },
+        {
+          "text": "empty",
+          "start_frame": 841,
+          "end_frame": 849
+        },
+        {
+          "text": "end",
+          "start_frame": 851,
+          "end_frame": 858
+        },
+        {
+          "text": "weighs",
+          "start_frame": 862,
+          "end_frame": 868
+        },
+        {
+          "text": "exactly",
+          "start_frame": 873,
+          "end_frame": 887
+        },
+        {
+          "text": "the",
+          "start_frame": 889,
+          "end_frame": 892
+        },
+        {
+          "text": "same.",
+          "start_frame": 898,
+          "end_frame": 906
+        }
+      ]
+    },
+    {
+      "block_id": "B07",
+      "start_frame": 910,
+      "end_frame": 1022,
+      "start_sec": 30.333,
+      "end_sec": 34.067,
+      "syllables": 16,
+      "words": [
+        {
+          "text": "A",
+          "start_frame": 910,
+          "end_frame": 912
+        },
+        {
+          "text": "floating",
+          "start_frame": 915,
+          "end_frame": 924
+        },
+        {
+          "text": "boat",
+          "start_frame": 927,
+          "end_frame": 936
+        },
+        {
+          "text": "pushes",
+          "start_frame": 939,
+          "end_frame": 946
+        },
+        {
+          "text": "out",
+          "start_frame": 948,
+          "end_frame": 953
+        },
+        {
+          "text": "exactly",
+          "start_frame": 956,
+          "end_frame": 975
+        },
+        {
+          "text": "its",
+          "start_frame": 978,
+          "end_frame": 982
+        },
+        {
+          "text": "own",
+          "start_frame": 984,
+          "end_frame": 992
+        },
+        {
+          "text": "weight",
+          "start_frame": 994,
+          "end_frame": 1001
+        },
+        {
+          "text": "in",
+          "start_frame": 1004,
+          "end_frame": 1006
+        },
+        {
+          "text": "water.",
+          "start_frame": 1008,
+          "end_frame": 1022
+        }
+      ]
+    },
+    {
+      "block_id": "B08",
+      "start_frame": 1027,
+      "end_frame": 1155,
+      "start_sec": 34.233,
+      "end_sec": 38.5,
+      "syllables": 16,
+      "words": [
+        {
+          "text": "So",
+          "start_frame": 1027,
+          "end_frame": 1034
+        },
+        {
+          "text": "both",
+          "start_frame": 1039,
+          "end_frame": 1046
+        },
+        {
+          "text": "ends",
+          "start_frame": 1049,
+          "end_frame": 1058
+        },
+        {
+          "text": "always",
+          "start_frame": 1061,
+          "end_frame": 1073
+        },
+        {
+          "text": "balance,",
+          "start_frame": 1075,
+          "end_frame": 1099
+        },
+        {
+          "text": "and",
+          "start_frame": 1100,
+          "end_frame": 1101
+        },
+        {
+          "text": "the",
+          "start_frame": 1104,
+          "end_frame": 1105
+        },
+        {
+          "text": "wheel",
+          "start_frame": 1106,
+          "end_frame": 1116
+        },
+        {
+          "text": "barely",
+          "start_frame": 1121,
+          "end_frame": 1130
+        },
+        {
+          "text": "needs",
+          "start_frame": 1133,
+          "end_frame": 1137
+        },
+        {
+          "text": "a",
+          "start_frame": 1139,
+          "end_frame": 1140
+        },
+        {
+          "text": "push.",
+          "start_frame": 1142,
+          "end_frame": 1155
+        }
+      ]
+    },
+    {
+      "block_id": "B09",
+      "start_frame": 1159,
+      "end_frame": 1291,
+      "start_sec": 38.633,
+      "end_sec": 43.033,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "One",
+          "start_frame": 1159,
+          "end_frame": 1166
+        },
+        {
+          "text": "half-turn",
+          "start_frame": 1168,
+          "end_frame": 1187
+        },
+        {
+          "text": "uses",
+          "start_frame": 1192,
+          "end_frame": 1199
+        },
+        {
+          "text": "about",
+          "start_frame": 1202,
+          "end_frame": 1209
+        },
+        {
+          "text": "as",
+          "start_frame": 1210,
+          "end_frame": 1211
+        },
+        {
+          "text": "much",
+          "start_frame": 1216,
+          "end_frame": 1221
+        },
+        {
+          "text": "power",
+          "start_frame": 1223,
+          "end_frame": 1233
+        },
+        {
+          "text": "as",
+          "start_frame": 1235,
+          "end_frame": 1238
+        },
+        {
+          "text": "boiling",
+          "start_frame": 1242,
+          "end_frame": 1254
+        },
+        {
+          "text": "eight",
+          "start_frame": 1259,
+          "end_frame": 1266
+        },
+        {
+          "text": "kettles.",
+          "start_frame": 1271,
+          "end_frame": 1291
+        }
+      ]
+    },
+    {
+      "block_id": "B10",
+      "start_frame": 1296,
+      "end_frame": 1494,
+      "start_sec": 43.2,
+      "end_sec": 49.8,
+      "syllables": 23,
+      "words": [
+        {
+          "text": "Her",
+          "start_frame": 1296,
+          "end_frame": 1301
+        },
+        {
+          "text": "story",
+          "start_frame": 1303,
+          "end_frame": 1313
+        },
+        {
+          "text": "is",
+          "start_frame": 1315,
+          "end_frame": 1318
+        },
+        {
+          "text": "made",
+          "start_frame": 1320,
+          "end_frame": 1325
+        },
+        {
+          "text": "up,",
+          "start_frame": 1327,
+          "end_frame": 1342
+        },
+        {
+          "text": "but",
+          "start_frame": 1344,
+          "end_frame": 1346
+        },
+        {
+          "text": "the",
+          "start_frame": 1348,
+          "end_frame": 1349
+        },
+        {
+          "text": "wheel",
+          "start_frame": 1351,
+          "end_frame": 1361
+        },
+        {
+          "text": "is",
+          "start_frame": 1366,
+          "end_frame": 1368
+        },
+        {
+          "text": "real:",
+          "start_frame": 1370,
+          "end_frame": 1394
+        },
+        {
+          "text": "Scotland's",
+          "start_frame": 1402,
+          "end_frame": 1411
+        },
+        {
+          "text": "Falkirk",
+          "start_frame": 1414,
+          "end_frame": 1428
+        },
+        {
+          "text": "Wheel,",
+          "start_frame": 1433,
+          "end_frame": 1445
+        },
+        {
+          "text": "opened",
+          "start_frame": 1451,
+          "end_frame": 1457
+        },
+        {
+          "text": "in",
+          "start_frame": 1459,
+          "end_frame": 1462
+        },
+        {
+          "text": "2002.",
+          "start_frame": 1464,
+          "end_frame": 1494
+        }
+      ]
+    },
+    {
+      "block_id": "B11",
+      "start_frame": 1499,
+      "end_frame": 1582,
+      "start_sec": 49.967,
+      "end_sec": 52.733,
+      "syllables": 12,
+      "words": [
+        {
+          "text": "It's",
+          "start_frame": 1499,
+          "end_frame": 1506
+        },
+        {
+          "text": "still",
+          "start_frame": 1511,
+          "end_frame": 1516
+        },
+        {
+          "text": "the",
+          "start_frame": 1519,
+          "end_frame": 1523
+        },
+        {
+          "text": "only",
+          "start_frame": 1525,
+          "end_frame": 1533
+        },
+        {
+          "text": "rotating",
+          "start_frame": 1535,
+          "end_frame": 1549
+        },
+        {
+          "text": "boat",
+          "start_frame": 1552,
+          "end_frame": 1557
+        },
+        {
+          "text": "lift",
+          "start_frame": 1559,
+          "end_frame": 1564
+        },
+        {
+          "text": "on",
+          "start_frame": 1566,
+          "end_frame": 1569
+        },
+        {
+          "text": "Earth.",
+          "start_frame": 1571,
+          "end_frame": 1582
+        }
+      ]
+    },
+    {
+      "block_id": "B12",
+      "start_frame": 1587,
+      "end_frame": 1633,
+      "start_sec": 52.9,
+      "end_sec": 54.433,
+      "syllables": 5,
+      "words": [
+        {
+          "text": "The",
+          "start_frame": 1587,
+          "end_frame": 1592
+        },
+        {
+          "text": "boss",
+          "start_frame": 1597,
+          "end_frame": 1601
+        },
+        {
+          "text": "drops",
+          "start_frame": 1604,
+          "end_frame": 1613
+        },
+        {
+          "text": "his",
+          "start_frame": 1616,
+          "end_frame": 1618
+        },
+        {
+          "text": "tea.",
+          "start_frame": 1621,
+          "end_frame": 1633
+        }
+      ]
+    }
+  ]
+}

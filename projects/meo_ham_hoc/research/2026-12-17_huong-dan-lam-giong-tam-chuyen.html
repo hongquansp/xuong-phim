@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn làm giọng kể kiểu "tám chuyện" — Mèo Ham Học</title>
+<style>
+  :root { --ink:#1f2328; --mute:#5b6470; --line:#e3e6ea; --bg:#fbfaf7; --card:#ffffff; --red:#c8372d; --gold:#b7791f; --green:#2f7d4f; --blue:#2554a6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font: 17px/1.65 "Segoe UI", "Be Vietnam Pro", Roboto, Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 30px; line-height:1.25; margin: 0 0 6px; }
+  .sub { color: var(--mute); margin: 0 0 24px; }
+  h2 { font-size: 22px; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2 .n { display:inline-block; min-width: 34px; height: 34px; line-height: 34px; text-align:center; border-radius: 50%; background: var(--ink); color:#fff; font-size: 17px; margin-right: 8px; }
+  h3 { font-size: 18px; margin: 22px 0 6px; }
+  p, li { margin: 6px 0; }
+  .box { border-radius: 12px; padding: 14px 18px; margin: 16px 0; background: var(--card); border: 1px solid var(--line); }
+  .box.stop { border-left: 6px solid var(--red); }
+  .box.key { border-left: 6px solid var(--gold); }
+  .box.ok { border-left: 6px solid var(--green); }
+  .box b.t { display:block; margin-bottom: 4px; }
+  table { width:100%; border-collapse: collapse; margin: 10px 0 6px; background: var(--card); font-size: 16px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f2f1ec; }
+  td.num { text-align: right; white-space: nowrap; }
+  code, pre { font-family: Consolas, "Cascadia Mono", monospace; font-size: 14.5px; }
+  code { background: #f0efe9; padding: 1px 5px; border-radius: 4px; }
+  pre { background: #1f2328; color: #f3f3ea; padding: 12px 14px; border-radius: 10px; overflow-x: auto; line-height: 1.5; }
+  .cmp { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .cmp > div { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+  .cmp .lbl { font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: .03em; color: var(--mute); }
+  .cmp .good .lbl { color: var(--green); }
+  .say { font-size: 18px; }
+  .tag { display:inline-block; background:#eef3fb; color: var(--blue); border-radius: 6px; padding: 0 6px; font-family: Consolas, monospace; font-size: 15px; }
+  audio { width: 100%; height: 34px; margin-top: 4px; }
+  .small { font-size: 15px; color: var(--mute); }
+  ol.steps > li { margin: 8px 0; }
+  @media (max-width: 640px) { .cmp { grid-template-columns: 1fr; } body { font-size: 16px; } h1 { font-size: 25px; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Làm giọng kể kiểu "tám chuyện" cho video sử</h1>
+<p class="sub">Mèo Ham Học · viết lại ngày 17/12/2026 từ lần thử giọng ngày 10–11/12/2026 (<code>research/2026-12-10_giong-doc.md</code>)</p>
+
+<div class="box stop">
+  <b class="t">Điều cần biết trước: xưởng không tạo giọng giống Tuấn Tiền Tỉ</b>
+  <p>Ngày 11/12 anh/chị hỏi làm giọng giống Tuấn Tiền Tỉ. Đây là một người thật, cùng mảng kể sử Việt hài hước với kênh. Luật xưởng (<code>STUDIO_RULES.md</code> mục 7) cấm tạo hình hoặc giọng giống người thật nhận ra được. Nhái giọng còn có thể khiến người xem tưởng là cùng một người, dễ bị báo cáo mạo danh.</p>
+  <p><b>Nên xưởng chỉ học lối kể</b>: cách viết câu, nhịp đọc, cách đùa. Giọng đọc vẫn là giọng có sẵn trong thư viện ElevenLabs. Muốn dùng đúng giọng của một người thì phải có chính người đó đồng ý.</p>
+</div>
+
+<div class="box key">
+  <b class="t">Phát hiện quan trọng nhất</b>
+  <p><b>Lối kể làm giọng hay lên nhiều hơn là đổi giọng.</b> Giọng Tony Hoang của kênh, khi gửi lời trơn, chỉ lên xuống 12,9 nửa cung, độ cao giữa 153 Hz. Cùng giọng đó, viết lại theo lối tám chuyện và thêm chỉ dẫn diễn, tăng lên <b>17,7 nửa cung, 214 Hz</b>: nghe tươi và có nhịp hơn hẳn.</p>
+  <p class="small">Số lớn = lên xuống rõ hơn. Máy đo được cao độ, tốc độ; máy <b>không đo được</b> hài hay cuốn — phần đó cần tai người.</p>
+</div>
+
+<h2><span class="n">1</span>Học lối kể, không học chất giọng</h2>
+<p>Điều học được từ kênh kể sử hài (theo hai bài báo giới thiệu, chưa xem video nào để tránh chép):</p>
+<ul>
+  <li>Kể như đang trò chuyện với bạn, dí dỏm; người kể có xuất thân bình luận game.</li>
+  <li>Vẫn coi trọng nội dung chính xác.</li>
+</ul>
+<p><b>Không lấy:</b> câu cửa miệng, chất giọng vùng miền đặc trưng, lời kể của người ta.</p>
+
+<h2><span class="n">2</span>Viết lời theo lối "tám chuyện"</h2>
+<p>Bốn quy tắc viết (máy đọc theo chữ, nên lời viết ra sao, giọng ra vậy):</p>
+<ol class="steps">
+  <li><b>Câu ngắn</b>, có lúc chỉ một chữ: <i>"Đuổi!"</i></li>
+  <li><b>Người kể phản ứng như khán giả:</b> <i>"Ơ, chạy thật à?"</i></li>
+  <li><b>Dồn nhanh rồi dừng lại tỉnh bơ</b> ở câu gây cười — dùng dấu <span class="tag">[ngừng]</span> (lặng khoảng 0,6 giây).</li>
+  <li><b>Chốt bằng một câu hào hùng</b>, đọc chậm, rõ.</li>
+</ol>
+
+<div class="cmp">
+  <div>
+    <div class="lbl">Lời trơn</div>
+    <p class="say">Năm 938, Ngô Quyền cho cắm cọc dưới lòng sông Bạch Đằng rồi nhử quân Nam Hán vào lúc nước lên.</p>
+  </div>
+  <div class="good">
+    <div class="lbl">Lối tám chuyện</div>
+    <p class="say">Năm 938. Ngô Quyền làm gì? Cắm cọc. Dưới sông. <span class="tag">[ngừng]</span> Ơ, cắm cọc thì đánh ai? Chờ đấy. Nước lên, cọc chìm, thuyền giặc kéo vào. Rồi… nước rút.</p>
+  </div>
+</div>
+<p class="small">Ví dụ minh họa do xưởng viết. Khi làm thật, mọi dữ kiện vẫn phải có trong hồ sơ nghiên cứu G1 và kịch bản vẫn qua G2.</p>
+
+<h2><span class="n">3</span>Thêm chỉ dẫn diễn (cột <code>Diễn</code>)</h2>
+<p>Model <code>eleven_v4</code> nhận chỉ dẫn bằng tiếng Anh cho từng khối. Trong kịch bản, chỉ dẫn nằm ở cột <code>Diễn</code>, đứng trước cột <code>Thoại đọc</code>. Công cụ gửi chỉ dẫn cho máy đọc nhưng <b>không đưa vào phụ đề</b> và không tính vào thời lượng.</p>
+<table>
+  <tr><th>Muốn nghe như</th><th>Chỉ dẫn ghi ở cột Diễn</th></tr>
+  <tr><td>Người dẫn tỉnh bơ, đùa khô</td><td><code>deadpan, dry comedic narrator</code></td></tr>
+  <tr><td>Vị khách cằn nhằn</td><td><code>grumpy, annoyed customer, clear</code></td></tr>
+  <tr><td>Hớn hở, đắc ý</td><td><code>excited, smug, amused</code></td></tr>
+  <tr><td>Hào hùng</td><td><code>proud, heroic, powerful voice</code></td></tr>
+  <tr><td>Nhẹ, ấm, chậm</td><td><code>soft, warm, slow</code></td></tr>
+  <tr><td>Câu ngắn mà chữ cuối là ý chính</td><td><code>flat, disappointed, clear enunciation</code></td></tr>
+</table>
+<div class="box stop">
+  <b class="t">Lỗi đã gặp — tránh</b>
+  <ul>
+    <li><b>Chỉ dùng tính từ ngắn.</b> Ở ep40, chỉ dẫn <code>clear, step by step</code> bị máy đọc thành tiếng ("step by step") ngay trong câu.</li>
+    <li>Không viết chỉ dẫn dạng câu nối như <code>sighs, then deadpan</code>: máy có lúc đọc to cả chỉ dẫn; tiếng thở dài còn nuốt mất chữ cuối câu ngắn (ep21: "Vẫn còn cọc" nghe thành "cao").</li>
+    <li>Không viết chỉ dẫn vào cột <code>Thoại đọc</code>.</li>
+  </ul>
+</div>
+
+<h2><span class="n">4</span>Chọn giọng có sẵn trong thư viện</h2>
+<p>Ngày 11/12 xưởng cho 8 giọng tiếng Việt đọc cùng một đoạn tám chuyện về trận Bạch Đằng 938 (mỗi bản khoảng 17 giây). Nghe ngay bên dưới (file nằm trong máy, thư mục ep21):</p>
+<table>
+  <tr><th>Giọng</th><th>Tính cách</th><th class="num">Lên xuống<br>(nửa cung)</th><th>Nghe thử</th></tr>
+  <tr><td><b>Nguyen Sang</b><br><span class="small"><code>HHDwc0HT9ofFuD9X5svc</code></span></td><td>Hơi khàn, như ngồi tám chuyện</td><td class="num">20,0</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/3_nguyen_sang.mp3"></audio></td></tr>
+  <tr><td><b>Duy Phong</b><br><span class="small"><code>fcHGrO8EMa0xlapsDUbr</code></span></td><td>Trò chuyện đời thường</td><td class="num">18,3</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/5_duy_phong.mp3"></audio></td></tr>
+  <tr><td><b>Anh Duy</b><br><span class="small"><code>3IFH0asSGeaS6l7GSPkp</code></span></td><td>Hóm, châm biếm</td><td class="num">18,2</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/2_anh_duy.mp3"></audio></td></tr>
+  <tr><td><b>Tony Hoang</b> (giọng kênh)<br><span class="small"><code>K7ewtjKRNtwwt3lKQ6M0</code></span></td><td>Rõ, nhanh; đổi lối kể</td><td class="num">17,7</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/4_tony_hoang.mp3"></audio></td></tr>
+  <tr><td><b>Quang Tien</b><br><span class="small"><code>RHlXKoO5f2lh4LJLPmoL</code></span></td><td>Bình luận viên thể thao</td><td class="num">17,6</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/1_quang_tien.mp3"></audio></td></tr>
+  <tr><td><b>Long</b><br><span class="small"><code>imB6RuS55RmshZs8gk0O</code></span></td><td>Vui, năng lượng cao</td><td class="num">16,8</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/6_long.mp3"></audio></td></tr>
+  <tr><td><b>Tony Chung</b></td><td>Hồ hởi</td><td class="num">16,7</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/7_tony_chung.mp3"></audio></td></tr>
+  <tr><td><b>Nguyen Khoai</b></td><td>Trẻ, sôi nổi</td><td class="num">15,6</td><td><audio controls preload="none" src="../episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/8_nguyen_khoai.mp3"></audio></td></tr>
+</table>
+<p class="small">Nếu nút nghe không chạy: file nằm ở <code>projects/meo_ham_hoc/episodes/ep21_viet_nam_1_sao/assets/voice/_audition/nghe_thu_kieu_tam_chuyen/</code> (không đưa lên git).</p>
+
+<h3>Tự tìm và nghe thử giọng khác</h3>
+<pre>uv run pipelines/elevenlabs_tts.py voices --lang vi --gender male --limit 30
+uv run pipelines/elevenlabs_tts.py audition --ep &lt;mã_tập&gt; --voices &lt;mã_giọng&gt;,&lt;mã_giọng&gt; --text "Đoạn tám chuyện của bạn"</pre>
+<p class="small">Giọng thư viện ghi dạng <code>chủ_sở_hữu:mã_giọng</code> thì sẽ được thêm vào tài khoản. Mỗi lần nghe thử tốn ký tự ElevenLabs như đọc thật.</p>
+
+<h2><span class="n">5</span>Tạo giọng cho một tập</h2>
+<ol class="steps">
+  <li><b>Ghi giọng vào brief</b> (<code>00_input_brief.md</code>): <code>tts_voice_id</code>, <code>tts_voice_name</code>, <code>tts_model: eleven_v4</code>. Đổi giọng cả kênh thì sửa <code>project.json</code> — cần chủ kênh đồng ý.</li>
+  <li><b>Hai giọng</b> (người dẫn + vị khách): kịch bản thêm cột <code>Vai</code>, brief thêm dòng<br><code>tts_voices: "Người dẫn=3IFH0asSGeaS6l7GSPkp; Vị khách=imB6RuS55RmshZs8gk0O@1.12"</code><br><span class="small"><code>@1.12</code> = nâng cao độ 12% sau khi tạo, để hai giọng khác nhau rõ.</span></li>
+  <li><b>Đọc 3 lượt</b> khác nhau (đổi <code>--seed</code>), mỗi lượt cất riêng một thư mục:
+<pre>uv run pipelines/elevenlabs_tts.py synth --ep &lt;mã_tập&gt; --force --seed 11
+uv run pipelines/elevenlabs_tts.py synth --ep &lt;mã_tập&gt; --force --seed 104
+uv run pipelines/elevenlabs_tts.py synth --ep &lt;mã_tập&gt; --force --seed 7</pre></li>
+</ol>
+
+<h2><span class="n">6</span>Kiểm, sửa và ghép</h2>
+<ol class="steps">
+  <li><b>Cho Whisper (máy nghe) chép lại từng câu</b> của cả 3 lượt; chọn lượt đúng chữ nhất. So cả độ dài các lượt: một lượt dài bất thường thường là máy đọc lẫn chỉ dẫn.</li>
+  <li><b>Máy đọc sai một chữ</b> thì không sửa kịch bản, chỉ sửa chữ gửi cho máy đọc:
+<pre>uv run pipelines/elevenlabs_tts.py synth --ep &lt;mã_tập&gt; --only B05 --force --seed 11 --replace "lờ luôn=lờ, luôn"</pre>
+    <span class="small">Dấu phẩy chèn một nhịp ngắt. Chữ cái đứng một mình đầu câu (ep41: "a phần trăm…" bị nghe thành "Ở") thì gửi <code>"A. phần trăm"</code>. Phụ đề vẫn hiện đúng chữ trong kịch bản.</span></li>
+  <li><b>Kiểm đầu câu</b>: có câu mở đầu bằng 0,4–0,8 giây tiếng thở; cắt đi cho nhịp chặt (ep40 có sẵn công cụ <code>cat_dau.mjs</code>).</li>
+  <li><b>Ghép</b> và cân to nhỏ giữa các câu, chèn khoảng lặng chỗ cần dừng tỉnh bơ:
+<pre>uv run pipelines/audio_sync.py --ep &lt;mã_tập&gt; --gap 0.2 --pause B05=0.5 --level -18</pre></li>
+  <li><b>Nghe bằng tai</b> trước khi duyệt G4: máy không biết câu đùa có buồn cười không.</li>
+</ol>
+
+<h2><span class="n">7</span>Khi đăng</h2>
+<div class="box ok">
+  <p>Bật <b>khai báo "nội dung bị thay đổi hoặc tổng hợp"</b> (giọng AI) — <code>STUDIO_RULES.md</code> mục 7. Gói đăng (<code>04_youtube_seo.md</code>, mục 7) đã có sẵn ô này.</p>
+</div>
+
+<h2><span class="n">8</span>Chi phí và quyết định đã có</h2>
+<ul>
+  <li>Tính theo ký tự gửi đi, kể cả nghe thử. Ví dụ ep40: 678 ký tự mỗi lượt đọc, 3 lượt khoảng 2.000 ký tự. Lần thử 8 giọng ngày 11/12: 744 ký tự.</li>
+  <li><b>Quyết định của chủ kênh (11/12/2026):</b> <i>"Chọn Anh Duy dẫn, thêm giọng vị khách cho ep21 đi"</i> — người dẫn Anh Duy, vị khách Long nâng 12%, <b>chỉ cho ep21</b>. Giọng của kênh vẫn là Tony Hoang.</li>
+  <li>Chưa có bằng chứng giọng đọc là lý do video ít lượt xem. Đổi giọng là một phép thử: mỗi lần chỉ đổi một thứ, so số ở mốc 48 giờ.</li>
+</ul>
+
+<p class="small" style="margin-top:40px">Nguồn: <code>projects/meo_ham_hoc/research/2026-12-10_giong-doc.md</code> (mục 6–7) · <code>pipelines/elevenlabs_tts.py</code> · <code>pipelines/audio_sync.py</code> · tài liệu ElevenLabs Eleven v4.</p>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,909 @@
+{
+  "$schema": "../../../../_workflows/schemas/audio_timing.schema.json",
+  "episode_id": "ep03_prehistoric_fire",
+  "source": "measured",
+  "method": "per_block_files+ffmpeg_trim",
+  "speech_rate_sps": 3.13,
+  "fps": 30,
+  "generated_at": "2026-12-07",
+  "voice_file": "assets/voice/voice_full.wav",
+  "total_frames": 1862,
+  "total_duration_sec": 62.067,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "start_frame": 0,
+      "end_frame": 157,
+      "start_sec": 0.0,
+      "end_sec": 5.233,
+      "syllables": 18,
+      "words": [
+        {
+          "text": "For",
+          "start_frame": 0,
+          "end_frame": 7
+        },
+        {
+          "text": "thirty",
+          "start_frame": 9,
+          "end_frame": 16
+        },
+        {
+          "text": "nights,",
+          "start_frame": 21,
+          "end_frame": 35
+        },
+        {
+          "text": "he",
+          "start_frame": 39,
+          "end_frame": 43
+        },
+        {
+          "text": "strikes",
+          "start_frame": 46,
+          "end_frame": 55
+        },
+        {
+          "text": "this",
+          "start_frame": 57,
+          "end_frame": 62
+        },
+        {
+          "text": "yellow",
+          "start_frame": 64,
+          "end_frame": 71
+        },
+        {
+          "text": "rock,",
+          "start_frame": 74,
+          "end_frame": 93
+        },
+        {
+          "text": "and",
+          "start_frame": 97,
+          "end_frame": 100
+        },
+        {
+          "text": "every",
+          "start_frame": 103,
+          "end_frame": 110
+        },
+        {
+          "text": "night,",
+          "start_frame": 112,
+          "end_frame": 127
+        },
+        {
+          "text": "the",
+          "start_frame": 128,
+          "end_frame": 129
+        },
+        {
+          "text": "sparks",
+          "start_frame": 131,
+          "end_frame": 143
+        },
+        {
+          "text": "die.",
+          "start_frame": 146,
+          "end_frame": 157
+        }
+      ]
+    },
+    {
+      "block_id": "B02",
+      "start_frame": 161,
+      "end_frame": 299,
+      "start_sec": 5.367,
+      "end_sec": 9.967,
+      "syllables": 15,
+      "words": [
+        {
+          "text": "His",
+          "start_frame": 161,
+          "end_frame": 168
+        },
+        {
+          "text": "tribe's",
+          "start_frame": 171,
+          "end_frame": 182
+        },
+        {
+          "text": "only",
+          "start_frame": 187,
+          "end_frame": 192
+        },
+        {
+          "text": "fire",
+          "start_frame": 194,
+          "end_frame": 206
+        },
+        {
+          "text": "came",
+          "start_frame": 210,
+          "end_frame": 213
+        },
+        {
+          "text": "from",
+          "start_frame": 216,
+          "end_frame": 218
+        },
+        {
+          "text": "lightning.",
+          "start_frame": 221,
+          "end_frame": 241
+        },
+        {
+          "text": "If",
+          "start_frame": 247,
+          "end_frame": 249
+        },
+        {
+          "text": "it",
+          "start_frame": 251,
+          "end_frame": 252
+        },
+        {
+          "text": "goes",
+          "start_frame": 254,
+          "end_frame": 259
+        },
+        {
+          "text": "out,",
+          "start_frame": 261,
+          "end_frame": 278
+        },
+        {
+          "text": "it's",
+          "start_frame": 281,
+          "end_frame": 285
+        },
+        {
+          "text": "gone.",
+          "start_frame": 288,
+          "end_frame": 299
+        }
+      ]
+    },
+    {
+      "block_id": "B03",
+      "start_frame": 304,
+      "end_frame": 458,
+      "start_sec": 10.133,
+      "end_sec": 15.267,
+      "syllables": 13,
+      "words": [
+        {
+          "text": "The",
+          "start_frame": 304,
+          "end_frame": 308
+        },
+        {
+          "text": "fire",
+          "start_frame": 310,
+          "end_frame": 318
+        },
+        {
+          "text": "keeper",
+          "start_frame": 320,
+          "end_frame": 327
+        },
+        {
+          "text": "laughs:",
+          "start_frame": 330,
+          "end_frame": 351
+        },
+        {
+          "text": "\"Rocks",
+          "start_frame": 358,
+          "end_frame": 373
+        },
+        {
+          "text": "don't",
+          "start_frame": 375,
+          "end_frame": 380
+        },
+        {
+          "text": "make",
+          "start_frame": 384,
+          "end_frame": 387
+        },
+        {
+          "text": "fire,",
+          "start_frame": 392,
+          "end_frame": 404
+        },
+        {
+          "text": "kid.",
+          "start_frame": 406,
+          "end_frame": 416
+        },
+        {
+          "text": "Lightning",
+          "start_frame": 430,
+          "end_frame": 442
+        },
+        {
+          "text": "does.\"",
+          "start_frame": 445,
+          "end_frame": 458
+        }
+      ]
+    },
+    {
+      "block_id": "B04",
+      "start_frame": 462,
+      "end_frame": 588,
+      "start_sec": 15.4,
+      "end_sec": 19.6,
+      "syllables": 11,
+      "words": [
+        {
+          "text": "Flint",
+          "start_frame": 462,
+          "end_frame": 472
+        },
+        {
+          "text": "on",
+          "start_frame": 474,
+          "end_frame": 479
+        },
+        {
+          "text": "flint",
+          "start_frame": 484,
+          "end_frame": 496
+        },
+        {
+          "text": "makes",
+          "start_frame": 498,
+          "end_frame": 503
+        },
+        {
+          "text": "a",
+          "start_frame": 504,
+          "end_frame": 505
+        },
+        {
+          "text": "cold",
+          "start_frame": 508,
+          "end_frame": 515
+        },
+        {
+          "text": "flash.",
+          "start_frame": 517,
+          "end_frame": 538
+        },
+        {
+          "text": "Wet",
+          "start_frame": 544,
+          "end_frame": 548
+        },
+        {
+          "text": "sticks,",
+          "start_frame": 551,
+          "end_frame": 572
+        },
+        {
+          "text": "nothing.",
+          "start_frame": 575,
+          "end_frame": 588
+        }
+      ]
+    },
+    {
+      "block_id": "B05",
+      "start_frame": 593,
+      "end_frame": 818,
+      "start_sec": 19.767,
+      "end_sec": 27.267,
+      "syllables": 16,
+      "words": [
+        {
+          "text": "Then",
+          "start_frame": 593,
+          "end_frame": 600
+        },
+        {
+          "text": "winter",
+          "start_frame": 605,
+          "end_frame": 612
+        },
+        {
+          "text": "comes.",
+          "start_frame": 615,
+          "end_frame": 634
+        },
+        {
+          "text": "Day",
+          "start_frame": 641,
+          "end_frame": 646
+        },
+        {
+          "text": "one,",
+          "start_frame": 648,
+          "end_frame": 664
+        },
+        {
+          "text": "snow.",
+          "start_frame": 670,
+          "end_frame": 688
+        },
+        {
+          "text": "Day",
+          "start_frame": 696,
+          "end_frame": 701
+        },
+        {
+          "text": "three,",
+          "start_frame": 703,
+          "end_frame": 719
+        },
+        {
+          "text": "soaked",
+          "start_frame": 725,
+          "end_frame": 735
+        },
+        {
+          "text": "wood.",
+          "start_frame": 737,
+          "end_frame": 754
+        },
+        {
+          "text": "Day",
+          "start_frame": 761,
+          "end_frame": 766
+        },
+        {
+          "text": "five,",
+          "start_frame": 768,
+          "end_frame": 789
+        },
+        {
+          "text": "one",
+          "start_frame": 795,
+          "end_frame": 802
+        },
+        {
+          "text": "ember.",
+          "start_frame": 804,
+          "end_frame": 818
+        }
+      ]
+    },
+    {
+      "block_id": "B06",
+      "start_frame": 822,
+      "end_frame": 920,
+      "start_sec": 27.4,
+      "end_sec": 30.667,
+      "syllables": 11,
+      "words": [
+        {
+          "text": "That",
+          "start_frame": 822,
+          "end_frame": 829
+        },
+        {
+          "text": "night,",
+          "start_frame": 832,
+          "end_frame": 846
+        },
+        {
+          "text": "a",
+          "start_frame": 847,
+          "end_frame": 848
+        },
+        {
+          "text": "blizzard",
+          "start_frame": 851,
+          "end_frame": 865
+        },
+        {
+          "text": "hits,",
+          "start_frame": 871,
+          "end_frame": 882
+        },
+        {
+          "text": "and",
+          "start_frame": 883,
+          "end_frame": 884
+        },
+        {
+          "text": "the",
+          "start_frame": 887,
+          "end_frame": 889
+        },
+        {
+          "text": "fire",
+          "start_frame": 892,
+          "end_frame": 899
+        },
+        {
+          "text": "goes",
+          "start_frame": 901,
+          "end_frame": 906
+        },
+        {
+          "text": "out.",
+          "start_frame": 908,
+          "end_frame": 920
+        }
+      ]
+    },
+    {
+      "block_id": "B07",
+      "start_frame": 924,
+      "end_frame": 1053,
+      "start_sec": 30.8,
+      "end_sec": 35.1,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "Everyone",
+          "start_frame": 924,
+          "end_frame": 937
+        },
+        {
+          "text": "looks",
+          "start_frame": 940,
+          "end_frame": 942
+        },
+        {
+          "text": "at",
+          "start_frame": 945,
+          "end_frame": 946
+        },
+        {
+          "text": "the",
+          "start_frame": 947,
+          "end_frame": 949
+        },
+        {
+          "text": "keeper,",
+          "start_frame": 952,
+          "end_frame": 971
+        },
+        {
+          "text": "and",
+          "start_frame": 973,
+          "end_frame": 981
+        },
+        {
+          "text": "he",
+          "start_frame": 983,
+          "end_frame": 985
+        },
+        {
+          "text": "looks",
+          "start_frame": 988,
+          "end_frame": 993
+        },
+        {
+          "text": "at",
+          "start_frame": 994,
+          "end_frame": 995
+        },
+        {
+          "text": "the",
+          "start_frame": 996,
+          "end_frame": 997
+        },
+        {
+          "text": "sky.",
+          "start_frame": 1000,
+          "end_frame": 1021
+        },
+        {
+          "text": "No",
+          "start_frame": 1031,
+          "end_frame": 1036
+        },
+        {
+          "text": "lightning.",
+          "start_frame": 1038,
+          "end_frame": 1053
+        }
+      ]
+    },
+    {
+      "block_id": "B08",
+      "start_frame": 1058,
+      "end_frame": 1178,
+      "start_sec": 35.267,
+      "end_sec": 39.267,
+      "syllables": 12,
+      "words": [
+        {
+          "text": "The",
+          "start_frame": 1058,
+          "end_frame": 1063
+        },
+        {
+          "text": "kid",
+          "start_frame": 1065,
+          "end_frame": 1070
+        },
+        {
+          "text": "grabs",
+          "start_frame": 1072,
+          "end_frame": 1082
+        },
+        {
+          "text": "flint,",
+          "start_frame": 1084,
+          "end_frame": 1103
+        },
+        {
+          "text": "the",
+          "start_frame": 1106,
+          "end_frame": 1107
+        },
+        {
+          "text": "yellow",
+          "start_frame": 1108,
+          "end_frame": 1115
+        },
+        {
+          "text": "rock,",
+          "start_frame": 1118,
+          "end_frame": 1137
+        },
+        {
+          "text": "and",
+          "start_frame": 1141,
+          "end_frame": 1144
+        },
+        {
+          "text": "dry",
+          "start_frame": 1147,
+          "end_frame": 1154
+        },
+        {
+          "text": "fungus.",
+          "start_frame": 1159,
+          "end_frame": 1178
+        }
+      ]
+    },
+    {
+      "block_id": "B09",
+      "start_frame": 1182,
+      "end_frame": 1329,
+      "start_sec": 39.4,
+      "end_sec": 44.3,
+      "syllables": 10,
+      "words": [
+        {
+          "text": "Strike,",
+          "start_frame": 1182,
+          "end_frame": 1190
+        },
+        {
+          "text": "strike.",
+          "start_frame": 1190,
+          "end_frame": 1213
+        },
+        {
+          "text": "A",
+          "start_frame": 1216,
+          "end_frame": 1218
+        },
+        {
+          "text": "spark",
+          "start_frame": 1220,
+          "end_frame": 1242
+        },
+        {
+          "text": "lands.",
+          "start_frame": 1243,
+          "end_frame": 1257
+        },
+        {
+          "text": "He",
+          "start_frame": 1260,
+          "end_frame": 1266
+        },
+        {
+          "text": "blows,",
+          "start_frame": 1271,
+          "end_frame": 1302
+        },
+        {
+          "text": "and",
+          "start_frame": 1303,
+          "end_frame": 1304
+        },
+        {
+          "text": "there's",
+          "start_frame": 1307,
+          "end_frame": 1312
+        },
+        {
+          "text": "fire.",
+          "start_frame": 1316,
+          "end_frame": 1329
+        }
+      ]
+    },
+    {
+      "block_id": "B10",
+      "start_frame": 1334,
+      "end_frame": 1570,
+      "start_sec": 44.467,
+      "end_sec": 52.333,
+      "syllables": 29,
+      "words": [
+        {
+          "text": "That",
+          "start_frame": 1334,
+          "end_frame": 1341
+        },
+        {
+          "text": "yellow",
+          "start_frame": 1346,
+          "end_frame": 1351
+        },
+        {
+          "text": "rock",
+          "start_frame": 1354,
+          "end_frame": 1358
+        },
+        {
+          "text": "was",
+          "start_frame": 1360,
+          "end_frame": 1363
+        },
+        {
+          "text": "pyrite,",
+          "start_frame": 1365,
+          "end_frame": 1389
+        },
+        {
+          "text": "fool's",
+          "start_frame": 1392,
+          "end_frame": 1401
+        },
+        {
+          "text": "gold.",
+          "start_frame": 1404,
+          "end_frame": 1420
+        },
+        {
+          "text": "Flint",
+          "start_frame": 1428,
+          "end_frame": 1435
+        },
+        {
+          "text": "scrapes",
+          "start_frame": 1437,
+          "end_frame": 1447
+        },
+        {
+          "text": "off",
+          "start_frame": 1449,
+          "end_frame": 1452
+        },
+        {
+          "text": "tiny",
+          "start_frame": 1454,
+          "end_frame": 1464
+        },
+        {
+          "text": "flecks",
+          "start_frame": 1468,
+          "end_frame": 1476
+        },
+        {
+          "text": "of",
+          "start_frame": 1478,
+          "end_frame": 1480
+        },
+        {
+          "text": "it",
+          "start_frame": 1482,
+          "end_frame": 1483
+        },
+        {
+          "text": "that",
+          "start_frame": 1485,
+          "end_frame": 1490
+        },
+        {
+          "text": "burn",
+          "start_frame": 1492,
+          "end_frame": 1497
+        },
+        {
+          "text": "in",
+          "start_frame": 1500,
+          "end_frame": 1502
+        },
+        {
+          "text": "the",
+          "start_frame": 1503,
+          "end_frame": 1504
+        },
+        {
+          "text": "air,",
+          "start_frame": 1507,
+          "end_frame": 1521
+        },
+        {
+          "text": "and",
+          "start_frame": 1524,
+          "end_frame": 1526
+        },
+        {
+          "text": "dry",
+          "start_frame": 1530,
+          "end_frame": 1533
+        },
+        {
+          "text": "fungus",
+          "start_frame": 1538,
+          "end_frame": 1548
+        },
+        {
+          "text": "catches",
+          "start_frame": 1550,
+          "end_frame": 1560
+        },
+        {
+          "text": "them.",
+          "start_frame": 1562,
+          "end_frame": 1570
+        }
+      ]
+    },
+    {
+      "block_id": "B11",
+      "start_frame": 1574,
+      "end_frame": 1787,
+      "start_sec": 52.467,
+      "end_sec": 59.567,
+      "syllables": 27,
+      "words": [
+        {
+          "text": "In",
+          "start_frame": 1574,
+          "end_frame": 1579
+        },
+        {
+          "text": "real",
+          "start_frame": 1581,
+          "end_frame": 1586
+        },
+        {
+          "text": "life,",
+          "start_frame": 1588,
+          "end_frame": 1605
+        },
+        {
+          "text": "the",
+          "start_frame": 1607,
+          "end_frame": 1610
+        },
+        {
+          "text": "oldest",
+          "start_frame": 1612,
+          "end_frame": 1622
+        },
+        {
+          "text": "evidence",
+          "start_frame": 1624,
+          "end_frame": 1634
+        },
+        {
+          "text": "we've",
+          "start_frame": 1635,
+          "end_frame": 1641
+        },
+        {
+          "text": "found:",
+          "start_frame": 1647,
+          "end_frame": 1667
+        },
+        {
+          "text": "pyrite",
+          "start_frame": 1671,
+          "end_frame": 1682
+        },
+        {
+          "text": "at",
+          "start_frame": 1684,
+          "end_frame": 1687
+        },
+        {
+          "text": "a",
+          "start_frame": 1688,
+          "end_frame": 1690
+        },
+        {
+          "text": "hearth",
+          "start_frame": 1691,
+          "end_frame": 1699
+        },
+        {
+          "text": "in",
+          "start_frame": 1701,
+          "end_frame": 1703
+        },
+        {
+          "text": "England,",
+          "start_frame": 1706,
+          "end_frame": 1723
+        },
+        {
+          "text": "about",
+          "start_frame": 1727,
+          "end_frame": 1732
+        },
+        {
+          "text": "four",
+          "start_frame": 1737,
+          "end_frame": 1742
+        },
+        {
+          "text": "hundred",
+          "start_frame": 1744,
+          "end_frame": 1749
+        },
+        {
+          "text": "thousand",
+          "start_frame": 1756,
+          "end_frame": 1766
+        },
+        {
+          "text": "years",
+          "start_frame": 1768,
+          "end_frame": 1775
+        },
+        {
+          "text": "ago.",
+          "start_frame": 1780,
+          "end_frame": 1787
+        }
+      ]
+    },
+    {
+      "block_id": "B12",
+      "start_frame": 1792,
+      "end_frame": 1862,
+      "start_sec": 59.733,
+      "end_sec": 62.067,
+      "syllables": 10,
+      "words": [
+        {
+          "text": "The",
+          "start_frame": 1792,
+          "end_frame": 1795
+        },
+        {
+          "text": "keeper",
+          "start_frame": 1798,
+          "end_frame": 1805
+        },
+        {
+          "text": "whispers:",
+          "start_frame": 1807,
+          "end_frame": 1824
+        },
+        {
+          "text": "\"Got",
+          "start_frame": 1839,
+          "end_frame": 1843
+        },
+        {
+          "text": "another",
+          "start_frame": 1848,
+          "end_frame": 1853
+        },
+        {
+          "text": "one?\"",
+          "start_frame": 1855,
+          "end_frame": 1862
+        }
+      ]
+    }
+  ]
+}

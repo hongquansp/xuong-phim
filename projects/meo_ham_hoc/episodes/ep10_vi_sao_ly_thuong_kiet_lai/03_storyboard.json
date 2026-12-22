@@ -1,0 +1,1703 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep10_vi_sao_ly_thuong_kiet_lai",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 2001,
+    "total_frames": 2019,
+    "total_duration_sec": 67.3,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-05",
+    "notes": "Chủ kênh duyệt bằng lời trong trò chuyện với Claude (2026-12-05): \"Sửa và xuất bản nhé\" — trả lời báo cáo bản nháp v2 của Claude; Claude sửa các lỗi nhỏ còn lại (vạch chặn S021 về bờ nam, nhãn S033/S035) rồi dựng bản nháp v3. Tương đương nút \"Xuất bản\" (STUDIO_RULES.md mục 4.1)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 47,
+      "start_sec": 0,
+      "duration_sec": 1.567,
+      "template_type": "hook_title",
+      "template_props": {
+        "headline": "TOP 10 TƯỚNG\nTHẾ GIỚI?",
+        "highlight_words": [
+          "TOP 10"
+        ],
+        "kicker": "Lý Thường Kiệt",
+        "text_position": "top"
+      },
+      "voice_text": "Top mười tướng thế giới?",
+      "on_screen_text": "TOP 10 TƯỚNG THẾ GIỚI?",
+      "visual_asset_prompt": "Medium-wide layered stage shot inside a dim evening hall with a long warm shell-white rice-paper wall in the midground and simple dark-brown wood floor planks in the foreground: hung across the middle of the wall (between 25% and 55% of the frame height) are ten identical small rectangular dark-wood portrait plaques arranged in two neat horizontal rows of five; each plaque holds only a flat, featureless dark-brown silhouette of a generic helmeted general's head and shoulders — no faces, no facial features, nobody identifiable — and several plaques glow softly with flat pagoda-tree-yellow halos as if lighting up in sequence; in the lower right foreground, outside the rows of plaques, stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist, arms crossed, one calligraphy-brush eyebrow raised, calm and quietly confident, his head positioned around 55–60% of the frame height. The top 22% of the frame is plain calm paper wall (space for a title); keep the general's face out of the band at 65–75% of the frame height (lower earth-brown cape and quiet floor only for subtitles). Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, recognizable faces, real historical portraits, facial features inside the plaques, beard, moustache, extra fingers, distorted faces, speech bubbles",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Ảnh K01 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Headline đọc được từ khung 0, tắt ở ~1,57 s (sau \"giới?\" hết ở 1,43 s); phụ đề từng cụm bật từ cảnh sau. Gợi ý hình ảnh (kịch bản): Khung 0: tường cuộn giấy dó treo 10 khung chân dung bóng đen (bóng tướng chung chung, không nhận diện được) sáng lên lần lượt; Lý Thường Kiệt đứng ngoài hàng khung, khoanh tay, nhướng mày, điềm tĩnh; máy đẩy dọc hàng khung rồi cắt cận mặt ông nhìn thẳng người xem"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B01",
+      "start_frame": 47,
+      "duration_frames": 27,
+      "start_sec": 1.567,
+      "duration_sec": 0.9,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Bảng ấy không có",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Medium-wide layered stage shot inside a dim evening hall with a long warm shell-white rice-paper wall in the midground and simple dark-brown wood floor planks in the foreground: hung across the middle of the wall (between 25% and 55% of the frame height) are ten identical small rectangular dark-wood portrait plaques arranged in two neat horizontal rows of five; each plaque holds only a flat, featureless dark-brown silhouette of a generic helmeted general's head and shoulders — no faces, no facial features, nobody identifiable — and several plaques glow softly with flat pagoda-tree-yellow halos as if lighting up in sequence; in the lower right foreground, outside the rows of plaques, stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist, arms crossed, one calligraphy-brush eyebrow raised, calm and quietly confident, his head positioned around 55–60% of the frame height. The top 22% of the frame is plain calm paper wall (space for a title); keep the general's face out of the band at 65–75% of the frame height (lower earth-brown cape and quiet floor only for subtitles). Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, recognizable faces, real historical portraits, facial features inside the plaques, beard, moustache, extra fingers, distorted faces, speech bubbles",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K01 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Máy lia dọc hàng 10 khung — phụ đề từng cụm bắt đầu. Gợi ý hình ảnh (kịch bản): Khung 0: tường cuộn giấy dó treo 10 khung chân dung bóng đen (bóng tướng chung chung, không nhận diện được) sáng lên lần lượt; Lý Thường Kiệt đứng ngoài hàng khung, khoanh tay, nhướng mày, điềm tĩnh; máy đẩy dọc hàng khung rồi cắt cận mặt ông nhìn thẳng người xem"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B01",
+      "start_frame": 74,
+      "duration_frames": 24,
+      "start_sec": 2.467,
+      "duration_sec": 0.8,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Lý Thường Kiệt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Tight medium close-up portrait of Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword hilt visible at his waist, turning to look straight at the viewer with steady, composed eyes and level eyebrows; head and shoulders fill the center-upper-middle of the frame (face between 30% and 55% of the frame height); in the softly simplified background behind him lies the warm shell-white rice-paper hall wall with rows of dark portrait-plaque silhouettes, and at the side edge of the frame a paper scroll whose corner is beginning to curl. Keep the band at 65–75% of the frame height visually calm for subtitles (plain earth-brown cape folds and dark leaf-green armor chest only). Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K02.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, speech bubbles",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K02 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Cận mặt ông nhìn thẳng người xem. Gợi ý hình ảnh (kịch bản): Khung 0: tường cuộn giấy dó treo 10 khung chân dung bóng đen (bóng tướng chung chung, không nhận diện được) sáng lên lần lượt; Lý Thường Kiệt đứng ngoài hàng khung, khoanh tay, nhướng mày, điềm tĩnh; máy đẩy dọc hàng khung rồi cắt cận mặt ông nhìn thẳng người xem"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B02",
+      "start_frame": 98,
+      "duration_frames": 78,
+      "start_sec": 3.267,
+      "duration_sec": 2.6,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "badge": "TIN ĐỒN",
+        "badge_tone": "legend",
+        "caption": "\"HOÀNG GIA ANH 1984\"",
+        "caption_position": "top"
+      },
+      "voice_text": "Danh sách người ta hay kể chỉ có hai người Việt:",
+      "on_screen_text": "TIN ĐỒN \"HOÀNG GIA ANH 1984\"",
+      "visual_asset_prompt": "Centered vertical object shot in layered stage depth: a long warm shell-white rice-paper list scroll with simple dark-wood roller rods unrolls in mid-air in the midground against a calm dim deep-indigo and earth-brown atmospheric background; the scroll surface is completely blank speckled paper with zero writing, bearing only two plain solid round vermilion-red seal stamps pressed side by side in the upper-middle of the scroll (completely solid flat red discs with zero carved characters or markings), framed by a soft flat pagoda-tree-yellow highlight halo around the two seals; a few small Dong Ho spiral scroll clouds drift gently near the scroll ends in the foreground and background; no people. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm and low-detail for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K03.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, people, human figures, characters, faces, portraits, carved seal text, symbols inside stamps",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K03 (không người). Nhãn TIN ĐỒN (badge) theo kịch bản [F1]. Không vẽ chữ/tên trong ảnh. Gợi ý hình ảnh (kịch bản): Cuộn danh sách mở ra: hai ô tên phát sáng bằng hai con dấu son đỏ (không vẽ mặt người, không vẽ chữ — tên do Remotion thêm); rồi tay một nhà nghiên cứu lật tìm trong chồng sách, thư tịch cổ, kho lưu trữ — trang nào cũng trống, mép cuộn danh sách quăn lại, phai màu"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B02",
+      "start_frame": 176,
+      "duration_frames": 56,
+      "start_sec": 5.867,
+      "duration_sec": 1.867,
+      "template_type": "talking_point",
+      "template_props": {
+        "text": "Trần Hưng Đạo và Võ Nguyên Giáp",
+        "emphasis": [
+          "Trần Hưng Đạo",
+          "Võ Nguyên Giáp"
+        ],
+        "background": "asset"
+      },
+      "voice_text": "Trần Hưng Đạo và Võ Nguyên Giáp.",
+      "on_screen_text": "Trần Hưng Đạo và Võ Nguyên Giáp",
+      "visual_asset_prompt": "Centered vertical object shot in layered stage depth: a long warm shell-white rice-paper list scroll with simple dark-wood roller rods unrolls in mid-air in the midground against a calm dim deep-indigo and earth-brown atmospheric background; the scroll surface is completely blank speckled paper with zero writing, bearing only two plain solid round vermilion-red seal stamps pressed side by side in the upper-middle of the scroll (completely solid flat red discs with zero carved characters or markings), framed by a soft flat pagoda-tree-yellow highlight halo around the two seals; a few small Dong Ho spiral scroll clouds drift gently near the scroll ends in the foreground and background; no people. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm and low-detail for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K03.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, people, human figures, characters, faces, portraits, carved seal text, symbols inside stamps",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K03 (không người). Tên chỉ là chữ do Remotion vẽ, khớp 7 từ của giọng — KHÔNG dựng hình hai nhân vật (rules.md mục 1). Gợi ý hình ảnh (kịch bản): Cuộn danh sách mở ra: hai ô tên phát sáng bằng hai con dấu son đỏ (không vẽ mặt người, không vẽ chữ — tên do Remotion thêm); rồi tay một nhà nghiên cứu lật tìm trong chồng sách, thư tịch cổ, kho lưu trữ — trang nào cũng trống, mép cuộn danh sách quăn lại, phai màu"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B02",
+      "start_frame": 232,
+      "duration_frames": 84,
+      "start_sec": 7.733,
+      "duration_sec": 2.8,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "badge": "TIN ĐỒN",
+        "badge_tone": "legend"
+      },
+      "voice_text": "Mà tin đó cũng không có văn bản gốc nào xác nhận.",
+      "on_screen_text": "TIN ĐỒN",
+      "visual_asset_prompt": "Medium-wide layered shot inside a quiet old wooden archive room: in the foreground stands a low dark-brown wood table holding a tall stack of hand-stitched blank books and the long list scroll lying half-rolled beside them with its edges curling up and fading pale; in the midground, a chibi scholar researcher (black folded turban, long ink-black gauze robe with subtle earth-brown trim — a generic fictional figure) leans slightly forward, flipping quickly through an open stitched book whose pages are completely blank paper, his short thick eyebrows knit in puzzled doubt; in the background, tall dark-brown wooden bookcases hold simplified rows of blank scrolls and stitched volumes. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm for subtitles (plain wooden table front and lower robe folds); main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K04.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, steel-grey armor, dark-purple clothing",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K04 (có nhân vật hư cấu (nhà nghiên cứu): tham chiếu R3_cast_ep10 + R1/R2). Nhà nghiên cứu hư cấu lật sách trống. Không nêu tên trang/cơ quan lan truyền. Gợi ý hình ảnh (kịch bản): Cuộn danh sách mở ra: hai ô tên phát sáng bằng hai con dấu son đỏ (không vẽ mặt người, không vẽ chữ — tên do Remotion thêm); rồi tay một nhà nghiên cứu lật tìm trong chồng sách, thư tịch cổ, kho lưu trữ — trang nào cũng trống, mép cuộn danh sách quăn lại, phai màu"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B03",
+      "start_frame": 316,
+      "duration_frames": 52,
+      "start_sec": 10.533,
+      "duration_sec": 1.733,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Vậy ông giỏi thật đến đâu?",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Medium shot inside a wooden command tent at night lit by a small clay oil lamp, contrasting deep indigo-blue tent shadows in the background with a warm pagoda-tree-yellow light pool across the table: in the midground stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist — behind a low dark-brown wooden table in the foreground covered with a completely blank folk-print map of rivers and mountains; with one chubby four-finger hand he places the last of three plain, uncarved wooden command tokens in a neat row on the map beside the glowing oil lamp, with the three blank tokens and his hand clearly visible in the middle of the frame. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm for subtitles (simple wooden table front); main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K05.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, arrows on map, numbers on tokens",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K05 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Lời hứa của video. Gợi ý hình ảnh (kịch bản): Lý Thường Kiệt bước tới bàn bản đồ, đặt xuống ba thẻ bài gỗ trống (Remotion đánh số 1–2–3); cận bàn tay ông đặt thẻ cuối, bên cạnh một ngọn đèn dầu"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B03",
+      "start_frame": 368,
+      "duration_frames": 52,
+      "start_sec": 12.267,
+      "duration_sec": 1.733,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "3 CUỘC CHIẾN",
+        "caption_position": "top"
+      },
+      "voice_text": "Ba cuộc chiến sẽ trả lời.",
+      "on_screen_text": "3 CUỘC CHIẾN",
+      "visual_asset_prompt": "Medium shot inside a wooden command tent at night lit by a small clay oil lamp, contrasting deep indigo-blue tent shadows in the background with a warm pagoda-tree-yellow light pool across the table: in the midground stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist — behind a low dark-brown wooden table in the foreground covered with a completely blank folk-print map of rivers and mountains; with one chubby four-finger hand he places the last of three plain, uncarved wooden command tokens in a neat row on the map beside the glowing oil lamp, with the three blank tokens and his hand clearly visible in the middle of the frame. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm for subtitles (simple wooden table front); main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K05.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, arrows on map, numbers on tokens",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K05 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Ba thẻ bài trống — số 1–2–3 thay bằng caption (renderer không gắn số vào từng thẻ). Gợi ý hình ảnh (kịch bản): Lý Thường Kiệt bước tới bàn bản đồ, đặt xuống ba thẻ bài gỗ trống (Remotion đánh số 1–2–3); cận bàn tay ông đặt thẻ cuối, bên cạnh một ngọn đèn dầu"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Tin đồn top 10",
+      "script_ref": "B03",
+      "start_frame": 420,
+      "duration_frames": 52,
+      "start_sec": 14,
+      "duration_sec": 1.733,
+      "template_type": "talking_point",
+      "template_props": {
+        "text": "Hãy để ý\ntuổi của ông",
+        "emphasis": [
+          "tuổi"
+        ],
+        "background": "blur"
+      },
+      "voice_text": "Hãy để ý tuổi của ông.",
+      "on_screen_text": "Hãy để ý tuổi của ông",
+      "visual_asset_prompt": "Medium shot inside a wooden command tent at night lit by a small clay oil lamp, contrasting deep indigo-blue tent shadows in the background with a warm pagoda-tree-yellow light pool across the table: in the midground stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist — behind a low dark-brown wooden table in the foreground covered with a completely blank folk-print map of rivers and mountains; with one chubby four-finger hand he places the last of three plain, uncarved wooden command tokens in a neat row on the map beside the glowing oil lamp, with the three blank tokens and his hand clearly visible in the middle of the frame. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm for subtitles (simple wooden table front); main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K05.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, arrows on map, numbers on tokens",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K05 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Pattern interrupt bằng chữ, nhấn \"tuổi\" (mở vòng lặp L2). 6 từ khớp giọng. Gợi ý hình ảnh (kịch bản): Lý Thường Kiệt bước tới bàn bản đồ, đặt xuống ba thẻ bài gỗ trống (Remotion đánh số 1–2–3); cận bàn tay ông đặt thẻ cuối, bên cạnh một ngọn đèn dầu"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Cuộc 1: Chiêm Thành",
+      "script_ref": "B04",
+      "start_frame": 472,
+      "duration_frames": 59,
+      "start_sec": 15.733,
+      "duration_sec": 1.967,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "50 TUỔI",
+        "caption_position": "top"
+      },
+      "voice_text": "Cuộc thứ nhất: năm mươi tuổi,",
+      "on_screen_text": "50 TUỔI",
+      "visual_asset_prompt": "Dynamic medium-wide layered shot of a Dai Viet war fleet of wooden oared warships sailing south along a leaf-green hilly coastline over rows of deep-indigo Dong Ho curling folk-print waves: on the foreground bow of the leading ship stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist — pointing forward with calm determination; on the midground deck and trailing warships, Ly dynasty Dai Viet soldiers wearing ivory-white headbands over topknots, short earth-brown tunics with dark-green trim and leg wraps, carrying spears and round woven rattan shields beneath plain ivory-white banners with dark-green borders and zero writing, row steadily forward; background shows simplified leaf-green coastal hills and warm shell-white daytime sky with small spiral scroll clouds. The top 22% of the frame is open calm sky with minimal small spiral clouds (space for a caption); keep the band at 65–75% of the frame height calm (repetitive deep-indigo wave rows) for subtitles; the general stays in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K06.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, steel-grey armor, dark-purple clothing",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "whip",
+      "notes": "Ảnh K06 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F2] 1069 − 1019 = 50. Vào chương cuộc 1. Gợi ý hình ảnh (kịch bản): Đoàn thuyền chiến quân Lý (khăn trắng ngà) vượt sóng xanh chàm về phương Nam, Lý Thường Kiệt (50 tuổi) đứng mũi thuyền đầu; **bản đồ SGK** (`battle_map`): mũi tên **đỏ** dọc duyên hải xuống phía nam, ba vùng đất mới sáng lên (nhãn Remotion: Địa Lý, Ma Linh, Bố Chính; \"Sơ đồ minh họa, không theo tỉ lệ\"); vua Chiêm (bảng màu riêng) cúi đầu, cờ hạ — không bạo lực"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Cuộc 1: Chiêm Thành",
+      "script_ref": "B04",
+      "start_frame": 531,
+      "duration_frames": 55,
+      "start_sec": 17.7,
+      "duration_sec": 1.833,
+      "template_type": "battle_map",
+      "template_props": {
+        "legend_ta": "Quân Lý",
+        "legend_dich": "Quân Chiêm",
+        "legend_pos": "tr",
+        "note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "places": [
+          {
+            "text": "Thăng Long",
+            "at": [
+              0.27,
+              0.15
+            ],
+            "from": 0
+          },
+          {
+            "text": "Chiêm Thành",
+            "at": [
+              0.66,
+              0.6
+            ],
+            "from": 30
+          }
+        ],
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.3,
+                0.17
+              ],
+              [
+                0.5,
+                0.22
+              ],
+              [
+                0.64,
+                0.34
+              ],
+              [
+                0.73,
+                0.48
+              ],
+              [
+                0.69,
+                0.58
+              ]
+            ],
+            "from": 4,
+            "dur": 34
+          }
+        ],
+        "marks": [
+          {
+            "kind": "clash",
+            "at": [
+              0.66,
+              0.6
+            ],
+            "from": 38
+          }
+        ]
+      },
+      "voice_text": "ông làm tiên phong đánh Chiêm Thành.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Flat top-down bird's-eye view cartographic map in Vietnamese Dong Ho textbook folk-print style of a long coastline: the coastline runs diagonally from the upper center down to the lower right, with land of simplified leaf-green hills, winding blue rivers and flat rice fields on the left and a deep-indigo sea filled with rows of tiny curling folk-print ripples on the right; a small walled citadel sits inland near the upper left (around 25% across, 14% down); a narrow strip of coastal land in the middle (between 34% and 52% down) contains three small empty plain patches of land arranged in a diagonal row; a walled citadel with terracotta brick towers sits near the coast lower down (around 66% across, 60% down); the bottom 30% of the frame is quiet sea and land with no important features; absolutely no arrows, no text, no labels, no symbols, no people, no ships. Keep the top-right corner (above 12% down) plain calm sea for a legend box. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/M01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, arrows, compass rose, legend box, scale bar, place names, grid lines, people, human figures, characters, ships, boats, dotted paths, dashed lines, route lines, map pins, markers, 3D terrain, perspective tilt",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh M01 (bản đồ nền battle_map (không mũi tên, không chữ) — vẽ xong đo lại tọa độ trên ảnh rồi khớp arrows/marks/places (skill 05)). [F3] Bản đồ SGK (rules.md mục 2): mũi tên đỏ đường biển xuống phía nam; dấu giao tranh ở Chiêm Thành khi đọc \"Chiêm Thành\". Tọa độ là KẾ HOẠCH — đo lại trên ảnh M01. Gợi ý hình ảnh (kịch bản): Đoàn thuyền chiến quân Lý (khăn trắng ngà) vượt sóng xanh chàm về phương Nam, Lý Thường Kiệt (50 tuổi) đứng mũi thuyền đầu; **bản đồ SGK** (`battle_map`): mũi tên **đỏ** dọc duyên hải xuống phía nam, ba vùng đất mới sáng lên (nhãn Remotion: Địa Lý, Ma Linh, Bố Chính; \"Sơ đồ minh họa, không theo tỉ lệ\"); vua Chiêm (bảng màu riêng) cúi đầu, cờ hạ — không bạo lực"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Cuộc 1: Chiêm Thành",
+      "script_ref": "B04",
+      "start_frame": 586,
+      "duration_frames": 40,
+      "start_sec": 19.533,
+      "duration_sec": 1.333,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Bắt được cả vua Chiêm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Medium layered stage shot outside a Champa citadel gate with stepped warm earth-brown brick towers in the background: on the left midground, a Champa king in a tall tiered pagoda-tree-yellow crown and a saffron-orange robe with a deep-teal sash (same chibi face template, no exaggerated ethnic features) bows his head respectfully in surrender and lowers his plain saffron-and-teal banner toward the ground while his Champa attendants in saffron-orange and deep-teal tunics lower their round shields; facing him on the right midground stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist — calm and upright, backed by Ly dynasty Dai Viet soldiers wearing ivory-white headbands over topknots, short earth-brown tunics with dark-green trim and leg wraps, holding upright spears, round rattan shields and plain ivory-white banners with dark-green borders and zero writing; no weapons raised, nobody hurt, a peaceful surrender scene over a simple earth-brown foreground path. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm (flat ground path) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K07.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, blood, wounds, chains, kneeling in humiliation, beard, moustache, extra fingers, distorted faces, caricature, exaggerated ethnic features, steel-grey armor, dark-purple clothing",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K07 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2 (vua Chiêm — bảng màu riêng)). [F3] Vua Chiêm cúi đầu, hạ cờ — không bạo lực, không nêu tên Chế Củ. Gợi ý hình ảnh (kịch bản): Đoàn thuyền chiến quân Lý (khăn trắng ngà) vượt sóng xanh chàm về phương Nam, Lý Thường Kiệt (50 tuổi) đứng mũi thuyền đầu; **bản đồ SGK** (`battle_map`): mũi tên **đỏ** dọc duyên hải xuống phía nam, ba vùng đất mới sáng lên (nhãn Remotion: Địa Lý, Ma Linh, Bố Chính; \"Sơ đồ minh họa, không theo tỉ lệ\"); vua Chiêm (bảng màu riêng) cúi đầu, cờ hạ — không bạo lực"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Cuộc 1: Chiêm Thành",
+      "script_ref": "B04",
+      "start_frame": 626,
+      "duration_frames": 37,
+      "start_sec": 20.867,
+      "duration_sec": 1.233,
+      "template_type": "battle_map",
+      "template_props": {
+        "legend_ta": "Quân Lý",
+        "legend_dich": "Quân Chiêm",
+        "legend_pos": "tr",
+        "note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "places": [
+          {
+            "text": "Thăng Long",
+            "at": [
+              0.27,
+              0.15
+            ],
+            "from": 0
+          },
+          {
+            "text": "Chiêm Thành",
+            "at": [
+              0.66,
+              0.6
+            ],
+            "from": 0
+          },
+          {
+            "text": "Bố Chính",
+            "at": [
+              0.4,
+              0.34
+            ],
+            "from": 12
+          },
+          {
+            "text": "Địa Lý",
+            "at": [
+              0.47,
+              0.42
+            ],
+            "from": 16
+          },
+          {
+            "text": "Ma Linh",
+            "at": [
+              0.54,
+              0.5
+            ],
+            "from": 20
+          }
+        ],
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.3,
+                0.17
+              ],
+              [
+                0.5,
+                0.22
+              ],
+              [
+                0.64,
+                0.34
+              ],
+              [
+                0.73,
+                0.48
+              ],
+              [
+                0.69,
+                0.58
+              ]
+            ],
+            "from": 0,
+            "dur": 1
+          }
+        ]
+      },
+      "voice_text": "mở thêm ba châu.",
+      "on_screen_text": "Bố Chính · Địa Lý · Ma Linh",
+      "visual_asset_prompt": "Flat top-down bird's-eye view cartographic map in Vietnamese Dong Ho textbook folk-print style of a long coastline: the coastline runs diagonally from the upper center down to the lower right, with land of simplified leaf-green hills, winding blue rivers and flat rice fields on the left and a deep-indigo sea filled with rows of tiny curling folk-print ripples on the right; a small walled citadel sits inland near the upper left (around 25% across, 14% down); a narrow strip of coastal land in the middle (between 34% and 52% down) contains three small empty plain patches of land arranged in a diagonal row; a walled citadel with terracotta brick towers sits near the coast lower down (around 66% across, 60% down); the bottom 30% of the frame is quiet sea and land with no important features; absolutely no arrows, no text, no labels, no symbols, no people, no ships. Keep the top-right corner (above 12% down) plain calm sea for a legend box. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/M01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, arrows, compass rose, legend box, scale bar, place names, grid lines, people, human figures, characters, ships, boats, dotted paths, dashed lines, route lines, map pins, markers, 3D terrain, perspective tilt",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh M01 (bản đồ nền battle_map (không mũi tên, không chữ) — vẽ xong đo lại tọa độ trên ảnh rồi khớp arrows/marks/places (skill 05)). [F3] Ba châu Bố Chính, Địa Lý, Ma Linh hiện lần lượt khi đọc \"ba châu\" (nhãn bản đồ, không đọc tên). Gợi ý hình ảnh (kịch bản): Đoàn thuyền chiến quân Lý (khăn trắng ngà) vượt sóng xanh chàm về phương Nam, Lý Thường Kiệt (50 tuổi) đứng mũi thuyền đầu; **bản đồ SGK** (`battle_map`): mũi tên **đỏ** dọc duyên hải xuống phía nam, ba vùng đất mới sáng lên (nhãn Remotion: Địa Lý, Ma Linh, Bố Chính; \"Sơ đồ minh họa, không theo tỉ lệ\"); vua Chiêm (bảng màu riêng) cúi đầu, cờ hạ — không bạo lực"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B05",
+      "start_frame": 663,
+      "duration_frames": 52,
+      "start_sec": 22.1,
+      "duration_sec": 1.733,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Cuộc thứ hai: nhà Tống",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide layered riverside staging scene across a mountain border river: in the background rise rugged leaf-green and earth-brown border mountains under a warm shell-white sky; across the midground riverbank, Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), beneath plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features), stack tall mounds of earth-brown grain sacks, hammer wooden boats along the shore and drill in neat rows; in the left foreground stands a confident Song general in steel-grey lamellar armor with a long dark-purple cape and a steel-grey helmet with two flared ear-guard flaps (same chibi face template, no exaggerated ethnic features), pointing boldly forward across the deep-indigo river. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm (repetitive deep-indigo river ripples) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K08.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K08 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F4] Không dùng câu \"ngồi yên đợi giặc…\". Gợi ý hình ảnh (kịch bản): Bên kia biên giới: quân Tống mũ trụ che tai xám thép chất bao lương thành núi, đóng thuyền, luyện quân; tướng Tống áo choàng tím than chỉ tay về phương Nam"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B05",
+      "start_frame": 715,
+      "duration_frames": 45,
+      "start_sec": 23.833,
+      "duration_sec": 1.5,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "gom quân sát biên giới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide layered riverside staging scene across a mountain border river: in the background rise rugged leaf-green and earth-brown border mountains under a warm shell-white sky; across the midground riverbank, Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), beneath plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features), stack tall mounds of earth-brown grain sacks, hammer wooden boats along the shore and drill in neat rows; in the left foreground stands a confident Song general in steel-grey lamellar armor with a long dark-purple cape and a steel-grey helmet with two flared ear-guard flaps (same chibi face template, no exaggerated ethnic features), pointing boldly forward across the deep-indigo river. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm (repetitive deep-indigo river ripples) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K08.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K08 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F4] Gợi ý hình ảnh (kịch bản): Bên kia biên giới: quân Tống mũ trụ che tai xám thép chất bao lương thành núi, đóng thuyền, luyện quân; tướng Tống áo choàng tím than chỉ tay về phương Nam"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B06",
+      "start_frame": 760,
+      "duration_frames": 34,
+      "start_sec": 25.333,
+      "duration_sec": 1.133,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Ông không chờ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Dramatic low-angle hero shot: in the upper-middle foreground stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape billowing cleanly in the wind and a scabbard at his waist — drawing his sword and pointing it forward and upward with fierce, calm determination; in the midground behind him, Ly dynasty Dai Viet soldiers wearing ivory-white headbands over topknots, short earth-brown tunics with dark-green trim and leg wraps, carrying spears and round rattan shields beneath plain ivory-white banners with dark-green borders and zero writing, march out and board wooden warships; background shows deep-indigo river waves and simplified leaf-green hills. Keep the band at 65–75% of the frame height visually calm (lower cape edge and quiet riverbank/water) for subtitles; main subject in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K09.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, steel-grey armor, dark-purple clothing",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K09 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Dứt, ngắn — cú cắt nhấn. Gợi ý hình ảnh (kịch bản): Lý Thường Kiệt (56 tuổi) rút kiếm chỉ về phương Bắc; **bản đồ SGK**: mũi tên **đỏ** thủy–bộ vượt biên lên ba thành (nhãn Khâm Châu, Liêm Châu, Ung Châu); kho lương Tống đổ sập, bao gạo vương vãi, khói bốc (không người bị thương); quân Lý xuống thuyền quay về"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B06",
+      "start_frame": 794,
+      "duration_frames": 69,
+      "start_sec": 26.467,
+      "duration_sec": 2.3,
+      "template_type": "battle_map",
+      "template_props": {
+        "legend_ta": "Quân Lý",
+        "legend_dich": "Quân Tống",
+        "legend_pos": "tl",
+        "note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "title": "56 TUỔI",
+        "places": [
+          {
+            "text": "Nhà Tống",
+            "at": [
+              0.6,
+              0.12
+            ],
+            "from": 0
+          },
+          {
+            "text": "Đại Việt",
+            "at": [
+              0.24,
+              0.5
+            ],
+            "from": 0
+          },
+          {
+            "text": "Ung Châu",
+            "at": [
+              0.36,
+              0.2
+            ],
+            "from": 30
+          },
+          {
+            "text": "Khâm Châu",
+            "at": [
+              0.55,
+              0.36
+            ],
+            "from": 36
+          },
+          {
+            "text": "Liêm Châu",
+            "at": [
+              0.74,
+              0.27
+            ],
+            "from": 42
+          }
+        ],
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.4,
+                0.78
+              ],
+              [
+                0.33,
+                0.6
+              ],
+              [
+                0.3,
+                0.42
+              ],
+              [
+                0.35,
+                0.25
+              ]
+            ],
+            "from": 30,
+            "dur": 30
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.46,
+                0.77
+              ],
+              [
+                0.66,
+                0.64
+              ],
+              [
+                0.76,
+                0.5
+              ],
+              [
+                0.6,
+                0.39
+              ]
+            ],
+            "from": 36,
+            "dur": 30
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.5,
+                0.77
+              ],
+              [
+                0.74,
+                0.63
+              ],
+              [
+                0.84,
+                0.45
+              ],
+              [
+                0.76,
+                0.31
+              ]
+            ],
+            "from": 42,
+            "dur": 26
+          }
+        ]
+      },
+      "voice_text": "Năm mươi sáu tuổi, ông đánh sang trước,",
+      "on_screen_text": "56 TUỔI",
+      "visual_asset_prompt": "Flat top-down bird's-eye view cartographic map in Vietnamese Dong Ho textbook folk-print style: the upper half is mountainous leaf-green and earth-brown land containing three small walled cities — one inland near the upper left (around 36% across, 18% down) and two near a coastline on the upper right (around 56% across, 33% down and 75% across, 27% down); a deep-indigo gulf sea filled with rows of tiny curling folk-print ripples fills the right side below them; a band of border mountains crosses the middle (around 42% down); a blue river winds horizontally across the land at about 58% down with a long earthen embankment along its lower (south) bank; a small walled capital citadel sits near the bottom left (around 40% across, 80% down); absolutely no arrows, no text, no labels, no symbols, no people, no ships. Keep the top-left corner (above 12% down) plain calm terrain for a legend box. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/M02.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, arrows, compass rose, legend box, scale bar, place names, grid lines, people, human figures, characters, ships, boats, dotted paths, dashed lines, route lines, map pins, markers, 3D terrain, perspective tilt",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 30,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Ảnh M02 (bản đồ nền battle_map (không mũi tên, không chữ) — vẽ xong đo lại tọa độ trên ảnh rồi khớp arrows/marks/places (skill 05)). [F2, F5] 1075 − 1019 = 56. Mũi tên đỏ thủy–bộ lên Ung Châu (bộ), Khâm Châu, Liêm Châu (thủy) khi đọc \"đánh sang trước\". Không nêu số quân/thương vong. Tọa độ KẾ HOẠCH — đo lại trên ảnh M02. Gợi ý hình ảnh (kịch bản): Lý Thường Kiệt (56 tuổi) rút kiếm chỉ về phương Bắc; **bản đồ SGK**: mũi tên **đỏ** thủy–bộ vượt biên lên ba thành (nhãn Khâm Châu, Liêm Châu, Ung Châu); kho lương Tống đổ sập, bao gạo vương vãi, khói bốc (không người bị thương); quân Lý xuống thuyền quay về"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B06",
+      "start_frame": 863,
+      "duration_frames": 49,
+      "start_sec": 28.767,
+      "duration_sec": 1.633,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "phá kho lương trên đất Tống.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Medium-wide layered shot of a Song army grain depot just raided at dusk under a warm vermilion-and-indigo sky: in the midground stand earth-brown wooden granary sheds with collapsed timber roofs and broken plank walls, surrounded by torn rice sacks and spilled shell-white rice scattered across the ground, thin grey smoke curling upward into small Dong Ho spiral clouds, and two plain ivory-white banners with dark-green borders planted upright beside the ruins; simplified dark hills fill the background; nobody hurt, no people, no bodies. Keep the band at 65–75% of the frame height visually calm (quiet earthen ground and scattered grains) for subtitles; main subject in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K10.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, people, human figures, characters, blood, bodies, corpses, burning people",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K10 (không người). [F5] Kho lương đổ sập — không người bị thương. Gợi ý hình ảnh (kịch bản): Lý Thường Kiệt (56 tuổi) rút kiếm chỉ về phương Bắc; **bản đồ SGK**: mũi tên **đỏ** thủy–bộ vượt biên lên ba thành (nhãn Khâm Châu, Liêm Châu, Ung Châu); kho lương Tống đổ sập, bao gạo vương vãi, khói bốc (không người bị thương); quân Lý xuống thuyền quay về"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B07",
+      "start_frame": 912,
+      "duration_frames": 35,
+      "start_sec": 30.4,
+      "duration_sec": 1.167,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Một năm sau,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "High-angle panoramic shot looking down into a narrow mountain pass framed by layered leaf-green and earth-brown cliffs: winding diagonally from upper midground to lower foreground, a huge Song army pours through in long dense columns — Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), under fluttering plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features) — followed closely by columns of Song civilian porters in plain muted-grey tunics carrying bamboo shoulder poles, woven baskets and pushing wooden supply carts. Keep the top 22% of the frame calm and uncluttered (open warm sky above mountain ridges for a caption); keep the band at 65–75% of the frame height visually calm (simple trail surface and simplified marching silhouettes) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K11.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K11 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Gợi ý hình ảnh (kịch bản): Đại quân Tống giáp xám thép tràn qua đèo núi; **bản đồ SGK**: mũi tên **xanh** từ phía bắc đâm xuống, dừng trước vạch phòng tuyến dọc sông Như Nguyệt; toàn cảnh sông: bờ nam lũy đất, cọc tre, quân khăn trắng đứng sau lũy"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B07",
+      "start_frame": 947,
+      "duration_frames": 66,
+      "start_sec": 31.567,
+      "duration_sec": 2.2,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "10 VẠN QUÂN TỐNG",
+        "caption_position": "top"
+      },
+      "voice_text": "mười vạn quân Tống kéo sang báo thù.",
+      "on_screen_text": "10 VẠN QUÂN TỐNG",
+      "visual_asset_prompt": "High-angle panoramic shot looking down into a narrow mountain pass framed by layered leaf-green and earth-brown cliffs: winding diagonally from upper midground to lower foreground, a huge Song army pours through in long dense columns — Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), under fluttering plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features) — followed closely by columns of Song civilian porters in plain muted-grey tunics carrying bamboo shoulder poles, woven baskets and pushing wooden supply carts. Keep the top 22% of the frame calm and uncluttered (open warm sky above mountain ridges for a caption); keep the band at 65–75% of the frame height visually calm (simple trail surface and simplified marching silhouettes) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K11.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K11 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F6] 10 vạn = quân chiến đấu; không nói 30 vạn. Gợi ý hình ảnh (kịch bản): Đại quân Tống giáp xám thép tràn qua đèo núi; **bản đồ SGK**: mũi tên **xanh** từ phía bắc đâm xuống, dừng trước vạch phòng tuyến dọc sông Như Nguyệt; toàn cảnh sông: bờ nam lũy đất, cọc tre, quân khăn trắng đứng sau lũy"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B07",
+      "start_frame": 1013,
+      "duration_frames": 54,
+      "start_sec": 33.767,
+      "duration_sec": 1.8,
+      "template_type": "battle_map",
+      "template_props": {
+        "legend_ta": "Quân Lý",
+        "legend_dich": "Quân Tống",
+        "legend_pos": "tl",
+        "note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "places": [
+          {
+            "text": "Nhà Tống",
+            "at": [
+              0.6,
+              0.12
+            ],
+            "from": 0
+          },
+          {
+            "text": "Đại Việt",
+            "at": [
+              0.24,
+              0.5
+            ],
+            "from": 0
+          },
+          {
+            "text": "Sông Như Nguyệt",
+            "at": [
+              0.17,
+              0.6
+            ],
+            "from": 26
+          }
+        ],
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.36,
+                0.22
+              ],
+              [
+                0.4,
+                0.36
+              ],
+              [
+                0.45,
+                0.47
+              ],
+              [
+                0.47,
+                0.54
+              ]
+            ],
+            "from": 0,
+            "dur": 22
+          },
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.6,
+                0.34
+              ],
+              [
+                0.58,
+                0.45
+              ],
+              [
+                0.55,
+                0.54
+              ]
+            ],
+            "from": 4,
+            "dur": 20
+          }
+        ],
+        "marks": [
+          {
+            "kind": "block",
+            "at": [
+              0.44,
+              0.628
+            ],
+            "angle": 0,
+            "from": 12
+          },
+          {
+            "kind": "block",
+            "at": [
+              0.58,
+              0.628
+            ],
+            "angle": 0,
+            "from": 16
+          }
+        ]
+      },
+      "voice_text": "Ông chặn giặc ở sông Như Nguyệt.",
+      "on_screen_text": "Sông Như Nguyệt (sông Cầu)",
+      "visual_asset_prompt": "Flat top-down bird's-eye view cartographic map in Vietnamese Dong Ho textbook folk-print style: the upper half is mountainous leaf-green and earth-brown land containing three small walled cities — one inland near the upper left (around 36% across, 18% down) and two near a coastline on the upper right (around 56% across, 33% down and 75% across, 27% down); a deep-indigo gulf sea filled with rows of tiny curling folk-print ripples fills the right side below them; a band of border mountains crosses the middle (around 42% down); a blue river winds horizontally across the land at about 58% down with a long earthen embankment along its lower (south) bank; a small walled capital citadel sits near the bottom left (around 40% across, 80% down); absolutely no arrows, no text, no labels, no symbols, no people, no ships. Keep the top-left corner (above 12% down) plain calm terrain for a legend box. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/M02.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, arrows, compass rose, legend box, scale bar, place names, grid lines, people, human figures, characters, ships, boats, dotted paths, dashed lines, route lines, map pins, markers, 3D terrain, perspective tilt",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh M02 (bản đồ nền battle_map (không mũi tên, không chữ) — vẽ xong đo lại tọa độ trên ảnh rồi khớp arrows/marks/places (skill 05)). [F7] Mũi tên xanh từ phía bắc dừng trước vạch chặn đỏ dọc sông; nhãn \"Sông Như Nguyệt (sông Cầu)\" thay chữ \"SÔNG NHƯ NGUYỆT = SÔNG CẦU\" của B08 trong kịch bản (hiện đúng lúc đọc tên sông). Tọa độ KẾ HOẠCH. Gợi ý hình ảnh (kịch bản): Đại quân Tống giáp xám thép tràn qua đèo núi; **bản đồ SGK**: mũi tên **xanh** từ phía bắc đâm xuống, dừng trước vạch phòng tuyến dọc sông Như Nguyệt; toàn cảnh sông: bờ nam lũy đất, cọc tre, quân khăn trắng đứng sau lũy"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B08",
+      "start_frame": 1067,
+      "duration_frames": 36,
+      "start_sec": 35.567,
+      "duration_sec": 1.2,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Giặc vượt sông mấy lần",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide layered river battle scene: in the foreground along the bottom edge sits the top of a south-bank earth-brown rampart bristling with sharpened bamboo stakes; across the midground deep-indigo river, Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), with plain steel-grey banners and zero writing (same chibi face template, no exaggerated ethnic features), on bamboo rafts and a wooden pontoon bridge are driven back by a dense arc of arrows flying cleanly through the upper air from the south bank (arrows only in the sky, nobody hit, no blood); one bamboo raft tips over, the pontoon bridge snaps in the middle, and Song soldiers swim back toward the far north bank in the background with wide-eyed surprised faces. Keep the band at 65–75% of the frame height visually calm (rows of deep-indigo curling river ripples) for subtitles; main action in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K12.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, blood, wounds, arrows stuck in bodies, corpses, dead bodies, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K12 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F7] Không máu. Gợi ý hình ảnh (kịch bản): Quân Tống trên bè, cầu phao giữa sông bị mưa tên từ bờ nam đẩy lùi, bè lật, cầu phao gãy, lính Tống bơi về (không máu); rồi trại Tống bờ bắc: lính co ro bên nồi cháo loãng, vài người nằm ốm trong lều"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B08",
+      "start_frame": 1103,
+      "duration_frames": 34,
+      "start_sec": 36.767,
+      "duration_sec": 1.133,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "đều bị đánh bật.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide layered river battle scene: in the foreground along the bottom edge sits the top of a south-bank earth-brown rampart bristling with sharpened bamboo stakes; across the midground deep-indigo river, Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), with plain steel-grey banners and zero writing (same chibi face template, no exaggerated ethnic features), on bamboo rafts and a wooden pontoon bridge are driven back by a dense arc of arrows flying cleanly through the upper air from the south bank (arrows only in the sky, nobody hit, no blood); one bamboo raft tips over, the pontoon bridge snaps in the middle, and Song soldiers swim back toward the far north bank in the background with wide-eyed surprised faces. Keep the band at 65–75% of the frame height visually calm (rows of deep-indigo curling river ripples) for subtitles; main action in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K12.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, blood, wounds, arrows stuck in bodies, corpses, dead bodies, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Ảnh K12 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Cú cắt nhấn ở \"đều bị đánh bật\" (giống ep08). Gợi ý hình ảnh (kịch bản): Quân Tống trên bè, cầu phao giữa sông bị mưa tên từ bờ nam đẩy lùi, bè lật, cầu phao gãy, lính Tống bơi về (không máu); rồi trại Tống bờ bắc: lính co ro bên nồi cháo loãng, vài người nằm ốm trong lều"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B08",
+      "start_frame": 1137,
+      "duration_frames": 79,
+      "start_sec": 37.9,
+      "duration_sec": 2.633,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Kẹt lại bờ bắc, quân Tống đói và bệnh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide gloomy camp scene on the north bank of a river at dusk under a deep-indigo sky: across the midground camp ground, Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), beneath limp plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features), huddle shivering around large iron pots of thin watery gruel; inside open-front tents beside them, a few soldiers lie resting under blankets with small cartoon dark clouds floating over their heads, while many neighboring tents stand conspicuously empty and dark, and the steel-grey banners droop on their wooden poles; simplified river mist and dark hills in the background; no bodies, no blood. Keep the top 22% of the frame calm and uncluttered (open deep-indigo dusk sky for a caption); keep the band at 65–75% of the frame height visually calm (flat earthen camp ground) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K13.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, bodies, corpses, blood, skulls, dead soldiers, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K13 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F9] Gợi ý hình ảnh (kịch bản): Quân Tống trên bè, cầu phao giữa sông bị mưa tên từ bờ nam đẩy lùi, bè lật, cầu phao gãy, lính Tống bơi về (không máu); rồi trại Tống bờ bắc: lính co ro bên nồi cháo loãng, vài người nằm ốm trong lều"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B09",
+      "start_frame": 1216,
+      "duration_frames": 50,
+      "start_sec": 40.533,
+      "duration_sec": 1.667,
+      "template_type": "talking_point",
+      "template_props": {
+        "text": "Sử nhà Tống\ntự chép",
+        "emphasis": [
+          "Sử nhà Tống"
+        ],
+        "background": "asset"
+      },
+      "voice_text": "Sử nhà Tống tự chép:",
+      "on_screen_text": "Sử nhà Tống tự chép",
+      "visual_asset_prompt": "Tight high-angle close-up on a dark earth-brown wooden desk lit by a small pagoda-tree-yellow clay oil lamp at the upper corner inside a dim deep-indigo room: centered in the midground lies an old hand-stitched paper chronicle book bound with dark thread and opened flat, its warm shell-white pages carrying only faint abstract grey ink brush smudges with zero legible characters; entering cleanly from the side, a cartoon historian's simple chubby four-finger hand in a dark-purple sleeve rests one fingertip on a blank line of the page. Subject centered with simple, low-detail dark desk surroundings (a large text overlay will sit cleanly across the middle of the frame). Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K14.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, readable text, calligraphy, faces, people, heads, portraits, full bodies, extra fingers",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K14 (chỉ có bàn tay). [F11] 5 từ khớp giọng; nền cuốn sử đóng chỉ (không chữ đọc được). Gợi ý hình ảnh (kịch bản): Cuốn sử nhà Tống đóng chỉ mở ra dưới đèn, ngón tay một sử quan áo tím than dừng ở một dòng (chữ do Remotion thêm nếu cần); cắt sang trại Tống vắng dần, nhiều lều trống, cờ xám thép rủ xuống"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B09",
+      "start_frame": 1266,
+      "duration_frames": 58,
+      "start_sec": 42.2,
+      "duration_sec": 1.933,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "badge": "SỬ TỐNG CHÉP",
+        "badge_tone": "fact"
+      },
+      "voice_text": "binh lính và dân phu sang đánh,",
+      "on_screen_text": "SỬ TỐNG CHÉP",
+      "visual_asset_prompt": "High-angle panoramic shot looking down into a narrow mountain pass framed by layered leaf-green and earth-brown cliffs: winding diagonally from upper midground to lower foreground, a huge Song army pours through in long dense columns — Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), under fluttering plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features) — followed closely by columns of Song civilian porters in plain muted-grey tunics carrying bamboo shoulder poles, woven baskets and pushing wooden supply carts. Keep the top 22% of the frame calm and uncluttered (open warm sky above mountain ridges for a caption); keep the band at 65–75% of the frame height visually calm (simple trail surface and simplified marching silhouettes) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K11.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K11 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F9] Dùng lại K11 (có dân phu gánh lương). Gợi ý hình ảnh (kịch bản): Cuốn sử nhà Tống đóng chỉ mở ra dưới đèn, ngón tay một sử quan áo tím than dừng ở một dòng (chữ do Remotion thêm nếu cần); cắt sang trại Tống vắng dần, nhiều lều trống, cờ xám thép rủ xuống"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B09",
+      "start_frame": 1324,
+      "duration_frames": 36,
+      "start_sec": 44.133,
+      "duration_sec": 1.2,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "badge": "SỬ TỐNG CHÉP",
+        "badge_tone": "fact",
+        "caption": "\"CHẾT QUÁ NỬA\"",
+        "caption_position": "top"
+      },
+      "voice_text": "chết quá nửa.",
+      "on_screen_text": "SỬ TỐNG: \"CHẾT QUÁ NỬA\"",
+      "visual_asset_prompt": "Wide gloomy camp scene on the north bank of a river at dusk under a deep-indigo sky: across the midground camp ground, Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), beneath limp plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features), huddle shivering around large iron pots of thin watery gruel; inside open-front tents beside them, a few soldiers lie resting under blankets with small cartoon dark clouds floating over their heads, while many neighboring tents stand conspicuously empty and dark, and the steel-grey banners droop on their wooden poles; simplified river mist and dark hills in the background; no bodies, no blood. Keep the top 22% of the frame calm and uncluttered (open deep-indigo dusk sky for a caption); keep the band at 65–75% of the frame height visually calm (flat earthen camp ground) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K13.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, bodies, corpses, blood, skulls, dead soldiers, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K13 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F9, F11] ⚠ cụm \"chết quá nửa\" chưa có trong phần ✅ của B11 (đã nêu ở G2). Không hình xác người, không máu — trại vắng, cờ rủ. Gợi ý hình ảnh (kịch bản): Cuốn sử nhà Tống đóng chỉ mở ra dưới đèn, ngón tay một sử quan áo tím than dừng ở một dòng (chữ do Remotion thêm nếu cần); cắt sang trại Tống vắng dần, nhiều lều trống, cờ xám thép rủ xuống"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B10",
+      "start_frame": 1360,
+      "duration_frames": 37,
+      "start_sec": 45.333,
+      "duration_sec": 1.233,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Đang thắng thế,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Wide layered panorama of the Nhu Nguyet river defense line: on the near south bank in the foreground and lower midground stretches a sturdy earth-brown rampart lined with sharpened bamboo stakes, where Ly dynasty Dai Viet soldiers wearing ivory-white headbands over topknots, short earth-brown tunics with dark-green trim and leg wraps, holding spears, round rattan shields and plain ivory-white banners with dark-green borders and zero writing stand alert behind the embankment, while Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist — stands calmly atop the rampart gazing across the wide deep-indigo river; on the distant far north bank in the background lies a crowded Song army camp with drooping steel-grey banners under a calm sky. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm (flat earth rampart wall) for subtitles; main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K15.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K15 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Gợi ý hình ảnh (kịch bản): Sứ giả quân Lý chèo thuyền nhỏ sang bờ bắc trao thư nghị hòa; tướng Tống (tím than) đọc thư, thở phào; quân Tống lục tục rút về phía bắc, Lý Thường Kiệt đứng trên lũy nhìn theo, điềm tĩnh"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B10",
+      "start_frame": 1397,
+      "duration_frames": 48,
+      "start_sec": 46.567,
+      "duration_sec": 1.6,
+      "template_type": "talking_point",
+      "template_props": {
+        "text": "Ông lại mở lời\ngiảng hòa",
+        "emphasis": [
+          "giảng hòa"
+        ],
+        "background": "asset"
+      },
+      "voice_text": "ông lại mở lời giảng hòa,",
+      "on_screen_text": "Ông lại mở lời giảng hòa",
+      "visual_asset_prompt": "Medium two-shot at the north bank edge of a calm deep-indigo river: on the left midground, a small wooden boat glides up to the riverbank carrying a Dai Viet envoy (a generic civil official in a deep-indigo official robe and a black official hat with horizontal wings) handing a blank rolled paper scroll tied with a plain vermilion-red ribbon to a Song general on the right midground (wearing steel-grey lamellar armor, a long dark-purple cape and a steel-grey helmet with two flared ear-guard flaps, same chibi face template, no exaggerated ethnic features) who stands at the water's edge holding the letter and letting out a big relieved sigh with lifted eyebrows and a tiny cartoon puff of breath; simplified river mist and low hills form a calm background. Subject centered with simple, low-detail river water surroundings (a large text overlay will sit cleanly across the middle of the frame). Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K16.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K16 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F9] Bước ngoặt — chữ lớn khớp 6 từ của giọng (thay chữ \"ĐANG THẮNG, MỞ LỜI GIẢNG HÒA\" của kịch bản để hiện đúng từng từ). Không nêu tên sứ giả. Gợi ý hình ảnh (kịch bản): Sứ giả quân Lý chèo thuyền nhỏ sang bờ bắc trao thư nghị hòa; tướng Tống (tím than) đọc thư, thở phào; quân Tống lục tục rút về phía bắc, Lý Thường Kiệt đứng trên lũy nhìn theo, điềm tĩnh"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Cuộc 2: nhà Tống",
+      "script_ref": "B10",
+      "start_frame": 1445,
+      "duration_frames": 77,
+      "start_sec": 48.167,
+      "duration_sec": 2.567,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "cho giặc rút về, để chiến tranh sớm kết thúc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Three-quarter rear layered view from the south bank earthen rampart in soft warm evening light: in the left foreground stands Ly Thuong Kiet seen from behind and slightly to the side — a dignified calm Dai Viet general wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape stirring gently in the wind and a sword at his waist — calmly watching; across the midground deep-indigo river and winding into the far background hills, long columns of Song invader soldiers in steel-grey lamellar armor with dark-purple trim and steel-grey helmets with two flared ear-guard flaps (Northern Song style), carrying furled plain steel-grey banners with zero writing (same chibi face template, no exaggerated ethnic features), retreat northward with heads lowered. Keep the band at 65–75% of the frame height visually calm (simple earthen rampart wall and water ripples) for subtitles; main subject in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K17.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, caricature, exaggerated ethnic features",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K17 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F9] Đóng L4. Gợi ý hình ảnh (kịch bản): Sứ giả quân Lý chèo thuyền nhỏ sang bờ bắc trao thư nghị hòa; tướng Tống (tím than) đọc thư, thở phào; quân Tống lục tục rút về phía bắc, Lý Thường Kiệt đứng trên lũy nhìn theo, điềm tĩnh"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Cuộc 3: ngoài 80 tuổi",
+      "script_ref": "B11",
+      "start_frame": 1522,
+      "duration_frames": 61,
+      "start_sec": 50.733,
+      "duration_sec": 2.033,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Còn cuộc thứ ba? Khi ấy,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Medium shot inside a wooden command tent at night lit by a small clay oil lamp, contrasting deep indigo-blue tent shadows in the background with a warm pagoda-tree-yellow light pool across the table: in the midground stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist — behind a low dark-brown wooden table in the foreground covered with a completely blank folk-print map of rivers and mountains; with one chubby four-finger hand he places the last of three plain, uncarved wooden command tokens in a neat row on the map beside the glowing oil lamp, with the three blank tokens and his hand clearly visible in the middle of the frame. Keep the top 22% of the frame calm and uncluttered (space for a caption); keep the band at 65–75% of the frame height visually calm for subtitles (simple wooden table front); main subject in the middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K05.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, arrows on map, numbers on tokens",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Ảnh K05 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). Thẻ bài thứ ba (dùng lại K05). Vào chương cuộc 3; giữ nguyên khoảng ngừng của giọng. Gợi ý hình ảnh (kịch bản): Thẻ bài thứ ba trên bàn bản đồ được lật lên; cắt sang Lý Thường Kiệt già: vẫn mũ trụ lục sẫm, giáp viền vàng hòe, mặt nhẵn có nếp nhăn, lông mày bạc, đứng thẳng lưng bên ngựa chiến"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Cuộc 3: ngoài 80 tuổi",
+      "script_ref": "B11",
+      "start_frame": 1583,
+      "duration_frames": 47,
+      "start_sec": 52.767,
+      "duration_sec": 1.567,
+      "template_type": "broll_fullscreen",
+      "template_props": {
+        "caption": "NGOÀI 80 TUỔI",
+        "caption_position": "top"
+      },
+      "voice_text": "ông đã ngoài tám mươi tuổi.",
+      "on_screen_text": "NGOÀI 80 TUỔI",
+      "visual_asset_prompt": "Heroic medium-wide layered shot before a mountain pass stone-and-timber gate: centered in the midground, Ly Thuong Kiet — now over eighty years old, wearing the same pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist, with a clean-shaven face (no beard, no moustache) marked by a few simple ink wrinkle lines and white calligraphy-brush eyebrows, his back perfectly straight, gaze steady and resolute — sits upright on a sturdy earth-brown war horse at the head of Ly dynasty Dai Viet soldiers wearing ivory-white headbands over topknots, short earth-brown tunics with dark-green trim and leg wraps, carrying spears, round rattan shields and fluttering plain ivory-white banners with dark-green borders and zero writing; background shows leaf-green mountain ridges and small spiral scroll clouds under a clear warm sky. Keep the top 22% of the frame calm and uncluttered (open sky for a caption); the general's face sits at about 35–45% of the frame height; keep the band at 65–75% of the frame height visually calm (lower horse body and quiet earth-brown trail) for subtitles. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K18.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, steel-grey armor, dark-purple clothing",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Ảnh K18 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2 (Lý Thường Kiệt ngoài 80)). [F2, F10] Hé lộ Lý Thường Kiệt già đúng lúc đọc \"ông đã ngoài tám mươi\" (đóng L2, L3). Gợi ý hình ảnh (kịch bản): Thẻ bài thứ ba trên bàn bản đồ được lật lên; cắt sang Lý Thường Kiệt già: vẫn mũ trụ lục sẫm, giáp viền vàng hòe, mặt nhẵn có nếp nhăn, lông mày bạc, đứng thẳng lưng bên ngựa chiến"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Cuộc 3: ngoài 80 tuổi",
+      "script_ref": "B12",
+      "start_frame": 1630,
+      "duration_frames": 76,
+      "start_sec": 54.333,
+      "duration_sec": 2.533,
+      "template_type": "battle_map",
+      "template_props": {
+        "legend_ta": "Quân Lý",
+        "legend_dich": "Quân Chiêm",
+        "legend_pos": "tr",
+        "note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "places": [
+          {
+            "text": "Thăng Long",
+            "at": [
+              0.27,
+              0.15
+            ],
+            "from": 0
+          },
+          {
+            "text": "Chiêm Thành",
+            "at": [
+              0.66,
+              0.6
+            ],
+            "from": 0
+          },
+          {
+            "text": "Bố Chính",
+            "at": [
+              0.34,
+              0.34
+            ],
+            "from": 0
+          },
+          {
+            "text": "Địa Lý",
+            "at": [
+              0.41,
+              0.42
+            ],
+            "from": 0
+          },
+          {
+            "text": "Ma Linh",
+            "at": [
+              0.47,
+              0.5
+            ],
+            "from": 0
+          }
+        ],
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.66,
+                0.58
+              ],
+              [
+                0.6,
+                0.5
+              ],
+              [
+                0.52,
+                0.43
+              ],
+              [
+                0.45,
+                0.37
+              ]
+            ],
+            "from": 12,
+            "dur": 30
+          }
+        ],
+        "marks": [
+          {
+            "kind": "clash",
+            "at": [
+              0.47,
+              0.42
+            ],
+            "from": 42
+          }
+        ]
+      },
+      "voice_text": "Quân Chiêm đánh lấy lại ba châu năm xưa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Flat top-down bird's-eye view cartographic map in Vietnamese Dong Ho textbook folk-print style of a long coastline: the coastline runs diagonally from the upper center down to the lower right, with land of simplified leaf-green hills, winding blue rivers and flat rice fields on the left and a deep-indigo sea filled with rows of tiny curling folk-print ripples on the right; a small walled citadel sits inland near the upper left (around 25% across, 14% down); a narrow strip of coastal land in the middle (between 34% and 52% down) contains three small empty plain patches of land arranged in a diagonal row; a walled citadel with terracotta brick towers sits near the coast lower down (around 66% across, 60% down); the bottom 30% of the frame is quiet sea and land with no important features; absolutely no arrows, no text, no labels, no symbols, no people, no ships. Keep the top-right corner (above 12% down) plain calm sea for a legend box. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/M01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, arrows, compass rose, legend box, scale bar, place names, grid lines, people, human figures, characters, ships, boats, dotted paths, dashed lines, route lines, map pins, markers, 3D terrain, perspective tilt",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh M01 (bản đồ nền battle_map (không mũi tên, không chữ) — vẽ xong đo lại tọa độ trên ảnh rồi khớp arrows/marks/places (skill 05)). [F10] Mũi tên xanh từ phía nam đánh vào ba châu. Không nêu năm, không nhắc Lý Giác / Chế Ma Na. Tọa độ KẾ HOẠCH. Gợi ý hình ảnh (kịch bản): **Bản đồ SGK**: ba vùng đất của B04 bị mũi tên **xanh** từ phía nam đánh vào, rồi mũi tên **đỏ** đẩy lùi, ba vùng sáng lại; Lý Thường Kiệt già cưỡi ngựa dẫn quân khăn trắng tiến qua cửa ải; cờ quân Chiêm hạ xuống"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Cuộc 3: ngoài 80 tuổi",
+      "script_ref": "B12",
+      "start_frame": 1706,
+      "duration_frames": 38,
+      "start_sec": 56.867,
+      "duration_sec": 1.267,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Ông lại cầm quân,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Heroic medium-wide layered shot before a mountain pass stone-and-timber gate: centered in the midground, Ly Thuong Kiet — now over eighty years old, wearing the same pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist, with a clean-shaven face (no beard, no moustache) marked by a few simple ink wrinkle lines and white calligraphy-brush eyebrows, his back perfectly straight, gaze steady and resolute — sits upright on a sturdy earth-brown war horse at the head of Ly dynasty Dai Viet soldiers wearing ivory-white headbands over topknots, short earth-brown tunics with dark-green trim and leg wraps, carrying spears, round rattan shields and fluttering plain ivory-white banners with dark-green borders and zero writing; background shows leaf-green mountain ridges and small spiral scroll clouds under a clear warm sky. Keep the top 22% of the frame calm and uncluttered (open sky for a caption); the general's face sits at about 35–45% of the frame height; keep the band at 65–75% of the frame height visually calm (lower horse body and quiet earth-brown trail) for subtitles. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K18.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces, steel-grey armor, dark-purple clothing",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K18 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2 (Lý Thường Kiệt ngoài 80)). [F10] Dùng lại K18, lia lên. Gợi ý hình ảnh (kịch bản): **Bản đồ SGK**: ba vùng đất của B04 bị mũi tên **xanh** từ phía nam đánh vào, rồi mũi tên **đỏ** đẩy lùi, ba vùng sáng lại; Lý Thường Kiệt già cưỡi ngựa dẫn quân khăn trắng tiến qua cửa ải; cờ quân Chiêm hạ xuống"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Cuộc 3: ngoài 80 tuổi",
+      "script_ref": "B12",
+      "start_frame": 1744,
+      "duration_frames": 44,
+      "start_sec": 58.133,
+      "duration_sec": 1.467,
+      "template_type": "battle_map",
+      "template_props": {
+        "legend_ta": "Quân Lý",
+        "legend_dich": "Quân Chiêm",
+        "legend_pos": "tr",
+        "note": "Sơ đồ minh họa, không theo tỉ lệ",
+        "title": "ĐỦ 3 CHÂU",
+        "places": [
+          {
+            "text": "Thăng Long",
+            "at": [
+              0.27,
+              0.15
+            ],
+            "from": 0
+          },
+          {
+            "text": "Chiêm Thành",
+            "at": [
+              0.66,
+              0.6
+            ],
+            "from": 0
+          },
+          {
+            "text": "Bố Chính",
+            "at": [
+              0.34,
+              0.34
+            ],
+            "from": 0
+          },
+          {
+            "text": "Địa Lý",
+            "at": [
+              0.41,
+              0.42
+            ],
+            "from": 0
+          },
+          {
+            "text": "Ma Linh",
+            "at": [
+              0.47,
+              0.5
+            ],
+            "from": 0
+          }
+        ],
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.66,
+                0.58
+              ],
+              [
+                0.6,
+                0.5
+              ],
+              [
+                0.52,
+                0.43
+              ],
+              [
+                0.45,
+                0.37
+              ]
+            ],
+            "from": 0,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.3,
+                0.18
+              ],
+              [
+                0.4,
+                0.3
+              ],
+              [
+                0.5,
+                0.42
+              ],
+              [
+                0.6,
+                0.53
+              ]
+            ],
+            "from": 2,
+            "dur": 26
+          }
+        ]
+      },
+      "voice_text": "giành về đủ cả ba.",
+      "on_screen_text": "ĐỦ 3 CHÂU",
+      "visual_asset_prompt": "Flat top-down bird's-eye view cartographic map in Vietnamese Dong Ho textbook folk-print style of a long coastline: the coastline runs diagonally from the upper center down to the lower right, with land of simplified leaf-green hills, winding blue rivers and flat rice fields on the left and a deep-indigo sea filled with rows of tiny curling folk-print ripples on the right; a small walled citadel sits inland near the upper left (around 25% across, 14% down); a narrow strip of coastal land in the middle (between 34% and 52% down) contains three small empty plain patches of land arranged in a diagonal row; a walled citadel with terracotta brick towers sits near the coast lower down (around 66% across, 60% down); the bottom 30% of the frame is quiet sea and land with no important features; absolutely no arrows, no text, no labels, no symbols, no people, no ships. Keep the top-right corner (above 12% down) plain calm sea for a legend box. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/M01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, arrows, compass rose, legend box, scale bar, place names, grid lines, people, human figures, characters, ships, boats, dotted paths, dashed lines, route lines, map pins, markers, 3D terrain, perspective tilt",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh M01 (bản đồ nền battle_map (không mũi tên, không chữ) — vẽ xong đo lại tọa độ trên ảnh rồi khớp arrows/marks/places (skill 05)). [F10] Mũi tên đỏ đẩy lùi về phía nam. Tọa độ KẾ HOẠCH. Gợi ý hình ảnh (kịch bản): **Bản đồ SGK**: ba vùng đất của B04 bị mũi tên **xanh** từ phía nam đánh vào, rồi mũi tên **đỏ** đẩy lùi, ba vùng sáng lại; Lý Thường Kiệt già cưỡi ngựa dẫn quân khăn trắng tiến qua cửa ải; cờ quân Chiêm hạ xuống"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Cuộc 3: ngoài 80 tuổi",
+      "script_ref": "B13",
+      "start_frame": 1788,
+      "duration_frames": 64,
+      "start_sec": 59.6,
+      "duration_sec": 2.133,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Một năm sau, ông qua đời.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Quiet, solemn still life at night inside a dim deep-indigo command tent: resting neatly on the dark earth-brown wooden map table in the midground is a pointed dark leaf-green helmet with a short vermilion plume beside a sheathed sword and a small clay oil lamp that has just gone out, a single delicate wisp of pale-grey smoke curling upward into a small Dong Ho spiral scroll; deep-indigo shadows fill the calm tent interior background; strictly no people. Keep the band at 65–75% of the frame height visually calm (simple dark wooden table edge) for subtitles; main subject in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K19.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, people, human figures, characters, faces, corpses, blood",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "gong_low",
+        "offset_frames": 4,
+        "gain_db": -14
+      },
+      "transition_in": "crossfade",
+      "notes": "Ảnh K19 (không người). [F2, F10] Lặng — mũ trụ, kiếm, đèn vừa tắt (không hình người chết). Gợi ý hình ảnh (kịch bản): Khung tĩnh: mũ trụ lục sẫm tua đỏ son và thanh kiếm đặt trên bàn bản đồ cạnh ngọn đèn dầu vừa tắt, làn khói mảnh bay lên"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Lời đáp",
+      "script_ref": "B14",
+      "start_frame": 1852,
+      "duration_frames": 60,
+      "start_sec": 61.733,
+      "duration_sec": 2,
+      "template_type": "talking_point",
+      "template_props": {
+        "text": "Bảng TOP 10 ấy không có tên ông",
+        "emphasis": [
+          "không có tên ông"
+        ],
+        "background": "asset"
+      },
+      "voice_text": "Bảng top mười ấy không có tên ông.",
+      "on_screen_text": "Bảng TOP 10 ấy không có tên ông",
+      "visual_asset_prompt": "Medium-wide layered stage shot inside a dim evening hall with a long warm shell-white rice-paper wall in the midground and simple dark-brown wood floor planks in the foreground: hung across the middle of the wall (between 25% and 55% of the frame height) are ten identical small rectangular dark-wood portrait plaques arranged in two neat horizontal rows of five; each plaque holds only a flat, featureless dark-brown silhouette of a generic helmeted general's head and shoulders — no faces, no facial features, nobody identifiable — and several plaques glow softly with flat pagoda-tree-yellow halos as if lighting up in sequence; in the lower right foreground, outside the rows of plaques, stands Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sheathed sword at his waist, arms crossed, one calligraphy-brush eyebrow raised, calm and quietly confident, his head positioned around 55–60% of the frame height. The top 22% of the frame is plain calm paper wall (space for a title); keep the general's face out of the band at 65–75% of the frame height (lower earth-brown cape and quiet floor only for subtitles). Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K01.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, recognizable faces, real historical portraits, facial features inside the plaques, beard, moustache, extra fingers, distorted faces, speech bubbles",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K01 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F1] Nối vòng về B01 — nền là bức tường 10 khung của hook; 8 từ khớp giọng. Gợi ý hình ảnh (kịch bản): Quay lại bức tường 10 khung bóng đen của B01 — cuộn giấy phai dần, tan vào nền; thay vào đó hai chồng sử sách hai bên (một bìa nâu đất của Đại Việt, một bìa xám thép của nhà Tống) cùng mở ra; Lý Thường Kiệt đứng giữa, bình thản — hết đột ngột, không CTA"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Lời đáp",
+      "script_ref": "B14",
+      "start_frame": 1912,
+      "duration_frames": 55,
+      "start_sec": 63.733,
+      "duration_sec": 1.833,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "Nhưng sử sách của cả kẻ thù",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Symmetrical medium layered stage shot against a warm shell-white paper background: flanking the left and right edges of the midground stand two tall stacks of old hand-stitched history books — the left stack bound in earth-brown covers, the right stack bound in steel-grey covers — with the top book of each stack lying open and blank pages gently lifting (completely blank paper with zero legible characters); standing centered between the two stacks in the upper-middle of the frame is Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist — facing the viewer with quiet dignity and calm composure. Keep the band at 65–75% of the frame height visually calm (lower book stack edges and clean paper floor) for subtitles; main subject in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K20.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K20 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F11] Gợi ý hình ảnh (kịch bản): Quay lại bức tường 10 khung bóng đen của B01 — cuộn giấy phai dần, tan vào nền; thay vào đó hai chồng sử sách hai bên (một bìa nâu đất của Đại Việt, một bìa xám thép của nhà Tống) cùng mở ra; Lý Thường Kiệt đứng giữa, bình thản — hết đột ngột, không CTA"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Lời đáp",
+      "script_ref": "B14",
+      "start_frame": 1967,
+      "duration_frames": 52,
+      "start_sec": 65.567,
+      "duration_sec": 1.733,
+      "template_type": "broll_fullscreen",
+      "template_props": {},
+      "voice_text": "vẫn phải chép về ông.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Symmetrical medium layered stage shot against a warm shell-white paper background: flanking the left and right edges of the midground stand two tall stacks of old hand-stitched history books — the left stack bound in earth-brown covers, the right stack bound in steel-grey covers — with the top book of each stack lying open and blank pages gently lifting (completely blank paper with zero legible characters); standing centered between the two stacks in the upper-middle of the frame is Ly Thuong Kiet — a dignified calm Dai Viet general in his fifties with a clean-shaven face (no beard, no moustache), wearing a pointed dark leaf-green helmet with a short vermilion plume, dark leaf-green lamellar armor with pagoda-tree-yellow trim, an earth-brown cape and a sword at his waist — facing the viewer with quiet dignity and calm composure. Keep the band at 65–75% of the frame height visually calm (lower book stack edges and clean paper floor) for subtitles; main subject in the upper-middle of the frame. Style: flat 2D vector cartoon inspired by Vietnamese Dong Ho woodblock folk prints, thick uneven dark-brown ink brush outlines, flat matte colors with exactly one cel-shade layer, limited palette of vermilion red, pagoda-tree yellow, deep indigo blue, leaf green and earth brown on warm shell-white paper with fine speckled paper grain, water drawn as simple rows of small curling folk-print ripples, clouds as small spiral scrolls, layered stage-like composition with clear foreground, midground and background, full-bleed edge to edge, no gradients, vertical 9:16. Characters: chibi character 2.5 heads tall, vertical egg-shaped head like a grain of rice with a slightly narrower rounded top, matte warm tan skin with no shine, two small vertical black oval eyes with a tiny white highlight, short thick tapered calligraphy-brush eyebrows, two soft vermilion blush marks on the cheeks, small simple mouth, no nose, ears hidden, bell-shaped body, short rounded tube arms with simple chubby four-finger hands, short rounded legs. No text, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "nano_banana_2",
+        "file": "assets/broll/K20.png",
+        "status": "todo",
+        "negative_prompt": "photorealistic, 3D render, white round ball head, stick-figure limbs, realistic human face, anime style, gradients, soft airbrush shading, glossy highlight on the head, shiny skin, nose, Japanese ukiyo-e great wave, inner border, picture frame, text, letters, writing, watermark, logo, sun rays, sunburst, radiating stripes, labels, numbers, legible Chinese characters, beard, moustache, extra fingers, distorted faces",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ảnh K20 (có nhân vật: tham chiếu R3_cast_ep10 + R1/R2). [F11] Hết đột ngột, không CTA (DNA). Đứng hình 0,6 s sau lời cuối. Gợi ý hình ảnh (kịch bản): Quay lại bức tường 10 khung bóng đen của B01 — cuộn giấy phai dần, tan vào nền; thay vào đó hai chồng sử sách hai bên (một bìa nâu đất của Đại Việt, một bìa xám thép của nhà Tống) cùng mở ra; Lý Thường Kiệt đứng giữa, bình thản — hết đột ngột, không CTA"
+    }
+  ]
+}

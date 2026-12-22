@@ -1,0 +1,2600 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep25_meo_diep_vien_cia",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1929,
+    "total_frames": 1929,
+    "total_duration_sec": 64.3,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-12",
+    "notes": "Claude dựng 2026-12-12 (skill 04): 33 cảnh anim_scene, 1929 khung = 64,3 s, không có thẻ kết (video quay vòng về khung 0), timing measured: audio_sync trên giọng ElevenLabs Tony Hoang eleven_v4, 10 khối, --tempo 1.04 --level -18; khối B05 chèn thêm 0,75 s lặng sau \"Thả ra.\" (lặng đủ 1,0 s trước \"Và…\"). Máy nghe lại (Whisper large-v3) đúng lời; chưa có tai người nghe. Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): cụm gây tò mò \"CIA dạy mèo làm gián điệp.\" từ khung 0, hết khung 60 = 2,0 s; chữ \"mèo\" lọt tai ở khung 39 = 1,3 s; năm 1964 đọc xong ở khung 120 = 4,0 s và có trên bìa học bạ từ khung 0. Hình 0–3 s: S001 con mèo đeo tai nghe ngồi nghiêm, dấu TUYỆT MẬT đóng lên bìa HỌC BẠ CIA · 1964, mèo giật tai → S002 trang HỌC VIÊN: MÈO, mèo nheo mắt nhìn ống kính → S003 mèo liếm chân; chỉ phụ đề, chữ trên học bạ là một phần của hình. Khoảnh khắc mạnh nhất: S016–S017 (trang học bạ lật sang BÀI THI THỰC TẾ → cửa lồng mở, mèo đi khuất, chóp đuôi nấn ná; nhạc tắt từ chữ \"Thả\", lặng 1 s, \"Và…\" trên chiếc lồng trống). Hình cần vẽ sau G3: 11 nền 3D + 9 tờ tách lớp = 20 hình, 24 lớp (03_cast_prompts.md), bằng Codex, không dùng Gemini. Khác gợi ý hình của kịch bản (đều theo hai lượt ChatGPT xem thử): (1) bỏ màn hình theo dõi chấm đỏ ở B05/B09 vì không nguồn nào nói CIA theo dõi mèo bằng màn hình — B05 giữ chiếc lồng trống, B09 là dấu chân con mèo tí hon lệch khỏi vạch trên trang học bạ; (2) B06 không có góc phố trống và tiếng còi xe (gợi báo trước tai nạn), vào thẳng ba người thì thầm dưới nhãn TIN ĐỒN; (3) B09 không có cảnh đuổi lá ở góc phố (dễ nhớ thành chi tiết thật của buổi thử); (4) B03 bỏ cảnh mèo lắc mình sau mổ, thêm nhãn THEO CIA; (5) B07 cảnh mèo phơi nắng nằm trong khung giấy THEO CIA; (6) B08 thêm mèo tí hon đi \"một quãng ngắn\" trên trang học bạ, chữ đánh máy rút còn \"Đi một quãng ngắn:\" + dấu xanh ĐÁNG NỂ trước dấu đỏ KHÔNG THỰC TẾ, dòng nguồn ghi \"dịch ý\"; S026 mèo đi ngang tiền cảnh khi học bạ gập để không ai tưởng mèo mất tích; (7) bìa ghi HỌC BẠ CIA · 1964, S003 hiện dòng NĂM HỌC: 1964 thay cho dấu thứ hai; (8) S006 thêm chữ phấn VÍ DỤ cạnh hình ghế đá. ChatGPT xem thử 2 lượt: lượt 1 dừng 8 · xem hết 7 · gửi 7; lượt 2 dừng 8 · xem hết 7 · gửi 6; các sửa sau lượt 2 chưa chấm lại. Không theo: vẽ tắc-xi trong bong bóng lời đồn (kịch bản G2: không vẽ xe); bỏ số 1964 khỏi bìa (chủ kênh duyệt G2 với số 1964 trên bìa). Cảnh báo validate giữ lại có lý do: cảnh dưới 1 s là cắt nhanh theo câu ngắn (\"Họ nghĩ:\", \"Có lời đồn:\", \"Lúc thử,\"); anim_scene lặp là phong cách kênh; không outro vì video quay vòng. Đồ họa bằng mã làm ở bước dựng (AnimSigns/AnimExtras): quyển học bạ hocba (bìa, trang, dải điểm, ô nhận xét, dấu, dấu chân trên vạch, gập), mũi tên sơ đồ pointers, chữ phấn, gạch chéo nhãn, khung giấy doc_frame; vị trí lớp là dự kiến, đo lại trên ảnh thật. Nhạc và tiếng động làm sau G3."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Học viên đặc biệt",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 30,
+      "start_sec": 0,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "hocba": {
+          "mode": "cover",
+          "at": [
+            0.5,
+            0.57
+          ],
+          "w": 0.74,
+          "z": 8,
+          "title": "HỌC BẠ CIA",
+          "year": "1964",
+          "stamps": [
+            [
+              "TUYỆT MẬT",
+              3
+            ]
+          ],
+          "tilt": 12
+        },
+        "layers": [
+          {
+            "file": "assets/cast/meo_ngoi_nghiem.png",
+            "at": [
+              0.5,
+              0.665
+            ],
+            "h": 0.34,
+            "exit": "none",
+            "exit_at": 4
+          },
+          {
+            "file": "assets/cast/meo_giat_tai.png",
+            "at": [
+              0.5,
+              0.665
+            ],
+            "h": 0.34,
+            "enter": "none",
+            "enter_at": 4,
+            "exit": "none",
+            "exit_at": 18
+          },
+          {
+            "file": "assets/cast/meo_ngoi_nghiem.png",
+            "at": [
+              0.5,
+              0.665
+            ],
+            "h": 0.34,
+            "enter": "none",
+            "enter_at": 18
+          },
+          {
+            "file": "assets/cast/tay_dong_dau.png",
+            "at": [
+              0.6,
+              0.83
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "shadow": false,
+            "z": 12,
+            "path": [
+              [
+                0,
+                0.65,
+                0.22
+              ],
+              [
+                3,
+                0.65,
+                0.5
+              ],
+              [
+                10,
+                0.65,
+                0.5
+              ],
+              [
+                22,
+                0.74,
+                0.03
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 3,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "CIA dạy",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW frontal view, camera at the height of a small cat, into a cozy secret training room of a 1960s American government office, plain and unmarked: in the CENTER stands ONE small empty wooden school stool with a round seat (seat top at about 62% of the frame height, centered at 50% of the width), clearly empty, ready for a sitting cat to be added later. Behind it a wall of olive-green metal filing cabinets with closed drawers and small round locks, a brass desk lamp glowing on top of a cabinet, and at the upper right a window with venetian blinds throwing warm striped light across the wall. The floor in the lower 30% of the frame is plain polished wooden floorboards, completely empty (a big book will be added later at the bottom center). Warm amber light with deep teal shadows, mysterious but cute, like a spy cartoon. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_phong_hoc_mat.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 2,
+        "gain_db": 0
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Khung 0: con mèo đeo tai nghe điệp viên ngồi nghiêm trên ghế học trò; dưới chân ghế là quyển học bạ to, bìa ghi HỌC BẠ CIA · 1964. Khung 3 bàn tay mặc vest đóng \"cộp\" dấu đỏ TUYỆT MẬT lên bìa, con mèo giật dựng tai. Tắt tiếng vẫn thấy lạ [F1]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Học viên đặc biệt",
+      "script_ref": "B01",
+      "start_frame": 30,
+      "duration_frames": 40,
+      "start_sec": 1,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.42
+        ],
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.29
+          ],
+          "w": 0.8,
+          "field": [
+            "HỌC VIÊN",
+            "MÈO"
+          ],
+          "enter_at": 0,
+          "field_at": 2,
+          "photo": {
+            "file": "assets/cast/meo_nheo_mat.png",
+            "at": 4
+          }
+        },
+        "layers": [
+          {
+            "file": "assets/cast/meo_nheo_mat.png",
+            "at": [
+              0.5,
+              0.95
+            ],
+            "h": 0.52,
+            "bob": "none"
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 2,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "mèo làm gián điệp.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW frontal view, camera at the height of a small cat, into a cozy secret training room of a 1960s American government office, plain and unmarked: in the CENTER stands ONE small empty wooden school stool with a round seat (seat top at about 62% of the frame height, centered at 50% of the width), clearly empty, ready for a sitting cat to be added later. Behind it a wall of olive-green metal filing cabinets with closed drawers and small round locks, a brass desk lamp glowing on top of a cabinet, and at the upper right a window with venetian blinds throwing warm striped light across the wall. The floor in the lower 30% of the frame is plain polished wooden floorboards, completely empty (a big book will be added later at the bottom center). Warm amber light with deep teal shadows, mysterious but cute, like a spy cartoon. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_phong_hoc_mat.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "paper_flip",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P01 cận · Học bạ mở ra ở nửa trên: dòng HỌC VIÊN: MÈO hiện đúng chữ \"mèo\", ảnh thẻ con mèo ghim góc trang; bên dưới, con mèo cận cảnh nheo mắt nhìn thẳng ống kính. Hết cụm gây tò mò ở khung 60 = 2,0 s [F1]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Học viên đặc biệt",
+      "script_ref": "B01",
+      "start_frame": 70,
+      "duration_frames": 57,
+      "start_sec": 2.333,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.62
+        ],
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.29
+          ],
+          "w": 0.72,
+          "field": [
+            "HỌC VIÊN",
+            "MÈO"
+          ],
+          "field_at": -99,
+          "photo": {
+            "file": "assets/cast/meo_nheo_mat.png",
+            "at": -99
+          },
+          "rows": [
+            [
+              "NĂM HỌC",
+              "1964",
+              22
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/meo_liem_chan.png",
+            "at": [
+              0.5,
+              0.665
+            ],
+            "h": 0.34
+          }
+        ]
+      },
+      "voice_text": "Chuyện thật, năm một chín sáu tư.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW frontal view, camera at the height of a small cat, into a cozy secret training room of a 1960s American government office, plain and unmarked: in the CENTER stands ONE small empty wooden school stool with a round seat (seat top at about 62% of the frame height, centered at 50% of the width), clearly empty, ready for a sitting cat to be added later. Behind it a wall of olive-green metal filing cabinets with closed drawers and small round locks, a brass desk lamp glowing on top of a cabinet, and at the upper right a window with venetian blinds throwing warm striped light across the wall. The floor in the lower 30% of the frame is plain polished wooden floorboards, completely empty (a big book will be added later at the bottom center). Warm amber light with deep teal shadows, mysterious but cute, like a spy cartoon. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_phong_hoc_mat.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 22,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P01 · \"Chuyện thật\": dòng NĂM HỌC: 1964 hiện trên trang học bạ đúng lúc đọc năm (không đóng thêm dấu); con mèo ngồi trên ghế liếm chân, chẳng thèm nhìn [F1]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Vì sao là mèo",
+      "script_ref": "B02",
+      "start_frame": 127,
+      "duration_frames": 31,
+      "start_sec": 4.233,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Thời Chiến tranh Lạnh,",
+      "on_screen_text": "CHIẾN TRANH LẠNH",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Front view of a big dark-green CHALKBOARD in a briefing room of a 1960s American government office, plain and unmarked, the board filling the frame from 10% to 72% of the frame height, with a wooden frame and a chalk tray holding chalk pieces and a felt eraser. On the LEFT half of the board: a simple white CHALK line drawing of a park bench seen from the side with TWO very simple stick-figure people sitting close together on it, their heads leaning toward each other as if whispering, and one big chalk question mark above them. The RIGHT half of the board is empty dark green with faint eraser smudges (more chalk drawings will be added later). Below the board, the edge of a wooden table with a closed plain folder and a coffee mug. Cold blue-grey daylight from the left, one warm lamp, tense secret-meeting mood. The chalk drawing is simple, clean and childlike, made only of white lines. Keep the important content inside the central 80% of the width. The ONLY figures are simple white chalk line drawings on the board; no real people, no real animals, no text, no letters, no numbers, no flags, no emblems, no insignia, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bang_phan.png",
+        "status": "todo",
+        "negative_prompt": "real people, real animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, weapons",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_cold",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P02 toàn · Phòng họp những năm 1960, ánh sáng xanh lạnh; trên bảng phấn đã vẽ sẵn ghế đá với hai người que thì thầm và dấu hỏi [F1]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Vì sao là mèo",
+      "script_ref": "B02",
+      "start_frame": 158,
+      "duration_frames": 65,
+      "start_sec": 5.267,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.3,
+          0.45
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/cia_nghe_ngong.png",
+            "at": [
+              0.74,
+              0.94
+            ],
+            "h": 0.46,
+            "enter": "right",
+            "enter_at": 0
+          }
+        ]
+      },
+      "voice_text": "tình báo Mỹ muốn nghe lén những cuộc gặp ngoài trời",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Front view of a big dark-green CHALKBOARD in a briefing room of a 1960s American government office, plain and unmarked, the board filling the frame from 10% to 72% of the frame height, with a wooden frame and a chalk tray holding chalk pieces and a felt eraser. On the LEFT half of the board: a simple white CHALK line drawing of a park bench seen from the side with TWO very simple stick-figure people sitting close together on it, their heads leaning toward each other as if whispering, and one big chalk question mark above them. The RIGHT half of the board is empty dark green with faint eraser smudges (more chalk drawings will be added later). Below the board, the edge of a wooden table with a closed plain folder and a coffee mug. Cold blue-grey daylight from the left, one warm lamp, tense secret-meeting mood. The chalk drawing is simple, clean and childlike, made only of white lines. Keep the important content inside the central 80% of the width. The ONLY figures are simple white chalk line drawings on the board; no real people, no real animals, no text, no letters, no numbers, no flags, no emblems, no insignia, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bang_phan.png",
+        "status": "todo",
+        "negative_prompt": "real people, real animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, weapons",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P02 · Nhân viên tình báo (vest xanh than, không phù hiệu) bước vào, khum tay sau tai, nghiêng người về phía hình vẽ hai người: muốn nghe lén [F1+]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Vì sao là mèo",
+      "script_ref": "B02",
+      "start_frame": 223,
+      "duration_frames": 77,
+      "start_sec": 7.433,
+      "duration_sec": 2.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.75,
+        "bg_focus": [
+          0.27,
+          0.42
+        ],
+        "labels": [
+          {
+            "text": "VÍ DỤ",
+            "style": "chalk",
+            "path": [
+              [
+                0,
+                0.573,
+                0.294
+              ]
+            ],
+            "w": 0.16,
+            "write_from": 30,
+            "write_dur": 10
+          }
+        ]
+      },
+      "voice_text": "với người Liên Xô, như trên ghế đá công viên.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Front view of a big dark-green CHALKBOARD in a briefing room of a 1960s American government office, plain and unmarked, the board filling the frame from 10% to 72% of the frame height, with a wooden frame and a chalk tray holding chalk pieces and a felt eraser. On the LEFT half of the board: a simple white CHALK line drawing of a park bench seen from the side with TWO very simple stick-figure people sitting close together on it, their heads leaning toward each other as if whispering, and one big chalk question mark above them. The RIGHT half of the board is empty dark green with faint eraser smudges (more chalk drawings will be added later). Below the board, the edge of a wooden table with a closed plain folder and a coffee mug. Cold blue-grey daylight from the left, one warm lamp, tense secret-meeting mood. The chalk drawing is simple, clean and childlike, made only of white lines. Keep the important content inside the central 80% of the width. The ONLY figures are simple white chalk line drawings on the board; no real people, no real animals, no text, no letters, no numbers, no flags, no emblems, no insignia, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bang_phan.png",
+        "status": "todo",
+        "negative_prompt": "real people, real animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, weapons",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": {
+        "name": "chalk_write",
+        "offset_frames": 30,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P02 cận hình vẽ phấn · Hai người que ngồi sát nhau trên ghế đá, đầu chụm vào nhau, dấu hỏi to phía trên; chữ phấn VÍ DỤ tự viết ra đúng chữ \"như\" — ghế đá là ví dụ CIA nêu, không phải nơi thử; không cờ, không phù hiệu [F1+]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Vì sao là mèo",
+      "script_ref": "B02",
+      "start_frame": 300,
+      "duration_frames": 28,
+      "start_sec": 10,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.62,
+          0.5
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/cia_suy_nghi.png",
+            "at": [
+              0.7,
+              0.95
+            ],
+            "h": 0.5,
+            "enter": "pop",
+            "enter_at": 0
+          }
+        ]
+      },
+      "voice_text": "Họ nghĩ:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Front view of a big dark-green CHALKBOARD in a briefing room of a 1960s American government office, plain and unmarked, the board filling the frame from 10% to 72% of the frame height, with a wooden frame and a chalk tray holding chalk pieces and a felt eraser. On the LEFT half of the board: a simple white CHALK line drawing of a park bench seen from the side with TWO very simple stick-figure people sitting close together on it, their heads leaning toward each other as if whispering, and one big chalk question mark above them. The RIGHT half of the board is empty dark green with faint eraser smudges (more chalk drawings will be added later). Below the board, the edge of a wooden table with a closed plain folder and a coffee mug. Cold blue-grey daylight from the left, one warm lamp, tense secret-meeting mood. The chalk drawing is simple, clean and childlike, made only of white lines. Keep the important content inside the central 80% of the width. The ONLY figures are simple white chalk line drawings on the board; no real people, no real animals, no text, no letters, no numbers, no flags, no emblems, no insignia, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_bang_phan.png",
+        "status": "todo",
+        "negative_prompt": "real people, real animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, weapons",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P02 · \"Họ nghĩ\": nhân viên cầm viên phấn, tay xoa cằm, mắt nhìn lên [F1+]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Vì sao là mèo",
+      "script_ref": "B02",
+      "start_frame": 328,
+      "duration_frames": 71,
+      "start_sec": 10.933,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.45
+        ],
+        "labels": [
+          {
+            "text": "KHÔNG AI\nĐỂ Ý",
+            "style": "chalk",
+            "path": [
+              [
+                0,
+                0.714,
+                0.2625
+              ]
+            ],
+            "w": 0.34,
+            "write_from": 18,
+            "write_dur": 16
+          }
+        ]
+      },
+      "voice_text": "một con mèo lại gần thì chẳng ai để ý.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. EDIT of the first attached image (the same chalkboard, same room, same camera, same chalk bench and two stick people, all unchanged), adding only: a simple white CHALK line drawing of a small cat walking past right in front of the bench toward the two stick people, a quick chalk ELLIPSE drawn around the cat, and one chalk ARROW going from that ellipse up to the empty upper RIGHT part of the board (that upper right area stays empty: words will be added later). Same simple childlike chalk lines, same light. Keep the important content inside the central 80% of the width. The ONLY figures are simple white chalk line drawings on the board; no real people, no real animals, no text, no letters, no numbers, no flags, no emblems, no insignia, no watermark, no logo.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02b_bang_phan_meo.png",
+        "status": "todo",
+        "negative_prompt": "real people, real animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, weapons",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "chalk_write",
+        "offset_frames": 16,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P02b · Trên bảng hiện thêm hình phấn con mèo đi ngang ghế đá, khoanh tròn, mũi tên chỉ lên dòng chữ phấn KHÔNG AI ĐỂ Ý tự viết ra [F1+]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Ca mổ",
+      "script_ref": "B03",
+      "start_frame": 399,
+      "duration_frames": 52,
+      "start_sec": 13.3,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/meo_so_do.png",
+            "at": [
+              0.5,
+              0.72
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.3,
+              0.2
+            ],
+            "to": [
+              0.52,
+              0.425
+            ],
+            "label": "MI-CRÔ",
+            "at": 28
+          }
+        ]
+      },
+      "voice_text": "Họ gắn mi-crô vào tai mèo,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down macro view of a big sheet of BLUEPRINT paper lying on a wooden desk: deep blue paper with a fine white grid, covering the frame from 8% to 88% of the frame height; along the edges lie a steel ruler, a sharpened pencil, drafting compasses and a magnifying glass. The middle of the blueprint (from 22% to 72% of the frame height) is completely empty grid, ready for a diagram to be added later. Cool clean light, tidy, scientific and friendly. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_ban_ve_xanh.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 28,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Sơ đồ trên giấy kẻ ô xanh: con mèo nhìn nghiêng, thiết bị vẽ nét đứt xanh nhạt như chụp X-quang; mũi tên sáng chỉ vào mi-crô trong tai đúng chữ \"tai\" [F1+][F6]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Ca mổ",
+      "script_ref": "B03",
+      "start_frame": 451,
+      "duration_frames": 87,
+      "start_sec": 15.033,
+      "duration_sec": 2.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.55
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/meo_so_do.png",
+            "at": [
+              0.5,
+              0.72
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.3,
+              0.2
+            ],
+            "to": [
+              0.52,
+              0.425
+            ],
+            "label": "MI-CRÔ",
+            "at": -99
+          },
+          {
+            "from": [
+              0.24,
+              0.72
+            ],
+            "to": [
+              0.545,
+              0.645
+            ],
+            "label": "MÁY PHÁT",
+            "at": 6
+          },
+          {
+            "from": [
+              0.82,
+              0.3
+            ],
+            "to": [
+              0.67,
+              0.612
+            ],
+            "trace": true,
+            "label": "ĂNG-TEN",
+            "at": 46
+          }
+        ]
+      },
+      "voice_text": "máy phát sóng dưới da, ăng-ten luồn trong lông.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down macro view of a big sheet of BLUEPRINT paper lying on a wooden desk: deep blue paper with a fine white grid, covering the frame from 8% to 88% of the frame height; along the edges lie a steel ruler, a sharpened pencil, drafting compasses and a magnifying glass. The middle of the blueprint (from 22% to 72% of the frame height) is completely empty grid, ready for a diagram to be added later. Cool clean light, tidy, scientific and friendly. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_ban_ve_xanh.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Mũi tên thứ hai chỉ máy phát sóng nhỏ dưới da (không ghi vị trí), mũi tên thứ ba chạy dọc sợi ăng-ten mảnh luồn trong lông [F1+][F6]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Ca mổ",
+      "script_ref": "B03",
+      "start_frame": 538,
+      "duration_frames": 75,
+      "start_sec": 17.933,
+      "duration_sec": 2.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1,
+        "bg_focus": [
+          0.5,
+          0.5
+        ],
+        "labels": [
+          {
+            "text": "THEO CIA",
+            "path": [
+              [
+                0,
+                0.64,
+                0.15
+              ]
+            ],
+            "w": 0.34,
+            "enter_at": 4
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/meo_so_do.png",
+            "at": [
+              0.5,
+              0.72
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "pointers": [
+          {
+            "from": [
+              0.3,
+              0.2
+            ],
+            "to": [
+              0.52,
+              0.425
+            ],
+            "label": "MI-CRÔ",
+            "at": -99
+          },
+          {
+            "from": [
+              0.24,
+              0.72
+            ],
+            "to": [
+              0.545,
+              0.645
+            ],
+            "label": "MÁY PHÁT",
+            "at": -99
+          },
+          {
+            "from": [
+              0.82,
+              0.3
+            ],
+            "to": [
+              0.67,
+              0.612
+            ],
+            "trace": true,
+            "label": "ĂNG-TEN",
+            "at": -99
+          }
+        ]
+      },
+      "voice_text": "Theo CIA, ca mổ này ít rủi ro.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down macro view of a big sheet of BLUEPRINT paper lying on a wooden desk: deep blue paper with a fine white grid, covering the frame from 8% to 88% of the frame height; along the edges lie a steel ruler, a sharpened pencil, drafting compasses and a magnifying glass. The middle of the blueprint (from 22% to 72% of the frame height) is completely empty grid, ready for a diagram to be added later. Cool clean light, tidy, scientific and friendly. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_ban_ve_xanh.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 toàn · Sơ đồ thu về: con mèo đứng yên bình thản, ba thiết bị nét đứt vẫn hiện; nhãn THEO CIA bật ra ở đỉnh — \"ít rủi ro\" là đánh giá của bên làm dự án. Không cảnh hồi phục sau mổ [F3]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Học bạ",
+      "script_ref": "B04",
+      "start_frame": 613,
+      "duration_frames": 76,
+      "start_sec": 20.433,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.6,
+          0.5
+        ],
+        "hocba": {
+          "mode": "strip",
+          "at": [
+            0.5,
+            0.2
+          ],
+          "rows": [
+            [
+              "MÔN NGHE",
+              "GIỎI",
+              18
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/kt_gat_gu.png",
+            "at": [
+              0.7,
+              0.86
+            ],
+            "h": 0.44,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                16,
+                0
+              ],
+              [
+                24,
+                4
+              ],
+              [
+                32,
+                0
+              ],
+              [
+                40,
+                4
+              ],
+              [
+                48,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Môn nghe: giỏi, máy chạy tốt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Three-quarter view inside a small electronics LAB of a 1960s American government office, plain and unmarked: on the LEFT a big console with a reel-to-reel tape recorder (two big reels), many round knobs and toggle switches, and a round green oscilloscope screen showing one bright wavy sound line (the screen at about 35% of the frame height, in the left third); a coiled headphone cable hangs from a hook. The RIGHT half of the floor in front of the console is empty, ready for a standing character to be added later (floor line at about 84% of the frame height). Warm desk light mixed with greenish screen glow, cozy and nerdy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_phong_thi_nghiem.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 18,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P04 · Kỹ thuật viên áo blu trắng đeo tai nghe, nhắm mắt gật gù, giơ ngón cái; sóng âm nhảy trên màn hình. Dải học bạ ở đỉnh: dấu đỏ GIỎI đóng đúng chữ \"giỏi\" [F2]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Học bạ",
+      "script_ref": "B04",
+      "start_frame": 689,
+      "duration_frames": 56,
+      "start_sec": 22.967,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "hocba": {
+          "mode": "strip",
+          "at": [
+            0.5,
+            0.2
+          ],
+          "rows": [
+            [
+              "MÔN NGHE",
+              "GIỎI",
+              -99
+            ],
+            [
+              "NGHE LỜI",
+              "YẾU",
+              35
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/cia_chi_tay.png",
+            "at": [
+              0.27,
+              0.88
+            ],
+            "h": 0.42
+          },
+          {
+            "file": "assets/cast/meo_quay_lung.png",
+            "at": [
+              0.68,
+              0.86
+            ],
+            "h": 0.25
+          }
+        ]
+      },
+      "voice_text": "Môn nghe lời: yếu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW angle, camera at the height of a cat, in a clean empty test room of a 1960s American government office, plain and unmarked: a smooth pale checkered linoleum floor stretching to the back; on the LEFT side of the floor a round flat TARGET MAT with concentric red and white rings (its center at about 18% of the width and 80% of the height, seen in perspective); on the RIGHT side a small metal food bowl with one silver fish sticking out (at about 84% of the width, 82% of the height); the middle of the floor is empty, ready for a cat to be added later; pale green acoustic panels on the walls and a big dark observation window on the back wall. Bright, slightly clinical light with soft warm accents, comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_san_thu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 35,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P05 · Nhân viên chỉ tay về tấm thảm mục tiêu; con mèo ngồi quay lưng, mũi hếch lên trời. Dấu đỏ YẾU đóng đúng chữ \"yếu\" [F2]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Học bạ",
+      "script_ref": "B04",
+      "start_frame": 745,
+      "duration_frames": 58,
+      "start_sec": 24.833,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.7,
+          0.62
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.3,
+              0.87
+            ],
+            "h": 0.25,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.28,
+                0.87
+              ],
+              [
+                44,
+                0.7,
+                0.87
+              ]
+            ]
+          }
+        ],
+        "hocba": {
+          "mode": "strip",
+          "at": [
+            0.5,
+            0.2
+          ],
+          "rows": [
+            [
+              "MÔN NGHE",
+              "GIỎI",
+              -99
+            ],
+            [
+              "NGHE LỜI",
+              "YẾU",
+              -99
+            ]
+          ]
+        }
+      },
+      "voice_text": "Nghe kể, đói là bỏ đi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW angle, camera at the height of a cat, in a clean empty test room of a 1960s American government office, plain and unmarked: a smooth pale checkered linoleum floor stretching to the back; on the LEFT side of the floor a round flat TARGET MAT with concentric red and white rings (its center at about 18% of the width and 80% of the height, seen in perspective); on the RIGHT side a small metal food bowl with one silver fish sticking out (at about 84% of the width, 82% of the height); the middle of the floor is empty, ready for a cat to be added later; pale green acoustic panels on the walls and a big dark observation window on the back wall. Bright, slightly clinical light with soft warm accents, comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_san_thu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "paws_patter",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P05 · \"Nghe kể, đói là bỏ đi\": con mèo quay ngoắt, lon ton đi thẳng tới bát cá bên phải [F7]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Học bạ",
+      "script_ref": "B04",
+      "start_frame": 803,
+      "duration_frames": 35,
+      "start_sec": 26.767,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.55,
+          0.72
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.42,
+              0.87
+            ],
+            "h": 0.22,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.42,
+                0.87
+              ],
+              [
+                14,
+                0.74,
+                0.87
+              ]
+            ],
+            "exit": "none",
+            "exit_at": 15
+          },
+          {
+            "file": "assets/cast/meo_nam_ngua_ngap.png",
+            "at": [
+              0.78,
+              0.87
+            ],
+            "h": 0.18,
+            "bob": "none",
+            "enter": "pop",
+            "enter_at": 15
+          }
+        ],
+        "hocba": {
+          "mode": "strip",
+          "at": [
+            0.5,
+            0.2
+          ],
+          "rows": [
+            [
+              "MÔN NGHE",
+              "GIỎI",
+              -99
+            ],
+            [
+              "NGHE LỜI",
+              "YẾU",
+              -99
+            ]
+          ]
+        }
+      },
+      "voice_text": "Chán cũng bỏ đi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW angle, camera at the height of a cat, in a clean empty test room of a 1960s American government office, plain and unmarked: a smooth pale checkered linoleum floor stretching to the back; on the LEFT side of the floor a round flat TARGET MAT with concentric red and white rings (its center at about 18% of the width and 80% of the height, seen in perspective); on the RIGHT side a small metal food bowl with one silver fish sticking out (at about 84% of the width, 82% of the height); the middle of the floor is empty, ready for a cat to be added later; pale green acoustic panels on the walls and a big dark observation window on the back wall. Bright, slightly clinical light with soft warm accents, comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_san_thu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "cat_yawn",
+        "offset_frames": 18,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P05 · \"Chán cũng bỏ đi\": con mèo bước khỏi thảm mục tiêu một nhịp rồi lăn ra nằm ngửa ở mép sàn, bốn chân lên trời, ngáp dài [F7]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Thử ngoài đời",
+      "script_ref": "B05",
+      "start_frame": 838,
+      "duration_frames": 76,
+      "start_sec": 27.933,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 8,
+        "bg_zoom": 1.2,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.84,
+          "flip_at": 0,
+          "box": {
+            "title": "BÀI THI THỰC TẾ",
+            "at": 10,
+            "text": "Đề: nghe lén ngoài trời",
+            "type_from": 24,
+            "type_dur": 18
+          }
+        },
+        "sfx_extra": [
+          {
+            "name": "typewriter",
+            "offset_frames": 24,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "Rồi CIA đem mèo ra thử ngoài đời.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW frontal view, camera at the height of a small cat, into a cozy secret training room of a 1960s American government office, plain and unmarked: in the CENTER stands ONE small empty wooden school stool with a round seat (seat top at about 62% of the frame height, centered at 50% of the width), clearly empty, ready for a sitting cat to be added later. Behind it a wall of olive-green metal filing cabinets with closed drawers and small round locks, a brass desk lamp glowing on top of a cabinet, and at the upper right a window with venetian blinds throwing warm striped light across the wall. The floor in the lower 30% of the frame is plain polished wooden floorboards, completely empty (a big book will be added later at the bottom center). Warm amber light with deep teal shadows, mysterious but cute, like a spy cartoon. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_phong_hoc_mat.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_flip",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P01 mờ phía sau · Trang học bạ lật sang ô BÀI THI THỰC TẾ, nhạc nhỏ dần [F2]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Thử ngoài đời",
+      "script_ref": "B05",
+      "start_frame": 914,
+      "duration_frames": 81,
+      "start_sec": 30.467,
+      "duration_sec": 2.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tay_mo_cua.png",
+            "at": [
+              0.36,
+              0.55
+            ],
+            "h": 0.24,
+            "bob": "none",
+            "shadow": false,
+            "z": 12,
+            "path": [
+              [
+                0,
+                0.4,
+                0.56
+              ],
+              [
+                10,
+                0.12,
+                0.52
+              ]
+            ],
+            "exit": "left",
+            "exit_at": 40
+          },
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.5,
+              0.7
+            ],
+            "h": 0.17,
+            "bob": "walk",
+            "ease": "linear",
+            "enter": "none",
+            "enter_at": 6,
+            "path": [
+              [
+                6,
+                0.5,
+                0.7
+              ],
+              [
+                52,
+                1.08,
+                0.72
+              ],
+              [
+                64,
+                1.25,
+                0.72
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Thả ra. Và…",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up, slightly low, of a small old-fashioned WIRE PET CARRIER (a little cage with a carry handle) standing on a plain dark concrete floor, its small square front DOOR swung wide OPEN toward the left, the cage EMPTY inside; the cage fills the middle of the frame from 32% to 72% of the frame height, the open doorway facing the camera and slightly to the right; around it nothing but soft darkness, one cold spotlight from above and a dramatic rim light; no location visible. Tense, quiet, mysterious. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_long_meo_mo.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "latch_click",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P06 · Cửa chiếc lồng nhỏ vừa mở, bàn tay mặc vest rút ra; con mèo bước ra, đi khuất khỏi khung bên phải, chóp đuôi nấn ná ở mép khung rồi mới khuất (khung 64). Nhạc tắt từ chữ \"Thả\". Còn khoảng nửa giây lồng trống trong im lặng, \"Và…\" vẫn trên chiếc lồng trống [F2]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Lời đồn",
+      "script_ref": "B06",
+      "start_frame": 995,
+      "duration_frames": 28,
+      "start_sec": 33.167,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "labels": [
+          {
+            "text": "TIN ĐỒN",
+            "path": [
+              [
+                0,
+                0.5,
+                0.24
+              ]
+            ],
+            "w": 0.5,
+            "stamp_at": 6
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tt_a_thi_tham.png",
+            "at": [
+              0.2,
+              0.86
+            ],
+            "h": 0.34
+          },
+          {
+            "file": "assets/cast/tt_b_nghe.png",
+            "at": [
+              0.5,
+              0.86
+            ],
+            "h": 0.35
+          },
+          {
+            "file": "assets/cast/tt_c_thi_tham.png",
+            "at": [
+              0.8,
+              0.86
+            ],
+            "h": 0.34,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "Có lời đồn:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view, at street level, of an EMPTY quiet street corner of an American city in the early 1960s at dusk: red-brick buildings with plain shop windows (no signs, no writing anywhere), a curved cast-iron street lamp just turning on, a fire hydrant, a sidewalk curb, wet asphalt reflecting the lamp light; no cars and no vehicles anywhere. The sidewalk in the lower half is empty, ready for three standing characters to be added later (their feet at about 84% of the frame height). Purple-orange dusk sky, soft fog, gossip mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_goc_pho.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 6,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P08 · Vào thẳng ba người chụm đầu ở góc phố lúc chạng vạng, dấu đỏ TIN ĐỒN đóng phía trên đúng chữ \"lời đồn\". Không vẽ xe, không còi xe [F4][F8]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Lời đồn",
+      "script_ref": "B06",
+      "start_frame": 1023,
+      "duration_frames": 79,
+      "start_sec": 34.1,
+      "duration_sec": 2.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.5,
+          0.7
+        ],
+        "labels": [
+          {
+            "text": "TIN ĐỒN",
+            "path": [
+              [
+                0,
+                0.5,
+                0.24
+              ]
+            ],
+            "w": 0.5,
+            "seal": true
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tt_a_thi_tham.png",
+            "at": [
+              0.2,
+              0.86
+            ],
+            "h": 0.34
+          },
+          {
+            "file": "assets/cast/tt_b_nghe.png",
+            "at": [
+              0.5,
+              0.86
+            ],
+            "h": 0.35
+          },
+          {
+            "file": "assets/cast/tt_c_thi_tham.png",
+            "at": [
+              0.8,
+              0.86
+            ],
+            "h": 0.34,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/bong_bong_don.png",
+            "at": [
+              0.24,
+              0.5
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "shadow": false,
+            "z": 14,
+            "enter": "pop",
+            "enter_at": 2,
+            "path": [
+              [
+                2,
+                0.26,
+                0.52
+              ],
+              [
+                22,
+                0.5,
+                0.5
+              ],
+              [
+                42,
+                0.74,
+                0.52
+              ],
+              [
+                62,
+                0.62,
+                0.5
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "vừa thả ra, con mèo đã bị tắc-xi cán.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view, at street level, of an EMPTY quiet street corner of an American city in the early 1960s at dusk: red-brick buildings with plain shop windows (no signs, no writing anywhere), a curved cast-iron street lamp just turning on, a fire hydrant, a sidewalk curb, wet asphalt reflecting the lamp light; no cars and no vehicles anywhere. The sidewalk in the lower half is empty, ready for three standing characters to be added later (their feet at about 84% of the frame height). Purple-orange dusk sky, soft fog, gossip mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_goc_pho.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "whisper_soft",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P08 · Ba người thì thầm chuyền tai nhau; bong bóng lời đồn (hình con mèo và dấu hỏi) nhảy từ tai này sang tai khác, nhãn TIN ĐỒN vẫn ở trên [F8]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "CIA bác lời đồn",
+      "script_ref": "B07",
+      "start_frame": 1102,
+      "duration_frames": 102,
+      "start_sec": 36.733,
+      "duration_sec": 3.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.5,
+          0.7
+        ],
+        "labels": [
+          {
+            "text": "TIN ĐỒN",
+            "path": [
+              [
+                0,
+                0.5,
+                0.24
+              ]
+            ],
+            "w": 0.5,
+            "seal": true,
+            "strike_at": 75
+          }
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tt_a_thi_tham.png",
+            "at": [
+              0.2,
+              0.86
+            ],
+            "h": 0.34
+          },
+          {
+            "file": "assets/cast/tt_b_nghe.png",
+            "at": [
+              0.5,
+              0.86
+            ],
+            "h": 0.35
+          },
+          {
+            "file": "assets/cast/tt_c_thi_tham.png",
+            "at": [
+              0.8,
+              0.86
+            ],
+            "h": 0.34,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/bong_bong_don.png",
+            "at": [
+              0.62,
+              0.5
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "shadow": false,
+            "z": 14,
+            "exit": "pop",
+            "exit_at": 78
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "pen_strike",
+            "offset_frames": 74,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "Nhưng CIA nói: người tung tin đã nhận là nói đùa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view, at street level, of an EMPTY quiet street corner of an American city in the early 1960s at dusk: red-brick buildings with plain shop windows (no signs, no writing anywhere), a curved cast-iron street lamp just turning on, a fire hydrant, a sidewalk curb, wet asphalt reflecting the lamp light; no cars and no vehicles anywhere. The sidewalk in the lower half is empty, ready for three standing characters to be added later (their feet at about 84% of the frame height). Purple-orange dusk sky, soft fog, gossip mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_goc_pho.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "bubble_pop",
+        "offset_frames": 78,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P08 · Nhãn TIN ĐỒN bị gạch chéo đỏ đúng chữ \"nói đùa\"; bong bóng lời đồn vỡ \"bụp\" [F4]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "CIA bác lời đồn",
+      "script_ref": "B07",
+      "start_frame": 1204,
+      "duration_frames": 99,
+      "start_sec": 40.133,
+      "duration_sec": 3.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "doc_frame": {
+          "title": "THEO CIA"
+        },
+        "layers": [
+          {
+            "file": "assets/cast/meo_phoi_nang.png",
+            "at": [
+              0.64,
+              0.63
+            ],
+            "h": 0.17,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Theo CIA, máy được tháo ra, con mèo bình an.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Cozy home interior at eye level: a wide wooden WINDOWSILL in bright warm afternoon sun, two small potted plants at its left end, light lace curtains, a soft square patch of sunlight on the sill; through the window a blurry green garden; the right two-thirds of the sill (its top surface at about 62% of the frame height) is empty, ready for a lying cat to be added later. Warm golden light, peaceful and relieved mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_bau_cua_so.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "birds_soft",
+        "offset_frames": 8,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P09 trong khung giấy \"THEO CIA\" (như tấm ảnh trong hồ sơ, để rõ đây là lời CIA kể, phim không tự xác minh) · Con mèo nằm phơi nắng trên bậu cửa sổ, lông không còn sợi ăng-ten nào, mắt lim dim mãn nguyện [F3]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Nhận xét cuối khóa",
+      "script_ref": "B08",
+      "start_frame": 1303,
+      "duration_frames": 79,
+      "start_sec": 43.433,
+      "duration_sec": 2.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 6,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "NHẬN XÉT CỦA NHÀ TRƯỜNG",
+            "at": 2,
+            "h": 0.4
+          },
+          "rows": [
+            [
+              "NĂM",
+              "1967",
+              6
+            ]
+          ]
+        },
+        "source_note": "Bản ghi nhớ của CIA, 1967 (dịch ý)",
+        "source_note_size": 40
+      },
+      "voice_text": "Năm một chín sáu bảy, CIA khen:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of a 1960s office TYPEWRITER on a dark wooden desk in a 1960s American government office, plain and unmarked, a blank white sheet of paper rolled in and standing up, lit by a brass desk lamp; a wooden rubber stamp and an ink pad lie beside it; the typewriter and paper fill the lower middle of the frame; deep warm shadows, official and slightly comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_may_danh_chu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 6,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P10 mờ · Ô \"Nhận xét của nhà trường\" mở ra; tiếng máy đánh chữ [F5]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Nhận xét cuối khóa",
+      "script_ref": "B08",
+      "start_frame": 1382,
+      "duration_frames": 47,
+      "start_sec": 46.067,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 6,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "NHẬN XÉT CỦA NHÀ TRƯỜNG",
+            "at": -99,
+            "h": 0.4,
+            "text": "Đi một quãng ngắn:",
+            "type_from": 8,
+            "type_dur": 30
+          },
+          "rows": [
+            [
+              "NĂM",
+              "1967",
+              -99
+            ]
+          ]
+        },
+        "source_note": "Bản ghi nhớ của CIA, 1967 (dịch ý)",
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.14,
+              0.55
+            ],
+            "h": 0.09,
+            "z": 20,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.14,
+                0.55
+              ],
+              [
+                22,
+                0.3,
+                0.55
+              ]
+            ],
+            "exit": "none",
+            "exit_at": 24
+          },
+          {
+            "file": "assets/cast/meo_ngoi_tu_hao.png",
+            "at": [
+              0.31,
+              0.55
+            ],
+            "h": 0.1,
+            "z": 20,
+            "enter": "none",
+            "enter_at": 24
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "typewriter",
+            "offset_frames": 8,
+            "gain_db": -12
+          }
+        ],
+        "source_note_size": 40
+      },
+      "voice_text": "dạy được mèo đi một quãng ngắn,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of a 1960s office TYPEWRITER on a dark wooden desk in a 1960s American government office, plain and unmarked, a blank white sheet of paper rolled in and standing up, lit by a brass desk lamp; a wooden rubber stamp and an ink pad lie beside it; the typewriter and paper fill the lower middle of the frame; deep warm shadows, official and slightly comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_may_danh_chu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P10 mờ · Minh họa \"một quãng ngắn\": con mèo tí hon bước đúng vài bước ngang qua trang học bạ rồi ngồi xuống, ưỡn ngực tự hào [F5]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Nhận xét cuối khóa",
+      "script_ref": "B08",
+      "start_frame": 1429,
+      "duration_frames": 57,
+      "start_sec": 47.633,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 6,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "NHẬN XÉT CỦA NHÀ TRƯỜNG",
+            "text": "Đi một quãng ngắn:",
+            "type_from": -99,
+            "type_dur": 12,
+            "h": 0.4
+          },
+          "stamps": [
+            [
+              "ĐÁNG NỂ",
+              31,
+              "green"
+            ]
+          ],
+          "rows": [
+            [
+              "NĂM",
+              "1967",
+              -99
+            ]
+          ]
+        },
+        "source_note": "Bản ghi nhớ của CIA, 1967 (dịch ý)",
+        "layers": [
+          {
+            "file": "assets/cast/meo_ngoi_tu_hao.png",
+            "at": [
+              0.31,
+              0.55
+            ],
+            "h": 0.1,
+            "z": 20,
+            "bob": "none"
+          }
+        ],
+        "source_note_size": 40
+      },
+      "voice_text": "đã là thành tựu khoa học đáng nể.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of a 1960s office TYPEWRITER on a dark wooden desk in a 1960s American government office, plain and unmarked, a blank white sheet of paper rolled in and standing up, lit by a brass desk lamp; a wooden rubber stamp and an ink pad lie beside it; the typewriter and paper fill the lower middle of the frame; deep warm shadows, official and slightly comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_may_danh_chu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 30,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P10 mờ · Ô nhận xét: chữ máy đánh ngắn \"Đi một quãng ngắn:\" rồi dấu xanh ĐÁNG NỂ đóng đúng chữ \"đáng nể\"; con mèo tí hon ngồi ưỡn ngực cạnh dấu [F5]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Nhận xét cuối khóa",
+      "script_ref": "B08",
+      "start_frame": 1486,
+      "duration_frames": 62,
+      "start_sec": 49.533,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 6,
+        "bg_zoom": 1.05,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "KẾT LUẬN",
+            "text": "Làm nhiệm vụ thật:",
+            "type_from": 0,
+            "type_dur": 14,
+            "h": 0.4
+          },
+          "stamps": [
+            [
+              "KHÔNG THỰC TẾ",
+              32,
+              "big"
+            ]
+          ],
+          "rows": [
+            [
+              "NĂM",
+              "1967",
+              -99
+            ]
+          ]
+        },
+        "source_note": "Bản ghi nhớ của CIA, 1967 (dịch ý)",
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 32,
+            "dur": 8
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "typewriter",
+            "offset_frames": 0,
+            "gain_db": -12
+          }
+        ],
+        "source_note_size": 40
+      },
+      "voice_text": "Còn làm nhiệm vụ: không thực tế.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of a 1960s office TYPEWRITER on a dark wooden desk in a 1960s American government office, plain and unmarked, a blank white sheet of paper rolled in and standing up, lit by a brass desk lamp; a wooden rubber stamp and an ink pad lie beside it; the typewriter and paper fill the lower middle of the frame; deep warm shadows, official and slightly comic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_may_danh_chu.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "stamp_thud",
+        "offset_frames": 31,
+        "gain_db": 0
+      },
+      "transition_in": "cut",
+      "notes": "P10 mờ · Ô KẾT LUẬN: \"Làm nhiệm vụ thật:\" → nghỉ → dấu đỏ to KHÔNG THỰC TẾ đóng cộp đúng chữ \"không thực tế\" [F5]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Nhận xét cuối khóa",
+      "script_ref": "B08",
+      "start_frame": 1548,
+      "duration_frames": 73,
+      "start_sec": 51.6,
+      "duration_sec": 2.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.08,
+        "hocba": {
+          "mode": "cover",
+          "at": [
+            0.5,
+            0.58
+          ],
+          "w": 0.74,
+          "z": 8,
+          "title": "HỌC BẠ CIA",
+          "year": "1964",
+          "stamps": [
+            [
+              "TUYỆT MẬT",
+              -99
+            ]
+          ],
+          "close_at": 0,
+          "tilt": 12
+        },
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.1,
+              0.86
+            ],
+            "h": 0.2,
+            "z": 20,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                6,
+                -0.1,
+                0.86
+              ],
+              [
+                66,
+                1.12,
+                0.86
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Dự án dừng, chưa đi nhiệm vụ thật lần nào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW frontal view, camera at the height of a small cat, into a cozy secret training room of a 1960s American government office, plain and unmarked: in the CENTER stands ONE small empty wooden school stool with a round seat (seat top at about 62% of the frame height, centered at 50% of the width), clearly empty, ready for a sitting cat to be added later. Behind it a wall of olive-green metal filing cabinets with closed drawers and small round locks, a brass desk lamp glowing on top of a cabinet, and at the upper right a window with venetian blinds throwing warm striped light across the wall. The floor in the lower 30% of the frame is plain polished wooden floorboards, completely empty (a big book will be added later at the bottom center). Warm amber light with deep teal shadows, mysterious but cute, like a spy cartoon. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_phong_hoc_mat.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "book_close",
+        "offset_frames": 1,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Học bạ gập lại nằm dưới chân ghế trống; đúng lúc đó con mèo lững thững đi ngang tiền cảnh, chẳng thèm nhìn — dự án dừng, mèo vẫn khỏe [F1]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Vì sao trượt",
+      "script_ref": "B09",
+      "start_frame": 1621,
+      "duration_frames": 45,
+      "start_sec": 54.033,
+      "duration_sec": 1.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 8,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "BÀI THI THỰC TẾ",
+            "at": -99,
+            "h": 0.48
+          },
+          "trail": {
+            "line": [
+              [
+                0.18,
+                0.5
+              ],
+              [
+                0.8,
+                0.4
+              ]
+            ],
+            "target": [
+              0.8,
+              0.4,
+              0.05
+            ],
+            "paws": [
+              [
+                0,
+                0.18,
+                0.5
+              ],
+              [
+                44,
+                0.397,
+                0.465
+              ]
+            ]
+          }
+        },
+        "source_note": "Trang của CIA, 2024",
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.18,
+              0.5
+            ],
+            "h": 0.1,
+            "z": 20,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.18,
+                0.5
+              ],
+              [
+                44,
+                0.397,
+                0.465
+              ]
+            ]
+          }
+        ],
+        "source_note_y": 0.2,
+        "source_note_size": 40
+      },
+      "voice_text": "Chính CIA viết:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera at grass level on a small patch of lawn covered with scattered fallen orange and yellow autumn leaves, soft late-afternoon sunlight, a blurry hedge and trees far behind (no buildings, no benches, no paths, no people); the middle of the frame is open space, ready for a playful cat to be added later (ground at about 84% of the frame height). Warm, playful, free mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bai_co_la.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paws_patter",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P12 mờ · Ô BÀI THI THỰC TẾ trên một trang học bạ (giữ suốt B09): vạch đứt chạy tới vòng đích; con mèo tí hon đi theo vạch, để lại dấu chân [F2]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Vì sao trượt",
+      "script_ref": "B09",
+      "start_frame": 1666,
+      "duration_frames": 85,
+      "start_sec": 55.533,
+      "duration_sec": 2.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 8,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "BÀI THI THỰC TẾ",
+            "at": -99,
+            "h": 0.48
+          },
+          "trail": {
+            "line": [
+              [
+                0.18,
+                0.5
+              ],
+              [
+                0.8,
+                0.4
+              ]
+            ],
+            "target": [
+              0.8,
+              0.4,
+              0.05
+            ],
+            "paws": [
+              [
+                -45,
+                0.18,
+                0.5
+              ],
+              [
+                0,
+                0.397,
+                0.465
+              ]
+            ],
+            "target_blink": true
+          }
+        },
+        "source_note": "Trang của CIA, 2024",
+        "layers": [
+          {
+            "file": "assets/cast/meo_liem_chan.png",
+            "at": [
+              0.397,
+              0.465
+            ],
+            "h": 0.1,
+            "z": 20,
+            "bob": "none"
+          }
+        ],
+        "source_note_y": 0.2,
+        "source_note_size": 40
+      },
+      "voice_text": "vấn đề là thứ ai nuôi mèo cũng quá quen.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera at grass level on a small patch of lawn covered with scattered fallen orange and yellow autumn leaves, soft late-afternoon sunlight, a blurry hedge and trees far behind (no buildings, no benches, no paths, no people); the middle of the frame is open space, ready for a playful cat to be added later (ground at about 84% of the frame height). Warm, playful, free mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bai_co_la.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 mờ · \"Thứ ai nuôi mèo cũng quá quen\": giữa đường, con mèo tí hon ngồi phịch xuống liếm chân; vòng đích nhấp nháy chờ mãi [F2]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Vì sao trượt",
+      "script_ref": "B09",
+      "start_frame": 1751,
+      "duration_frames": 23,
+      "start_sec": 58.367,
+      "duration_sec": 0.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 8,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "BÀI THI THỰC TẾ",
+            "at": -99,
+            "h": 0.48
+          },
+          "trail": {
+            "line": [
+              [
+                0.18,
+                0.5
+              ],
+              [
+                0.8,
+                0.4
+              ]
+            ],
+            "target": [
+              0.8,
+              0.4,
+              0.05
+            ],
+            "paws": [
+              [
+                -130,
+                0.18,
+                0.5
+              ],
+              [
+                -85,
+                0.397,
+                0.465
+              ]
+            ],
+            "target_blink": true
+          }
+        },
+        "source_note": "Trang của CIA, 2024",
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.397,
+              0.465
+            ],
+            "h": 0.1,
+            "z": 20,
+            "bob": "none",
+            "flip": true,
+            "turn_at": [
+              12
+            ]
+          }
+        ],
+        "source_note_y": 0.2,
+        "source_note_size": 40
+      },
+      "voice_text": "Lúc thử,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera at grass level on a small patch of lawn covered with scattered fallen orange and yellow autumn leaves, soft late-afternoon sunlight, a blurry hedge and trees far behind (no buildings, no benches, no paths, no people); the middle of the frame is open space, ready for a playful cat to be added later (ground at about 84% of the frame height). Warm, playful, free mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bai_co_la.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 mờ · \"Lúc thử\": con mèo tí hon đứng dậy, khựng lại trước vòng đích, quay mặt đi [F2]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Vì sao trượt",
+      "script_ref": "B09",
+      "start_frame": 1774,
+      "duration_frames": 42,
+      "start_sec": 59.133,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_blur": 8,
+        "hocba": {
+          "mode": "page",
+          "at": [
+            0.5,
+            0.42
+          ],
+          "w": 0.86,
+          "box": {
+            "title": "BÀI THI THỰC TẾ",
+            "at": -99,
+            "h": 0.48
+          },
+          "trail": {
+            "line": [
+              [
+                0.18,
+                0.5
+              ],
+              [
+                0.8,
+                0.4
+              ]
+            ],
+            "target": [
+              0.8,
+              0.4,
+              0.05
+            ],
+            "paws": [
+              [
+                -153,
+                0.18,
+                0.5
+              ],
+              [
+                -108,
+                0.397,
+                0.465
+              ],
+              [
+                0,
+                0.397,
+                0.465
+              ],
+              [
+                34,
+                0.12,
+                0.66
+              ]
+            ],
+            "veer_at": 0
+          }
+        },
+        "source_note": "Trang của CIA, 2024",
+        "layers": [
+          {
+            "file": "assets/cast/meo_di_ngang.png",
+            "at": [
+              0.397,
+              0.465
+            ],
+            "h": 0.1,
+            "z": 20,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.397,
+                0.465
+              ],
+              [
+                34,
+                0.12,
+                0.66
+              ],
+              [
+                44,
+                -0.12,
+                0.7
+              ]
+            ],
+            "flip": true
+          }
+        ],
+        "source_note_y": 0.2,
+        "source_note_size": 40
+      },
+      "voice_text": "con mèo cứ đi chỗ nó thích.",
+      "on_screen_text": "ĐI CHỖ NÓ THÍCH",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera at grass level on a small patch of lawn covered with scattered fallen orange and yellow autumn leaves, soft late-afternoon sunlight, a blurry hedge and trees far behind (no buildings, no benches, no paths, no people); the middle of the frame is open space, ready for a playful cat to be added later (ground at about 84% of the frame height). Warm, playful, free mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bai_co_la.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "paws_patter",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P12 mờ · \"Cứ đi chỗ nó thích\": con mèo tí hon bước lệch khỏi vạch đứt, đi chéo ra khỏi ô bài thi rồi khuất khỏi trang, dấu chân ngoằn ngoèo theo sau [F2]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Hoàng thượng",
+      "script_ref": "B10",
+      "start_frame": 1816,
+      "duration_frames": 46,
+      "start_sec": 60.533,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.62
+        ],
+        "bg_blur": 4,
+        "layers": [
+          {
+            "file": "assets/cast/meo_ngap.png",
+            "at": [
+              0.5,
+              0.92
+            ],
+            "h": 0.6,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Con sen nào cũng biết:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera at grass level on a small patch of lawn covered with scattered fallen orange and yellow autumn leaves, soft late-afternoon sunlight, a blurry hedge and trees far behind (no buildings, no benches, no paths, no people); the middle of the frame is open space, ready for a playful cat to be added later (ground at about 84% of the frame height). Warm, playful, free mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bai_co_la.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 cận xóa phông · Con mèo dừng lại, quay đầu nhìn thẳng ống kính, ngáp dài [F11]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Hoàng thượng",
+      "script_ref": "B10",
+      "start_frame": 1862,
+      "duration_frames": 30,
+      "start_sec": 62.067,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.62
+        ],
+        "bg_blur": 4,
+        "layers": [
+          {
+            "file": "assets/cast/meo_nhin_thang.png",
+            "at": [
+              0.5,
+              0.92
+            ],
+            "h": 0.6,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/vuong_mien.png",
+            "at": [
+              0.5,
+              0.355
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "z": 14,
+            "enter": "pop",
+            "enter_at": 3
+          }
+        ]
+      },
+      "voice_text": "hoàng thượng…",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW camera at grass level on a small patch of lawn covered with scattered fallen orange and yellow autumn leaves, soft late-afternoon sunlight, a blurry hedge and trees far behind (no buildings, no benches, no paths, no people); the middle of the frame is open space, ready for a playful cat to be added later (ground at about 84% of the frame height). Warm, playful, free mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bai_co_la.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "sparkle_pop",
+        "offset_frames": 3,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P12 cận · Vương miện nhỏ \"bụp\" hiện trên đầu con mèo đúng chữ \"hoàng thượng\" — người chưa quen tiếng lóng cũng hiểu \"hoàng thượng\" là con mèo [F11]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Hoàng thượng",
+      "script_ref": "B10",
+      "start_frame": 1892,
+      "duration_frames": 37,
+      "start_sec": 63.067,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "hocba": {
+          "mode": "cover",
+          "at": [
+            0.5,
+            0.57
+          ],
+          "w": 0.74,
+          "z": 8,
+          "title": "HỌC BẠ CIA",
+          "year": "1964",
+          "stamps": [
+            [
+              "TUYỆT MẬT",
+              -99
+            ]
+          ],
+          "tilt": 12
+        },
+        "layers": [
+          {
+            "file": "assets/cast/meo_nam_cuon.png",
+            "at": [
+              0.72,
+              0.75
+            ],
+            "h": 0.13,
+            "z": 9,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 4,
+            "path": [
+              [
+                4,
+                0.72,
+                0.5
+              ],
+              [
+                9,
+                0.72,
+                0.75
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/vuong_mien.png",
+            "at": [
+              0.78,
+              0.68
+            ],
+            "h": 0.05,
+            "bob": "none",
+            "shadow": false,
+            "z": 10,
+            "enter": "none",
+            "enter_at": 9
+          }
+        ]
+      },
+      "voice_text": "không nhận lệnh của ai.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. LOW frontal view, camera at the height of a small cat, into a cozy secret training room of a 1960s American government office, plain and unmarked: in the CENTER stands ONE small empty wooden school stool with a round seat (seat top at about 62% of the frame height, centered at 50% of the width), clearly empty, ready for a sitting cat to be added later. Behind it a wall of olive-green metal filing cabinets with closed drawers and small round locks, a brass desk lamp glowing on top of a cabinet, and at the upper right a window with venetian blinds throwing warm striped light across the wall. The floor in the lower 30% of the frame is plain polished wooden floorboards, completely empty (a big book will be added later at the bottom center). Warm amber light with deep teal shadows, mysterious but cute, like a spy cartoon. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no national emblems, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_phong_hoc_mat.png",
+        "status": "todo",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, national emblems, insignia, logos, watermark, photorealistic, blood, wounds, surgical tools, weapons, cars",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "soft_thump",
+        "offset_frames": 9,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Con mèo (vẫn đội vương miện) nhảy xuống, cuộn tròn ngủ ngay trên quyển học bạ trước chiếc ghế trống. Hết câu là cắt thẳng về khung 0, video quay vòng [F11]"
+    }
+  ]
+}

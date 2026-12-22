@@ -1,0 +1,2482 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep17_hitler_thi_truot",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1934,
+    "total_frames": 1949,
+    "total_duration_sec": 64.967,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-08",
+    "notes": "Claude dựng 2026-12-08 (skill 04): 38 cảnh (36 anim_scene + 2 battle_map), 1949 khung = 64,97 s (giọng Tony Hoang 1934 khung = 64,47 s, tốc độ gốc, + 0,5 s kết), timing measured. Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): cụm gây tò mò \"Hitler thi trượt mỹ thuật\" khung 0–48 (xong 1,60 s), trọn câu \"…những hai lần.\" xong khung 70 (2,33 s). Hình: khung 0 chàng trai cười tự đắc + con dấu lao vào, khung 7 đóng dấu \"TRƯỢT\", khung 8 đứng hình toát mồ hôi; khung 49 cắt sang hai tờ bài thi, khung 56 dấu thứ hai. Ảnh: 23 nền 3D + 5 tờ nhân vật (Codex, 28 lượt, mỗi ảnh 1 lượt); lớp dựng bằng máy: dấu \"TRƯỢT\" ×2, dòng viết tay \"Wenig Köpfe.\" (nguyên văn lời phê 1907 [F3]), vòng khoanh đỏ quanh hai chấm \"người\". 10 SFX mới + 3 SFX ep16 + nhạc nền ElevenLabs (vui kiểu valse Viên tới ~0:38, chuyển trầm từ Thế chiến 1). Tuân thủ brief mục 5–6: không biểu tượng Đức Quốc xã (xe tăng, máy bay xám thép trơn, không phù hiệu — đã phóng to kiểm); Hitler chỉ là chàng trai trẻ thường phục 1905–1913, khuôn chung, không ria mép; giám khảo điềm tĩnh, không nêu tên; phần Thế chiến không người, không thương vong. Bản đồ châu Âu 2 cảnh: phe phát xít màu xanh (rules.md mục 2), Ba Lan 1/9/1939 rồi 4 hướng 1939–1941, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\". Khác kịch bản: kết bằng dồn nhịp 3 cảnh chiến hào → hòa ước → hàng người thất nghiệp đúng 3 chữ \"chiến tranh, uất hận và khủng hoảng\"; mô típ con bướm đậu xuống tờ bài thi đặt ở câu \"Thế chiến hai không đến từ bài thi trượt\"; dấu \"TRƯỢT\" lần hai ở B05 đóng lên khung hình (cửa phòng thi quá nhỏ trong ảnh). Cảnh báo validate giữ có lý do: anim_scene liền nhiều cảnh (mỗi cảnh một nền/góc máy khác), 3 cảnh < 1 s là cắt nhanh có chủ đích (S008 \"Đề thi đòi\", S014 cửa sập, S037 \"uất hận và\"), cảnh cuối không phải outro_cta (kênh không CTA). AI xem-nghe kiểm: draft_v1 CẦN SỬA 7 lỗi → sửa hết (tạo lại giọng B05) → draft_v2: ĐẠT (sau khi tạo lại giọng B05 bằng --replace \"lờ luôn=lờ, luôn\", agy nghe chọn bản A); draft_v3 = 1949 khung, 64,97 s, -16,7 LUFS (bản nháp, chưa master). · DUYỆT G3: Chủ kênh gõ /approve ep17_hitler_thi_truot G3 (2026-12-08) — sau khi xem bản nháp renders/ep17_hitler_thi_truot_draft_v3.mp4 (38 cảnh, 1949 khung = 64,97 s, AI xem-nghe kiểm ĐẠT)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 49,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.15,
+        "layers": [
+          {
+            "file": "assets/cast/ht_tu_tin.png",
+            "at": [
+              0.5,
+              0.56
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 8,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/ht_dong_cung.png",
+            "at": [
+              0.5,
+              0.56
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 8,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/dau_truot_1.png",
+            "at": [
+              0.5,
+              0.86
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 7,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/con_dau.png",
+            "at": [
+              0.52,
+              0.82
+            ],
+            "h": 0.3,
+            "path": [
+              [
+                0,
+                0.8400000000000001,
+                0.54
+              ],
+              [
+                7,
+                0.52,
+                0.8200000000000001
+              ],
+              [
+                11,
+                0.52,
+                0.8200000000000001
+              ],
+              [
+                17,
+                1.05,
+                0.6000000000000001
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "exit": "fade",
+            "exit_at": 15,
+            "z": 8
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 7,
+            "dur": 9
+          }
+        ]
+      },
+      "voice_text": "Hitler thi trượt mỹ thuật,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low camera angle from the edge of a long wooden examiners' table covered in dark-green felt, inside a grand classical art-academy hall in Vienna, autumn 1907: across the lower third of the frame, lying flat on the table in the foreground, one large sheet of cream drawing paper with a neat pencil-and-watercolor drawing of a grand classical building with columns and many windows (no people in the drawing), an inkwell and a dip pen beside it; beyond the table, in the middle of the frame, an EMPTY stretch of polished parquet floor (open space where a standing character will be added later); further back, tall arched windows with warm golden afternoon light, white marble columns, a few wooden easels against the walls. Warm golden light, cream, gold and dark-green palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_ban_cham.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 5,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Khung 0 — G-THAP từ mép bàn chấm thi (Viên, 1907): con dấu gỗ đập xuống bức vẽ ở tiền cảnh, dấu mực đỏ \"TRƯỢT\" (dựng bằng máy) hiện ra; phía sau, chàng trai chibi đang cười tự đắc thì đứng hình, toát mồ hôi (khuôn chung, không ria mép) [F2, F7]",
+      "start_sec": 0,
+      "duration_sec": 1.633
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B01",
+      "start_frame": 49,
+      "duration_frames": 33,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.5,
+        "layers": [
+          {
+            "file": "assets/cast/dau_truot_1.png",
+            "at": [
+              0.47,
+              0.435
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 0,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/dau_truot_2.png",
+            "at": [
+              0.53,
+              0.845
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 7,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/con_dau.png",
+            "at": [
+              0.55,
+              0.8
+            ],
+            "h": 0.3,
+            "path": [
+              [
+                0,
+                0.8700000000000001,
+                0.52
+              ],
+              [
+                7,
+                0.55,
+                0.8
+              ],
+              [
+                11,
+                0.55,
+                0.8
+              ],
+              [
+                17,
+                1.08,
+                0.5800000000000001
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "exit": "fade",
+            "exit_at": 15,
+            "z": 8
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 7,
+            "dur": 9
+          }
+        ]
+      },
+      "voice_text": "những hai lần.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down overhead view looking straight down onto a wooden table covered in dark-green felt: TWO large sheets of cream drawing paper, one in the upper half of the frame and one in the lower half, each slightly tilted and slightly overlapping the other; each sheet shows a pencil-and-watercolor drawing of a classical building façade with columns and windows in its upper part (no people drawn), and a large EMPTY blank area of paper in the middle of each sheet; a dip pen, an inkwell and two pencils at the edges of the table; warm golden afternoon light, soft shadows. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_hai_to.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 5,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT nhìn thẳng xuống: tờ bài thi thứ nhất đã đóng dấu, con dấu thứ hai đập xuống tờ thứ hai đúng chữ \"hai\" — hai vết dấu đỏ nằm cạnh nhau [F2, F7]",
+      "start_sec": 1.633,
+      "duration_sec": 1.1
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B01",
+      "start_frame": 82,
+      "duration_frames": 68,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.5,
+        "layers": [
+          {
+            "file": "assets/cast/dau_truot_1.png",
+            "at": [
+              0.47,
+              0.435
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 0,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/dau_truot_2.png",
+            "at": [
+              0.53,
+              0.845
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 0,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/buom_bay.png",
+            "at": [
+              1.08,
+              0.62
+            ],
+            "h": 0.085,
+            "path": [
+              [
+                0,
+                1.08,
+                0.62
+              ],
+              [
+                22,
+                0.72,
+                0.42
+              ],
+              [
+                44,
+                0.42,
+                0.55
+              ],
+              [
+                68,
+                -0.1,
+                0.3
+              ]
+            ],
+            "bob": "float",
+            "shadow": false,
+            "enter": "fade",
+            "z": 9
+          }
+        ]
+      },
+      "voice_text": "Người ta đùa: giá ông ta thi đỗ,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down overhead view looking straight down onto a wooden table covered in dark-green felt: TWO large sheets of cream drawing paper, one in the upper half of the frame and one in the lower half, each slightly tilted and slightly overlapping the other; each sheet shows a pencil-and-watercolor drawing of a classical building façade with columns and windows in its upper part (no people drawn), and a large EMPTY blank area of paper in the middle of each sheet; a dip pen, an inkwell and two pencils at the edges of the table; warm golden afternoon light, soft shadows. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_hai_to.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "flutter",
+        "offset_frames": 6,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Cùng mặt bàn: một con bướm vàng cam (lớp 2D) chập chờn bay qua hai tờ bài thi đóng dấu — mô típ \"hiệu ứng cánh bướm\" cho câu đùa \"giá ông ta thi đỗ\" (câu đùa phổ biến, không phải số liệu)",
+      "start_sec": 2.733,
+      "duration_sec": 2.267
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B01",
+      "start_frame": 150,
+      "duration_frames": 45,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/buom_bay.png",
+            "at": [
+              0.12,
+              0.62
+            ],
+            "h": 0.05,
+            "path": [
+              [
+                0,
+                0.12,
+                0.62
+              ],
+              [
+                45,
+                0.6,
+                0.42
+              ]
+            ],
+            "bob": "float",
+            "shadow": false,
+            "enter": "fade",
+            "z": 9
+          }
+        ]
+      },
+      "voice_text": "đã chẳng có Thế chiến hai.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Stylized 3D terrain diorama map of Europe seen from directly above, like a colorful strategy-game board, framed vertically from northern Scandinavia at the top to the coast of North Africa at the bottom, Britain and Ireland at the left edge, the plains west of Moscow at the right edge: clearly shaped coastlines and blue seas (North Sea, Baltic Sea, Mediterranean, Black Sea), the Scandinavian peninsula, the Iberian peninsula, the Italian boot, the Balkan peninsula and Greece; land in muted green and beige with low relief mountains (Alps, Carpathians, Pyrenees), faint thin pale country border lines; slightly desaturated sombre lighting. Absolutely no arrows, no text, no labels, no symbols, no flags, no cities names. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_ban_do_chau_au.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_rumble",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "G-CAO: con bướm nhỏ bay trên sa bàn châu Âu xám u ám — \"đã chẳng có Thế chiến hai\" (đặt cược = vòng lặp lớn L1)",
+      "start_sec": 5,
+      "duration_sec": 1.5
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B02",
+      "start_frame": 195,
+      "duration_frames": 86,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.18,
+        "layers": [
+          {
+            "file": "assets/cast/ht_buoc.png",
+            "at": [
+              0.24,
+              0.98
+            ],
+            "h": 0.34,
+            "path": [
+              [
+                0,
+                0.24,
+                0.98
+              ],
+              [
+                86,
+                0.5,
+                0.72
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                86,
+                0.82
+              ]
+            ],
+            "ease": "linear",
+            "bob": "walk"
+          }
+        ]
+      },
+      "voice_text": "Năm một chín không bảy, Học viện Mỹ thuật Viên.",
+      "on_screen_text": "VIÊN (ÁO) · 1907",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low-angle view looking up at the grand entrance of a classical art academy in Vienna in autumn 1907: a symmetrical Renaissance-revival façade in warm cream and pale-yellow stone with tall arched windows, pilasters and a big wooden double door at the top of a wide flight of grey stone steps; autumn trees with golden leaves at both sides, golden leaves falling and scattered on the steps; soft warm morning light, clear pale sky. The wide steps across the lower half of the frame are empty (open space for a character climbing them). Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_hoc_vien.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-NGUOC mặt tiền Học viện Mỹ thuật Viên, lá thu rơi: chàng trai chibi vênh váo bước lên bậc, cặp tranh kẹp nách [F2] · vẻ tự tin chỉ ở hình [F8 ⚠]",
+      "start_sec": 6.5,
+      "duration_sec": 2.867
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B02",
+      "start_frame": 281,
+      "duration_frames": 44,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.3,
+        "layers": [
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.24,
+              0.53
+            ],
+            "h": 0.085,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.43,
+              0.535
+            ],
+            "h": 0.085,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.6,
+              0.535
+            ],
+            "h": 0.085,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.79,
+              0.53
+            ],
+            "h": 0.085,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.18,
+              0.64
+            ],
+            "h": 0.115,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.4,
+              0.64
+            ],
+            "h": 0.115,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.62,
+              0.64
+            ],
+            "h": 0.115,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.86,
+              0.64
+            ],
+            "h": 0.115,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.11,
+              0.79
+            ],
+            "h": 0.16,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.37,
+              0.79
+            ],
+            "h": 0.16,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.66,
+              0.79
+            ],
+            "h": 0.16,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.9,
+              0.79
+            ],
+            "h": 0.16,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ht_tu_tin.png",
+            "at": [
+              0.52,
+              0.94
+            ],
+            "h": 0.24,
+            "bob": "idle",
+            "flip": false
+          }
+        ]
+      },
+      "voice_text": "Hơn một trăm người thi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High-angle wide view of a large bright exam hall in a classical art academy in 1907: four neat rows of wooden easels with blank drawing boards spread across a polished parquet floor, a wooden stool in front of each easel, generous empty floor space between the easels (space for small standing characters to be added later), tall arched windows with soft daylight on the left, classical white plaster statues on pedestals along the far wall, a high coffered ceiling. Warm cream, honey-wood and soft gold palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_phong_thi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAO phòng thi: hàng giá vẽ, nhiều thí sinh chibi (nhìn từ sau) đang vẽ — \"hơn một trăm người thi\" [F2]",
+      "start_sec": 9.367,
+      "duration_sec": 1.467
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B02",
+      "start_frame": 325,
+      "duration_frames": 39,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.3,
+        "layers": [
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.072,
+              0.284
+            ],
+            "h": 0.136,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.376,
+              0.292
+            ],
+            "h": 0.136,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.648,
+              0.292
+            ],
+            "h": 0.136,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.952,
+              0.284
+            ],
+            "h": 0.136,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              -0.024,
+              0.46
+            ],
+            "h": 0.184,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.328,
+              0.46
+            ],
+            "h": 0.184,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              0.68,
+              0.46
+            ],
+            "h": 0.184,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              1.064,
+              0.46
+            ],
+            "h": 0.184,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              -0.136,
+              0.7
+            ],
+            "h": 0.256,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.28,
+              0.7
+            ],
+            "h": 0.256,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ts_2.png",
+            "at": [
+              0.744,
+              0.7
+            ],
+            "h": 0.256,
+            "bob": "idle",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ts_1.png",
+            "at": [
+              1.128,
+              0.7
+            ],
+            "h": 0.256,
+            "bob": "idle",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/ht_tu_tin.png",
+            "at": [
+              0.52,
+              0.94
+            ],
+            "h": 0.384,
+            "bob": "none",
+            "z": 5
+          }
+        ],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.52,
+          0.94
+        ]
+      },
+      "voice_text": "chỉ lấy hai mươi tám.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High-angle wide view of a large bright exam hall in a classical art academy in 1907: four neat rows of wooden easels with blank drawing boards spread across a polished parquet floor, a wooden stool in front of each easel, generous empty floor space between the easels (space for small standing characters to be added later), tall arched windows with soft daylight on the left, classical white plaster statues on pedestals along the far wall, a high coffered ceiling. Warm cream, honey-wood and soft gold palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_phong_thi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Phóng vào chàng trai giữa phòng thi, cười tự đắc — \"chỉ lấy hai mươi tám\" (28 người đỗ) [F2]",
+      "start_sec": 10.833,
+      "duration_sec": 1.3
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B03",
+      "start_frame": 364,
+      "duration_frames": 24,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Đề thi đòi",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up of a large drawing board standing on a wooden easel in an art-academy hall: on the cream paper, a meticulous, detailed pencil-and-watercolor drawing of a magnificent palace façade with columns, a central dome and dozens of carefully drawn windows filling most of the sheet; at the very bottom-left corner of the drawing, in front of the palace, the ONLY human figures are two TINY round dots (comically small, no detail, no faces); the hall behind is softly blurred, warm afternoon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_buc_ve.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT bức vẽ trên giá: tòa lâu đài nguy nga tỉ mỉ từng ô cửa (cường điệu hài, không chép tranh thật) — \"Đề thi đòi…\" [F3]",
+      "start_sec": 12.133,
+      "duration_sec": 0.8
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B03",
+      "start_frame": 388,
+      "duration_frames": 31,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/khoanh_do.png",
+            "at": [
+              0.245,
+              0.645
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 6
+          }
+        ],
+        "bg_zoom": 2.4,
+        "bg_focus": [
+          0,
+          0.89
+        ]
+      },
+      "voice_text": "vẽ người.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up of a large drawing board standing on a wooden easel in an art-academy hall: on the cream paper, a meticulous, detailed pencil-and-watercolor drawing of a magnificent palace façade with columns, a central dome and dozens of carefully drawn windows filling most of the sheet; at the very bottom-left corner of the drawing, in front of the palace, the ONLY human figures are two TINY round dots (comically small, no detail, no faces); the hall behind is softly blurred, warm afternoon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_buc_ve.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "record_scratch",
+        "offset_frames": 2,
+        "gain_db": -17
+      },
+      "transition_in": "cut",
+      "notes": "Phóng thẳng vào góc dưới: \"con người\" chỉ là hai chấm tròn tí xíu — đúng chữ \"vẽ người\" (đề thi bắt vẽ người) [F3]",
+      "start_sec": 12.933,
+      "duration_sec": 1.033
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B03",
+      "start_frame": 419,
+      "duration_frames": 46,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/gk_rau.png",
+            "at": [
+              0.31,
+              0.655
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "z": 1
+          },
+          {
+            "file": "assets/cast/gk_kinh.png",
+            "at": [
+              0.7,
+              0.655
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "z": 1
+          }
+        ]
+      },
+      "voice_text": "Hội đồng ghi vào sổ:",
+      "on_screen_text": "SỔ CHẤM THI 1907",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level front view of the same long wooden examiners' table covered with dark-green felt in the same grand classical academy hall (match the attached image's hall, colors and light), 1907: the table spans the lower third of the frame horizontally, its top edge at about 62% of the image height; on it a few stacked drawing sheets, a large open ledger book, an inkwell, dip pens and a small brass bell; directly behind the table, TWO EMPTY high-backed dark wooden chairs with empty space in front of them (where two characters will be added later, seen from the waist up behind the table); behind them tall arched windows with warm light, marble columns and a large gilded empty picture frame on the wall. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_ban_giam_khao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN hai giám khảo chibi già (khuôn chung, không nêu tên) sau bàn chấm thi phủ dạ xanh, nét mặt nghiêm, điềm tĩnh — không làm trò [F3]",
+      "start_sec": 13.967,
+      "duration_sec": 1.533
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B03",
+      "start_frame": 465,
+      "duration_frames": 41,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/chu_so_cham.png",
+            "at": [
+              0.7,
+              0.55
+            ],
+            "h": 0.04,
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 2
+          }
+        ]
+      },
+      "voice_text": "quá ít đầu người.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up top-down view of a large old open ledger book lying on dark-green felt: two cream pages ruled with thin faint lines; the left page has neat rows of short wavy grey lines suggesting handwriting (no letters, no numbers); the right page is mostly blank with empty ruled lines in its middle (space where a line of handwriting will be added later); a dip pen lies across the bottom-right corner with a small drop of ink, an inkwell at the top; warm golden lamp light, soft vignette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_so_cham.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pen_scratch",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT cuốn sổ chấm thi: dòng viết tay \"Wenig Köpfe.\" (nguyên văn lời phê 1907 — quá ít đầu người; chữ dựng bằng máy) hiện ra đúng lúc đọc \"quá ít đầu người\" [F3]",
+      "start_sec": 15.5,
+      "duration_sec": 1.367
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B03",
+      "start_frame": 506,
+      "duration_frames": 40,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.17,
+        "layers": [
+          {
+            "file": "assets/cast/ht_dong_cung.png",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "h": 0.62,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "Bài vẽ thử không đạt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low camera angle from the edge of a long wooden examiners' table covered in dark-green felt, inside a grand classical art-academy hall in Vienna, autumn 1907: across the lower third of the frame, lying flat on the table in the foreground, one large sheet of cream drawing paper with a neat pencil-and-watercolor drawing of a grand classical building with columns and many windows (no people in the drawing), an inkwell and a dip pen beside it; beyond the table, in the middle of the frame, an EMPTY stretch of polished parquet floor (open space where a standing character will be added later); further back, tall arched windows with warm golden afternoon light, white marble columns, a few wooden easels against the walls. Warm golden light, cream, gold and dark-green palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_ban_cham.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN chàng trai đứng hình, giọt mồ hôi to, nền phòng chấm xóa phông — \"Bài vẽ thử không đạt\" [F3]",
+      "start_sec": 16.867,
+      "duration_sec": 1.333
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B04",
+      "start_frame": 546,
+      "duration_frames": 82,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.2,
+        "layers": [
+          {
+            "file": "assets/cast/ht_chay.png",
+            "at": [
+              0.08,
+              0.98
+            ],
+            "h": 0.3,
+            "path": [
+              [
+                0,
+                0.08,
+                0.98
+              ],
+              [
+                74,
+                0.5,
+                0.83
+              ]
+            ],
+            "ease": "linear",
+            "bob": "run"
+          }
+        ]
+      },
+      "voice_text": "Ông ta kể, mình được khuyên học kiến trúc.",
+      "on_screen_text": "TRƯỜNG KIẾN TRÚC",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low-angle view of the closed main entrance of a classical architecture school in Vienna, 1907: a huge tall double wooden door with heavy iron handles between two stone columns; above the door a carved stone relief of a large set square, a compass and a ruler crossed (architect's tools); in the middle of the door at eye level a polished brass plaque embossed with a simple rolled diploma scroll tied with a ribbon (no letters on it); three stone steps in front; an empty cobblestone pavement in the lower foreground (open space for a character); soft cool morning light, stone grey, oak brown and brass palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_truong_kien_truc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-THAP: chàng trai hớn hở chạy tới cánh cửa gỗ lớn có phù điêu ê-ke, com-pa (Trường Kiến trúc) — lời khuyên chỉ có từ lời ông ta kể [F4 ⚠]",
+      "start_sec": 18.2,
+      "duration_sec": 2.733
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B04",
+      "start_frame": 628,
+      "duration_frames": 20,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.2,
+        "layers": [
+          {
+            "file": "assets/cast/ht_dong_cung.png",
+            "at": [
+              0.5,
+              0.83
+            ],
+            "h": 0.3,
+            "bob": "none"
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 10
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 16,
+            "at": [
+              0.5,
+              0.8
+            ]
+          }
+        ]
+      },
+      "voice_text": "Nhưng trường ấy",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low-angle view of the closed main entrance of a classical architecture school in Vienna, 1907: a huge tall double wooden door with heavy iron handles between two stone columns; above the door a carved stone relief of a large set square, a compass and a ruler crossed (architect's tools); in the middle of the door at eye level a polished brass plaque embossed with a simple rolled diploma scroll tied with a ribbon (no letters on it); three stone steps in front; an empty cobblestone pavement in the lower foreground (open space for a character); soft cool morning light, stone grey, oak brown and brass palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_truong_kien_truc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "door_slam",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Cửa đóng sầm (tiếng sập, khung rung, bụi): chàng trai đứng hình ngay trước cửa — \"Nhưng trường ấy…\" [F5]",
+      "start_sec": 20.933,
+      "duration_sec": 0.667
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B04",
+      "start_frame": 648,
+      "duration_frames": 40,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 2.6,
+        "bg_focus": [
+          0.5,
+          0.395
+        ]
+      },
+      "voice_text": "đòi bằng cấp ba.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low-angle view of the closed main entrance of a classical architecture school in Vienna, 1907: a huge tall double wooden door with heavy iron handles between two stone columns; above the door a carved stone relief of a large set square, a compass and a ruler crossed (architect's tools); in the middle of the door at eye level a polished brass plaque embossed with a simple rolled diploma scroll tied with a ribbon (no letters on it); three stone steps in front; an empty cobblestone pavement in the lower foreground (open space for a character); soft cool morning light, stone grey, oak brown and brass palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_truong_kien_truc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT tấm biển đồng trên cửa khắc hình cuộn bằng tốt nghiệp (không chữ) — \"đòi bằng cấp ba\" (Matura) [F5]",
+      "start_sec": 21.6,
+      "duration_sec": 1.333
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B04",
+      "start_frame": 688,
+      "duration_frames": 60,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.2,
+        "layers": [
+          {
+            "file": "assets/cast/ht_hoc_sinh.png",
+            "at": [
+              0.28,
+              0.93
+            ],
+            "h": 0.32,
+            "path": [
+              [
+                0,
+                0.28,
+                0.93
+              ],
+              [
+                60,
+                0.62,
+                0.87
+              ]
+            ],
+            "ease": "linear",
+            "bob": "walk"
+          },
+          {
+            "file": "assets/cast/cap_sach.png",
+            "at": [
+              0.2,
+              0.73
+            ],
+            "h": 0.09,
+            "path": [
+              [
+                0,
+                0.2,
+                0.73
+              ],
+              [
+                16,
+                -0.019999999999999962,
+                0.88
+              ],
+              [
+                24,
+                -0.27,
+                0.9500000000000001
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                16,
+                -200
+              ],
+              [
+                24,
+                -260
+              ]
+            ],
+            "pivot": [
+              0.5,
+              0.5
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "exit": "fade",
+            "exit_at": 18,
+            "z": 3
+          }
+        ]
+      },
+      "voice_text": "Mà ông ta bỏ học từ năm mười sáu tuổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A memory-like scene in warm faded sepia-brown tones like an old photograph: the courtyard of an old provincial Austrian secondary school around 1905, a plain two-storey school building with rows of windows, an open iron gate on the right, a cobblestone yard with one leafy tree and a few autumn leaves; the yard in the lower foreground is empty (open space for a character); soft hazy light with a dark vignette at the edges. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_truong_hoc_1905.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_swish",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "Hồi tưởng 1905, nền nâu cũ: cậu học sinh chibi 16 tuổi hất cặp sách bay ra sau, phụng phịu dậm chân bỏ đi — bỏ học năm 16 tuổi, không có bằng [F1]",
+      "start_sec": 22.933,
+      "duration_sec": 2
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B05",
+      "start_frame": 748,
+      "duration_frames": 35,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.18,
+        "layers": [
+          {
+            "file": "assets/cast/ht_buoc.png",
+            "at": [
+              0.24,
+              0.98
+            ],
+            "h": 0.34,
+            "path": [
+              [
+                0,
+                0.24,
+                0.98
+              ],
+              [
+                35,
+                0.4,
+                0.84
+              ]
+            ],
+            "ease": "linear",
+            "bob": "walk"
+          }
+        ]
+      },
+      "voice_text": "Năm sau thi lại,",
+      "on_screen_text": "1908 · LẦN HAI",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low-angle view looking up at the grand entrance of a classical art academy in Vienna in autumn 1907: a symmetrical Renaissance-revival façade in warm cream and pale-yellow stone with tall arched windows, pilasters and a big wooden double door at the top of a wide flight of grey stone steps; autumn trees with golden leaves at both sides, golden leaves falling and scattered on the steps; soft warm morning light, clear pale sky. The wide steps across the lower half of the frame are empty (open space for a character climbing them). Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_hoc_vien.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Năm sau, cùng mặt tiền Học viện: chàng trai lại bước lên, cặp tranh dày cộp [F7]",
+      "start_sec": 24.933,
+      "duration_sec": 1.167
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B05",
+      "start_frame": 783,
+      "duration_frames": 51,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.47,
+        "layers": [
+          {
+            "file": "assets/cast/ht_buon.png",
+            "at": [
+              0.5,
+              0.92
+            ],
+            "h": 0.32,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/dau_truot_2.png",
+            "at": [
+              0.5,
+              0.28
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 9,
+            "z": 4
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 9,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "bị loại ngay vòng xét tranh.",
+      "on_screen_text": "1908 · LẦN HAI",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Inside a long, quiet classical academy corridor in autumn 1908 (same building style as the attached image): at the far end, a tall CLOSED wooden double door of an exam room; a polished stone floor, cream walls with a row of empty gilded picture frames, cool grey daylight from a tall side window; the floor in the lower foreground in front of the camera is empty (open space for a character); a slightly melancholic atmosphere, cool desaturated palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_hanh_lang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 7,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Hành lang trước cửa phòng thi đóng kín: chàng trai ủ rũ xách cặp tranh bị trả về; dấu \"TRƯỢT\" lần hai đóng lên khung hình (khớp cảnh mở đầu) — loại ngay vòng xét tranh, không được vào phòng thi [F7]",
+      "start_sec": 26.1,
+      "duration_sec": 1.7
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Hai lần thi trượt",
+      "script_ref": "B05",
+      "start_frame": 834,
+      "duration_frames": 106,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.36,
+          0.64
+        ]
+      },
+      "voice_text": "Về sau viết hồi ký, ông ta lờ luôn lần này.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up of a wooden desk in a dim room lit by a single green-shaded desk lamp: a tall untidy stack of manuscript pages covered in rows of short wavy grey lines suggesting handwriting (no letters, no numbers), a closed fountain pen beside it; from under the BOTTOM of the stack, one corner of a different, older sheet of paper sticks out toward the camera, showing part of a red rectangular ink-stamp border on it (only an empty red frame shape, no letters); deep shadows, warm lamp light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_ban_thao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_swish",
+        "offset_frames": 40,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT không nhân vật: chồng bản thảo hồi ký dưới đèn bàn, góc tờ giấy có dấu đỏ năm 1908 ló ra từ đáy chồng — máy từ từ tiến vào góc giấy (hồi ký viết 1924–1925 không nhắc lần trượt 1908; không vẽ Hitler thời đó) [F4]",
+      "start_sec": 27.8,
+      "duration_sec": 3.533
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B06",
+      "start_frame": 940,
+      "duration_frames": 89,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ht_ngoi_chep.png",
+            "at": [
+              0.5,
+              0.682
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "z": 1
+          }
+        ]
+      },
+      "voice_text": "Hết tiền, ông ta ở ký túc xá người nghèo,",
+      "on_screen_text": "VIÊN · 1910–1913",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Inside a plain men's hostel for the poor in Vienna around 1910: a large bare hall with cold bluish-grey daylight from tall plain windows, long simple wooden tables and benches, a row of iron bunk beds against the far wall, peeling pale-green walls; the nearest table runs horizontally across the lower part of the frame (its near edge at about 75% of the image height) with small jars of watercolor paint, brushes in a glass and sheets of paper at its sides; the space just behind the nearest table, in the center, is EMPTY (where a character will be added later, seen from the waist up behind the table). Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_ky_tuc_xa.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN ký túc xá nam giới nghèo ở Viên, ánh sáng lạnh: chàng trai (áo sơ mi, nơ) ngồi sau bàn gỗ dài cặm cụi cầm cọ [F10]",
+      "start_sec": 31.333,
+      "duration_sec": 2.967
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B06",
+      "start_frame": 1029,
+      "duration_frames": 60,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "chép tranh bưu thiếp đem bán.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down view onto a worn wooden table: in the upper half, a small vintage picture postcard showing a printed picture of a grand domed church on a city street (no text, no letters, white border); in the lower half, a sheet of watercolor paper with a careful half-finished watercolor copy of the same church and street; a small tin watercolor box with color pans and a glass of water with a brush at the side; cool daylight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_buu_thiep.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT nhìn xuống bàn: tấm bưu thiếp nhà thờ mái vòm và bản chép màu nước đang vẽ dở — chép tranh bưu thiếp đem bán [F10]",
+      "start_sec": 34.3,
+      "duration_sec": 2
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B06",
+      "start_frame": 1089,
+      "duration_frames": 67,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Tranh vẫn toàn nhà, vắng người.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up of a small finished watercolor painting lying on a wooden table, filling most of the frame: it shows a long straight city street lined with tall neat classical buildings, perfectly drawn windows, balconies and rooftops, and the street and pavements are COMPLETELY EMPTY — not a single person, carriage, horse or animal anywhere; soft pastel watercolor colors on cream paper with a white border; daylight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_tranh_vang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT bức tranh xong: phố xá thẳng tắp, nhà cửa tỉ mỉ, không một bóng người (cường điệu hài, không chép tranh thật) — \"Tranh vẫn toàn nhà, vắng người\" [F9]",
+      "start_sec": 36.3,
+      "duration_sec": 2.233
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B06",
+      "start_frame": 1156,
+      "duration_frames": 59,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Và dần ngấm tư tưởng cực đoan.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Inside the same bare hostel hall (match the attached image) at dusk, in gloomy cold grey light: on the nearest long wooden table, untidy piles of old folded newspapers and crumpled pamphlets (only grey blocks and lines, no readable letters, no symbols, no pictures of people), an unlit candle stub; long dark shadows stretching up the walls; desaturated grey-brown palette, oppressive, uneasy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_bao_cu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_rumble",
+        "offset_frames": 6,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "Cùng ký túc xá lúc chạng vạng, ánh sáng xám: chồng báo cũ, truyền đơn trên bàn (không chữ, không biểu tượng) — điểm đổi tông sang nghiêm; \"tư tưởng cực đoan\" (chủ nghĩa dân tộc cực đoan, bài Do Thái ở Viên) [F11]",
+      "start_sec": 38.533,
+      "duration_sec": 1.967
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B07",
+      "start_frame": 1215,
+      "duration_frames": 49,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Nước Đức thua Thế chiến một,",
+      "on_screen_text": "1918",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A stylized World War One battlefield trench at dawn in thick grey mist: a long zigzag earth trench with wooden plank walls and sandbags leading into the distance, coils of barbed wire on wooden posts, muddy ground with puddles, broken bare tree trunks far away; completely empty — no soldiers, no bodies, no weapons; desaturated grey-green and brown palette, cold, sombre mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_chien_hao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "low_rumble",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-TOAN chiến hào trong sương xám, cách điệu, không người, không xác, không máu — Đức thua Thế chiến 1 (1914–1918) [F12]",
+      "start_sec": 40.5,
+      "duration_sec": 1.633
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B07",
+      "start_frame": 1264,
+      "duration_frames": 57,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.54,
+        "layers": []
+      },
+      "voice_text": "bị Hòa ước Véc-xai đè nặng.",
+      "on_screen_text": "VÉC-XAI 1919",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Inside a grand gilded palace hall with tall arched mirrors and crystal chandeliers (generic, not a specific real palace), 1919: a long table covered with green velvet runs toward the back; in the foreground center of the table lies an open large treaty document with a heavy red wax seal and a red ribbon (no readable text, only faint grey lines), a black fountain pen lying across it; empty upholstered chairs pushed back; heavy, solemn, slightly oppressive atmosphere, cool light with gold reflections. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_hoa_uoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN bàn dài phủ nhung xanh trong sảnh gương, văn kiện hòa ước có dấu xi đỏ và cây bút — Hòa ước Véc-xai 28/6/1919 [F13]",
+      "start_sec": 42.133,
+      "duration_sec": 1.9
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B07",
+      "start_frame": 1321,
+      "duration_frames": 51,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Rồi đại khủng hoảng ập tới,",
+      "on_screen_text": "1932",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Slightly high-angle view of a grey industrial street in a German city during the Great Depression around 1932, in cold rain: a large closed factory with tall brick chimneys (no smoke), its big iron gates shut and wrapped with a chain; a wet cobblestone street reflecting the grey sky, puddles, bare trees; the wide pavement along the factory fence across the lower half of the frame is empty (open space for a queue of characters to be added later); desaturated grey-blue palette, gloomy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_nha_may.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "rain_street",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-CAO nhà máy đóng cửa, cổng xích, phố lát đá dưới mưa — đại khủng hoảng (sách giáo khoa: khủng hoảng kinh tế thế giới 1929–1933) [F14]",
+      "start_sec": 44.033,
+      "duration_sec": 1.7
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Viên & Thế chiến một",
+      "script_ref": "B07",
+      "start_frame": 1372,
+      "duration_frames": 50,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/xh_1.png",
+            "at": [
+              0.1,
+              0.62
+            ],
+            "h": 0.143,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_2.png",
+            "at": [
+              0.22,
+              0.638
+            ],
+            "h": 0.156,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_3.png",
+            "at": [
+              0.34,
+              0.658
+            ],
+            "h": 0.169,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_1.png",
+            "at": [
+              0.46,
+              0.678
+            ],
+            "h": 0.182,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_2.png",
+            "at": [
+              0.58,
+              0.698
+            ],
+            "h": 0.195,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "khoảng sáu triệu người Đức mất việc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Slightly high-angle view of a grey industrial street in a German city during the Great Depression around 1932, in cold rain: a large closed factory with tall brick chimneys (no smoke), its big iron gates shut and wrapped with a chain; a wet cobblestone street reflecting the grey sky, puddles, bare trees; the wide pavement along the factory fence across the lower half of the frame is empty (open space for a queue of characters to be added later); desaturated grey-blue palette, gloomy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_nha_may.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "rain_street",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "Cùng phố mưa: hàng dài người thất nghiệp chibi (áo khoác nâu xám, mũ dẹt, cúi đầu — khuôn chung) xếp hàng trước cổng nhà máy — khoảng 6 triệu người Đức thất nghiệp năm 1932 [F14]",
+      "start_sec": 45.733,
+      "duration_sec": 1.667
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B08",
+      "start_frame": 1422,
+      "duration_frames": 89,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.6,
+        "layers": [
+          {
+            "file": "assets/cast/buu_thiep.png",
+            "at": [
+              0.45,
+              0.76
+            ],
+            "h": 0.1,
+            "path": [
+              [
+                0,
+                0.45,
+                0.76
+              ],
+              [
+                30,
+                0.45,
+                0.76
+              ],
+              [
+                60,
+                0.5700000000000001,
+                0.46
+              ],
+              [
+                89,
+                0.8,
+                0.16000000000000003
+              ]
+            ],
+            "scale": [
+              [
+                30,
+                1
+              ],
+              [
+                89,
+                0.35
+              ]
+            ],
+            "rotate": [
+              [
+                30,
+                0
+              ],
+              [
+                89,
+                160
+              ]
+            ],
+            "pivot": [
+              0.5,
+              0.5
+            ],
+            "ease": "inout",
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Kẻ chép bưu thiếp năm nào thành Thủ tướng Đức.",
+      "on_screen_text": "1933",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from inside a dim attic room through a wide-open window: beyond the window, a sea of old European tiled rooftops and chimneys under a heavy dark-grey stormy sky, the window shutters blown open by the wind, curtains flying; an empty wooden windowsill in the lower foreground; cold, ominous light; desaturated palette. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_cua_so.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_gust",
+        "offset_frames": 26,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT: tấm bưu thiếp trên bậu cửa bị gió cuốn bay ra ngoài, lên bầu trời xám u ám trên mái nhà châu Âu — \"kẻ chép bưu thiếp năm nào\" thành Thủ tướng Đức 30/1/1933 (không vẽ Hitler thời cầm quyền, không cờ, không biểu tượng) [F14]",
+      "start_sec": 47.4,
+      "duration_sec": 2.967
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B08",
+      "start_frame": 1511,
+      "duration_frames": 39,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 30,
+            "at": [
+              0.5,
+              0.8
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 4,
+            "dur": 10
+          }
+        ]
+      },
+      "voice_text": "Năm một chín ba chín,",
+      "on_screen_text": "1/9/1939",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Dramatic low-angle view at a forest border crossing at dawn in September 1939 (generic place): a striped wooden border barrier pole snapped and lifted on the right; a column of plain steel-grey battle tanks of late-1930s design (boxy hull, small turret, short gun) rolling through dust and smoke toward the camera, completely WITHOUT markings, crosses, numbers or insignia of any kind; several plain grey propeller warplanes with no markings flying overhead in formation against an orange, smoky sky; no soldiers, no people visible; ominous, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P22_xe_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "tank_rumble",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-THAP: đoàn xe tăng và máy bay xám thép trơn — không chữ vạn, không chữ thập sắt, không phù hiệu — vượt thanh chắn biên giới trong khói bụi; 1/9/1939 Đức tấn công Ba Lan [F16]",
+      "start_sec": 50.367,
+      "duration_sec": 1.3
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B08",
+      "start_frame": 1550,
+      "duration_frames": 50,
+      "template_type": "battle_map",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.46,
+                0.46
+              ],
+              [
+                0.53,
+                0.455
+              ],
+              [
+                0.62,
+                0.45
+              ]
+            ],
+            "from": 6,
+            "dur": 26,
+            "width": 22
+          }
+        ],
+        "places": [
+          {
+            "text": "Đức",
+            "at": [
+              0.44,
+              0.5
+            ]
+          },
+          {
+            "text": "Ba Lan",
+            "at": [
+              0.64,
+              0.49
+            ],
+            "from": 26
+          }
+        ],
+        "legend_dich": "Phát xít Đức · 1/9/1939",
+        "legend_pos": "tl",
+        "safe_top": 0.09,
+        "note": "Sơ đồ minh họa, không theo tỉ lệ"
+      },
+      "voice_text": "quân Đức tràn vào Ba Lan.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Stylized 3D terrain diorama map of Europe seen from directly above, like a colorful strategy-game board, framed vertically from northern Scandinavia at the top to the coast of North Africa at the bottom, Britain and Ireland at the left edge, the plains west of Moscow at the right edge: clearly shaped coastlines and blue seas (North Sea, Baltic Sea, Mediterranean, Black Sea), the Scandinavian peninsula, the Iberian peninsula, the Italian boot, the Balkan peninsula and Greece; land in muted green and beige with low relief mountains (Alps, Carpathians, Pyrenees), faint thin pale country border lines; slightly desaturated sombre lighting. Absolutely no arrows, no text, no labels, no symbols, no flags, no cities names. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_ban_do_chau_au.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "planes_drone",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Bản đồ (sa bàn châu Âu, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): mũi tên xanh của phe phát xít vẽ từ Đức vào Ba Lan đúng chữ \"Ba Lan\" (địch màu xanh — rules.md mục 2) [F16, F17]",
+      "start_sec": 51.667,
+      "duration_sec": 1.667
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B08",
+      "start_frame": 1600,
+      "duration_frames": 48,
+      "template_type": "battle_map",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.46,
+                0.46
+              ],
+              [
+                0.53,
+                0.455
+              ],
+              [
+                0.62,
+                0.45
+              ]
+            ],
+            "from": -1,
+            "dur": 1,
+            "width": 22
+          },
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.44,
+                0.44
+              ],
+              [
+                0.415,
+                0.38
+              ],
+              [
+                0.37,
+                0.3
+              ]
+            ],
+            "from": 2,
+            "dur": 18
+          },
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.41,
+                0.48
+              ],
+              [
+                0.32,
+                0.485
+              ],
+              [
+                0.24,
+                0.52
+              ]
+            ],
+            "from": 8,
+            "dur": 18
+          },
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.49,
+                0.52
+              ],
+              [
+                0.56,
+                0.6
+              ],
+              [
+                0.62,
+                0.7
+              ]
+            ],
+            "from": 14,
+            "dur": 18
+          },
+          {
+            "side": "dich",
+            "pts": [
+              [
+                0.62,
+                0.45
+              ],
+              [
+                0.73,
+                0.43
+              ],
+              [
+                0.86,
+                0.4
+              ]
+            ],
+            "from": 20,
+            "dur": 22,
+            "width": 22
+          }
+        ],
+        "places": [
+          {
+            "text": "Đức",
+            "at": [
+              0.44,
+              0.5
+            ]
+          },
+          {
+            "text": "Ba Lan",
+            "at": [
+              0.64,
+              0.49
+            ]
+          },
+          {
+            "text": "Pháp",
+            "at": [
+              0.2,
+              0.58
+            ],
+            "from": 14
+          },
+          {
+            "text": "Liên Xô",
+            "at": [
+              0.8,
+              0.45
+            ],
+            "from": 30
+          }
+        ],
+        "legend_dich": "Phát xít Đức · 1939–1941",
+        "legend_pos": "tl",
+        "safe_top": 0.09,
+        "note": "Sơ đồ minh họa, không theo tỉ lệ"
+      },
+      "voice_text": "Chiến tranh lan khắp châu Âu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Stylized 3D terrain diorama map of Europe seen from directly above, like a colorful strategy-game board, framed vertically from northern Scandinavia at the top to the coast of North Africa at the bottom, Britain and Ireland at the left edge, the plains west of Moscow at the right edge: clearly shaped coastlines and blue seas (North Sea, Baltic Sea, Mediterranean, Black Sea), the Scandinavian peninsula, the Iberian peninsula, the Italian boot, the Balkan peninsula and Greece; land in muted green and beige with low relief mountains (Alps, Carpathians, Pyrenees), faint thin pale country border lines; slightly desaturated sombre lighting. Absolutely no arrows, no text, no labels, no symbols, no flags, no cities names. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_ban_do_chau_au.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Bản đồ (tiếp): 4 mũi tên xanh tỏa ra Bắc Âu (Đan Mạch – Na Uy), Tây Âu (Hà Lan – Bỉ – Pháp), Balkan (Nam Tư – Hy Lạp), Liên Xô — \"Chiến tranh lan khắp châu Âu\", nhãn 1939–1941 (năm 1939 chỉ đánh Ba Lan) [F16, F17]",
+      "start_sec": 53.333,
+      "duration_sec": 1.6
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B09",
+      "start_frame": 1648,
+      "duration_frames": 49,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Sáu năm Thế chiến hai cướp đi",
+      "on_screen_text": "1939–1945",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A ruined old European town square after heavy bombing in the Second World War, at grey dusk: broken old buildings with collapsed roofs and empty window holes, piles of brick rubble, a damaged church tower, thin smoke drifting, cold grey-blue light; completely empty, no people, no bodies; silent, sombre, respectful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P23_do_nat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-TOAN thành phố châu Âu đổ nát trong sương chiều xám, vắng người, im lặng — 6 năm, 1939–1945 [F16] · không hình thương vong (brief mục 6)",
+      "start_sec": 54.933,
+      "duration_sec": 1.633
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B09",
+      "start_frame": 1697,
+      "duration_frames": 47,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "hơn sáu mươi triệu sinh mạng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. The same ruined town square as the attached image (match its composition and buildings exactly) in the early morning of spring 1945: the smoke has cleared, a calm clear pale-blue sky with soft golden sunrise light touching the broken walls, a few birds in the sky, small green sprouts growing between the rubble; no people; quiet, hopeful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_do_nat_1945.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 20,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "Cùng quảng trường đổ nát, trời trong buổi sáng năm 1945, khói tan — \"hơn sáu mươi triệu sinh mạng\" (cách nói của sách giáo khoa; nghiên cứu mới 70–85 triệu) [F18 ⚠]",
+      "start_sec": 56.567,
+      "duration_sec": 1.567
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B10",
+      "start_frame": 1744,
+      "duration_frames": 50,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/gk_rau.png",
+            "at": [
+              0.31,
+              0.655
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "z": 1
+          },
+          {
+            "file": "assets/cast/gk_kinh.png",
+            "at": [
+              0.7,
+              0.655
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "z": 1
+          }
+        ]
+      },
+      "voice_text": "Hội đồng năm ấy không sai.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level front view of the same long wooden examiners' table covered with dark-green felt in the same grand classical academy hall (match the attached image's hall, colors and light), 1907: the table spans the lower third of the frame horizontally, its top edge at about 62% of the image height; on it a few stacked drawing sheets, a large open ledger book, an inkwell, dip pens and a small brass bell; directly behind the table, TWO EMPTY high-backed dark wooden chairs with empty space in front of them (where two characters will be added later, seen from the waist up behind the table); behind them tall arched windows with warm light, marble columns and a large gilded empty picture frame on the wall. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_ban_giam_khao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Quay lại phòng chấm thi năm 1907 trong ánh sáng ấm: hai giám khảo điềm tĩnh — \"Hội đồng năm ấy không sai\" (chấm đúng năng lực) [F3, B4]",
+      "start_sec": 58.133,
+      "duration_sec": 1.667
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B10",
+      "start_frame": 1794,
+      "duration_frames": 66,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.5,
+        "layers": [
+          {
+            "file": "assets/cast/dau_truot_1.png",
+            "at": [
+              0.47,
+              0.435
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 0,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/dau_truot_2.png",
+            "at": [
+              0.53,
+              0.845
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 0,
+            "z": 4
+          },
+          {
+            "file": "assets/cast/buom_bay.png",
+            "at": [
+              1.1,
+              0.3
+            ],
+            "h": 0.075,
+            "path": [
+              [
+                0,
+                1.1,
+                0.3
+              ],
+              [
+                24,
+                0.8,
+                0.45
+              ],
+              [
+                44,
+                0.72,
+                0.68
+              ]
+            ],
+            "bob": "float",
+            "shadow": false,
+            "enter": "fade",
+            "z": 9,
+            "exit": "none",
+            "exit_at": 44
+          },
+          {
+            "file": "assets/cast/buom_dau.png",
+            "at": [
+              0.72,
+              0.68
+            ],
+            "h": 0.075,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none",
+            "enter_at": 44,
+            "z": 9
+          }
+        ]
+      },
+      "voice_text": "Thế chiến hai không đến từ bài thi trượt,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Top-down overhead view looking straight down onto a wooden table covered in dark-green felt: TWO large sheets of cream drawing paper, one in the upper half of the frame and one in the lower half, each slightly tilted and slightly overlapping the other; each sheet shows a pencil-and-watercolor drawing of a classical building façade with columns and windows in its upper part (no people drawn), and a large EMPTY blank area of paper in the middle of each sheet; a dip pen, an inkwell and two pencils at the edges of the table; warm golden afternoon light, soft shadows. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_hai_to.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "flutter",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Mặt bàn với hai tờ bài thi đóng dấu: con bướm bay vào, đậu xuống mép tờ giấy, khép cánh — \"Thế chiến hai không đến từ bài thi trượt\" (đóng mô típ cánh bướm) [F15]",
+      "start_sec": 59.8,
+      "duration_sec": 2.2
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B10",
+      "start_frame": 1860,
+      "duration_frames": 36,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "mà từ chiến tranh,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A stylized World War One battlefield trench at dawn in thick grey mist: a long zigzag earth trench with wooden plank walls and sandbags leading into the distance, coils of barbed wire on wooden posts, muddy ground with puddles, broken bare tree trunks far away; completely empty — no soldiers, no bodies, no weapons; desaturated grey-green and brown palette, cold, sombre mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_chien_hao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Dồn nhịp: chiến hào Thế chiến 1 — \"mà từ chiến tranh\" [F12, F15]",
+      "start_sec": 62,
+      "duration_sec": 1.2
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B10",
+      "start_frame": 1896,
+      "duration_frames": 23,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.54,
+        "layers": []
+      },
+      "voice_text": "uất hận và",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Inside a grand gilded palace hall with tall arched mirrors and crystal chandeliers (generic, not a specific real palace), 1919: a long table covered with green velvet runs toward the back; in the foreground center of the table lies an open large treaty document with a heavy red wax seal and a red ribbon (no readable text, only faint grey lines), a black fountain pen lying across it; empty upholstered chairs pushed back; heavy, solemn, slightly oppressive atmosphere, cool light with gold reflections. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_hoa_uoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Hòa ước Véc-xai — \"uất hận\" [F13, F15]",
+      "start_sec": 63.2,
+      "duration_sec": 0.767
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Thế chiến hai",
+      "script_ref": "B10",
+      "start_frame": 1919,
+      "duration_frames": 30,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/xh_1.png",
+            "at": [
+              0.1,
+              0.62
+            ],
+            "h": 0.143,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_2.png",
+            "at": [
+              0.22,
+              0.638
+            ],
+            "h": 0.156,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_3.png",
+            "at": [
+              0.34,
+              0.658
+            ],
+            "h": 0.169,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_1.png",
+            "at": [
+              0.46,
+              0.678
+            ],
+            "h": 0.182,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/xh_2.png",
+            "at": [
+              0.58,
+              0.698
+            ],
+            "h": 0.195,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "khủng hoảng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Slightly high-angle view of a grey industrial street in a German city during the Great Depression around 1932, in cold rain: a large closed factory with tall brick chimneys (no smoke), its big iron gates shut and wrapped with a chain; a wet cobblestone street reflecting the grey sky, puddles, bare trees; the wide pavement along the factory fence across the lower half of the frame is empty (open space for a queue of characters to be added later); desaturated grey-blue palette, gloomy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags, no symbols, no insignia, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_nha_may.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags, symbols, insignia, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "rain_street",
+        "offset_frames": 0,
+        "gain_db": -18
+      },
+      "transition_in": "cut",
+      "notes": "Hàng người thất nghiệp dưới mưa — \"và khủng hoảng\" (đóng vòng lớn L1); giữ khung cuối rồi cắt, không CTA [F14, F15]",
+      "start_sec": 63.967,
+      "duration_sec": 1
+    }
+  ],
+  "subtitle_style": "phrase"
+}

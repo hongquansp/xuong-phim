@@ -1,0 +1,249 @@
+{
+  "episode": "ep21_viet_nam_1_sao",
+  "video_id": "7uXnH3X52os",
+  "title": "Giặc chấm sông Bạch Đằng 1 sao: \"Đừng ai đến!\"",
+  "published_at": "2026-12-12T04:00:25Z",
+  "linked_by": "auto (khớp tiêu đề)",
+  "snapshots": [
+    {
+      "taken_at": "2026-12-11T23:07+07:00",
+      "age_hours": 0.4,
+      "duration_sec": 54,
+      "privacy": "private",
+      "publish_at": "2026-12-12T04:00:00Z",
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 0,
+        "likeCount": 0,
+        "commentCount": 0
+      },
+      "notes": [
+        "Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)"
+      ],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-11"
+      ],
+      "analytics": {},
+      "traffic": {},
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T01:44+07:00",
+      "age_hours": 3.0,
+      "duration_sec": 54,
+      "privacy": "private",
+      "publish_at": "2026-12-12T04:00:00Z",
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 0,
+        "likeCount": 0,
+        "commentCount": 0
+      },
+      "notes": [
+        "Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)"
+      ],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-11"
+      ],
+      "analytics": {},
+      "traffic": {},
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T11:35+07:00",
+      "age_hours": 0.6,
+      "duration_sec": 54,
+      "privacy": "public",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 4,
+        "likeCount": 2,
+        "commentCount": 1
+      },
+      "notes": [
+        "Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)"
+      ],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-11"
+      ],
+      "analytics": {},
+      "traffic": {},
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T11:39+07:00",
+      "age_hours": 0.7,
+      "duration_sec": 54,
+      "privacy": "public",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 4,
+        "likeCount": 3,
+        "commentCount": 1
+      },
+      "notes": [
+        "Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)"
+      ],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-11"
+      ],
+      "analytics": {},
+      "traffic": {},
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-12T16:14+07:00",
+      "age_hours": 5.2,
+      "duration_sec": 54,
+      "privacy": "public",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 10,
+        "likeCount": 3,
+        "commentCount": 1
+      },
+      "notes": [
+        "Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)"
+      ],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "analytics": {},
+      "traffic": {},
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-14T13:16+07:00",
+      "age_hours": 50.3,
+      "duration_sec": 54,
+      "privacy": "public",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 14,
+        "likeCount": 4,
+        "commentCount": 1
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "analytics": {
+        "engagedViews": 3,
+        "views": 12,
+        "estimatedMinutesWatched": 3,
+        "averageViewDuration": 59,
+        "averageViewPercentage": 110.7,
+        "likes": 3,
+        "comments": 1,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "SUBSCRIBER": 5,
+        "SHORTS": 4,
+        "YT_CHANNEL": 3,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-17T09:54+07:00",
+      "age_hours": 118.9,
+      "duration_sec": 54,
+      "privacy": "public",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 18,
+        "likeCount": 4,
+        "commentCount": 1
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-16"
+      ],
+      "analytics": {
+        "engagedViews": 4,
+        "views": 14,
+        "estimatedMinutesWatched": 4,
+        "averageViewDuration": 59,
+        "averageViewPercentage": 109.86,
+        "likes": 4,
+        "comments": 1,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "SHORTS": 6,
+        "SUBSCRIBER": 5,
+        "YT_CHANNEL": 3,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    },
+    {
+      "taken_at": "2026-12-17T15:00+07:00",
+      "age_hours": 124.0,
+      "duration_sec": 54,
+      "privacy": "public",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 18,
+        "likeCount": 4,
+        "commentCount": 1
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-12-11",
+        "2026-12-17"
+      ],
+      "analytics": {
+        "engagedViews": 4,
+        "views": 14,
+        "estimatedMinutesWatched": 4,
+        "averageViewDuration": 59,
+        "averageViewPercentage": 109.86,
+        "likes": 4,
+        "comments": 1,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "SHORTS": 6,
+        "SUBSCRIBER": 5,
+        "YT_CHANNEL": 3,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
+    }
+  ],
+  "stayed": [
+    {
+      "at": "2026-12-14T19:07+07:00",
+      "percent": 40.0
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+khối Rubik
+viên tâm
+viên cạnh
+xanh lá
+xanh dương
+phải lên
+phải xuống
+trái lên
+trái xuống
+trên sang trái
+trên sang phải
+dưới sang trái
+dưới sang phải
+trước xuôi
+trước ngược
+hai lần
+nửa vòng
+cả khối
+mặt trước
+mặt sau
+mặt trên
+mặt dưới
+tầng giữa
+tầng trên
+tầng dưới
+tầng một
+tầng ba
+vòng nhỏ
+vòng dưới
+bánh mì kẹp
+khớp cạnh
+đổi góc
+sang phải
+sang trái
+dấu cộng
+bông hoa
+hình kiểm tra
+kim đồng hồ
+phần tư vòng
+hai mươi nước
+một tháng
+khu phố
+về nhà
+đổ sông đổ biển
+lật ngược
+ngửa lên
+bên phải
+bên trái
+phía sau
+soi gương
+ký hiệu
+tại chỗ
+nguyên màu
+một nấc
+hai nấc
+liền màu
+ngửa vàng
+khối mẫu
+sai chiều

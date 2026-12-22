@@ -1,0 +1,174 @@
+{
+  "$schema": "../../schemas/dna.schema.json",
+  "schema_version": "1.0",
+  "dna_id": "dna_kechuyen_taisinh_tuoitho_long",
+  "source": {
+    "url": "https://www.youtube.com/watch?v=1dEACTwGKXc",
+    "title": "¿Qué pasaría si volvieras al KÍNDER con la mente de un MILITAR?",
+    "channel": "IMPOSIVERSO",
+    "duration_sec": 1232,
+    "views": 2010031,
+    "published_at": "2026-11-17",
+    "language": "es"
+  },
+  "analyzed_at": "2026-12-20",
+  "analysis_inputs": {
+    "mechanical_summary": null,
+    "watched_video_directly": false,
+    "keyframes_used": true,
+    "transcript_used": true,
+    "model": "claude-opus-5-5 (Claude Code; không xem/nghe trực tiếp video — đo cắt cảnh bằng ffmpeg trên bản 360p, 2 tờ khung hình, phụ đề tự động tiếng Tây Ban Nha; đối chiếu thêm video nổ đầu tiên OMsnHW4ESzU 550 giây và số liệu 77 video của kênh)"
+  },
+  "format": "long",
+  "niche": "Truyện giả định ngôi thứ hai: người lớn giỏi một nghề tỉnh dậy trong thân mình lúc nhỏ, dùng kỹ năng nghề để sửa một chuyện đáng tiếc của tuổi thơ; hoạt hình phẳng 2D, một người dẫn",
+  "hook": {
+    "window_sec": 49,
+    "hook_type": "story_cold_open",
+    "promise_abstract": "Xem hết sẽ biết một đứa trẻ mang bộ óc của người lớn giỏi nghề X làm gì khi không ai nghe trẻ con, và vì sao nó cứu được chuyện mà lần sống trước đã hỏng.",
+    "first_frame": "Đứa trẻ rất nhỏ đứng giữa khung cảnh nguy hiểm của cao trào (đêm, nước ngập, mất điện), một nguồn sáng duy nhất trên người nó — tương phản 'nhỏ bé giữa hiểm nguy' giữ mắt trước khi người xem biết chuyện gì.",
+    "beats": [
+      {
+        "t_start": 0,
+        "t_end": 14,
+        "visual": "Đứa trẻ giữa cảnh hiểm của cao trào, máy quay đẩy chậm; một ảnh dài, không cắt",
+        "verbal_function": "Đặt người xem vào vai đứa trẻ bằng ngôi thứ hai, thì hiện tại; tả hiểm nguy tăng dần từng câu",
+        "on_screen_text_style": null,
+        "device": "nhập vai ngôi thứ hai + cược cao ngay khung đầu"
+      },
+      {
+        "t_start": 14,
+        "t_end": 30,
+        "visual": "Lùi ra cho thấy những người thân phía sau đứa trẻ và một người lớn phía trước sắp làm điều sai",
+        "verbal_function": "Hé rằng đứa trẻ đã sống cảnh này một lần và biết kết cục — mở bí ẩn 'vì sao nó biết'",
+        "on_screen_text_style": null,
+        "device": "khoảng trống tò mò + đếm ngược ngầm"
+      },
+      {
+        "t_start": 30,
+        "t_end": 37,
+        "visual": "Cận mặt đứa trẻ hành động (hét, giơ tay chặn)",
+        "verbal_function": "Một câu ra lệnh ngắn của đứa trẻ, giọng không giống trẻ con — dừng ở đỉnh căng",
+        "on_screen_text_style": null,
+        "device": "cắt ngang ở đỉnh (cliffhanger)"
+      },
+      {
+        "t_start": 37,
+        "t_end": 49,
+        "visual": "Thẻ tiêu đề, rồi chuyển về một ngày bình thường của người lớn",
+        "verbal_function": "Lời hứa hai vế: nêu giả định của video và hứa giải thích vì sao đứa trẻ làm được; rồi một câu đưa về điểm khởi đầu (kênh gốc dùng một câu cửa miệng cố định ở đây — không dịch, không chép)",
+        "on_screen_text_style": "thẻ tiêu đề lớn, ít chữ",
+        "device": "lời hứa + vòng mở sẽ đóng ở cao trào"
+      }
+    ]
+  },
+  "pacing": {
+    "measured": true,
+    "avg_shot_sec": 5.6,
+    "median_shot_sec": 3.1,
+    "cuts_per_min": 10.4,
+    "hook_cuts_per_min": 5,
+    "by_segment": [
+      { "from_pct": 0, "to_pct": 5, "cuts_per_min": 5, "note": "Mở lạnh: vài ảnh dài có máy quay chuyển động, để lời dẫn kéo người xem vào cảnh" },
+      { "from_pct": 5, "to_pct": 24, "cuts_per_min": 13.5, "note": "Hồ sơ người lớn + tỉnh dậy + luật chơi: cắt nhanh nhất, nhiều ảnh minh họa từng câu" },
+      { "from_pct": 24, "to_pct": 73, "cuts_per_min": 10.7, "note": "Các tình huống leo thang: nhịp đều, mỗi tình huống có một thẻ thông tin hoặc bản đồ kế hoạch" },
+      { "from_pct": 73, "to_pct": 100, "cuts_per_min": 8.7, "note": "Cao trào + giải tỏa + dữ kiện thật: ảnh dài hơn cho cảm xúc lắng" }
+    ],
+    "speech_rate_sps": 3.96
+  },
+  "structure": [
+    { "section": "Mở lạnh: khoảnh khắc nguy nhất của cao trào", "from_pct": 0, "to_pct": 3, "purpose": "Cho người xem thấy cược cao nhất trước khi biết nhân vật là ai", "retention_device": "nhập vai ngôi thứ hai + cắt ngang ở đỉnh" },
+    { "section": "Lời hứa + quay về đầu", "from_pct": 3, "to_pct": 4, "purpose": "Nói rõ video trả lời câu hỏi gì, hứa giải thích 'vì sao'", "retention_device": "vòng mở đóng ở cao trào" },
+    { "section": "Hồ sơ người lớn", "from_pct": 4, "to_pct": 12, "purpose": "Nghề, 2–3 kỹ năng cụ thể sẽ dùng lại, và một chuyện đáng tiếc của tuổi thơ (động cơ cảm xúc)", "retention_device": "gieo kỹ năng + gieo nỗi tiếc" },
+    { "section": "Tỉnh dậy trong thân mình lúc nhỏ", "from_pct": 12, "to_pct": 17, "purpose": "Chuyển cảnh bằng giấc ngủ; chi tiết hoài niệm đúng thời để người xem nhận ra tuổi thơ của mình", "retention_device": "hoài niệm + bất ngờ" },
+    { "section": "Luật chơi", "from_pct": 17, "to_pct": 18, "purpose": "Nói thành tiếng các giới hạn: thân trẻ con, óc người lớn, không ai nghe trẻ con", "retention_device": "đặt ràng buộc tạo xung đột" },
+    { "section": "Các tình huống leo thang", "from_pct": 18, "to_pct": 73, "purpose": "4–6 tình huống, mỗi tình huống một kỹ năng nghề → thắng nhỏ → người lớn vẫn không tin; tiến dần tới ngày định mệnh", "retention_device": "thắng nhỏ liên tục + đồng hồ đếm ngược tới ngày định mệnh" },
+    { "section": "Cao trào", "from_pct": 73, "to_pct": 89, "purpose": "Ngày định mệnh: quay lại đúng cảnh mở đầu rồi đi tiếp tới kết cục được sửa", "retention_device": "đóng vòng mở + trả tiền cho mọi thứ đã gieo" },
+    { "section": "Giải tỏa cảm xúc", "from_pct": 89, "to_pct": 95, "purpose": "Gia đình an toàn, nỗi tiếc được trả lại", "retention_device": "phần thưởng cảm xúc" },
+    { "section": "Dữ kiện thật", "from_pct": 95, "to_pct": 98, "purpose": "Vài con số/khuyến cáo thật liên quan cao trào (an toàn, khoa học) — biến truyện thành kiến thức", "retention_device": "bất ngờ kiến thức" },
+    { "section": "Kêu gọi", "from_pct": 98, "to_pct": 100, "purpose": "Câu hỏi bình luận + gợi video tiếp + đăng ký", "retention_device": "câu hỏi mở cho bình luận" }
+  ],
+  "transitions": [
+    { "type": "cắt thẳng", "share_pct": 85, "use_when": "Hầu hết chỗ đổi câu/đổi ý trong cùng mạch" },
+    { "type": "máy quay đẩy/lia trên cùng nền", "share_pct": 10, "use_when": "Ảnh dài ở mở lạnh và cảnh cảm xúc — cùng một nền, đổi khung bằng chuyển động" },
+    { "type": "chuyển sang thẻ thông tin nền một màu", "share_pct": 5, "use_when": "Khi lời dẫn nêu thời gian, số ngày còn lại, bước của kế hoạch, dữ kiện thật" }
+  ],
+  "verbal_bridges": [
+    "Câu nối quay về đầu: sau lời hứa, một câu ngắn kéo người xem về điểm khởi đầu của câu chuyện",
+    "Đồng hồ đếm ngược nói bằng lời: nhắc số ngày còn lại trước ngày định mệnh ở đầu mỗi tình huống",
+    "Gieo — gặt: kỹ năng nghề nêu ở hồ sơ người lớn được gọi lại đúng tên khi dùng",
+    "Câu 'nhưng có một vấn đề' cuối mỗi thắng nhỏ để mở tình huống kế",
+    "Câu phản ứng của người lớn không tin trẻ con, lặp lại có biến tấu, làm nhịp hài",
+    "Chuyển sang dữ kiện thật bằng một câu tách khỏi truyện ('ngoài đời thật…')"
+  ],
+  "text_layout": {
+    "density": "low",
+    "max_words_per_card": 4,
+    "positions": ["nhãn nhỏ cạnh đồ vật/địa điểm", "giữa khung trên thẻ thông tin", "bong bóng thoại trên đầu nhân vật"],
+    "style": "Chữ không chân, viết hoa ở thẻ thông tin; nhãn nhỏ nền trắng chữ đen chỉ năm, địa danh, đồ vật",
+    "emphasis_logic": "Chỉ hiện chữ khi lời dẫn nêu con số, mốc thời gian hoặc bước của kế hoạch; truyện chính để hình kể"
+  },
+  "visual_psychology": [
+    "Nhân vật chính có một màu nhận diện duy nhất trên nền chi tiết — mắt tìm thấy nhân vật ngay trong mọi cảnh",
+    "Tương phản kích thước: đứa trẻ nhỏ xíu giữa người lớn và hiểm nguy — gánh nặng của 'không ai nghe trẻ con' hiện bằng hình",
+    "Thẻ thông tin nền một màu (đồng hồ, lịch, bản đồ, 'BƯỚC 1') ngắt nhịp truyện, làm kế hoạch dễ hiểu",
+    "Bản đồ kế hoạch vẽ tay của đứa trẻ: biến năng lực nghề thành hình nhìn thấy được",
+    "Chi tiết hoài niệm đúng thời (đồ chơi, lớp học, quầy chợ) khiến người lớn xem cùng con"
+  ],
+  "audio": {
+    "music_style": "Nhạc nền nhẹ dưới lời dẫn (phụ đề tự động đánh dấu [música] ở mở đầu và cảnh chuyển) — cường độ, thể loại chưa nghe kiểm được",
+    "music_changes": "Chưa nghe kiểm được; theo khung truyện nên đổi ở tỉnh dậy, cao trào và dữ kiện thật",
+    "sfx_density": "low",
+    "sfx_types": ["chưa nghe kiểm được — ước lượng: mưa/nước, chuông trường, tiếng trẻ con, tiếng 'ting' ở thẻ thông tin"],
+    "silence_use": "Chưa nghe kiểm được",
+    "voice_profile": "Một người dẫn kể toàn bộ, đọc cả thoại nhân vật; tốc độ ~3,96 từ tiếng Tây Ban Nha/giây (nhanh, liền mạch) đo từ phụ đề — giới tính, cao độ, người thật hay TTS chưa nghe kiểm được"
+  },
+  "retention_devices": [
+    { "name": "Mở lạnh bằng cao trào", "at_pct": 0, "how": "Cho xem khoảnh khắc nguy nhất trước, cắt ở đỉnh, rồi quay về đầu" },
+    { "name": "Lời hứa hai vế", "at_pct": 3, "how": "Vế giả định + vế 'vì sao' — vế 'vì sao' chỉ trả lời ở cao trào" },
+    { "name": "Nỗi tiếc tuổi thơ", "at_pct": 10, "how": "Gieo một chuyện đáng tiếc có thật trong lần sống trước; người xem chờ xem nó có được sửa không" },
+    { "name": "Luật chơi nói thành tiếng", "at_pct": 17, "how": "Giới hạn rõ ràng biến mỗi tình huống thành bài toán" },
+    { "name": "Đồng hồ đếm ngược", "at_pct": 25, "how": "Nhắc số ngày còn lại ở đầu mỗi tình huống" },
+    { "name": "Thắng nhỏ + không ai tin", "at_pct": 40, "how": "Mỗi tình huống thắng một chút nhưng người lớn vẫn gạt đi — cược tăng dần" },
+    { "name": "Đóng vòng mở", "at_pct": 75, "how": "Cao trào lặp đúng cảnh mở đầu rồi đi tiếp" },
+    { "name": "Dữ kiện thật cuối", "at_pct": 96, "how": "Số liệu thật làm người xem thấy mình vừa học được điều có ích" }
+  ],
+  "template_type_mix": {
+    "hook_title": 3,
+    "broll_fullscreen": 80,
+    "stat_callout": 4,
+    "timeline": 4,
+    "split_compare": 2,
+    "chapter_card": 4,
+    "outro_cta": 3
+  },
+  "reusable_rules": [
+    "Kể bằng ngôi thứ hai 'bạn', thì hiện tại, suốt cả video — người xem là nhân vật chính",
+    "Mở bằng khoảnh khắc nguy nhất của cao trào, cắt ở đỉnh, lời hứa hai vế trước giây 45, rồi một câu quay về đầu",
+    "Hồ sơ người lớn phải gieo đúng 2–3 kỹ năng nghề sẽ dùng lại và một chuyện đáng tiếc của tuổi thơ; mọi thứ gieo phải gặt",
+    "Nói thành tiếng luật chơi: thân trẻ con, óc người lớn, không ai nghe trẻ con — xung đột chính của cả video",
+    "Phần giữa là 4–6 tình huống leo thang, mỗi tình huống một kỹ năng, một thắng nhỏ, một lần bị người lớn gạt đi, và nhắc số ngày còn lại",
+    "Cao trào lặp đúng hình của cảnh mở đầu rồi đi tiếp tới kết cục được sửa",
+    "Sau giải tỏa cảm xúc có một đoạn dữ kiện thật kiểm chứng được — phần giá trị thật của video",
+    "Kết bằng một câu hỏi bình luận và gợi video tiếp, không xin đăng ký giữa truyện",
+    "Nhịp cắt: mở lạnh chậm (~5 cảnh/phút), giữa nhanh (11–14 cảnh/phút), cuối chậm lại (~9 cảnh/phút)",
+    "Thẻ thông tin nền một màu cho thời gian, kế hoạch, số liệu; truyện chính để hình kể, ít chữ"
+  ],
+  "do_not_copy": [
+    "Tên, logo, câu cửa miệng và cách gọi kênh IMPOSIVERSO; không nói hay ám chỉ là cùng kênh",
+    "Thiết kế nhân vật đầu tròn đen mặc áo hoodie cam, bố cục ảnh bìa chia đôi người lớn ngủ 'zzz' / đứa trẻ + chữ vàng 'X TUỔI'",
+    "Câu cửa miệng nêu giả định ở giây ~37–49 và câu nối quay về đầu của kênh gốc — viết câu hứa bằng lời riêng của kênh",
+    "Cốt truyện cụ thể của từng video gốc (trận lũ và người bố, ván cược World Cup, cô giáo, tên nhân vật) và mọi câu thoại — không chép, không dịch",
+    "Dùng người thật làm 'bộ óc' (kênh gốc từng làm 'mente de ELON MUSK') hay nghề phạm tội/cờ bạc làm nhân vật chính",
+    "Nhịp đăng một video mỗi ngày theo cùng khuôn — kênh gốc bị tắt kiếm tiền sau khoảng một tháng làm vậy"
+  ],
+  "confidence": {
+    "level": "medium",
+    "limitations": [
+      "Chưa xem/nghe trực tiếp video: phần âm thanh (nhạc, SFX, giọng) chưa nghe kiểm được; sfx_density là ước lượng",
+      "Nhịp cắt đo bằng ffmpeg trên bản 360p (ngưỡng phát hiện cảnh có thể bỏ sót chuyển động máy quay trên cùng nền)",
+      "Tỉ lệ chuyển cảnh và template_type_mix ước lượng từ 2 tờ khung hình, không đo từng cảnh",
+      "Tốc độ lời đo theo từ tiếng Tây Ban Nha, không quy đổi trực tiếp sang âm tiết tiếng Việt",
+      "Bản nháp — chưa vào thư viện templates_dna/: chỉ vào khi chủ kênh duyệt G1 của tập đầu tiên dùng nó"
+    ]
+  }
+}

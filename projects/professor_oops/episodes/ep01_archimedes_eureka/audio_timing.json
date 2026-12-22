@@ -1,0 +1,829 @@
+{
+  "$schema": "../../../../_workflows/schemas/audio_timing.schema.json",
+  "episode_id": "ep01_archimedes_eureka",
+  "source": "measured",
+  "method": "per_block_files+ffmpeg_trim",
+  "speech_rate_sps": 3.21,
+  "fps": 30,
+  "generated_at": "2026-12-06",
+  "voice_file": "assets/voice/voice_full.wav",
+  "total_frames": 1775,
+  "total_duration_sec": 59.167,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "start_frame": 0,
+      "end_frame": 82,
+      "start_sec": 0.0,
+      "end_sec": 2.733,
+      "syllables": 11,
+      "words": [
+        {
+          "text": "I",
+          "start_frame": 0,
+          "end_frame": 5
+        },
+        {
+          "text": "just",
+          "start_frame": 7,
+          "end_frame": 12
+        },
+        {
+          "text": "cannonballed",
+          "start_frame": 17,
+          "end_frame": 38
+        },
+        {
+          "text": "into",
+          "start_frame": 42,
+          "end_frame": 46
+        },
+        {
+          "text": "Archimedes'",
+          "start_frame": 49,
+          "end_frame": 67
+        },
+        {
+          "text": "bath.",
+          "start_frame": 68,
+          "end_frame": 82
+        }
+      ]
+    },
+    {
+      "block_id": "B02",
+      "start_frame": 89,
+      "end_frame": 232,
+      "start_sec": 2.967,
+      "end_sec": 7.733,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "The",
+          "start_frame": 89,
+          "end_frame": 94
+        },
+        {
+          "text": "king",
+          "start_frame": 96,
+          "end_frame": 103
+        },
+        {
+          "text": "thinks",
+          "start_frame": 105,
+          "end_frame": 111
+        },
+        {
+          "text": "his",
+          "start_frame": 113,
+          "end_frame": 118
+        },
+        {
+          "text": "gold",
+          "start_frame": 120,
+          "end_frame": 127
+        },
+        {
+          "text": "crown",
+          "start_frame": 132,
+          "end_frame": 144
+        },
+        {
+          "text": "has",
+          "start_frame": 148,
+          "end_frame": 151
+        },
+        {
+          "text": "silver",
+          "start_frame": 154,
+          "end_frame": 163
+        },
+        {
+          "text": "in",
+          "start_frame": 166,
+          "end_frame": 168
+        },
+        {
+          "text": "it.",
+          "start_frame": 171,
+          "end_frame": 185
+        },
+        {
+          "text": "And",
+          "start_frame": 187,
+          "end_frame": 190
+        },
+        {
+          "text": "I",
+          "start_frame": 193,
+          "end_frame": 197
+        },
+        {
+          "text": "can't",
+          "start_frame": 201,
+          "end_frame": 209
+        },
+        {
+          "text": "damage",
+          "start_frame": 211,
+          "end_frame": 221
+        },
+        {
+          "text": "it!",
+          "start_frame": 223,
+          "end_frame": 232
+        }
+      ]
+    },
+    {
+      "block_id": "B03",
+      "start_frame": 239,
+      "end_frame": 311,
+      "start_sec": 7.967,
+      "end_sec": 10.367,
+      "syllables": 8,
+      "words": [
+        {
+          "text": "He",
+          "start_frame": 239,
+          "end_frame": 246
+        },
+        {
+          "text": "needed",
+          "start_frame": 249,
+          "end_frame": 258
+        },
+        {
+          "text": "this",
+          "start_frame": 262,
+          "end_frame": 265
+        },
+        {
+          "text": "bath",
+          "start_frame": 268,
+          "end_frame": 282
+        },
+        {
+          "text": "to",
+          "start_frame": 285,
+          "end_frame": 289
+        },
+        {
+          "text": "solve",
+          "start_frame": 292,
+          "end_frame": 299
+        },
+        {
+          "text": "it.",
+          "start_frame": 301,
+          "end_frame": 311
+        }
+      ]
+    },
+    {
+      "block_id": "B04",
+      "start_frame": 319,
+      "end_frame": 400,
+      "start_sec": 10.633,
+      "end_sec": 13.333,
+      "syllables": 6,
+      "words": [
+        {
+          "text": "Great.",
+          "start_frame": 319,
+          "end_frame": 343
+        },
+        {
+          "text": "You",
+          "start_frame": 345,
+          "end_frame": 348
+        },
+        {
+          "text": "sank",
+          "start_frame": 350,
+          "end_frame": 360
+        },
+        {
+          "text": "ancient",
+          "start_frame": 362,
+          "end_frame": 374
+        },
+        {
+          "text": "science.",
+          "start_frame": 379,
+          "end_frame": 400
+        }
+      ]
+    },
+    {
+      "block_id": "B05",
+      "start_frame": 407,
+      "end_frame": 455,
+      "start_sec": 13.567,
+      "end_sec": 15.167,
+      "syllables": 4,
+      "words": [
+        {
+          "text": "Totally",
+          "start_frame": 407,
+          "end_frame": 426
+        },
+        {
+          "text": "sunk!",
+          "start_frame": 431,
+          "end_frame": 455
+        }
+      ]
+    },
+    {
+      "block_id": "B06",
+      "start_frame": 462,
+      "end_frame": 557,
+      "start_sec": 15.4,
+      "end_sec": 18.567,
+      "syllables": 10,
+      "words": [
+        {
+          "text": "My",
+          "start_frame": 462,
+          "end_frame": 469
+        },
+        {
+          "text": "Clicker's",
+          "start_frame": 473,
+          "end_frame": 484
+        },
+        {
+          "text": "red.",
+          "start_frame": 486,
+          "end_frame": 504
+        },
+        {
+          "text": "I'm",
+          "start_frame": 510,
+          "end_frame": 515
+        },
+        {
+          "text": "breaking",
+          "start_frame": 520,
+          "end_frame": 532
+        },
+        {
+          "text": "history!",
+          "start_frame": 534,
+          "end_frame": 557
+        }
+      ]
+    },
+    {
+      "block_id": "B07",
+      "start_frame": 565,
+      "end_frame": 683,
+      "start_sec": 18.833,
+      "end_sec": 22.767,
+      "syllables": 10,
+      "words": [
+        {
+          "text": "Fix",
+          "start_frame": 565,
+          "end_frame": 575
+        },
+        {
+          "text": "one:",
+          "start_frame": 577,
+          "end_frame": 606
+        },
+        {
+          "text": "I",
+          "start_frame": 608,
+          "end_frame": 611
+        },
+        {
+          "text": "weigh",
+          "start_frame": 613,
+          "end_frame": 618
+        },
+        {
+          "text": "the",
+          "start_frame": 620,
+          "end_frame": 623
+        },
+        {
+          "text": "crown",
+          "start_frame": 625,
+          "end_frame": 637
+        },
+        {
+          "text": "against",
+          "start_frame": 639,
+          "end_frame": 651
+        },
+        {
+          "text": "pure",
+          "start_frame": 656,
+          "end_frame": 666
+        },
+        {
+          "text": "gold.",
+          "start_frame": 671,
+          "end_frame": 683
+        }
+      ]
+    },
+    {
+      "block_id": "B08",
+      "start_frame": 690,
+      "end_frame": 752,
+      "start_sec": 23.0,
+      "end_sec": 25.067,
+      "syllables": 5,
+      "words": [
+        {
+          "text": "Same",
+          "start_frame": 690,
+          "end_frame": 701
+        },
+        {
+          "text": "weight.",
+          "start_frame": 703,
+          "end_frame": 723
+        },
+        {
+          "text": "Useless.",
+          "start_frame": 730,
+          "end_frame": 752
+        }
+      ]
+    },
+    {
+      "block_id": "B09",
+      "start_frame": 760,
+      "end_frame": 801,
+      "start_sec": 25.333,
+      "end_sec": 26.7,
+      "syllables": 5,
+      "words": [
+        {
+          "text": "Wait,",
+          "start_frame": 760,
+          "end_frame": 776
+        },
+        {
+          "text": "let",
+          "start_frame": 778,
+          "end_frame": 780
+        },
+        {
+          "text": "me",
+          "start_frame": 783,
+          "end_frame": 785
+        },
+        {
+          "text": "bite",
+          "start_frame": 788,
+          "end_frame": 791
+        },
+        {
+          "text": "it!",
+          "start_frame": 793,
+          "end_frame": 801
+        }
+      ]
+    },
+    {
+      "block_id": "B10",
+      "start_frame": 808,
+      "end_frame": 856,
+      "start_sec": 26.933,
+      "end_sec": 28.533,
+      "syllables": 4,
+      "words": [
+        {
+          "text": "Don't",
+          "start_frame": 808,
+          "end_frame": 818
+        },
+        {
+          "text": "bite",
+          "start_frame": 822,
+          "end_frame": 830
+        },
+        {
+          "text": "the",
+          "start_frame": 831,
+          "end_frame": 832
+        },
+        {
+          "text": "crown!",
+          "start_frame": 834,
+          "end_frame": 856
+        }
+      ]
+    },
+    {
+      "block_id": "B11",
+      "start_frame": 863,
+      "end_frame": 982,
+      "start_sec": 28.767,
+      "end_sec": 32.733,
+      "syllables": 12,
+      "words": [
+        {
+          "text": "Fix",
+          "start_frame": 863,
+          "end_frame": 872
+        },
+        {
+          "text": "three:",
+          "start_frame": 875,
+          "end_frame": 904
+        },
+        {
+          "text": "I",
+          "start_frame": 906,
+          "end_frame": 908
+        },
+        {
+          "text": "slip",
+          "start_frame": 911,
+          "end_frame": 918
+        },
+        {
+          "text": "on",
+          "start_frame": 920,
+          "end_frame": 923
+        },
+        {
+          "text": "a",
+          "start_frame": 924,
+          "end_frame": 925
+        },
+        {
+          "text": "banana",
+          "start_frame": 928,
+          "end_frame": 944
+        },
+        {
+          "text": "and",
+          "start_frame": 949,
+          "end_frame": 954
+        },
+        {
+          "text": "drop",
+          "start_frame": 959,
+          "end_frame": 964
+        },
+        {
+          "text": "both.",
+          "start_frame": 968,
+          "end_frame": 982
+        }
+      ]
+    },
+    {
+      "block_id": "B12",
+      "start_frame": 989,
+      "end_frame": 1121,
+      "start_sec": 32.967,
+      "end_sec": 37.367,
+      "syllables": 13,
+      "words": [
+        {
+          "text": "Wait.",
+          "start_frame": 989,
+          "end_frame": 1007
+        },
+        {
+          "text": "The",
+          "start_frame": 1013,
+          "end_frame": 1015
+        },
+        {
+          "text": "crown",
+          "start_frame": 1018,
+          "end_frame": 1027
+        },
+        {
+          "text": "spilled",
+          "start_frame": 1030,
+          "end_frame": 1042
+        },
+        {
+          "text": "more",
+          "start_frame": 1044,
+          "end_frame": 1049
+        },
+        {
+          "text": "water",
+          "start_frame": 1051,
+          "end_frame": 1061
+        },
+        {
+          "text": "than",
+          "start_frame": 1063,
+          "end_frame": 1066
+        },
+        {
+          "text": "the",
+          "start_frame": 1067,
+          "end_frame": 1068
+        },
+        {
+          "text": "gold.",
+          "start_frame": 1071,
+          "end_frame": 1090
+        },
+        {
+          "text": "Eureka!",
+          "start_frame": 1095,
+          "end_frame": 1121
+        }
+      ]
+    },
+    {
+      "block_id": "B13",
+      "start_frame": 1128,
+      "end_frame": 1332,
+      "start_sec": 37.6,
+      "end_sec": 44.4,
+      "syllables": 23,
+      "words": [
+        {
+          "text": "Pound",
+          "start_frame": 1128,
+          "end_frame": 1134
+        },
+        {
+          "text": "for",
+          "start_frame": 1137,
+          "end_frame": 1142
+        },
+        {
+          "text": "pound,",
+          "start_frame": 1143,
+          "end_frame": 1161
+        },
+        {
+          "text": "silver",
+          "start_frame": 1166,
+          "end_frame": 1175
+        },
+        {
+          "text": "takes",
+          "start_frame": 1180,
+          "end_frame": 1185
+        },
+        {
+          "text": "more",
+          "start_frame": 1187,
+          "end_frame": 1192
+        },
+        {
+          "text": "space",
+          "start_frame": 1197,
+          "end_frame": 1206
+        },
+        {
+          "text": "than",
+          "start_frame": 1209,
+          "end_frame": 1211
+        },
+        {
+          "text": "gold.",
+          "start_frame": 1214,
+          "end_frame": 1238
+        },
+        {
+          "text": "Thirty",
+          "start_frame": 1241,
+          "end_frame": 1245
+        },
+        {
+          "text": "percent",
+          "start_frame": 1247,
+          "end_frame": 1259
+        },
+        {
+          "text": "silver",
+          "start_frame": 1262,
+          "end_frame": 1274
+        },
+        {
+          "text": "means",
+          "start_frame": 1278,
+          "end_frame": 1286
+        },
+        {
+          "text": "a",
+          "start_frame": 1288,
+          "end_frame": 1290
+        },
+        {
+          "text": "quarter",
+          "start_frame": 1293,
+          "end_frame": 1302
+        },
+        {
+          "text": "more",
+          "start_frame": 1305,
+          "end_frame": 1312
+        },
+        {
+          "text": "water.",
+          "start_frame": 1314,
+          "end_frame": 1332
+        }
+      ]
+    },
+    {
+      "block_id": "B14",
+      "start_frame": 1339,
+      "end_frame": 1528,
+      "start_sec": 44.633,
+      "end_sec": 50.933,
+      "syllables": 22,
+      "words": [
+        {
+          "text": "But",
+          "start_frame": 1339,
+          "end_frame": 1342
+        },
+        {
+          "text": "Archimedes",
+          "start_frame": 1345,
+          "end_frame": 1366
+        },
+        {
+          "text": "never",
+          "start_frame": 1371,
+          "end_frame": 1378
+        },
+        {
+          "text": "wrote",
+          "start_frame": 1381,
+          "end_frame": 1385
+        },
+        {
+          "text": "it",
+          "start_frame": 1388,
+          "end_frame": 1390
+        },
+        {
+          "text": "down.",
+          "start_frame": 1397,
+          "end_frame": 1411
+        },
+        {
+          "text": "A",
+          "start_frame": 1417,
+          "end_frame": 1419
+        },
+        {
+          "text": "Roman",
+          "start_frame": 1421,
+          "end_frame": 1431
+        },
+        {
+          "text": "did,",
+          "start_frame": 1433,
+          "end_frame": 1450
+        },
+        {
+          "text": "almost",
+          "start_frame": 1457,
+          "end_frame": 1465
+        },
+        {
+          "text": "two",
+          "start_frame": 1468,
+          "end_frame": 1472
+        },
+        {
+          "text": "hundred",
+          "start_frame": 1474,
+          "end_frame": 1484
+        },
+        {
+          "text": "years",
+          "start_frame": 1489,
+          "end_frame": 1498
+        },
+        {
+          "text": "after",
+          "start_frame": 1501,
+          "end_frame": 1505
+        },
+        {
+          "text": "he",
+          "start_frame": 1508,
+          "end_frame": 1510
+        },
+        {
+          "text": "died.",
+          "start_frame": 1513,
+          "end_frame": 1528
+        }
+      ]
+    },
+    {
+      "block_id": "B15",
+      "start_frame": 1536,
+      "end_frame": 1626,
+      "start_sec": 51.2,
+      "end_sec": 54.2,
+      "syllables": 11,
+      "words": [
+        {
+          "text": "So",
+          "start_frame": 1536,
+          "end_frame": 1543
+        },
+        {
+          "text": "technically,",
+          "start_frame": 1550,
+          "end_frame": 1579
+        },
+        {
+          "text": "that",
+          "start_frame": 1582,
+          "end_frame": 1586
+        },
+        {
+          "text": "Eureka",
+          "start_frame": 1589,
+          "end_frame": 1603
+        },
+        {
+          "text": "was",
+          "start_frame": 1606,
+          "end_frame": 1608
+        },
+        {
+          "text": "mine.",
+          "start_frame": 1610,
+          "end_frame": 1626
+        }
+      ]
+    },
+    {
+      "block_id": "B16",
+      "start_frame": 1633,
+      "end_frame": 1710,
+      "start_sec": 54.433,
+      "end_sec": 57.0,
+      "syllables": 9,
+      "words": [
+        {
+          "text": "Galileo",
+          "start_frame": 1633,
+          "end_frame": 1652
+        },
+        {
+          "text": "called",
+          "start_frame": 1655,
+          "end_frame": 1662
+        },
+        {
+          "text": "that",
+          "start_frame": 1664,
+          "end_frame": 1667
+        },
+        {
+          "text": "method",
+          "start_frame": 1669,
+          "end_frame": 1681
+        },
+        {
+          "text": "crude.",
+          "start_frame": 1688,
+          "end_frame": 1710
+        }
+      ]
+    },
+    {
+      "block_id": "B17",
+      "start_frame": 1717,
+      "end_frame": 1775,
+      "start_sec": 57.233,
+      "end_sec": 59.167,
+      "syllables": 7,
+      "words": [
+        {
+          "text": "Galileo",
+          "start_frame": 1717,
+          "end_frame": 1739
+        },
+        {
+          "text": "wasn't",
+          "start_frame": 1743,
+          "end_frame": 1753
+        },
+        {
+          "text": "there!",
+          "start_frame": 1760,
+          "end_frame": 1775
+        }
+      ]
+    }
+  ]
+}

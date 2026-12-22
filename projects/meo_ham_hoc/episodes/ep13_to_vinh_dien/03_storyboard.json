@@ -1,0 +1,1611 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep13_to_vinh_dien",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1931,
+    "total_frames": 1949,
+    "total_duration_sec": 64.967,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-07",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-07): \"duyệt\" — sau khi Claude báo bản nháp v4 (64,97 s, 33 cảnh, AI kiểm 3 lượt) và gói đăng + 3 ảnh bìa."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 59,
+      "start_sec": 0,
+      "duration_sec": 1.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.261,
+              0.857
+            ],
+            "h": 0.42,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/bd_a_keo_lui.png",
+            "at": [
+              0.742,
+              0.839
+            ],
+            "h": 0.38,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Kéo pháo hơn hai tấn lên núi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Extreme LOW camera angle with a very wide-angle lens: a steep muddy jungle slope in the mountains of northwest Vietnam at night, bright moonlight and a few warm torches giving strong contrast. Up the slope stands a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), being hauled UP the hill: several thick hemp ropes tied to it stretch down toward the lower foreground. Dense tropical forest on both sides, deep perspective. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_doc_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "men_haul",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Khung 0 — góc thấp: 3 chiến sĩ to ở tiền cảnh ghì dây kéo khẩu pháo cao xạ 37mm lên dốc rừng đêm (ánh trăng + đuốc) [F3, F7] · Kịch bản gợi ý: G-THAP sáng rõ (ánh trăng + đuốc tương phản cao): 3–5 chiến sĩ chibi ở tiền cảnh ghì dây kéo khẩu pháo cao xạ nòng dài lên dốc → lia lên đỉnh → đoàn quay đầu kéo ngược; cảnh cuối: một chiếc mũ nan lẻ loi bên đường dốc (G-VAT, ánh trăng lạnh)"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B01",
+      "start_frame": 59,
+      "duration_frames": 42,
+      "start_sec": 1.967,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_dung.png",
+            "at": [
+              0.24,
+              0.86
+            ],
+            "h": 0.4,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/bd_a_keo_lui.png",
+            "at": [
+              0.727,
+              0.848
+            ],
+            "h": 0.4,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "rồi lại kéo ra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle from a mountain ridge at dawn: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), covered with camouflage branches, stands at the edge of the ridge on the right, looking down onto a wide misty valley basin far below with a small airstrip and tiny fortified positions. Soft pink-gold dawn light, layers of mountains. The left foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_dinh_doi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Lia nhanh lên đỉnh đồi: pháo đã lên tới nơi — đồng đội ghì dây kéo khẩu pháo lùi khỏi mép đồi, khẩu đội trưởng đứng nhìn [F6, F8] · Kịch bản gợi ý: G-THAP sáng rõ (ánh trăng + đuốc tương phản cao): 3–5 chiến sĩ chibi ở tiền cảnh ghì dây kéo khẩu pháo cao xạ nòng dài lên dốc → lia lên đỉnh → đoàn quay đầu kéo ngược; cảnh cuối: một chiếc mũ nan lẻ loi bên đường dốc (G-VAT, ánh trăng lạnh)"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B01",
+      "start_frame": 101,
+      "duration_frames": 35,
+      "start_sec": 3.367,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Trên đường kéo ra,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Eye-level wide shot at night on a very steep, narrow mountain road cut into a cliff: a rock wall on the left, a sheer drop into a dark abyss on the right. On the slope, a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), held back by a thick hemp winch rope tied around a tree trunk above. Parachute flares hang in the sky and a distant streak of an airplane crosses it; cold blue moonlight. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N20_doc_chuoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Con đường dốc hẹp trong đêm, vách đá một bên, vực một bên · Kịch bản gợi ý: G-THAP sáng rõ (ánh trăng + đuốc tương phản cao): 3–5 chiến sĩ chibi ở tiền cảnh ghì dây kéo khẩu pháo cao xạ nòng dài lên dốc → lia lên đỉnh → đoàn quay đầu kéo ngược; cảnh cuối: một chiếc mũ nan lẻ loi bên đường dốc (G-VAT, ánh trăng lạnh)"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B01",
+      "start_frame": 136,
+      "duration_frames": 57,
+      "start_sec": 4.533,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "một khẩu đội trưởng đã không trở về.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Macro close-up: a round woven rattan soldier helmet covered with green camouflage leaves lying alone on the dirt of a dark mountain path at night, cold blue moonlight, thin mist, a few fallen leaves. Solemn and quiet. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N03_mu_nan.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 4,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Chiếc mũ nan lẻ loi bên đường dốc dưới trăng — biểu tượng, không người (kinh thánh mục 6.4) · Kịch bản gợi ý: G-THAP sáng rõ (ánh trăng + đuốc tương phản cao): 3–5 chiến sĩ chibi ở tiền cảnh ghì dây kéo khẩu pháo cao xạ nòng dài lên dốc → lia lên đỉnh → đoàn quay đầu kéo ngược; cảnh cuối: một chiếc mũ nan lẻ loi bên đường dốc (G-VAT, ánh trăng lạnh)"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B02",
+      "start_frame": 193,
+      "duration_frames": 32,
+      "start_sec": 6.433,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Tại Điện Biên Phủ,",
+      "on_screen_text": "ĐIỆN BIÊN PHỦ, 1954",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Wide establishing shot, dramatic scale: endless steep forested mountain ranges of northwest Vietnam, a narrow newly cut dirt track snaking along the slopes and over a high pass, morning mist in the valleys, warm sunrise light. The track is empty. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_nui_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Toàn cảnh núi rừng Tây Bắc, đường mòn mới mở [F7, F8] · Kịch bản gợi ý: G-TOAN: núi rừng Tây Bắc trùng điệp, đường mòn mới mở ngoằn ngoèo, đoàn người tí hon bám dây; G-CAN: bàn tay chibi nắm chặt sợi dây thừng căng (không biểu cảm meme)"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B02",
+      "start_frame": 225,
+      "duration_frames": 78,
+      "start_sec": 7.5,
+      "duration_sec": 2.6,
+      "template_type": "battle_map",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "legend_ta": "Đường kéo pháo (sức người)",
+        "legend_pos": "tl",
+        "safe_top": 0.09,
+        "places": [
+          {
+            "text": "Km 70",
+            "at": [
+              0.17,
+              0.66
+            ]
+          },
+          {
+            "text": "Đỉnh Pha Sông",
+            "at": [
+              0.6,
+              0.18
+            ]
+          },
+          {
+            "text": "Điện Biên Phủ",
+            "at": [
+              0.77,
+              0.23
+            ]
+          }
+        ],
+        "marks": [],
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.29,
+                0.71
+              ],
+              [
+                0.34,
+                0.62
+              ],
+              [
+                0.44,
+                0.44
+              ],
+              [
+                0.5,
+                0.26
+              ],
+              [
+                0.61,
+                0.27
+              ],
+              [
+                0.71,
+                0.31
+              ]
+            ],
+            "from": 4,
+            "dur": 60
+          }
+        ]
+      },
+      "voice_text": "bộ đội kéo tay gần mười lăm cây số đường núi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Stylized 3D terrain diorama map seen from a high angle, like a colorful strategy-game board: the mountains of northwest Vietnam. A dirt road enters from the lower-left edge and ends in the forest at the lower left; steep forested mountain ranges fill the middle with one prominent high peak near the center; at the upper right a wide flat valley basin with a small airstrip. Soft daylight. Absolutely no arrows, no lines drawn on top, no text, no labels, no flags, no people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N07_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Bản đồ kiểu sách giáo khoa: đường kéo pháo bằng sức người ~15 km từ Km 70 vượt đỉnh Pha Sông tới trận địa [F7] — chỉ vẽ đường có trong hồ sơ (rules.md mục 2) · Kịch bản gợi ý: G-TOAN: núi rừng Tây Bắc trùng điệp, đường mòn mới mở ngoằn ngoèo, đoàn người tí hon bám dây; G-CAN: bàn tay chibi nắm chặt sợi dây thừng căng (không biểu cảm meme)"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B02",
+      "start_frame": 303,
+      "duration_frames": 63,
+      "start_sec": 10.1,
+      "duration_sec": 2.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.16,
+              0.505
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/bd_b_keo_day.png",
+            "at": [
+              0.3,
+              0.465
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.7,
+              0.445
+            ],
+            "h": 0.13,
+            "bob": "none",
+            "flip": false
+          },
+          {
+            "file": "assets/cast/bd_b_keo_day.png",
+            "at": [
+              0.84,
+              0.49
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "flip": false
+          }
+        ]
+      },
+      "voice_text": "mỗi khẩu gần một trăm người bám dây.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Extreme LOW camera angle with a very wide-angle lens: a steep muddy jungle slope in the mountains of northwest Vietnam at night, bright moonlight and a few warm torches giving strong contrast. Up the slope stands a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), being hauled UP the hill: several thick hemp ropes tied to it stretch down toward the lower foreground. Dense tropical forest on both sides, deep perspective. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_doc_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "rope_strain",
+        "offset_frames": 6,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Hàng dài chiến sĩ tí hon bám dây trên dốc [F7: 80–100 người/khẩu] · Kịch bản gợi ý: G-TOAN: núi rừng Tây Bắc trùng điệp, đường mòn mới mở ngoằn ngoèo, đoàn người tí hon bám dây; G-CAN: bàn tay chibi nắm chặt sợi dây thừng căng (không biểu cảm meme)"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B03",
+      "start_frame": 366,
+      "duration_frames": 31,
+      "start_sec": 12.2,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/phap_khoanh_tay.png",
+            "at": [
+              0.68,
+              0.88
+            ],
+            "h": 0.5,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "Phía Pháp cho rằng",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Extreme LOW camera angle in a wide valley basin surrounded by high green mountains: a 1950s fortified military camp — sandbagged bunkers, barbed wire, a long airstrip with a few parked propeller transport planes, several large field howitzers pointing toward the mountains. Bright midday light, confident mood. The right half of the foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N05_long_chao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Góc thấp: sĩ quan Pháp (nhân vật chung, xám thép/tím than) khoanh tay tự tin giữa lòng chảo [F12] · Kịch bản gợi ý: G-THAP: sĩ quan Pháp chibi (quân phục xám thép viền tím than, mũ kê-pi) đứng giữa lòng chảo nhìn lên dãy núi, khoanh tay; G-CAN: viên chỉ huy pháo binh Pháp (nhân vật chung, không giống ảnh thật) nhếch mép bên các khẩu pháo lớn — biểu cảm chủ quan phóng đại (phe địch được phép)"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B03",
+      "start_frame": 397,
+      "duration_frames": 58,
+      "start_sec": 13.233,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.15
+        ]
+      },
+      "voice_text": "không thể đưa pháo nặng lên núi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Extreme LOW camera angle in a wide valley basin surrounded by high green mountains: a 1950s fortified military camp — sandbagged bunkers, barbed wire, a long airstrip with a few parked propeller transport planes, several large field howitzers pointing toward the mountains. Bright midday light, confident mood. The right half of the foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N05_long_chao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Đẩy máy lên những dãy núi cao quanh lòng chảo · Kịch bản gợi ý: G-THAP: sĩ quan Pháp chibi (quân phục xám thép viền tím than, mũ kê-pi) đứng giữa lòng chảo nhìn lên dãy núi, khoanh tay; G-CAN: viên chỉ huy pháo binh Pháp (nhân vật chung, không giống ảnh thật) nhếch mép bên các khẩu pháo lớn — biểu cảm chủ quan phóng đại (phe địch được phép)"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B03",
+      "start_frame": 455,
+      "duration_frames": 55,
+      "start_sec": 15.167,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/phap_cmd_chi.png",
+            "at": [
+              0.5,
+              0.906
+            ],
+            "h": 0.56,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 6
+      },
+      "voice_text": "Chỉ huy pháo binh của họ còn tin:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Interior of a 1950s underground military command bunker: walls of sandbags and heavy timber beams, a large table with a blank map (no readable text), a field telephone, a hanging lamp, dust in the air. Warm dim light. The foreground floor is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N06_ham_chi_huy.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Viên chỉ huy pháo binh Pháp (nhân vật chung, không giống ảnh thật) nhếch mép trong hầm chỉ huy [F13 ⚠ — nói theo cách hiểu] · Kịch bản gợi ý: G-THAP: sĩ quan Pháp chibi (quân phục xám thép viền tím than, mũ kê-pi) đứng giữa lòng chảo nhìn lên dãy núi, khoanh tay; G-CAN: viên chỉ huy pháo binh Pháp (nhân vật chung, không giống ảnh thật) nhếch mép bên các khẩu pháo lớn — biểu cảm chủ quan phóng đại (phe địch được phép)"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Kéo vào, kéo ra",
+      "script_ref": "B03",
+      "start_frame": 510,
+      "duration_frames": 79,
+      "start_sec": 17,
+      "duration_sec": 2.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.35,
+          0.62
+        ],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 30,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 30,
+            "dur": 10
+          }
+        ]
+      },
+      "voice_text": "dù lên được, hễ bắn là bị dập tắt ngay.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Extreme LOW camera angle in a wide valley basin surrounded by high green mountains: a 1950s fortified military camp — sandbagged bunkers, barbed wire, a long airstrip with a few parked propeller transport planes, several large field howitzers pointing toward the mountains. Bright midday light, confident mood. The right half of the foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N05_long_chao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "artillery",
+        "offset_frames": 30,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Cận dàn đại bác Pháp giữa lòng chảo, chớp lửa — vẻ chủ quan của phía Pháp [F13] · Kịch bản gợi ý: G-THAP: sĩ quan Pháp chibi (quân phục xám thép viền tím than, mũ kê-pi) đứng giữa lòng chảo nhìn lên dãy núi, khoanh tay; G-CAN: viên chỉ huy pháo binh Pháp (nhân vật chung, không giống ảnh thật) nhếch mép bên các khẩu pháo lớn — biểu cảm chủ quan phóng đại (phe địch được phép)"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Lệnh kéo ra",
+      "script_ref": "B04",
+      "start_frame": 589,
+      "duration_frames": 40,
+      "start_sec": 19.633,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.274,
+              0.867
+            ],
+            "h": 0.44,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/bd_a_keo_lui.png",
+            "at": [
+              0.712,
+              0.857
+            ],
+            "h": 0.42,
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "voice_text": "Gần mười ngày đêm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Extreme LOW camera angle with a very wide-angle lens: a steep muddy jungle slope in the mountains of northwest Vietnam at night, bright moonlight and a few warm torches giving strong contrast. Up the slope stands a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), being hauled UP the hill: several thick hemp ropes tied to it stretch down toward the lower foreground. Dense tropical forest on both sides, deep perspective. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_doc_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "men_haul",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Đêm nối đêm kéo pháo — có cả khẩu đội trưởng (chưa nêu tên) [F8: 9–10 ngày đêm] · Kịch bản gợi ý: G-CAO: khẩu pháo ngụy trang lá sát mép đồi nhìn xuống lòng chảo, chiến sĩ mệt mà vững; bản đồ (`battle_map`, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): mũi tên đỏ đi vào rồi đột ngột bẻ ngược ra; G-VAT: tờ lệnh dưới ngọn đèn dầu (không chữ đọc được) — không vẽ người thật"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Lệnh kéo ra",
+      "script_ref": "B04",
+      "start_frame": 629,
+      "duration_frames": 72,
+      "start_sec": 20.967,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_dung.png",
+            "at": [
+              0.3,
+              0.89
+            ],
+            "h": 0.46,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "pháo vào tới nơi, chỉ chờ nổ súng,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle from a mountain ridge at dawn: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), covered with camouflage branches, stands at the edge of the ridge on the right, looking down onto a wide misty valley basin far below with a small airstrip and tiny fortified positions. Soft pink-gold dawn light, layers of mountains. The left foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_dinh_doi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Đỉnh đồi lúc rạng sáng: pháo ngụy trang sát mép đồi nhìn xuống lòng chảo; khẩu đội trưởng đứng lặng nhìn xa [F6] · Kịch bản gợi ý: G-CAO: khẩu pháo ngụy trang lá sát mép đồi nhìn xuống lòng chảo, chiến sĩ mệt mà vững; bản đồ (`battle_map`, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): mũi tên đỏ đi vào rồi đột ngột bẻ ngược ra; G-VAT: tờ lệnh dưới ngọn đèn dầu (không chữ đọc được) — không vẽ người thật"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Lệnh kéo ra",
+      "script_ref": "B04",
+      "start_frame": 701,
+      "duration_frames": 54,
+      "start_sec": 23.367,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "thì Đại tướng Võ Nguyên Giáp ra lệnh:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Macro close-up at night inside a simple bamboo-and-thatch jungle hut: a rough wooden table with a lit oil lamp, a folded paper order and a rolled map beside a pencil, warm lamplight against the deep blue night outside the doorway. No readable writing, no people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N08_lenh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ngọn đèn dầu, tờ lệnh gấp trên bàn gỗ — không vẽ người thật (rules.md mục 1) [F6] · Kịch bản gợi ý: G-CAO: khẩu pháo ngụy trang lá sát mép đồi nhìn xuống lòng chảo, chiến sĩ mệt mà vững; bản đồ (`battle_map`, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): mũi tên đỏ đi vào rồi đột ngột bẻ ngược ra; G-VAT: tờ lệnh dưới ngọn đèn dầu (không chữ đọc được) — không vẽ người thật"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Lệnh kéo ra",
+      "script_ref": "B04",
+      "start_frame": 755,
+      "duration_frames": 57,
+      "start_sec": 25.167,
+      "duration_sec": 1.9,
+      "template_type": "battle_map",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "legend_ta": "Đường kéo pháo (sức người)",
+        "legend_pos": "tl",
+        "safe_top": 0.09,
+        "places": [
+          {
+            "text": "Km 70",
+            "at": [
+              0.17,
+              0.66
+            ]
+          },
+          {
+            "text": "Đỉnh Pha Sông",
+            "at": [
+              0.6,
+              0.18
+            ]
+          },
+          {
+            "text": "Điện Biên Phủ",
+            "at": [
+              0.77,
+              0.23
+            ]
+          }
+        ],
+        "marks": [],
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.29,
+                0.71
+              ],
+              [
+                0.34,
+                0.62
+              ],
+              [
+                0.44,
+                0.44
+              ],
+              [
+                0.5,
+                0.26
+              ],
+              [
+                0.61,
+                0.27
+              ],
+              [
+                0.71,
+                0.31
+              ]
+            ],
+            "from": 0,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.69,
+                0.35
+              ],
+              [
+                0.58,
+                0.32
+              ],
+              [
+                0.47,
+                0.31
+              ],
+              [
+                0.4,
+                0.47
+              ],
+              [
+                0.31,
+                0.63
+              ],
+              [
+                0.25,
+                0.69
+              ]
+            ],
+            "from": 14,
+            "dur": 30,
+            "label": "Kéo pháo ra",
+            "label_at": [
+              0.2,
+              0.55
+            ]
+          }
+        ]
+      },
+      "voice_text": "hoãn đánh, kéo pháo ra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Stylized 3D terrain diorama map seen from a high angle, like a colorful strategy-game board: the mountains of northwest Vietnam. A dirt road enters from the lower-left edge and ends in the forest at the lower left; steep forested mountain ranges fill the middle with one prominent high peak near the center; at the upper right a wide flat valley basin with a small airstrip. Soft daylight. Absolutely no arrows, no lines drawn on top, no text, no labels, no flags, no people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N07_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Bản đồ: mũi tên đi vào đã có, mũi tên mới bẻ ngược ra ngoài — lệnh 26/1/1954 [F6] · Kịch bản gợi ý: G-CAO: khẩu pháo ngụy trang lá sát mép đồi nhìn xuống lòng chảo, chiến sĩ mệt mà vững; bản đồ (`battle_map`, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): mũi tên đỏ đi vào rồi đột ngột bẻ ngược ra; G-VAT: tờ lệnh dưới ngọn đèn dầu (không chữ đọc được) — không vẽ người thật"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Lệnh kéo ra",
+      "script_ref": "B04",
+      "start_frame": 812,
+      "duration_frames": 76,
+      "start_sec": 27.067,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.261,
+              0.857
+            ],
+            "h": 0.42,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/bd_a_keo_lui.png",
+            "at": [
+              0.727,
+              0.848
+            ],
+            "h": 0.4,
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.7,
+          0.5
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Phương châm mới: đánh chắc, tiến chắc.",
+      "on_screen_text": "26/1/1954 · ĐÁNH CHẮC, TIẾN CHẮC",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle from a mountain ridge at dawn: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), covered with camouflage branches, stands at the edge of the ridge on the right, looking down onto a wide misty valley basin far below with a small airstrip and tiny fortified positions. Soft pink-gold dawn light, layers of mountains. The left foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_dinh_doi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Chiến sĩ quay đầu kéo pháo ra khỏi đỉnh đồi · chữ: phương châm mới (kèm ngày 26/1/1954) [F6] · Kịch bản gợi ý: G-CAO: khẩu pháo ngụy trang lá sát mép đồi nhìn xuống lòng chảo, chiến sĩ mệt mà vững; bản đồ (`battle_map`, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): mũi tên đỏ đi vào rồi đột ngột bẻ ngược ra; G-VAT: tờ lệnh dưới ngọn đèn dầu (không chữ đọc được) — không vẽ người thật"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B05",
+      "start_frame": 888,
+      "duration_frames": 74,
+      "start_sec": 29.6,
+      "duration_sec": 2.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.274,
+              0.867
+            ],
+            "h": 0.44,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/bd_a_keo_lui.png",
+            "at": [
+              0.712,
+              0.857
+            ],
+            "h": 0.42,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Kéo ra còn khó hơn kéo vào:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Eye-level wide shot at night on a very steep, narrow mountain road cut into a cliff: a rock wall on the left, a sheer drop into a dark abyss on the right. On the slope, a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), held back by a thick hemp winch rope tied around a tree trunk above. Parachute flares hang in the sky and a distant streak of an airplane crosses it; cold blue moonlight. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N20_doc_chuoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "rope_strain",
+        "offset_frames": 4,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Đường dốc hẹp lúc đêm: chiến sĩ ghì dây hãm pháo xuống dốc [F8] · Kịch bản gợi ý: G-NGUOC: từ chân dốc nhìn lên, đoàn kéo pháo đi xuống trong đêm, pháo sáng và vệt máy bay; G-VAT: sợi dây tời căng rồi đứt phựt dưới ánh trăng xanh; G-THAP sát bánh: bánh pháo trượt về mép vực, đá vụn lăn xuống"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B05",
+      "start_frame": 962,
+      "duration_frames": 52,
+      "start_sec": 32.067,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.45,
+        "bg_focus": [
+          0.8,
+          0.75
+        ]
+      },
+      "voice_text": "dốc đứng, đêm tối,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Eye-level wide shot at night on a very steep, narrow mountain road cut into a cliff: a rock wall on the left, a sheer drop into a dark abyss on the right. On the slope, a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), held back by a thick hemp winch rope tied around a tree trunk above. Parachute flares hang in the sky and a distant streak of an airplane crosses it; cold blue moonlight. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N20_doc_chuoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận mép vực sâu bên đường · Kịch bản gợi ý: G-NGUOC: từ chân dốc nhìn lên, đoàn kéo pháo đi xuống trong đêm, pháo sáng và vệt máy bay; G-VAT: sợi dây tời căng rồi đứt phựt dưới ánh trăng xanh; G-THAP sát bánh: bánh pháo trượt về mép vực, đá vụn lăn xuống"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B05",
+      "start_frame": 1014,
+      "duration_frames": 47,
+      "start_sec": 33.8,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.15
+        ],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 4,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 4,
+            "dur": 12
+          },
+          {
+            "kind": "flash",
+            "from": 26,
+            "dur": 5
+          }
+        ]
+      },
+      "voice_text": "bom đạn không ngừng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Eye-level wide shot at night on a very steep, narrow mountain road cut into a cliff: a rock wall on the left, a sheer drop into a dark abyss on the right. On the slope, a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), held back by a thick hemp winch rope tied around a tree trunk above. Parachute flares hang in the sky and a distant streak of an airplane crosses it; cold blue moonlight. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N20_doc_chuoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "distant_bombs",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Pháo sáng, máy bay, chớp bom trên trời đêm [F8: pháo kích, không kích liên tục] · Kịch bản gợi ý: G-NGUOC: từ chân dốc nhìn lên, đoàn kéo pháo đi xuống trong đêm, pháo sáng và vệt máy bay; G-VAT: sợi dây tời căng rồi đứt phựt dưới ánh trăng xanh; G-THAP sát bánh: bánh pháo trượt về mép vực, đá vụn lăn xuống"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B05",
+      "start_frame": 1061,
+      "duration_frames": 67,
+      "start_sec": 35.367,
+      "duration_sec": 2.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_keo_day.png",
+            "at": [
+              0.234,
+              0.839
+            ],
+            "h": 0.38,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/bd_a_keo_lui.png",
+            "at": [
+              0.756,
+              0.829
+            ],
+            "h": 0.36,
+            "bob": "none"
+          }
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Đêm hai mươi tám Tết, ở dốc Chuối,",
+      "on_screen_text": "1/2/1954 · ĐÊM 28 TẾT",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Eye-level wide shot at night on a very steep, narrow mountain road cut into a cliff: a rock wall on the left, a sheer drop into a dark abyss on the right. On the slope, a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), held back by a thick hemp winch rope tied around a tree trunk above. Parachute flares hang in the sky and a distant streak of an airplane crosses it; cold blue moonlight. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N20_doc_chuoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Dốc Chuối, đêm 1/2/1954 (28 tháng Chạp) [F4, F5, B11] · Kịch bản gợi ý: G-NGUOC: từ chân dốc nhìn lên, đoàn kéo pháo đi xuống trong đêm, pháo sáng và vệt máy bay; G-VAT: sợi dây tời căng rồi đứt phựt dưới ánh trăng xanh; G-THAP sát bánh: bánh pháo trượt về mép vực, đá vụn lăn xuống"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B05",
+      "start_frame": 1128,
+      "duration_frames": 31,
+      "start_sec": 37.6,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 11,
+            "dur": 4
+          },
+          {
+            "kind": "shake",
+            "from": 11,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "dây tời đứt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Macro close-up: a thick hemp winch rope pulled extremely taut snapping apart in the middle, frayed fibers flying, cold blue moonlight, the dark mountain night blurred behind. Dramatic. No people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N10_day_dut.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "rope_snap",
+        "offset_frames": 10,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Cận sợi dây tời đứt phựt [F4, F9] · Kịch bản gợi ý: G-NGUOC: từ chân dốc nhìn lên, đoàn kéo pháo đi xuống trong đêm, pháo sáng và vệt máy bay; G-VAT: sợi dây tời căng rồi đứt phựt dưới ánh trăng xanh; G-THAP sát bánh: bánh pháo trượt về mép vực, đá vụn lăn xuống"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B05",
+      "start_frame": 1159,
+      "duration_frames": 50,
+      "start_sec": 38.633,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 40
+          }
+        ]
+      },
+      "voice_text": "Khẩu pháo lao về phía vực.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle right next to the rubber-tyred wheels of a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), the gun sliding sideways toward the edge of a dark cliff at night, small rocks falling into the abyss, cold blue moonlight, sense of danger and motion. No people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N11_banh_mep_vuc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wheels_skid",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Góc thấp sát bánh pháo trượt về mép vực, đá vụn rơi [F3] · Kịch bản gợi ý: G-NGUOC: từ chân dốc nhìn lên, đoàn kéo pháo đi xuống trong đêm, pháo sáng và vệt máy bay; G-VAT: sợi dây tời căng rồi đứt phựt dưới ánh trăng xanh; G-THAP sát bánh: bánh pháo trượt về mép vực, đá vụn lăn xuống"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B06",
+      "start_frame": 1209,
+      "duration_frames": 38,
+      "start_sec": 40.3,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_ghi_cang.png",
+            "at": [
+              0.534,
+              0.93
+            ],
+            "h": 0.6,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 8
+      },
+      "voice_text": "Khẩu đội trưởng Tô Vĩnh Diện",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Eye-level wide shot at night on a very steep, narrow mountain road cut into a cliff: a rock wall on the left, a sheer drop into a dark abyss on the right. On the slope, a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), held back by a thick hemp winch rope tied around a tree trunk above. Parachute flares hang in the sky and a distant streak of an airplane crosses it; cold blue moonlight. The lower foreground is empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N20_doc_chuoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận Tô Vĩnh Diện (khuôn chibi chung, không giống ảnh chân dung) ghì càng pháo — quyết tâm, điềm tĩnh [F2] · Kịch bản gợi ý: G-CAN: Tô Vĩnh Diện (khuôn chibi chung, quân phục bộ đội, mũ nan — không giống ảnh chân dung) nghiến răng ghì càng pháo, quyết tâm, điềm tĩnh; G-THAP: khẩu pháo đổi hướng, áp sát vách đá rồi đứng yên — không cảnh người dưới bánh"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B06",
+      "start_frame": 1247,
+      "duration_frames": 41,
+      "start_sec": 41.567,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dien_ghi_cang.png",
+            "at": [
+              0.385,
+              0.885
+            ],
+            "h": 0.5,
+            "bob": "none",
+            "flip": true
+          }
+        ],
+        "bg_blur": 5,
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 20
+          }
+        ]
+      },
+      "voice_text": "ghì chặt càng pháo,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle right next to the rubber-tyred wheels of a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), the gun sliding sideways toward the edge of a dark cliff at night, small rocks falling into the abyss, cold blue moonlight, sense of danger and motion. No people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N11_banh_mep_vuc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Anh ghì càng ngay sát bánh pháo đang trượt [B11] · Kịch bản gợi ý: G-CAN: Tô Vĩnh Diện (khuôn chibi chung, quân phục bộ đội, mũ nan — không giống ảnh chân dung) nghiến răng ghì càng pháo, quyết tâm, điềm tĩnh; G-THAP: khẩu pháo đổi hướng, áp sát vách đá rồi đứng yên — không cảnh người dưới bánh"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B06",
+      "start_frame": 1288,
+      "duration_frames": 72,
+      "start_sec": 42.933,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.25,
+          0.25
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 50
+          }
+        ]
+      },
+      "voice_text": "dồn hết sức lái pháo lao vào vách núi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Medium-wide shot at night on a narrow mountain road cut into a cliff: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers) has stopped, tilted and pressed against the rock cliff wall on the left side of the road; on the right the road drops into a dark abyss. Moonlight, thin drifting mist, very still and quiet. The foreground road is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N12_vach_nui.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "wheels_skid",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Lia nhanh vào khẩu pháo đang áp vào vách đá, rung mạnh — không người [B11 — không tả nằm chặn bánh] · Kịch bản gợi ý: G-CAN: Tô Vĩnh Diện (khuôn chibi chung, quân phục bộ đội, mũ nan — không giống ảnh chân dung) nghiến răng ghì càng pháo, quyết tâm, điềm tĩnh; G-THAP: khẩu pháo đổi hướng, áp sát vách đá rồi đứng yên — không cảnh người dưới bánh"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B06",
+      "start_frame": 1360,
+      "duration_frames": 40,
+      "start_sec": 45.333,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.35,
+          0.5
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Khẩu pháo dừng lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Medium-wide shot at night on a narrow mountain road cut into a cliff: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers) has stopped, tilted and pressed against the rock cliff wall on the left side of the road; on the right the road drops into a dark abyss. Moonlight, thin drifting mist, very still and quiet. The foreground road is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N12_vach_nui.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "metal_thud",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Khẩu pháo đứng yên sát vách núi, sương — không người, nhạc lắng xuống · Kịch bản gợi ý: G-CAN: Tô Vĩnh Diện (khuôn chibi chung, quân phục bộ đội, mũ nan — không giống ảnh chân dung) nghiến răng ghì càng pháo, quyết tâm, điềm tĩnh; G-THAP: khẩu pháo đổi hướng, áp sát vách đá rồi đứng yên — không cảnh người dưới bánh"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B07",
+      "start_frame": 1400,
+      "duration_frames": 82,
+      "start_sec": 46.667,
+      "duration_sec": 2.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/bd_a_quy.png",
+            "at": [
+              0.5,
+              0.88
+            ],
+            "h": 0.5,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 8
+      },
+      "voice_text": "Anh chỉ kịp hỏi đồng đội: Pháo có việc gì không?",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Medium-wide shot at night on a narrow mountain road cut into a cliff: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers) has stopped, tilted and pressed against the rock cliff wall on the left side of the road; on the right the road drops into a dark abyss. Moonlight, thin drifting mist, very still and quiet. The foreground road is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N12_vach_nui.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Đồng đội quỳ, cúi đầu — không người nằm, không thân thể [F10, B11] · Kịch bản gợi ý: G-CAN: đồng đội chibi quỳ, cúi đầu, nước mắt, bên chiếc mũ nan trên nền đất; G-TOAN: dốc núi đêm, ánh trăng phủ khẩu pháo đứng yên cạnh vách núi — không người nằm, không thân thể, không máu"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B07",
+      "start_frame": 1482,
+      "duration_frames": 76,
+      "start_sec": 49.4,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Rồi anh hy sinh, khi mới ba mươi tuổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Macro close-up: a round woven rattan soldier helmet covered with green camouflage leaves lying alone on the dirt of a dark mountain path at night, cold blue moonlight, thin mist, a few fallen leaves. Solemn and quiet. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N03_mu_nan.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Chiếc mũ nan dưới trăng — biểu tượng hy sinh [F1] · Kịch bản gợi ý: G-CAN: đồng đội chibi quỳ, cúi đầu, nước mắt, bên chiếc mũ nan trên nền đất; G-TOAN: dốc núi đêm, ánh trăng phủ khẩu pháo đứng yên cạnh vách núi — không người nằm, không thân thể, không máu"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Dốc Chuối",
+      "script_ref": "B08",
+      "start_frame": 1558,
+      "duration_frames": 99,
+      "start_sec": 51.933,
+      "duration_sec": 3.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Người Việt vẫn nhớ anh là người lấy thân mình chèn pháo.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle from a mountain ridge at dawn: a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green, no markings, no numbers), covered with camouflage branches, stands at the edge of the ridge on the right, looking down onto a wide misty valley basin far below with a small airstrip and tiny fortified positions. Soft pink-gold dawn light, layers of mountains. The left foreground ground is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_dinh_doi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Đỉnh đồi lúc rạng sáng, khẩu pháo lặng yên nhìn xuống thung lũng — tưởng nhớ, không người (AI kiểm v3: tư thế đứng mỉm cười làm giảm độ lắng) [F9, B11] · Kịch bản gợi ý: G-VAT: ánh sáng ấm dần lên trên chiếc mũ nan và bánh pháo đứng yên; sương tan"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Khai hỏa",
+      "script_ref": "B09",
+      "start_frame": 1657,
+      "duration_frames": 46,
+      "start_sec": 55.233,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 8,
+            "dur": 6
+          },
+          {
+            "kind": "shake",
+            "from": 8,
+            "dur": 12
+          }
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Ngày mười ba tháng Ba,",
+      "on_screen_text": "13/3/1954",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Worm's-eye LOW angle looking up a steep green mountainside in the late afternoon: the long barrel of an artillery gun sticks out of a camouflaged tunnel opening dug deep into the mountain, firing with a bright muzzle flash and a burst of smoke. No people visible. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N15_ham_phao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "artillery",
+        "offset_frames": 8,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Nòng pháo nhô ra từ hầm khoét trong sườn núi, khai hỏa [F15] · Kịch bản gợi ý: G-NGUOC: nòng pháo nhô ra từ cửa hầm trên sườn núi, chớp lửa; G-TOAN từ trên cao: lòng chảo, máy bay trên sân bay bốc cháy (không người); G-CAN: viên chỉ huy pháo binh Pháp sững sờ (phe địch); nhạc dồn lên"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Khai hỏa",
+      "script_ref": "B09",
+      "start_frame": 1703,
+      "duration_frames": 76,
+      "start_sec": 56.767,
+      "duration_sec": 2.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 10,
+            "dur": 5
+          },
+          {
+            "kind": "flash",
+            "from": 40,
+            "dur": 5
+          }
+        ]
+      },
+      "voice_text": "lần này pháo ta khai hỏa từ trong lòng núi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. High angle wide view of a valley basin in the late afternoon: a military airstrip where several propeller planes are burning, thick black smoke rising, sandbagged fortifications, explosions in the distance, surrounded by mountains. No people visible, no flags. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N16_lua_chao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "distant_bombs",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Lòng chảo: máy bay trên sân bay Mường Thanh bốc cháy [F15] · Kịch bản gợi ý: G-NGUOC: nòng pháo nhô ra từ cửa hầm trên sườn núi, chớp lửa; G-TOAN từ trên cao: lòng chảo, máy bay trên sân bay bốc cháy (không người); G-CAN: viên chỉ huy pháo binh Pháp sững sờ (phe địch); nhạc dồn lên"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Khai hỏa",
+      "script_ref": "B09",
+      "start_frame": 1779,
+      "duration_frames": 55,
+      "start_sec": 59.3,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/phap_cmd_soc.png",
+            "at": [
+              0.5,
+              0.85
+            ],
+            "h": 0.56,
+            "bob": "idle"
+          }
+        ],
+        "bg_blur": 6,
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 30
+          }
+        ]
+      },
+      "voice_text": "Pháo Pháp không dập tắt nổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Interior of a 1950s underground military command bunker: walls of sandbags and heavy timber beams, a large table with a blank map (no readable text), a field telephone, a hanging lamp, dust in the air. Warm dim light. The foreground floor is empty, ready for a character to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N06_ham_chi_huy.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Viên chỉ huy pháo binh Pháp sững sờ trong hầm rung chuyển (phe địch được biểu cảm phóng đại) [F15] · Kịch bản gợi ý: G-NGUOC: nòng pháo nhô ra từ cửa hầm trên sườn núi, chớp lửa; G-TOAN từ trên cao: lòng chảo, máy bay trên sân bay bốc cháy (không người); G-CAN: viên chỉ huy pháo binh Pháp sững sờ (phe địch); nhạc dồn lên"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Khai hỏa",
+      "script_ref": "B10",
+      "start_frame": 1834,
+      "duration_frames": 115,
+      "start_sec": 61.133,
+      "duration_sec": 3.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Còn khẩu pháo của khẩu đội anh năm ấy, nay là Bảo vật Quốc gia.",
+      "on_screen_text": "BẢO VẬT QUỐC GIA",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. LOW angle inside a quiet, solemn museum hall: a preserved a 1950s 37mm anti-aircraft gun (one single long thin barrel on a low four-wheeled towed carriage with rubber tyres and folding outrigger legs, painted dark olive green) displayed on a low platform, warm spotlights from above, dark background, polished floor reflecting the light. No plaques, no text, no numbers, no people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N17_bao_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, flags with symbols, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Khẩu pháo cao xạ 37mm trong bảo tàng — không biển chữ; khung cuối giữ rồi cắt [F11, B11: không nói \"chính khẩu anh cứu\"] · Kịch bản gợi ý: G-THAP: khẩu pháo cao xạ 37mm trong ánh đèn bảo tàng trang trọng (không biển chữ đọc được), từ từ đẩy máy lại gần; khung cuối giữ ~1 s rồi cắt"
+    }
+  ],
+  "subtitle_style": "phrase"
+}

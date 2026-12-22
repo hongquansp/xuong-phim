@@ -1,0 +1,2042 @@
+{
+ "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+ "schema_version": "1.0",
+ "episode_id": "ep02_golf_ball_dimples",
+ "mode": "A_remodel",
+ "dna_ref": null,
+ "format": "short",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "theme": "keo_ngot",
+ "timing_source": "measured",
+ "audio": {
+  "voice_file": "assets/voice/voice_full.wav",
+  "voice_frames": 1890,
+  "total_frames": 1890,
+  "total_duration_sec": 63,
+  "music_file": "assets/music/bed.mp3",
+  "lufs_target": -14
+ },
+ "gate": {
+  "gate": "G3",
+  "status": "approved",
+  "approved_by": "Chủ kênh",
+  "approved_at": "2026-12-06",
+  "notes": "Claude dựng (skill 04, 2026-12-06) sau G2. Chủ kênh ủy quyền trước làm toàn bộ (\"Ủy quyền làm toàn bộ không cần tôi duyệt\") — G3 vẫn chờ chủ kênh duyệt (lệnh dựng bản cuối cần G3 approved). 30 cảnh (TB 2,1 s), 63,0 s, timing measured (ElevenLabs eleven_v4, 4 vai). Hook 0–3 s (luật Short mục 1): cụm \"I used a brand-new golf ball as a hammer.\" từ khung 0 đến khung 89 = 0–2,97 s — measured, mốc từng từ (alignment ElevenLabs trong audio_timing.json) — dứt trước 3 s. Khung 0: thầy ngồi bệt nện quả bóng vào máy bốc khói trên sân golf (anim_scene), nhãn nhỏ SCOTLAND, 1850s + phụ đề từng cụm, không headline. Khuôn: 26 anim_scene + 3 broll_fullscreen (hình vệt xoáy N03 ×2 — không nhân vật theo DNA quy tắc 6; tủ bảo tàng N04) + 1 stat_callout 300–500 [F10, F11]. Ảnh: 7 lượt Codex (4 nền + 3 tờ tách lớp: ông thợ 4 tư thế, thầy 4 tư thế mới, 6 đồ vật) — Antigravity hết hạn mức ảnh. Cú lật: đối chiếu song song hai quả bóng trên đường bóng N02 (bóng nhẵn rơi ở cờ giữa, bóng lõm tới green xa — gần gấp đôi [F9 (1)]). Đèn máy: xanh B01–B05, đỏ B06 (bản *_do.png), các tư thế B07–B10 không thấy máy, xanh lại B15. Cảnh báo giữ lại: anim_scene liền nhau (luật kênh) · S020 0,87 s (flash cut \"Huh?!\" có chủ đích) · S021 camera tĩnh để điểm rơi khớp cờ trên nền · cảnh cuối không phải outro_cta (rules.md mục 4 nhịp 8). Shorts không hiện chapters. — Cập nhật 2026-12-06 (bản nháp v1→v3, gate vẫn review): AI xem/nghe kiểm v1 (agy): CẦN SỬA — 15 lỗi (chủ yếu phụ đề + nhãn tên che mặt; thẻ 300–500 đếm sai và gãy dòng) → phụ đề mọi cảnh có nhân vật lên vùng trời (y 0,26–0,28), hình giải thích/bảo tàng lên vùng tối phía trên (tránh 20% đáy), stat_callout dùng value_text \"300–500\" (thuộc tính mới của khuôn), Leo giẫm lên bóng, búa nện trúng bóng, gậy vung dứt khoát, bóng lõm có viền vàng ở cú lật. AI kiểm v2: 4/4 nhóm sửa ĐẠT, 1 lỗi vừa (Leo rơi qua phụ đề ~0,4 s ở S015) → Leo rơi từ ngoài khung, 10 khung, bỏ bóng đổ giữa không trung. 0–3 s đạt cả có tiếng và tắt tiếng; \"gutta-percha\" và \"1908\" đọc đúng."
+ },
+ "scenes": [
+  {
+   "scene_id": "S001",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B01",
+   "start_frame": 0,
+   "duration_frames": 40,
+   "start_sec": 0,
+   "duration_sec": 1.333,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_ngoi_go_bong.png",
+      "at": [
+       0.5,
+       0.97
+      ],
+      "h": 0.5,
+      "role": "Professor Oops",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        -5
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        12,
+        -5
+       ],
+       [
+        16,
+        0
+       ],
+       [
+        20,
+        -5
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        28,
+        -5
+       ],
+       [
+        32,
+        0
+       ],
+       [
+        36,
+        -5
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 4
+     },
+     {
+      "kind": "shake",
+      "from": 16,
+      "dur": 4
+     },
+     {
+      "kind": "shake",
+      "from": 32,
+      "dur": 4
+     }
+    ]
+   },
+   "voice_text": "I used a brand-new",
+   "on_screen_text": "SCOTLAND, 1850s",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": {
+    "name": "knock",
+    "offset_frames": 0,
+    "gain_db": -10
+   },
+   "transition_in": "cut",
+   "notes": "Hook khung 0: thầy ngồi bệt trên sân golf, cầm quả bóng nện vào máy Chrono-Clicker đang bốc khói (đèn xanh) — hành động rõ khi tắt tiếng. Nhãn nhỏ \"SCOTLAND, 1850s\" ở đỉnh khung + phụ đề từng cụm (luật Short mục 1.4) · Kịch bản gợi ý: Nền: sân golf ven biển Scotland, cỏ xanh, cờ lỗ golf, biển xám xa xa. Thầy ngồi bệt, cầm quả bóng trắng nhẵn nện vào máy Chrono-Clicker bốc khói (tư thế mới); quả bóng móp dần"
+  },
+  {
+   "scene_id": "S002",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B01",
+   "start_frame": 40,
+   "duration_frames": 57,
+   "start_sec": 1.333,
+   "duration_sec": 1.9,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_ngoi_go_bong.png",
+      "at": [
+       0.32,
+       0.88
+      ],
+      "h": 0.36,
+      "role": "Professor Oops",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        -4
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        12,
+        -4
+       ],
+       [
+        16,
+        0
+       ],
+       [
+        20,
+        -4
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        28,
+        -4
+       ],
+       [
+        32,
+        0
+       ],
+       [
+        36,
+        -4
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     },
+     {
+      "file": "assets/cast/bm_sung_so.png",
+      "at": [
+       0.76,
+       0.86
+      ],
+      "h": 0.437,
+      "role": "Ball Maker",
+      "enter": "pop",
+      "enter_at": 22,
+      "bob": "none"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "golf ball as a hammer.",
+   "on_screen_text": "SCOTLAND, 1850s",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": {
+    "name": "pop",
+    "offset_frames": 22,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "\"…as a hammer.\" — toàn cảnh: thầy vẫn nện; ông thợ làm bóng hiện ra phía sau, đứng sững · Kịch bản gợi ý: Nền: sân golf ven biển Scotland, cỏ xanh, cờ lỗ golf, biển xám xa xa. Thầy ngồi bệt, cầm quả bóng trắng nhẵn nện vào máy Chrono-Clicker bốc khói (tư thế mới); quả bóng móp dần"
+  },
+  {
+   "scene_id": "S003",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B02",
+   "start_frame": 97,
+   "duration_frames": 44,
+   "start_sec": 3.233,
+   "duration_sec": 1.467,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_bam_nut.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 14,
+      "dur": 6
+     }
+    ]
+   },
+   "voice_text": "My Clicker jammed,",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận thầy bấm máy — máy kẹt (đèn vẫn xanh) · Kịch bản gợi ý: Thầy chỉ ngón cái ra sau lưng: ông thợ làm bóng (tạp dề da, mũ nồi) mặt đỏ gay, tay cầm khay bóng trắng nhẵn"
+  },
+  {
+   "scene_id": "S004",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B02",
+   "start_frame": 141,
+   "duration_frames": 65,
+   "start_sec": 4.7,
+   "duration_sec": 2.167,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.3,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     },
+     {
+      "file": "assets/cast/bm_gian_du.png",
+      "at": [
+       0.74,
+       0.86
+      ],
+      "h": 0.437,
+      "role": "Ball Maker",
+      "enter": "right",
+      "enter_at": 4
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "and his ball was right there.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Thầy cười trừ; ông thợ xồng xộc bước vào, giơ quả bóng móp · Kịch bản gợi ý: Thầy chỉ ngón cái ra sau lưng: ông thợ làm bóng (tạp dề da, mũ nồi) mặt đỏ gay, tay cầm khay bóng trắng nhẵn"
+  },
+  {
+   "scene_id": "S005",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B03",
+   "start_frame": 206,
+   "duration_frames": 74,
+   "start_sec": 6.867,
+   "duration_sec": 2.467,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/bm_gian_du.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Ball Maker"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 10
+     }
+    ]
+   },
+   "voice_text": "My new gutta-percha ball!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận ông thợ gào, giơ quả bóng móp [F1] · Kịch bản gợi ý: Ông thợ giật lại quả bóng, giơ lên trước mặt: móp lỗ chỗ; khay bóng nhẵn bóng loáng phía sau"
+  },
+  {
+   "scene_id": "S006",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B03",
+   "start_frame": 280,
+   "duration_frames": 91,
+   "start_sec": 9.333,
+   "duration_sec": 3.033,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bong_nhan.png",
+      "at": [
+       0.5,
+       0.62
+      ],
+      "h": 0.26,
+      "shadow": false,
+      "exit": "none",
+      "exit_at": 42,
+      "bob": "float"
+     },
+     {
+      "file": "assets/cast/bong_mop.png",
+      "at": [
+       0.5,
+       0.62
+      ],
+      "h": 0.26,
+      "shadow": false,
+      "enter": "pop",
+      "enter_at": 42,
+      "bob": "float"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 42,
+      "color": "#FFE9A8"
+     }
+    ]
+   },
+   "voice_text": "Smooth as glass, for tomorrow's match!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": {
+    "name": "pop",
+    "offset_frames": 42,
+    "gain_db": -11
+   },
+   "transition_in": "cut",
+   "notes": "\"Smooth as glass\" — quả bóng nhẵn lấp lánh (tia sáng); tới \"for tomorrow's match\" bật sang quả bóng móp (hài đối lập) · Kịch bản gợi ý: Ông thợ giật lại quả bóng, giơ lên trước mặt: móp lỗ chỗ; khay bóng nhẵn bóng loáng phía sau"
+  },
+  {
+   "scene_id": "S007",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B04",
+   "start_frame": 371,
+   "duration_frames": 59,
+   "start_sec": 12.367,
+   "duration_sec": 1.967,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/mia_to_bo.png",
+      "at": [
+       0.72,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/oops_cuoi_tru.png",
+      "at": [
+       0.28,
+       0.86
+      ],
+      "h": 0.44
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "Great. You turned his ball",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_right",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia tỉnh bơ khoanh tay; thầy cười trừ · Kịch bản gợi ý: Mia khoanh tay tỉnh bơ (`mia_to_bo`), cạnh đó quả bóng móp phóng to như quả nho khô"
+  },
+  {
+   "scene_id": "S008",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B04",
+   "start_frame": 430,
+   "duration_frames": 41,
+   "start_sec": 14.333,
+   "duration_sec": 1.367,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bong_mop.png",
+      "at": [
+       0.5,
+       0.6
+      ],
+      "h": 0.3,
+      "shadow": false,
+      "bob": "none"
+     }
+    ]
+   },
+   "voice_text": "into a raisin.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận quả bóng móp — \"thành quả nho khô\" · Kịch bản gợi ý: Mia khoanh tay tỉnh bơ (`mia_to_bo`), cạnh đó quả bóng móp phóng to như quả nho khô"
+  },
+  {
+   "scene_id": "S009",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B05",
+   "start_frame": 471,
+   "duration_frames": 40,
+   "start_sec": 15.7,
+   "duration_sec": 1.333,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/leo_hao_hec.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.52,
+      "role": "Leo"
+     }
+    ]
+   },
+   "voice_text": "Can I eat it?",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Leo sáng mắt — \"Can I eat it?\" · Kịch bản gợi ý: Leo sáng mắt, há miệng (`leo_hao_hec`)"
+  },
+  {
+   "scene_id": "S010",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B06",
+   "start_frame": 511,
+   "duration_frames": 38,
+   "start_sec": 17.033,
+   "duration_sec": 1.267,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_bam_nut_do.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "flash",
+      "from": 4,
+      "dur": 6,
+      "color": "#FF3B30"
+     }
+    ]
+   },
+   "voice_text": "My Clicker says",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "alarm_beep",
+    "offset_frames": 2,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Cận máy: đèn ăng-ten ĐỎ (bản *_do.png), màn hình chớp đỏ · Kịch bản gợi ý: Cận máy Chrono-Clicker: đèn ăng-ten đỏ, màn hình nhỏ chớp; thầy hoảng (`oops_hoang`, bản đèn đỏ)"
+  },
+  {
+   "scene_id": "S011",
+   "chapter": "The Perfect Ball",
+   "script_ref": "B06",
+   "start_frame": 549,
+   "duration_frames": 55,
+   "start_sec": 18.3,
+   "duration_sec": 1.833,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.26,
+    "layers": [
+     {
+      "file": "assets/cast/oops_hoang_do.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 14
+     },
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 55,
+      "color": "#FF3B30"
+     }
+    ]
+   },
+   "voice_text": "golf just got cancelled!",
+   "on_screen_text": "GOLF: CANCELLED",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "shake_light",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Bằng chứng giả: thầy hoảng giơ hai tay, tia đỏ sau lưng (chơi chữ \"cancelled\") · Kịch bản gợi ý: Cận máy Chrono-Clicker: đèn ăng-ten đỏ, màn hình nhỏ chớp; thầy hoảng (`oops_hoang`, bản đèn đỏ)"
+  },
+  {
+   "scene_id": "S012",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B07",
+   "start_frame": 604,
+   "duration_frames": 44,
+   "start_sec": 20.133,
+   "duration_sec": 1.467,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_lau_bong.png",
+      "at": [
+       0.4,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "Fix one:",
+   "on_screen_text": "FIX 1",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Thầy tự tin cầm quả bóng móp, khăn quàng sẵn sàng · Kịch bản gợi ý: Thầy chà quả bóng bằng khăn quàng đỏ — chà xong còn trầy thêm"
+  },
+  {
+   "scene_id": "S013",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B07",
+   "start_frame": 648,
+   "duration_frames": 51,
+   "start_sec": 21.6,
+   "duration_sec": 1.7,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/oops_lau_bong.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Professor Oops",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        -3
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        9,
+        -3
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        15,
+        -3
+       ],
+       [
+        18,
+        0
+       ],
+       [
+        21,
+        -3
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        27,
+        -3
+       ],
+       [
+        30,
+        0
+       ],
+       [
+        33,
+        -3
+       ],
+       [
+        36,
+        0
+       ],
+       [
+        39,
+        -3
+       ],
+       [
+        42,
+        0
+       ],
+       [
+        45,
+        -3
+       ],
+       [
+        48,
+        0
+       ],
+       [
+        51,
+        -3
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     }
+    ]
+   },
+   "voice_text": "I polish it smooth.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận thầy chà quả bóng bằng khăn quàng · Kịch bản gợi ý: Thầy chà quả bóng bằng khăn quàng đỏ — chà xong còn trầy thêm"
+  },
+  {
+   "scene_id": "S014",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B08",
+   "start_frame": 699,
+   "duration_frames": 58,
+   "start_sec": 23.3,
+   "duration_sec": 1.933,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.3,
+       0.85
+      ],
+      "h": 0.391,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/bong_mop.png",
+      "at": [
+       0.72,
+       0.66
+      ],
+      "h": 0.16,
+      "shadow": false,
+      "bob": "float"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "Now it's scratched too.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia chỉ quả bóng — giờ còn trầy thêm · Kịch bản gợi ý: Mia nhìn quả bóng, mặt chán (`mia_giang_giai`)"
+  },
+  {
+   "scene_id": "S015",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B09",
+   "start_frame": 757,
+   "duration_frames": 42,
+   "start_sec": 25.233,
+   "duration_sec": 1.4,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bong_mop.png",
+      "at": [
+       0.5,
+       0.88
+      ],
+      "h": 0.06,
+      "shadow": false,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/leo_giat_minh.png",
+      "at": [
+       0.5,
+       -0.02
+      ],
+      "h": 0.386,
+      "role": "Leo",
+      "path": [
+       [
+        0,
+        0.5,
+        -0.02
+       ],
+       [
+        10,
+        0.5,
+        0.845
+       ]
+      ],
+      "ease": "linear",
+      "bob": "none",
+      "shadow": false
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 10,
+      "dur": 8
+     }
+    ],
+    "subtitle_y": 0.3
+   },
+   "voice_text": "I'll sit on it!",
+   "on_screen_text": "FIX 2",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "gravel_crunch",
+    "offset_frames": 10,
+    "gain_db": -9
+   },
+   "transition_in": "cut",
+   "notes": "Leo nhảy phịch xuống ngồi lên quả bóng trên sỏi (khung 12) — tiếng sỏi lạo xạo, rung máy (soát kịch bản điểm 12: thấy rõ Fix 2 tệ hơn) · Kịch bản gợi ý: Leo ngồi phịch lên quả bóng trên sỏi; nhấc lên thì in thêm vết sỏi"
+  },
+  {
+   "scene_id": "S016",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B10",
+   "start_frame": 799,
+   "duration_frames": 43,
+   "start_sec": 26.633,
+   "duration_sec": 1.433,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_go_bua.png",
+      "at": [
+       0.42,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        -4
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        12,
+        -4
+       ],
+       [
+        16,
+        0
+       ],
+       [
+        20,
+        -4
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        28,
+        -4
+       ],
+       [
+        32,
+        0
+       ],
+       [
+        36,
+        -4
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 8,
+      "dur": 3
+     },
+     {
+      "kind": "shake",
+      "from": 24,
+      "dur": 3
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "Fix three:",
+   "on_screen_text": "FIX 3",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_right",
+   "sfx_cue": {
+    "name": "hammer_taps",
+    "offset_frames": 4,
+    "gain_db": -11
+   },
+   "transition_in": "cut",
+   "notes": "Thầy cúi người giơ búa gõ lia lịa · Kịch bản gợi ý: Thầy cầm búa thật gõ lia lịa — quả bóng giờ **đầy vết lõm đều khắp mặt**"
+  },
+  {
+   "scene_id": "S017",
+   "chapter": "Three Bad Fixes",
+   "script_ref": "B10",
+   "start_frame": 842,
+   "duration_frames": 54,
+   "start_sec": 28.067,
+   "duration_sec": 1.8,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bong_lom.png",
+      "at": [
+       0.5,
+       0.64
+      ],
+      "h": 0.3,
+      "shadow": false,
+      "bob": "none"
+     },
+     {
+      "file": "assets/cast/bua.png",
+      "at": [
+       0.66,
+       0.5
+      ],
+      "h": 0.22,
+      "shadow": false,
+      "rotate": [
+       [
+        0,
+        -20
+       ],
+       [
+        6,
+        -75
+       ],
+       [
+        12,
+        -20
+       ],
+       [
+        18,
+        -75
+       ],
+       [
+        24,
+        -20
+       ],
+       [
+        30,
+        -75
+       ],
+       [
+        36,
+        -20
+       ],
+       [
+        42,
+        -75
+       ],
+       [
+        48,
+        -20
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ],
+      "z": 3
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 3
+     },
+     {
+      "kind": "shake",
+      "from": 12,
+      "dur": 3
+     },
+     {
+      "kind": "shake",
+      "from": 24,
+      "dur": 3
+     }
+    ]
+   },
+   "voice_text": "I hammer out the dents.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": {
+    "name": "hammer_taps",
+    "offset_frames": 0,
+    "gain_db": -11
+   },
+   "transition_in": "cut",
+   "notes": "Cận: quả bóng giờ ĐẦY VẾT LÕM ĐỀU — cái búa vẫn gõ · Kịch bản gợi ý: Thầy cầm búa thật gõ lia lịa — quả bóng giờ **đầy vết lõm đều khắp mặt**"
+  },
+  {
+   "scene_id": "S018",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B11",
+   "start_frame": 896,
+   "duration_frames": 36,
+   "start_sec": 29.867,
+   "duration_sec": 1.2,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/bm_gian_du.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Ball Maker"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "shake",
+      "from": 0,
+      "dur": 10
+     }
+    ]
+   },
+   "voice_text": "Ruined!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận ông thợ gào \"Ruined!\" · Kịch bản gợi ý: Ông thợ đặt quả bóng móp lên ụ đất, vung gậy gỗ hết sức về phía biển; cột cờ nhỏ \"SMOOTH BALLS\" cắm giữa sân (chỗ bóng nhẵn của ông thường rơi)"
+  },
+  {
+   "scene_id": "S019",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B11",
+   "start_frame": 932,
+   "duration_frames": 61,
+   "start_sec": 31.067,
+   "duration_sec": 2.033,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bm_vung_gay.png",
+      "at": [
+       0.38,
+       0.92
+      ],
+      "h": 0.5,
+      "role": "Ball Maker",
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        -8
+       ],
+       [
+        38,
+        -8
+       ],
+       [
+        42,
+        16
+       ],
+       [
+        61,
+        16
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     },
+     {
+      "file": "assets/cast/bong_lom.png",
+      "at": [
+       0.55,
+       0.9
+      ],
+      "h": 0.03,
+      "shadow": false,
+      "exit": "none",
+      "exit_at": 44,
+      "z": 3
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "I'll smack it into the sea.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A Scottish seaside golf course in the 1850s seen from just behind a small raised grass tee mound in the lower-middle foreground, looking straight down one long narrow mown fairway that stretches far into the distance toward the sea: the fairway narrows with perspective; a small plain blank white marker flag on a thin wooden pole stands on the fairway at middle distance (at about 50% of the frame height, slightly left of center); much further away, near the far end of the fairway close to the sea cliff (at about 40% of the frame height), a tiny far green with a tiny blank flag; rough grass and rounded yellow-flowered gorse bushes on both sides; calm grey-blue sea and pale cloudy sky at the top; open empty grass on the tee mound from about 72% to 95% of the frame height. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 10% calm sky. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_duong_bong.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": {
+    "name": "club_thwack",
+    "offset_frames": 43,
+    "gain_db": -8
+   },
+   "transition_in": "cut",
+   "notes": "Trên ụ phát bóng: ông thợ vung gậy gỗ phang quả bóng lõm (khung ~44 sau chữ \"sea\") · Kịch bản gợi ý: Ông thợ đặt quả bóng móp lên ụ đất, vung gậy gỗ hết sức về phía biển; cột cờ nhỏ \"SMOOTH BALLS\" cắm giữa sân (chỗ bóng nhẵn của ông thường rơi)"
+  },
+  {
+   "scene_id": "S020",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 993,
+   "duration_frames": 26,
+   "start_sec": 33.1,
+   "duration_sec": 0.867,
+   "template_type": "anim_scene",
+   "template_props": {
+    "subtitle_y": 0.28,
+    "layers": [
+     {
+      "file": "assets/cast/bm_sung_so.png",
+      "at": [
+       0.5,
+       0.99
+      ],
+      "h": 0.6,
+      "role": "Ball Maker",
+      "bob": "none"
+     }
+    ]
+   },
+   "voice_text": "Huh?!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A Scottish seaside golf course in the 1850s seen from just behind a small raised grass tee mound in the lower-middle foreground, looking straight down one long narrow mown fairway that stretches far into the distance toward the sea: the fairway narrows with perspective; a small plain blank white marker flag on a thin wooden pole stands on the fairway at middle distance (at about 50% of the frame height, slightly left of center); much further away, near the far end of the fairway close to the sea cliff (at about 40% of the frame height), a tiny far green with a tiny blank flag; rough grass and rounded yellow-flowered gorse bushes on both sides; calm grey-blue sea and pale cloudy sky at the top; open empty grass on the tee mound from about 72% to 95% of the frame height. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 10% calm sky. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_duong_bong.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Cận ông thợ sững sờ nhìn theo quả bóng · Kịch bản gợi ý: Đối chiếu song song: một quả bóng nhẵn lạng rồi rơi ở cột cờ giữa sân; quả bóng móp bay thẳng, vượt xa gần gấp đôi. Ông thợ há hốc, rồi chìa tay đòi búa"
+  },
+  {
+   "scene_id": "S021",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 1019,
+   "duration_frames": 99,
+   "start_sec": 33.967,
+   "duration_sec": 3.3,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bong_nhan.png",
+      "at": [
+       0.5,
+       0.86
+      ],
+      "h": 0.05,
+      "shadow": false,
+      "path": [
+       [
+        0,
+        0.5,
+        0.86
+       ],
+       [
+        18,
+        0.4,
+        0.42
+       ],
+       [
+        36,
+        0.255,
+        0.515
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        1
+       ],
+       [
+        36,
+        0.35
+       ]
+      ],
+      "ease": "linear",
+      "z": 3
+     },
+     {
+      "file": "assets/cast/bong_lom.png",
+      "at": [
+       0.5,
+       0.86
+      ],
+      "h": 0.05,
+      "shadow": false,
+      "path": [
+       [
+        22,
+        0.5,
+        0.86
+       ],
+       [
+        52,
+        0.52,
+        0.18
+       ],
+       [
+        82,
+        0.56,
+        0.305
+       ]
+      ],
+      "scale": [
+       [
+        22,
+        1
+       ],
+       [
+        82,
+        0.3
+       ]
+      ],
+      "ease": "linear",
+      "enter": "none",
+      "enter_at": 22,
+      "z": 3,
+      "glow": "#FFD54A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "speed_lines",
+      "from": 22,
+      "dur": 40
+     }
+    ]
+   },
+   "voice_text": "It flew nearly twice as far as my smooth ones.",
+   "on_screen_text": "NEARLY TWICE AS FAR",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A Scottish seaside golf course in the 1850s seen from just behind a small raised grass tee mound in the lower-middle foreground, looking straight down one long narrow mown fairway that stretches far into the distance toward the sea: the fairway narrows with perspective; a small plain blank white marker flag on a thin wooden pole stands on the fairway at middle distance (at about 50% of the frame height, slightly left of center); much further away, near the far end of the fairway close to the sea cliff (at about 40% of the frame height), a tiny far green with a tiny blank flag; rough grass and rounded yellow-flowered gorse bushes on both sides; calm grey-blue sea and pale cloudy sky at the top; open empty grass on the tee mound from about 72% to 95% of the frame height. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 10% calm sky. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N02_duong_bong.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "static",
+   "sfx_cue": {
+    "name": "slip_whoosh",
+    "offset_frames": 22,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Đối chiếu song song (DNA): quả bóng NHẴN bay lạng rồi rơi ở cờ giữa đường; quả bóng LÕM bay vút qua, rơi ở green xa gần gấp đôi [F9 (1)] · Kịch bản gợi ý: Đối chiếu song song: một quả bóng nhẵn lạng rồi rơi ở cột cờ giữa sân; quả bóng móp bay thẳng, vượt xa gần gấp đôi. Ông thợ há hốc, rồi chìa tay đòi búa"
+  },
+  {
+   "scene_id": "S022",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B12",
+   "start_frame": 1118,
+   "duration_frames": 34,
+   "start_sec": 37.267,
+   "duration_sec": 1.133,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/bm_cam_bua.png",
+      "at": [
+       0.5,
+       0.92
+      ],
+      "h": 0.52,
+      "role": "Ball Maker"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 34,
+      "color": "#FFD54A"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "Get me a hammer!",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Ông thợ cười hăm hở, giơ búa — nảy ra ý tưởng · Kịch bản gợi ý: Đối chiếu song song: một quả bóng nhẵn lạng rồi rơi ở cột cờ giữa sân; quả bóng móp bay thẳng, vượt xa gần gấp đôi. Ông thợ há hốc, rồi chìa tay đòi búa"
+  },
+  {
+   "scene_id": "S023",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B13",
+   "start_frame": 1152,
+   "duration_frames": 112,
+   "start_sec": 38.4,
+   "duration_sec": 3.733,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "caption_position": "top",
+    "subtitle_y": 0.2
+   },
+   "voice_text": "A smooth ball drags a big swirl of air behind it.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A clean, friendly stylized 3D science explainer illustration, side view, inside a softly lit dark navy-blue wind tunnel: two identical-size white golf balls, one above the other with a clear gap. The upper ball is perfectly smooth and glossy; white smoke streams flow in from the left, slide off its sides early and leave a very wide, messy, swirling white wake of curly vortices behind it on the right. The lower ball is covered in neat round dimples; the white smoke streams hug its curved back longer and leave only a small, narrow wake behind it. Smooth parallel smoke lines entering from the left edge. Both balls are on the left half; the wakes fill the right half. Keep the top 15% of the frame plain dark blue for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo, no brand marks on the balls.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N03_vet_xoay.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, hands, text, letters, numbers, arrows, labels, watermark, logo, brand marks",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Hình giải thích, không nhân vật (DNA quy tắc 6): bóng nhẵn kéo vệt xoáy to [F6, F7] · Kịch bản gợi ý: Hình giải thích (không nhân vật): hai quả bóng bay cạnh nhau, dòng khí vẽ bằng vệt khói — bóng nhẵn kéo vệt xoáy to như chiếc dù kéo ngược, bóng lõm vệt xoáy nhỏ; mũi tên lực cản to vs nhỏ"
+  },
+  {
+   "scene_id": "S024",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B13",
+   "start_frame": 1264,
+   "duration_frames": 116,
+   "start_sec": 42.133,
+   "duration_sec": 3.867,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "caption_position": "top",
+    "subtitle_y": 0.24
+   },
+   "voice_text": "Dents shrink that swirl and cut the drag about in half.",
+   "on_screen_text": "DRAG CUT ABOUT IN HALF",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). A clean, friendly stylized 3D science explainer illustration, side view, inside a softly lit dark navy-blue wind tunnel: two identical-size white golf balls, one above the other with a clear gap. The upper ball is perfectly smooth and glossy; white smoke streams flow in from the left, slide off its sides early and leave a very wide, messy, swirling white wake of curly vortices behind it on the right. The lower ball is covered in neat round dimples; the white smoke streams hug its curved back longer and leave only a small, narrow wake behind it. Smooth parallel smoke lines entering from the left edge. Both balls are on the left half; the wakes fill the right half. Keep the top 15% of the frame plain dark blue for on-screen text added later. Rounded toy-like 3D look, soft studio lighting, subtle reflections, no outlines. No people, no characters, no hands, no text, no letters, no numbers, no arrows, no labels, no watermark, no logo, no brand marks on the balls.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N03_vet_xoay.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, hands, text, letters, numbers, arrows, labels, watermark, logo, brand marks",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_down",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Bóng lõm: vệt xoáy nhỏ — lực cản giảm khoảng một nửa (Cd ~0,47–0,50 → ~0,20–0,25) [F6, F7] · Kịch bản gợi ý: Hình giải thích (không nhân vật): hai quả bóng bay cạnh nhau, dòng khí vẽ bằng vệt khói — bóng nhẵn kéo vệt xoáy to như chiếc dù kéo ngược, bóng lõm vệt xoáy nhỏ; mũi tên lực cản to vs nhỏ"
+  },
+  {
+   "scene_id": "S025",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1380,
+   "duration_frames": 95,
+   "start_sec": 46,
+   "duration_sec": 3.167,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/mia_giang_giai.png",
+      "at": [
+       0.4,
+       0.85
+      ],
+      "h": 0.44,
+      "role": "Mia"
+     },
+     {
+      "file": "assets/cast/bong_mop.png",
+      "at": [
+       0.74,
+       0.66
+      ],
+      "h": 0.12,
+      "shadow": false,
+      "bob": "float"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "Real golfers noticed beat-up balls flew better,",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Mia giảng giải: người chơi thật đã nhận ra bóng cũ trầy bay tốt hơn [F2] · Kịch bản gợi ý: Quả bóng cũ đóng búa thủ công trong tủ kính bảo tàng (không ghi tên bảo tàng); rồi bản vẽ bằng sáng chế cũ với các vòng tròn lõm (không chữ đọc được)"
+  },
+  {
+   "scene_id": "S026",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1475,
+   "duration_frames": 96,
+   "start_sec": 49.167,
+   "duration_sec": 3.2,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/dong_bong.png",
+      "at": [
+       0.26,
+       0.9
+      ],
+      "h": 0.16,
+      "shadow": true
+     },
+     {
+      "file": "assets/cast/bm_cam_bua.png",
+      "at": [
+       0.62,
+       0.86
+      ],
+      "h": 0.437,
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        -3
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        12,
+        -3
+       ],
+       [
+        16,
+        0
+       ],
+       [
+        20,
+        -3
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        28,
+        -3
+       ],
+       [
+        32,
+        0
+       ],
+       [
+        36,
+        -3
+       ],
+       [
+        40,
+        0
+       ],
+       [
+        44,
+        -3
+       ],
+       [
+        48,
+        0
+       ],
+       [
+        52,
+        -3
+       ],
+       [
+        56,
+        0
+       ],
+       [
+        60,
+        -3
+       ],
+       [
+        64,
+        0
+       ],
+       [
+        68,
+        -3
+       ],
+       [
+        72,
+        0
+       ],
+       [
+        76,
+        -3
+       ],
+       [
+        80,
+        0
+       ],
+       [
+        84,
+        -3
+       ],
+       [
+        88,
+        0
+       ],
+       [
+        92,
+        -3
+       ],
+       [
+        96,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ]
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "so ball makers hammered dents into new ones.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "pan_left",
+   "sfx_cue": {
+    "name": "hammer_taps",
+    "offset_frames": 10,
+    "gain_db": -13
+   },
+   "transition_in": "cut",
+   "notes": "Thợ làm bóng đóng búa lên bóng mới (hand-hammered gutties) [F2] · Kịch bản gợi ý: Quả bóng cũ đóng búa thủ công trong tủ kính bảo tàng (không ghi tên bảo tàng); rồi bản vẽ bằng sáng chế cũ với các vòng tròn lõm (không chữ đọc được)"
+  },
+  {
+   "scene_id": "S027",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B14",
+   "start_frame": 1571,
+   "duration_frames": 91,
+   "start_sec": 52.367,
+   "duration_sec": 3.033,
+   "template_type": "broll_fullscreen",
+   "template_props": {
+    "caption_position": "top",
+    "subtitle_y": 0.25
+   },
+   "voice_text": "Round dimples were patented in 1908.",
+   "on_screen_text": "DIMPLE PATENT, 1908",
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style (rounded toy-like 3D look). A small antique museum glass display case on a dark polished wooden stand, warm spotlight from above, softly blurred dark green museum wall behind. Inside the case, on a small red velvet cushion in the center, an antique dark-brown hand-hammered golf ball covered with irregular small hammer dents; behind it, propped up, an old yellowed patent drawing sheet showing only a simple ink outline of a ball with neat rows of small round circles and thin construction lines — absolutely no readable writing, no letters, no numbers on the sheet. The case sits in the middle of the frame from about 35% to 80% of the frame height; calm dark area in the top 25% for on-screen text added later. No people, no characters, no hands, no text, no letters, no numbers, no plaques with writing, no watermark, no logo.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N04_bao_tang.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, hands, text, letters, numbers, readable writing, plaques with writing, watermark, logo",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Tủ bảo tàng: bóng đóng búa thủ công + bản vẽ bằng sáng chế (không chữ đọc được). Bằng sáng chế vết lõm của William Taylor — 1908 (US 878,254) [F3, B11 hồ sơ] · Kịch bản gợi ý: Quả bóng cũ đóng búa thủ công trong tủ kính bảo tàng (không ghi tên bảo tàng); rồi bản vẽ bằng sáng chế cũ với các vòng tròn lõm (không chữ đọc được)"
+  },
+  {
+   "scene_id": "S028",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B15",
+   "start_frame": 1662,
+   "duration_frames": 54,
+   "start_sec": 55.4,
+   "duration_sec": 1.8,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/oops_tu_tin.png",
+      "at": [
+       0.45,
+       0.86
+      ],
+      "h": 0.46,
+      "role": "Professor Oops"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "rays",
+      "from": 0,
+      "dur": 40,
+      "color": "#7CFFB2"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "You're welcome, golf.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "slow_zoom_out",
+   "sfx_cue": {
+    "name": "eureka_chime",
+    "offset_frames": 0,
+    "gain_db": -12
+   },
+   "transition_in": "cut",
+   "notes": "Thầy chống nạnh nhận công; máy chuyển lại XANH (tia xanh) — đóng vòng lặp L2 · Kịch bản gợi ý: Thầy chống nạnh giơ máy (`oops_tu_tin`), đèn máy chuyển lại xanh"
+  },
+  {
+   "scene_id": "S029",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B16",
+   "start_frame": 1716,
+   "duration_frames": 117,
+   "start_sec": 57.2,
+   "duration_sec": 3.9,
+   "template_type": "stat_callout",
+   "template_props": {
+    "label": "DIMPLES ON A MODERN BALL",
+    "source": "Typical modern golf balls: 300–500 dimples; USGA/R&A set no limit on the number",
+    "fact_id": "F10",
+    "value_text": "300–500"
+   },
+   "voice_text": "Modern golf balls have three to five hundred dimples.",
+   "on_screen_text": null,
+   "visual_asset_prompt": null,
+   "asset": {
+    "kind": "text_only",
+    "generator": "none",
+    "file": null,
+    "status": "generated",
+    "negative_prompt": null,
+    "aspect_ratio": "9:16",
+    "source_license": null
+   },
+   "camera_motion": "static",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "\"Modern golf balls have three to five hundred dimples.\" [F10, F11] — kịch bản ghi chữ \"300–500 DIMPLES\" · Kịch bản gợi ý: Mia giơ một quả bóng golf hiện đại trắng tinh đầy vết lõm (không logo)"
+  },
+  {
+   "scene_id": "S030",
+   "chapter": "Dimples — and the Truth",
+   "script_ref": "B17",
+   "start_frame": 1833,
+   "duration_frames": 57,
+   "start_sec": 61.1,
+   "duration_sec": 1.9,
+   "template_type": "anim_scene",
+   "template_props": {
+    "layers": [
+     {
+      "file": "assets/cast/dong_bong.png",
+      "at": [
+       0.78,
+       0.9
+      ],
+      "h": 0.14,
+      "shadow": true,
+      "z": -1
+     },
+     {
+      "file": "assets/cast/bm_cam_bua.png",
+      "at": [
+       0.8,
+       0.86
+      ],
+      "h": 0.34,
+      "bob": "none",
+      "rotate": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        -3
+       ],
+       [
+        8,
+        0
+       ],
+       [
+        12,
+        -3
+       ],
+       [
+        16,
+        0
+       ],
+       [
+        20,
+        -3
+       ],
+       [
+        24,
+        0
+       ],
+       [
+        28,
+        -3
+       ],
+       [
+        32,
+        0
+       ],
+       [
+        36,
+        -3
+       ],
+       [
+        40,
+        0
+       ],
+       [
+        44,
+        -3
+       ],
+       [
+        48,
+        0
+       ],
+       [
+        52,
+        -3
+       ],
+       [
+        56,
+        0
+       ]
+      ],
+      "pivot": [
+       0.5,
+       1
+      ],
+      "z": -2
+     },
+     {
+      "file": "assets/cast/oops_vac_bua.png",
+      "at": [
+       0.36,
+       0.92
+      ],
+      "h": 0.54,
+      "role": "Professor Oops"
+     }
+    ],
+    "subtitle_y": 0.28
+   },
+   "voice_text": "I'm gonna need a bigger hammer.",
+   "on_screen_text": null,
+   "visual_asset_prompt": "Create one image, vertical 9:16 portrait (1024x1536). Use the attached reference image only for the art style of the environment (rounded toy-like 3D look), not its content. A windswept seaside golf course in Scotland in the 1850s, seen at eye level like a theatre stage: soft rolling bright-green grass with gentle mounds; on the right third a small round golf hole with a plain blank cream flag on a thin wooden pole; far behind, a low dry-stone wall, then a calm grey-blue sea and a pale cloudy sky; at the far left edge, part of a small grey stone cottage workshop with a wooden door and a little chimney; a short gravel path with a few round pebbles in the lower left; open empty grass in the lower-middle of the frame from about 65% to 92% of the frame height and on both sides. Background plate for cut-out animation: COMPLETELY EMPTY of people, characters and animals; keep the top 12% of the frame calm (plain sky); keep important details away from the very top and bottom edges. Style: stylized 3D rendered environment background for an animated comedy, rounded simplified toy-like shapes, smooth matte materials, warm directional light with soft shadows, gentle global illumination, subtle depth-of-field blur in the far distance, clean uncluttered composition, colors slightly less saturated than the foreground characters, no outlines, clear open ground area in the lower-middle of the frame where characters will stand, empty scene with no people and no animals.",
+   "asset": {
+    "kind": "ai_image",
+    "generator": "other",
+    "file": "assets/broll/N01_san_golf.png",
+    "status": "generated",
+    "negative_prompt": "people, characters, figures, animals, faces, hands, photograph, photorealistic, hyper-detailed clutter, dark gritty horror mood, blood, gore, text, letters, numbers, writing on signs, digital displays or screens showing numbers, watermark, logo, black outlines, flat 2D vector style, anime style",
+    "aspect_ratio": "9:16",
+    "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+   },
+   "camera_motion": "punch_in",
+   "sfx_cue": null,
+   "transition_in": "cut",
+   "notes": "Punchline: thầy vác búa khổng lồ cười ngượng; phía sau ông thợ hì hục đóng búa cả đống bóng — cắt ngay khi dứt câu · Kịch bản gợi ý: Thầy vác một cái búa khổng lồ, cười trừ; phía sau ông thợ đang hì hục đóng búa cả núi bóng — cắt ngay, không màn hình outro"
+  }
+ ]
+}

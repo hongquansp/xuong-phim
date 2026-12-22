@@ -1,0 +1,1649 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep19_le_chi_vien",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1863,
+    "total_frames": 1938,
+    "total_duration_sec": 64.6,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-10",
+    "notes": "Claude dựng 2026-12-10 (skill 04): 37 cảnh (36 anim_scene + 1 list_reveal thẻ \"nhớ nhanh\"), 1938 khung = 64,6 s (giọng 62,1 s + thẻ 2,5 s), timing measured — audio_sync trên giọng ElevenLabs Tony Hoang eleven_v4 (8 khối, 957 ký tự, 3,58 âm tiết/giây, không cần --tempo). Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): điểm neo \"Bình Ngô đại cáo\" hết khung 38 = 1,27 s; cụm gây tò mò \"Người viết Bình Ngô đại cáo bị xử tội giết vua.\" từ khung 0, hết \"vua\" khung 82 = 2,73 s; \"Cả ba họ\" hết khung 110 = 3,67 s. Hình 0–3 s: 2 cảnh — S001 (khung 0–40) Nguyễn Trãi viết dưới đèn dầu → S002 (40–86) ông đứng một mình giữa sân triều u tối sau chiếc mũ quan trên nền gạch; chỉ phụ đề, chữ BA HỌ ở S003 (từ 2,87 s). Hình: 19 nền 3D + 5 tờ nhân vật (15 tư thế, 03_cast_prompts.md), vẽ sau G3; prompt nền do vai trò prompt_hinh → agy (gemini-4-carbon-high) tối ưu, Claude kiểm (đủ 37 cảnh, giữ khối phong cách, mỗi nền một prompt). Vị trí lớp nhân vật (at, h) là dự kiến — đo lại trên ảnh nền sau khi vẽ. Cây vải chỉ vẽ lá (tháng 8 âm lịch đã qua mùa vải). B06 thuần hình biểu tượng (lá vải rơi xuống sông, sân triều trống còn chiếc mũ, am Côn Sơn trống), không người, không cảnh án. Các quan áo thụng nâu sẫm/xanh rêu, mặt trung tính. Cảnh báo validate giữ lại có lý do: anim_scene lặp là phong cách kênh (mỗi cảnh một góc máy, như ep16–ep17); kết bằng thẻ nhớ nhanh rồi cắt, không outro_cta (rules.md mục 5). SFX 9 tiếng dùng lại thư viện ep16–ep17 (pen_scratch, stamp_slam, low_rumble, soft_chime, wind_gust, paper_swish) — chép vào assets/sfx khi dựng; nhạc nền làm sau G3. AI soát không thay chủ kênh duyệt. · Chủ kênh gõ /approve ep19_le_chi_vien G3 (2026-12-10)."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 40,
+      "start_sec": 0,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trai_viet.png",
+            "at": [
+              0.3,
+              0.82
+            ],
+            "h": 0.36,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Người viết Bình Ngô đại cáo",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up at low desk height with a shallow depth of field: inside a quiet wooden scholar's study in 15th-century Vietnam at night, a low polished dark-ironwood writing desk spans the lower-middle and right foreground; unrolled flat across the desk lies a long sheet of pale ivory handmade paper, completely blank with nothing written on it, beside a dark bluestone inkstone, a small celadon brush rest, and a round terracotta clay oil lamp burning with a warm flickering amber flame; on the dark wooden floor beside the desk on the left, a neat woven sedge mat lies unobstructed and empty, ready for a seated character to be added later; behind, a rolled bamboo blind and a traditional Vietnamese wooden spindle-lattice window facing the deep indigo night are strongly blurred. Warm golden-amber lamplight with soft rim highlights and calm shadows, focused, intimate, dignified mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_thu_phong_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pen_scratch",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Khung 0 — G-CAN dưới đèn dầu ấm: Nguyễn Trãi (khăn xếp đen, áo thụng xanh chàm — màu riêng từ ep05) ngồi đưa bút lông trên cuộn giấy dài. Điểm neo \"Bình Ngô đại cáo\" [F17; hồ sơ B0, D2]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B01",
+      "start_frame": 40,
+      "duration_frames": 46,
+      "start_sec": 1.333,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/quan_quay_lung.png",
+            "at": [
+              0.12,
+              0.46
+            ],
+            "h": 0.12,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/quan_quay_lung.png",
+            "at": [
+              0.88,
+              0.46
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/linh_canh.png",
+            "at": [
+              0.27,
+              0.62
+            ],
+            "h": 0.24,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/linh_canh.png",
+            "at": [
+              0.73,
+              0.62
+            ],
+            "h": 0.24,
+            "bob": "none",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/trai_dung.png",
+            "at": [
+              0.5,
+              0.53
+            ],
+            "h": 0.22,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "bị xử tội giết vua.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down: a vast royal palace courtyard of a 15th-century Vietnamese citadel at dusk under a heavy overcast sky, paved with large square dark-red terracotta bricks; across the upper quarter of the frame stands a long traditional Vietnamese palace hall with gracefully curved dark tiled roofs, upturned corner eaves, round vermilion-red lacquered ironwood pillars on carved grey bluestone plinths, and heavy wooden panel doors shut tight with no plaques or markings; in the horizontal center of the courtyard, slightly below the vertical midpoint, a single plain black scholar-official's court hat with two flat horizontal side wings lies alone on the bricks; the wide paved courtyard around and just above the hat is completely unobstructed and empty, ready for characters to be added later. Cold slate blue-grey dim dusk light, long faint shadows, solemn, grave mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_san_trieu_u_toi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "stamp_slam",
+        "offset_frames": 8,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P02 · G-CAO sân triều u tối: ông đứng một mình, điềm tĩnh, sau chiếc mũ quan đặt trên nền gạch; hai lính canh chéo giáo hai bên, hàng quan áo thụng nâu sẫm quay lưng ở xa (không xám thép/tím than). Không cảnh án [F4]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B01",
+      "start_frame": 86,
+      "duration_frames": 34,
+      "start_sec": 2.867,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.9,
+        "bg_focus": [
+          0.47,
+          0.58
+        ],
+        "caption_position": "center"
+      },
+      "voice_text": "Cả ba họ.",
+      "on_screen_text": "BA HỌ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down: a vast royal palace courtyard of a 15th-century Vietnamese citadel at dusk under a heavy overcast sky, paved with large square dark-red terracotta bricks; across the upper quarter of the frame stands a long traditional Vietnamese palace hall with gracefully curved dark tiled roofs, upturned corner eaves, round vermilion-red lacquered ironwood pillars on carved grey bluestone plinths, and heavy wooden panel doors shut tight with no plaques or markings; in the horizontal center of the courtyard, slightly below the vertical midpoint, a single plain black scholar-official's court hat with two flat horizontal side wings lies alone on the bricks; the wide paved courtyard around and just above the hat is completely unobstructed and empty, ready for characters to be added later. Cold slate blue-grey dim dusk light, long faint shadows, solemn, grave mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_san_trieu_u_toi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "low_rumble",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P02 · G-VAT: phóng vào chiếc mũ quan nằm trơ trên nền gạch; chữ BA HỌ hiện giữa khung [F4]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B01",
+      "start_frame": 120,
+      "duration_frames": 60,
+      "start_sec": 4,
+      "duration_sec": 2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Tất cả bắt đầu từ một đêm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot at night under a large pale-silver full moon: a quiet royal orchard of old gnarled lychee trees with dense dark-green rounded canopies of leaves only — strictly no lychee fruit, no red berries, and no blossoms — beside a broad river in 15th-century Vietnam; in the middle distance slightly right of center, a small traditional Vietnamese royal garden pavilion with gracefully curved dark tiled roofs, vermilion wooden pillars on a low stone base, and plain round red silk lanterns without markings under the eaves stands among the trees, with one carved wooden lattice window glowing warm golden-yellow from within; behind the orchard, the calm river reflects the moonlight; in the foreground, a winding packed-earth footpath through the tree trunks is completely empty. Deep indigo-blue moonlight with small warm amber lantern accents, mysterious, hushed, uneasy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_vai_dem_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · G-TOAN đêm trăng: vườn vải xanh thẫm (chỉ lá, không quả — tháng 8 âm lịch đã qua mùa vải), ly cung mái cong treo đèn lồng, sông phía sau, không người [F2, F18]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B01",
+      "start_frame": 180,
+      "duration_frames": 36,
+      "start_sec": 6,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.78,
+          0.52
+        ]
+      },
+      "voice_text": "trong một vườn vải.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot at night under a large pale-silver full moon: a quiet royal orchard of old gnarled lychee trees with dense dark-green rounded canopies of leaves only — strictly no lychee fruit, no red berries, and no blossoms — beside a broad river in 15th-century Vietnam; in the middle distance slightly right of center, a small traditional Vietnamese royal garden pavilion with gracefully curved dark tiled roofs, vermilion wooden pillars on a low stone base, and plain round red silk lanterns without markings under the eaves stands among the trees, with one carved wooden lattice window glowing warm golden-yellow from within; behind the orchard, the calm river reflects the moonlight; in the foreground, a winding packed-earth footpath through the tree trunks is completely empty. Deep indigo-blue moonlight with small warm amber lantern accents, mysterious, hushed, uneasy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_vai_dem_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · Máy đẩy chậm về ô cửa có ánh đèn của ly cung (mở L2) [F2]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B02",
+      "start_frame": 216,
+      "duration_frames": 54,
+      "start_sec": 7.2,
+      "duration_sec": 1.8,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trai_dung.png",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "h": 0.58
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "Người ấy là Nguyễn Trãi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up interior framing inside a grand 15th-century Vietnamese royal palace audience hall in daytime, with the deep background strongly blurred (shallow depth of field): rows of tall round vermilion-red lacquered ironwood pillars resting on carved grey bluestone lotus plinths, dark timber beams overhead, and a smooth polished dark-wood hall floor; slanting shafts of soft muted daylight filter down from high wooden lattice windows; wide open floor space across the lower center-right foreground and between the pillars on the left is completely unobstructed and empty, ready for characters to be added later. Formal, solemn, slightly tense court atmosphere with warm muted crimson, amber, and deep wood tones, no plaques or banners. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_dien_trieu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P04 · G-CAN Nguyễn Trãi cầm cuộn giấy giữa điện, nền xóa phông; điềm tĩnh. Tên nói sau hook (luật Short mục 1.4)"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B02",
+      "start_frame": 270,
+      "duration_frames": 64,
+      "start_sec": 9,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.2,
+              0.7
+            ],
+            "h": 0.3
+          },
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.35,
+              0.7
+            ],
+            "h": 0.3,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/trai_dung.png",
+            "at": [
+              0.7,
+              0.74
+            ],
+            "h": 0.38
+          }
+        ]
+      },
+      "voice_text": "Trong triều, ông bị gièm pha,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up interior framing inside a grand 15th-century Vietnamese royal palace audience hall in daytime, with the deep background strongly blurred (shallow depth of field): rows of tall round vermilion-red lacquered ironwood pillars resting on carved grey bluestone lotus plinths, dark timber beams overhead, and a smooth polished dark-wood hall floor; slanting shafts of soft muted daylight filter down from high wooden lattice windows; wide open floor space across the lower center-right foreground and between the pillars on the left is completely unobstructed and empty, ready for characters to be added later. Formal, solemn, slightly tense court atmosphere with warm muted crimson, amber, and deep wood tones, no plaques or banners. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_dien_trieu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P04 · G-VAI: hai vị quan áo thụng nâu sẫm ghé tai nhau sau cột (mặt trung tính, không biểu cảm hài), Nguyễn Trãi đứng phía trước [F10]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B02",
+      "start_frame": 334,
+      "duration_frames": 42,
+      "start_sec": 11.133,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trai_dung.png",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "h": 0.2,
+            "path": [
+              [
+                0,
+                0.5,
+                0.8
+              ],
+              [
+                18,
+                0.5,
+                0.56
+              ],
+              [
+                42,
+                0.5,
+                0.74
+              ]
+            ],
+            "ease": "inout",
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "lúc thăng lúc giáng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens at the foot of a long, steep symmetrical grey-bluestone staircase leading straight up the center of the frame to a 15th-century Vietnamese royal palace hall at the top, crowned with sweeping curved golden-yellow glazed tiled roofs, upturned eaves, and vermilion wooden pillars with no plaques; simple stylized carved bluestone balustrades with plain cloud-scroll curves flank both sides without dragon statues or inscriptions; the wide stone steps rise in dramatic deep perspective toward a bright blue sky with drifting white clouds, and the entire central flight of steps is completely empty, ready for a character to be added later. Crisp bright daylight with soft cloud shadows across the steps, evoking a feeling of rising and falling fortune. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_bac_them_cung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P05 · G-THAP: ông trên bậc thềm cung điện — lớp nhân vật lên rồi xuống theo bậc (ẩn dụ lúc thăng lúc giáng) [F10]; không nói \"bị bắt giam\" (F10 ⚠)"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B02",
+      "start_frame": 376,
+      "duration_frames": 52,
+      "start_sec": 12.533,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trai_viet.png",
+            "at": [
+              0.3,
+              0.7
+            ],
+            "h": 0.2,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Ông từng về Côn Sơn ở ẩn,",
+      "on_screen_text": "CÔN SƠN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot of a quiet pine-covered mountain in 15th-century northern Vietnam: lush emerald-green hills covered with tall straight red-barked pine trees veiled in soft morning mist, a crystal-clear mountain stream tumbling over smooth mossy boulders across the foreground, a small rustic bamboo-and-thatch scholar's hermitage hut nestled among the pines on the upper-right slope, and a narrow grey-stone footpath winding up from the lower-right stream bank toward the hut; a large flat smooth rock beside the stream in the lower-left foreground and the winding stone path on the right are completely clear and empty, ready for characters to be added later. Soft golden-green misty morning sunlight filtering through pine needles, peaceful, serene, poetic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_con_son.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 · G-TOAN Côn Sơn: rừng thông, suối đá, am nhỏ; ông ngồi viết trên tảng đá bên suối [F11]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Bản án ba họ",
+      "script_ref": "B02",
+      "start_frame": 428,
+      "duration_frames": 41,
+      "start_sec": 14.267,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trai_viet.png",
+            "at": [
+              0.26,
+              0.86
+            ],
+            "h": 0.3,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/quan_doc_chieu.png",
+            "at": [
+              0.78,
+              0.8
+            ],
+            "h": 0.3,
+            "path": [
+              [
+                0,
+                0.8,
+                0.8
+              ],
+              [
+                40,
+                0.6,
+                0.68
+              ]
+            ],
+            "bob": "walk"
+          }
+        ],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.62
+        ]
+      },
+      "voice_text": "rồi được vua mời ra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot of a quiet pine-covered mountain in 15th-century northern Vietnam: lush emerald-green hills covered with tall straight red-barked pine trees veiled in soft morning mist, a crystal-clear mountain stream tumbling over smooth mossy boulders across the foreground, a small rustic bamboo-and-thatch scholar's hermitage hut nestled among the pines on the upper-right slope, and a narrow grey-stone footpath winding up from the lower-right stream bank toward the hut; a large flat smooth rock beside the stream in the lower-left foreground and the winding stone path on the right are completely clear and empty, ready for characters to be added later. Soft golden-green misty morning sunlight filtering through pine needles, peaceful, serene, poetic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_con_son.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 · Sứ giả cầm chiếu vàng (không chữ) bước lên lối đá tới chỗ ông — khoảng 1439–1440 được vua mời ra lại [F11]; năm 1442 ông giữ chức Hành khiển [F4]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B03",
+      "start_frame": 469,
+      "duration_frames": 69,
+      "start_sec": 15.633,
+      "duration_sec": 2.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Mùa thu năm một nghìn bốn trăm bốn mươi hai,",
+      "on_screen_text": "MÙA THU 1442",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down: a 15th-century Vietnamese royal military camp beside a sloped rammed-earth and laterite citadel wall on a low hill in northern Vietnam in early autumn; a wide, flat, unobstructed packed-earth parade ground occupies the center and lower-middle of the frame, ringed around the outer edges by neat rows of simple off-white cloth tents, wooden spear racks, bamboo-and-timber watchtowers, and tall bamboo poles flying completely plain solid vermilion-red and golden-yellow cloth banners without any symbols or markings; rolling green hills stretch beyond. The central parade ground is completely empty, ready for small characters to be added later. Clear golden late-morning autumn light, orderly, grand mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_doanh_trai_chi_linh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P07 · G-CAO doanh trại Chí Linh: hàng cờ hiệu trơn, bãi duyệt quân [F1]; không đọc ngày (F6 ⚠ ngày dương lịch)"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B03",
+      "start_frame": 538,
+      "duration_frames": 70,
+      "start_sec": 17.933,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/linh_canh.png",
+            "at": [
+              0.24,
+              0.7
+            ],
+            "h": 0.22,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/linh_canh.png",
+            "at": [
+              0.76,
+              0.7
+            ],
+            "h": 0.22,
+            "bob": "none",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/ltt_dung.png",
+            "at": [
+              0.5,
+              0.74
+            ],
+            "h": 0.34
+          }
+        ],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.5,
+          0.6
+        ]
+      },
+      "voice_text": "vua Lê Thái Tông duyệt quân ở Chí Linh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down: a 15th-century Vietnamese royal military camp beside a sloped rammed-earth and laterite citadel wall on a low hill in northern Vietnam in early autumn; a wide, flat, unobstructed packed-earth parade ground occupies the center and lower-middle of the frame, ringed around the outer edges by neat rows of simple off-white cloth tents, wooden spear racks, bamboo-and-timber watchtowers, and tall bamboo poles flying completely plain solid vermilion-red and golden-yellow cloth banners without any symbols or markings; rolling green hills stretch beyond. The central parade ground is completely empty, ready for small characters to be added later. Clear golden late-morning autumn light, orderly, grand mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_doanh_trai_chi_linh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P07 · Vua Lê Thái Tông trẻ (nhân vật mới — mũ cánh chuồn vàng đứng, long bào vàng hòe) đứng giữa bãi, lính hai bên [F1]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B03",
+      "start_frame": 608,
+      "duration_frames": 87,
+      "start_sec": 20.267,
+      "duration_sec": 2.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/trai_chao.png",
+            "at": [
+              0.6,
+              0.455
+            ],
+            "h": 0.15,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/ltt_buoc.png",
+            "at": [
+              0.42,
+              0.92
+            ],
+            "h": 0.34,
+            "path": [
+              [
+                0,
+                0.42,
+                0.92
+              ],
+              [
+                87,
+                0.45,
+                0.7
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                87,
+                0.62
+              ]
+            ],
+            "bob": "walk"
+          }
+        ]
+      },
+      "voice_text": "Nguyễn Trãi đón vua đến chùa Côn Sơn, nơi ông ở.",
+      "on_screen_text": "CÔN SƠN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle with a wide-angle lens: worn grey-bluestone steps wind smoothly up a pine-covered hillside from the lower-center foreground to a flat stone landing slightly above the vertical midpoint, directly in front of the three-arched brick-and-timber gate of an old 15th-century Vietnamese Buddhist mountain pagoda with sweeping curved terracotta fish-scale tiled roofs and plain pillars without any plaques or inscriptions; an old gnarled frangipani tree with small white-and-gold blossoms grows beside the gate, framed by tall pine trees on both sides; both the stone steps and the flat landing in front of the gate are completely clear and empty, ready for characters to be added later. Warm honey-gold late-afternoon autumn light slanting through the pines, a serene mood of honor and welcome. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_chua_con_son.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 10,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P08 · G-THAP: vua bước lên bậc đá chùa Côn Sơn giữa rừng thông; Nguyễn Trãi chắp tay đón ở cổng chùa — nắng chiều ấm. \"Nguyễn Trãi đón vua ngự ở chùa Côn Sơn, nơi ông ở\" [F1]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B03",
+      "start_frame": 695,
+      "duration_frames": 39,
+      "start_sec": 23.167,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Tưởng là ân sủng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of an object, no characters: on a weathered mossy grey-stone garden table in a mountain pine grove in 15th-century Vietnam, two small handleless pale jade-green celadon tea cups hold warm amber tea with delicate wisps of white steam rising gently into the air, beside a small round unglazed dark-brown clay teapot and a few fallen pine needles; in the softly blurred background, the curved terracotta eave of a Vietnamese pagoda and pine branches glow in warm bokeh. Warm golden sunset light casting soft shadows, peaceful, poignant, almost too perfect mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_ban_da_tra.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P09 · G-VAT: hai chén trà bốc khói trên bàn đá, nắng chiều — câu nhẹ, có chút trớ trêu (mở L3)"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B04",
+      "start_frame": 734,
+      "duration_frames": 32,
+      "start_sec": 24.467,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Trên đường về,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot at night under a large pale-silver full moon: a quiet royal orchard of old gnarled lychee trees with dense dark-green rounded canopies of leaves only — strictly no lychee fruit, no red berries, and no blossoms — beside a broad river in 15th-century Vietnam; in the middle distance slightly right of center, a small traditional Vietnamese royal garden pavilion with gracefully curved dark tiled roofs, vermilion wooden pillars on a low stone base, and plain round red silk lanterns without markings under the eaves stands among the trees, with one carved wooden lattice window glowing warm golden-yellow from within; behind the orchard, the calm river reflects the moonlight; in the foreground, a winding packed-earth footpath through the tree trunks is completely empty. Deep indigo-blue moonlight with small warm amber lantern accents, mysterious, hushed, uneasy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_vai_dem_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · G-TOAN vườn vải đêm trăng (dùng lại nền mở đầu, lia ngược hướng) [F2]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B04",
+      "start_frame": 766,
+      "duration_frames": 50,
+      "start_sec": 25.533,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.7,
+          0.5
+        ]
+      },
+      "voice_text": "đến vườn vải Lệ Chi Viên,",
+      "on_screen_text": "LỆ CHI VIÊN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot at night under a large pale-silver full moon: a quiet royal orchard of old gnarled lychee trees with dense dark-green rounded canopies of leaves only — strictly no lychee fruit, no red berries, and no blossoms — beside a broad river in 15th-century Vietnam; in the middle distance slightly right of center, a small traditional Vietnamese royal garden pavilion with gracefully curved dark tiled roofs, vermilion wooden pillars on a low stone base, and plain round red silk lanterns without markings under the eaves stands among the trees, with one carved wooden lattice window glowing warm golden-yellow from within; behind the orchard, the calm river reflects the moonlight; in the foreground, a winding packed-earth footpath through the tree trunks is completely empty. Deep indigo-blue moonlight with small warm amber lantern accents, mysterious, hushed, uneasy mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_vai_dem_trang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 · Đẩy về ly cung trong vườn vải — 4/8 âm lịch về tới Lệ Chi viên [F2, F18]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B04",
+      "start_frame": 816,
+      "duration_frames": 46,
+      "start_sec": 27.2,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "vua bỗng mắc bệnh mà mất.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of an object, no characters: inside a dark 15th-century Vietnamese pavilion chamber at night, a single pale beeswax candle in a simple antique cast-bronze saucer holder rests centered in the lower-middle of the frame on a dark polished ironwood table; its flame has just gone out, leaving a blackened wick with a tiny fading pinpoint ember as a thin, graceful ribbon of silver-grey smoke curls straight upward into the upper-middle darkness; behind, faint cold moonlight filters through a strongly blurred wooden spindle-lattice window. Very dark, cold midnight-blue tones, still, mournful symbolic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_nen_vua_tat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_gust",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P12 · G-VAT hình biểu tượng: ngọn nến vừa tắt, khói mỏng bốc lên — không vẽ vua nằm, không cảnh chết. Lời sử chép \"bỗng mắc bệnh … mà băng\" [F2]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B04",
+      "start_frame": 862,
+      "duration_frames": 48,
+      "start_sec": 28.733,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.48
+        ]
+      },
+      "voice_text": "Vua mới hai mươi tuổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of an object, no characters: inside a dark 15th-century Vietnamese pavilion chamber at night, a single pale beeswax candle in a simple antique cast-bronze saucer holder rests centered in the lower-middle of the frame on a dark polished ironwood table; its flame has just gone out, leaving a blackened wick with a tiny fading pinpoint ember as a thin, graceful ribbon of silver-grey smoke curls straight upward into the upper-middle darkness; behind, faint cold moonlight filters through a strongly blurred wooden spindle-lattice window. Very dark, cold midnight-blue tones, still, mournful symbolic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_nen_vua_tat.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 · Phóng vào làn khói, chậm, buồn — thọ 20 (tuổi ta) [F7]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B04",
+      "start_frame": 910,
+      "duration_frames": 56,
+      "start_sec": 30.333,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/lo_ngoi.png",
+            "at": [
+              0.42,
+              0.74
+            ],
+            "h": 0.3,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Đêm ấy, nữ quan theo hầu",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Medium-wide interior view inside a quiet chamber of a 15th-century Vietnamese royal garden pavilion at night: dark polished ironwood walls and floorboards, a carved wooden spindle-lattice window on the back-left wall showing deep-blue moonlit lychee tree foliage outside (dense dark leaves only, strictly no lychee fruit and no berries), and a plain unadorned pale-ivory silk curtain draped neatly on the far right; on the right side of the room stands a low dark-wood table holding a single lit beeswax candle in a bronze holder casting a warm pool of amber light across a woven sedge floor mat laid on the left-center foreground floor, completely empty, ready for a seated character to be added later. Warm flickering candlelight against cold blue night shadows, quiet, uneasy, solemn mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_phong_ly_cung_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P11 · G-TOAN trong phòng ly cung đêm ấy: bà Nguyễn Thị Lộ (nhân vật mới — nữ quan, tóc vấn, trang nghiêm, không quyến rũ, không phản diện) ngồi bên ngọn nến còn cháy [F2, F9]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B04",
+      "start_frame": 966,
+      "duration_frames": 68,
+      "start_sec": 32.2,
+      "duration_sec": 2.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/lo_ngoi.png",
+            "at": [
+              0.45,
+              0.84
+            ],
+            "h": 0.5,
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.42,
+          0.62
+        ],
+        "bg_blur": 8
+      },
+      "voice_text": "là bà Nguyễn Thị Lộ, vợ Nguyễn Trãi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Medium-wide interior view inside a quiet chamber of a 15th-century Vietnamese royal garden pavilion at night: dark polished ironwood walls and floorboards, a carved wooden spindle-lattice window on the back-left wall showing deep-blue moonlit lychee tree foliage outside (dense dark leaves only, strictly no lychee fruit and no berries), and a plain unadorned pale-ivory silk curtain draped neatly on the far right; on the right side of the room stands a low dark-wood table holding a single lit beeswax candle in a bronze holder casting a warm pool of amber light across a woven sedge floor mat laid on the left-center foreground floor, completely empty, ready for a seated character to be added later. Warm flickering candlelight against cold blue night shadows, quiet, uneasy, solemn mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_phong_ly_cung_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P11 · G-CAN bà Lộ, nền xóa phông; đọc đều, không gợi ý tội (đóng L2). Lễ nghi học sĩ, Toàn thư gọi là vợ Nguyễn Trãi [F9]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B05",
+      "start_frame": 1034,
+      "duration_frames": 42,
+      "start_sec": 34.467,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.42,
+              0.74
+            ],
+            "h": 0.32
+          },
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.6,
+              0.74
+            ],
+            "h": 0.32,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "Các quan giấu tin,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide perspective view down a long covered palace corridor at night in a 15th-century Vietnamese royal citadel: a row of round vermilion-red lacquered ironwood pillars on grey stone plinths recedes in perspective along the right beside a dark moonlit courtyard, while a long pale lime-plastered palace wall runs along the left, catching long diagonal pillar shadows; plain round oiled-paper lanterns without any writing hang beneath the dark timber eaves, giving small isolated pools of muted orange light across the dark-red brick walkway; the wide corridor floor across the foreground and middle is completely unobstructed and empty, ready for characters to be added later. Dim, cold midnight-blue shadows with warm lantern accents, secretive, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_hanh_lang_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P15 · G-VAI hành lang cung đêm: hai vị quan áo thụng nâu sẫm túm tụm thì thầm (mặt trung tính) — bí mật đưa thi hài về [F21]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B05",
+      "start_frame": 1076,
+      "duration_frames": 51,
+      "start_sec": 35.867,
+      "duration_sec": 1.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "hai ngày sau mới phát tang.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens looking up at the massive main gate of a 15th-century Vietnamese royal citadel at midnight: a towering weathered stone-and-brick rampart pierced by an arched stone gateway with heavy studded dark-wood double doors standing half-open into darkness, surmounted by a traditional Vietnamese wooden gate pavilion with sweeping curved dark tiled roofs, upturned eaves, and no plaques or inscriptions; long plain unadorned white mourning cloth banners without any writing or symbols hang vertically from the upper pavilion, moving slightly in the night wind; beside the gate stands a large plain wooden ceremonial drum on a timber stand, lit by plain blank white paper lanterns glowing faintly. Cold silver-blue moonlight and pale lantern light, grave, mournful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_cong_cung_phat_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "low_rumble",
+        "offset_frames": 6,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P14 · G-THAP cổng cung nửa đêm, dải vải trắng buông, trống tang — ngày 6/8 mới tới kinh, nửa đêm mới phát tang [F21]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B05",
+      "start_frame": 1127,
+      "duration_frames": 43,
+      "start_sec": 37.567,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Chính sử chỉ chép:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of an object, no characters: centered slightly below the vertical midpoint of the frame on a dark polished ironwood desk in 15th-century Vietnam lies a thick old thread-bound history book, tightly closed, sewn with neat pale hemp thread along its spine and covered in a completely plain, uniform dark-brown matte cover — strictly no title slip, no white label strip, no patterns, and nothing written on it; beside the closed book rest a plain bamboo calligraphy brush and a dry dark bluestone inkstone, with a dim candle flame softly blurred in the shadowy background. Warm low candlelight with deep shadows, serious, solemn, archival mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_sach_su.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, book title slip, cover label, stamps, seals, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 · G-VAT cuốn sử đóng chỉ bìa trơn (không chữ) — Toàn thư [F3]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B05",
+      "start_frame": 1170,
+      "duration_frames": 70,
+      "start_sec": 39,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.2,
+              0.66
+            ],
+            "h": 0.22
+          },
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.33,
+              0.66
+            ],
+            "h": 0.22,
+            "flip": true
+          },
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.52,
+              0.78
+            ],
+            "h": 0.34
+          },
+          {
+            "file": "assets/cast/quan_thi_tham.png",
+            "at": [
+              0.7,
+              0.78
+            ],
+            "h": 0.34,
+            "flip": true
+          }
+        ]
+      },
+      "voice_text": "mọi người đều nói bà Lộ giết vua.",
+      "on_screen_text": "MỌI NGƯỜI ĐỀU NÓI…",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide perspective view down a long covered palace corridor at night in a 15th-century Vietnamese royal citadel: a row of round vermilion-red lacquered ironwood pillars on grey stone plinths recedes in perspective along the right beside a dark moonlit courtyard, while a long pale lime-plastered palace wall runs along the left, catching long diagonal pillar shadows; plain round oiled-paper lanterns without any writing hang beneath the dark timber eaves, giving small isolated pools of muted orange light across the dark-red brick walkway; the wide corridor floor across the foreground and middle is completely unobstructed and empty, ready for characters to be added later. Dim, cold midnight-blue shadows with warm lantern accents, secretive, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_hanh_lang_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P15 · Hành lang rộng: nhiều nhóm quan thì thầm, bóng dài trên tường (không hài). Nguyên văn \"人皆言阮氏路弑帝\" [F3]; không nói đầu độc, không nêu tên ai chủ mưu (hồ sơ B4)"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B05",
+      "start_frame": 1240,
+      "duration_frames": 44,
+      "start_sec": 41.333,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "voice_text": "Không kèm chứng cứ nào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up of an object, no characters: centered slightly below the vertical midpoint of the frame on a dark polished ironwood desk in 15th-century Vietnam lies a thick old thread-bound history book, tightly closed, sewn with neat pale hemp thread along its spine and covered in a completely plain, uniform dark-brown matte cover — strictly no title slip, no white label strip, no patterns, and nothing written on it; beside the closed book rest a plain bamboo calligraphy brush and a dry dark bluestone inkstone, with a dim candle flame softly blurred in the shadowy background. Warm low candlelight with deep shadows, serious, solemn, archival mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_sach_su.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, book title slip, cover label, stamps, seals, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P16 · Đẩy vào cuốn sử đóng kín — câu ngắn, dứt (mở L4). Diễn ý từ F3: sử không chép chứng cứ [F3]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B06",
+      "start_frame": 1284,
+      "duration_frames": 41,
+      "start_sec": 42.8,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Chưa đầy hai tuần sau,",
+      "on_screen_text": "CHƯA ĐẦY HAI TUẦN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down onto the calm dark surface of a river at night: a few glossy dark-green pointed lychee leaves — leaves only, strictly no lychee fruit and no red berries — drift downward and float gently on the mirror-like indigo-black water, each touching leaf surrounded by delicate spreading circular ripples that catch faint silver moonlight. Cold deep midnight-blue and silver-grey tones, quiet, sorrowful, symbolic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_la_vai_roi_song.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, lychee fruit, red fruit, berries, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P18 · Hình biểu tượng (rules.md mục 1, brief mục 6): lá vải rơi xuống mặt sông đêm, gợn sóng lan — 4/8 → 16/8 âm lịch [F5]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B06",
+      "start_frame": 1325,
+      "duration_frames": 57,
+      "start_sec": 44.167,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Nguyễn Trãi và bà Lộ bị xử.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down: a vast royal palace courtyard of a 15th-century Vietnamese citadel at dusk under a heavy overcast sky, paved with large square dark-red terracotta bricks; across the upper quarter of the frame stands a long traditional Vietnamese palace hall with gracefully curved dark tiled roofs, upturned corner eaves, round vermilion-red lacquered ironwood pillars on carved grey bluestone plinths, and heavy wooden panel doors shut tight with no plaques or markings; in the horizontal center of the courtyard, slightly below the vertical midpoint, a single plain black scholar-official's court hat with two flat horizontal side wings lies alone on the bricks; the wide paved courtyard around and just above the hat is completely unobstructed and empty, ready for characters to be added later. Cold slate blue-grey dim dusk light, long faint shadows, solemn, grave mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_san_trieu_u_toi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P02 · Sân triều u tối trống trơn, chỉ còn chiếc mũ quan trên nền gạch (nối về câu mở) — không người, không cảnh án, không máu [F4]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Đêm ở vườn vải",
+      "script_ref": "B06",
+      "start_frame": 1382,
+      "duration_frames": 50,
+      "start_sec": 46.067,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Ba họ cùng chịu tội.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up interior framing inside an empty rustic bamboo-and-thatch hermitage hut on a pine mountain in 15th-century Vietnam at night: on a low dark-wood writing desk rest a plain bamboo calligraphy brush laid down flat, a tightly rolled closed blank paper scroll with nothing written on it, and a cold unlit clay oil lamp with no flame; beside the desk lies an empty woven sedge floor mat; behind, the simple wooden plank door stands open to the silent moonlit pine forest outside, letting a slanted beam of cold silver-blue moonlight fall across the bare floor; nothing moving. Cold blue-grey tones, empty, silent, mournful symbolic mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P19_am_con_son_trong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P19 · G-CAN căn am Côn Sơn trống trong đêm trăng, bút đặt xuống, không đèn — không người, không trẻ em. \"tội lây đến ba họ\" (罪及三族) [F4]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B07",
+      "start_frame": 1432,
+      "duration_frames": 44,
+      "start_sec": 47.733,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 44
+          }
+        ]
+      },
+      "voice_text": "Hai mươi hai năm sau,",
+      "on_screen_text": "22 NĂM SAU",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot: a grand 15th-century Vietnamese royal palace courtyard on a brilliant clear morning — in the upper half stands a traditional Vietnamese palace hall with sweeping curved golden-yellow glazed tiled roofs, upturned corner eaves, and round vermilion-red lacquered ironwood pillars on stone plinths with no plaques or inscriptions; across the middle of the frame stretches a wide, flat raised grey-bluestone terrace with a few broad stone steps descending into an expansive square-brick courtyard across the lower third; diagonal golden morning sunbeams stream across the stone terrace and warm red courtyard bricks; both the raised terrace and the open courtyard below are completely unobstructed and empty, ready for characters to be added later. Bright, warm golden morning sunlight, clear sky, hopeful, just mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_san_trieu_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P20 · Cú lật: G-TOAN sân triều sáng rực, nắng vàng — 1464 − 1442 = 22 năm [F12, F13]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B07",
+      "start_frame": 1476,
+      "duration_frames": 82,
+      "start_sec": 49.2,
+      "duration_sec": 2.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/lthanh_dung.png",
+            "at": [
+              0.42,
+              0.6
+            ],
+            "h": 0.3
+          },
+          {
+            "file": "assets/cast/quan_doc_chieu.png",
+            "at": [
+              0.66,
+              0.66
+            ],
+            "h": 0.28
+          }
+        ],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "voice_text": "vua Lê Thánh Tông xuống chiếu minh oan cho Nguyễn Trãi,",
+      "on_screen_text": "MINH OAN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot: a grand 15th-century Vietnamese royal palace courtyard on a brilliant clear morning — in the upper half stands a traditional Vietnamese palace hall with sweeping curved golden-yellow glazed tiled roofs, upturned corner eaves, and round vermilion-red lacquered ironwood pillars on stone plinths with no plaques or inscriptions; across the middle of the frame stretches a wide, flat raised grey-bluestone terrace with a few broad stone steps descending into an expansive square-brick courtyard across the lower third; diagonal golden morning sunbeams stream across the stone terrace and warm red courtyard bricks; both the raised terrace and the open courtyard below are completely unobstructed and empty, ready for characters to be added later. Bright, warm golden morning sunlight, clear sky, hopeful, just mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_san_trieu_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": {
+        "name": "paper_swish",
+        "offset_frames": 23,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P20 · Vua Lê Thánh Tông (nhân vật mới) đứng trên thềm, quan đọc chiếu cuộn vàng (không chữ) [F12]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B07",
+      "start_frame": 1558,
+      "duration_frames": 40,
+      "start_sec": 51.933,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/quan_doc_chieu.png",
+            "at": [
+              0.5,
+              0.84
+            ],
+            "h": 0.55
+          }
+        ],
+        "bg_zoom": 2.2,
+        "bg_focus": [
+          0.5,
+          0.48
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "truy tặng tước vị.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot: a grand 15th-century Vietnamese royal palace courtyard on a brilliant clear morning — in the upper half stands a traditional Vietnamese palace hall with sweeping curved golden-yellow glazed tiled roofs, upturned corner eaves, and round vermilion-red lacquered ironwood pillars on stone plinths with no plaques or inscriptions; across the middle of the frame stretches a wide, flat raised grey-bluestone terrace with a few broad stone steps descending into an expansive square-brick courtyard across the lower third; diagonal golden morning sunbeams stream across the stone terrace and warm red courtyard bricks; both the raised terrace and the open courtyard below are completely unobstructed and empty, ready for characters to be added later. Bright, warm golden morning sunlight, clear sky, hopeful, just mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_san_trieu_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P20 · G-CAN quan đọc chiếu, nền xóa phông — truy tặng tước Tán Trù bá (lời đọc không nêu tên tước) [F12]; không đọc \"bãi lệnh truy sát\""
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B07",
+      "start_frame": 1598,
+      "duration_frames": 74,
+      "start_sec": 53.267,
+      "duration_sec": 2.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/phu_nu_om_boc.png",
+            "at": [
+              0.26,
+              0.8
+            ],
+            "h": 0.2,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Con trai ông phải mang họ mẹ để sống sót,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down at night: a small rustic 15th-century Vietnamese wooden rowing boat floats near the center of the frame just below the vertical midpoint, drifting quietly away from a simple bamboo river landing at the bank through thick layers of pale-white night mist over calm slate grey-blue water; tall reeds sway along the muddy riverbank and a tiny faint lantern glow shimmers far away across the fog; a single wooden oar rests along the gunwale, and the open interior of the boat is completely unobstructed and empty, ready for a seated character to be added later. Cold blue misty moonlight, lonely, hushed, poignant mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_ben_song_suong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "P21 · Hồi tưởng gam lạnh, G-CAO: người phụ nữ áo nâu giản dị ôm bọc hành lý ngồi thuyền nhỏ rời bến trong sương đêm — không trẻ em, không cảnh án. Anh Vũ mang họ mẹ (Phạm Anh Vũ) để tránh truy sát [F12]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B07",
+      "start_frame": 1672,
+      "duration_frames": 46,
+      "start_sec": 55.733,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/anh_vu_quy.png",
+            "at": [
+              0.5,
+              0.8
+            ],
+            "h": 0.42,
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.8,
+        "bg_focus": [
+          0.5,
+          0.72
+        ],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 46
+          }
+        ]
+      },
+      "voice_text": "nay được ra làm quan.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing shot: a grand 15th-century Vietnamese royal palace courtyard on a brilliant clear morning — in the upper half stands a traditional Vietnamese palace hall with sweeping curved golden-yellow glazed tiled roofs, upturned corner eaves, and round vermilion-red lacquered ironwood pillars on stone plinths with no plaques or inscriptions; across the middle of the frame stretches a wide, flat raised grey-bluestone terrace with a few broad stone steps descending into an expansive square-brick courtyard across the lower third; diagonal golden morning sunbeams stream across the stone terrace and warm red courtyard bricks; both the raised terrace and the open courtyard below are completely unobstructed and empty, ready for characters to be added later. Bright, warm golden morning sunlight, clear sky, hopeful, just mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_san_trieu_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P20 · G-CAN: người đàn ông trưởng thành (Nguyễn Anh Vũ — khuôn chung) quỳ nhận chiếu bằng hai tay, nắng chiếu lên mặt (đóng L1, L4) [F12]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B08",
+      "start_frame": 1718,
+      "duration_frames": 44,
+      "start_sec": 57.267,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "rays",
+            "from": 0,
+            "dur": 44
+          }
+        ]
+      },
+      "voice_text": "Còn áng văn ông viết,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up at low desk height with a shallow depth of field: inside a quiet wooden scholar's study in 15th-century Vietnam at night, a low polished dark-ironwood writing desk spans the lower-middle and right foreground; unrolled flat across the desk lies a long sheet of pale ivory handmade paper, completely blank with nothing written on it, beside a dark bluestone inkstone, a small celadon brush rest, and a round terracotta clay oil lamp burning with a warm flickering amber flame; on the dark wooden floor beside the desk on the left, a neat woven sedge mat lies unobstructed and empty, ready for a seated character to be added later; behind, a rolled bamboo blind and a traditional Vietnamese wooden spindle-lattice window facing the deep indigo night are strongly blurred. Warm golden-amber lamplight with soft rim highlights and calm shadows, focused, intimate, dignified mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_thu_phong_den_dau.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, Chinese characters, calligraphy, plaques, flags with symbols, dragons, insignia, logos, watermark, photorealistic, blood, corpses",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 · G-VAT: án thư dưới đèn dầu ở cảnh mở đầu, nay trống người, cuộn giấy vẫn mở — nối về khung 0"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B08",
+      "start_frame": 1762,
+      "duration_frames": 64,
+      "start_sec": 58.733,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hs_nam_doc.png",
+            "at": [
+              0.3,
+              0.76
+            ],
+            "h": 0.36
+          },
+          {
+            "file": "assets/cast/hs_nu_doc.png",
+            "at": [
+              0.7,
+              0.76
+            ],
+            "h": 0.36
+          }
+        ]
+      },
+      "voice_text": "hôm nay lớp mười nào cũng phải học.",
+      "on_screen_text": "LỚP 10",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view inside a bright modern Vietnamese high-school classroom today: neat rows of light honey-wood student desks and benches on clean pale floor tiles, facing a large completely plain dark-green chalkboard in a wooden frame mounted on a warm cream-yellow wall — strictly blank with nothing written on it and no wall banners, portraits, clocks, or flags; big open windows along the side stream warm golden morning sunlight and glimpses of green schoolyard tree foliage into the room, beneath a simple white ceiling fan and beside a green potted plant; the front desks across the lower third (left and right of center) have clean bare desktops and are completely empty, ready for student characters to be added later. Bright, warm, sunlit, hopeful and proud mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, chalk writing, wall posters, wall portraits, flags, symbols, clock numbers, school badges, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P24 · G-TOAN lớp học hôm nay: học sinh chibi đồng phục áo trắng cúi đọc sách Ngữ văn (bìa không chữ) — 1 trong 6 tác phẩm bắt buộc, lớp 10, cả 3 bộ sách [F17]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B08",
+      "start_frame": 1826,
+      "duration_frames": 40,
+      "start_sec": 60.867,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hs_nu_doc.png",
+            "at": [
+              0.5,
+              0.84
+            ],
+            "h": 0.56
+          }
+        ],
+        "bg_zoom": 1.8,
+        "bg_focus": [
+          0.45,
+          0.62
+        ],
+        "bg_blur": 8
+      },
+      "voice_text": "Bình Ngô đại cáo.",
+      "on_screen_text": "BÌNH NGÔ ĐẠI CÁO",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view inside a bright modern Vietnamese high-school classroom today: neat rows of light honey-wood student desks and benches on clean pale floor tiles, facing a large completely plain dark-green chalkboard in a wooden frame mounted on a warm cream-yellow wall — strictly blank with nothing written on it and no wall banners, portraits, clocks, or flags; big open windows along the side stream warm golden morning sunlight and glimpses of green schoolyard tree foliage into the room, beneath a simple white ceiling fan and beside a green potted plant; the front desks across the lower third (left and right of center) have clean bare desktops and are completely empty, ready for student characters to be added later. Bright, warm, sunlit, hopeful and proud mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, chalk writing, wall posters, wall portraits, flags, symbols, clock numbers, school badges, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P24 · G-CAN một học sinh đọc sách, nền xóa phông — \"Bình Ngô đại cáo\" nối về câu mở để xem lại [F17]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Hai mươi hai năm sau",
+      "script_ref": "B08",
+      "start_frame": 1866,
+      "duration_frames": 72,
+      "start_sec": 62.2,
+      "duration_sec": 2.4,
+      "template_type": "list_reveal",
+      "template_props": {
+        "title": "Nhớ nhanh",
+        "items": [
+          "1442 · vụ án Lệ Chi Viên",
+          "Nguyễn Trãi bị khép tội giết vua",
+          "1464 · Lê Thánh Tông minh oan"
+        ],
+        "numbered": false,
+        "reveal_frames": [
+          3,
+          13,
+          23
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view inside a bright modern Vietnamese high-school classroom today: neat rows of light honey-wood student desks and benches on clean pale floor tiles, facing a large completely plain dark-green chalkboard in a wooden frame mounted on a warm cream-yellow wall — strictly blank with nothing written on it and no wall banners, portraits, clocks, or flags; big open windows along the side stream warm golden morning sunlight and glimpses of green schoolyard tree foliage into the room, beneath a simple white ceiling fan and beside a green potted plant; the front desks across the lower third (left and right of center) have clean bare desktops and are completely empty, ready for student characters to be added later. Bright, warm, sunlit, hopeful and proud mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P24_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, chalk writing, wall posters, wall portraits, flags, symbols, clock numbers, school badges, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P24 · Thẻ \"nhớ nhanh\" — tập thử 1/3 (rules.md mục 5): list_reveal trên ảnh lớp học làm tối (ListReveal dim 0,7), chỉ nhạc nền, không lời; giữ ~2,4 s rồi cắt, không CTA. ① [F2, F4] ② [F3, F4] ③ [F12]"
+    }
+  ],
+  "subtitle_style": "phrase"
+}

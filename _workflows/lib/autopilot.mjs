@@ -20,6 +20,7 @@ import * as G from './gates.mjs';
 import * as R from './roles.mjs';
 import * as T from './tools.mjs';
 import * as J from './jobs.mjs';
+import * as L from './lang.mjs';
 
 export const AUTO_FILE = 'autopilot.json';
 const read = G.readText;
@@ -152,6 +153,22 @@ function stageFromGates(f, published) {
   return 'draft';
 }
 
+/** Chặng hiện tại: chặng ghi trong autopilot.json, nhưng không lùi sau chặng mà các chốt đã duyệt cho phép —
+ *  chủ kênh duyệt ở chế độ chuyên gia, bằng /approve hay bằng lời qua Claude thì video vẫn tiến đúng chặng
+ *  (agent không sửa autopilot.json). */
+function currentStage(auto, f, published) {
+  const byGates = stageFromGates(f, published);
+  const stage = !auto?.stage || !STAGES.includes(auto.stage) ? byGates : STAGES[Math.max(STAGES.indexOf(auto.stage), STAGES.indexOf(byGates))];
+  return reopenedAfterPublish(stage, f, published) ? 'draft' : stage;
+}
+
+/** Chặng Xuất bản chỉ đứng được khi G1–G3 đều đã duyệt. Kịch bản/phân cảnh bị sửa lại sau lần bấm "Xuất bản"
+ *  (chốt về review — STUDIO_RULES mục 4, quy tắc 4) → video quay về chặng Bản nháp: chủ kênh xem bản nháp dựng từ
+ *  phân cảnh mới rồi bấm Xuất bản lại (duyệt gộp G1–G3 + G4), thay vì nút chạy tiếp dựng bản cuối rồi bị chặn. */
+function reopenedAfterPublish(stage, f, published) {
+  return stage === 'publish' && !published && ['G1', 'G2', 'G3'].some((g) => st(f, g) !== 'approved');
+}
+
 /**
  * Trạng thái một tập theo cách nhìn của người dùng thường.
  * status: running | review | need_voice | failed | ready | done | idea
@@ -162,7 +179,9 @@ export function simpleState(epArg, { light = false } = {}) {
   const f = facts(dir, ep);
   const auto = readAuto(dir);
   const published = publishedOf(project, ep);
-  const stage = auto?.stage && STAGES.includes(auto.stage) ? (published && auto.stage !== 'done' ? 'done' : auto.stage) : stageFromGates(f, published);
+  const stage = currentStage(auto, f, published);
+  // đã từng ở chặng Xuất bản nhưng phân cảnh/kịch bản sửa lại sau đó → giao diện nói rõ vì sao phải xem bản nháp lần nữa
+  const reopened = stage === 'draft' && (auto?.stage === 'publish' || st(f, 'G4') === 'approved');
   const jobs = J.listJobs(30, { ep, full: true });
   const running = jobs.find((j) => j.status === 'running' || j.status === 'queued') ?? null;
   const lastStageJob = jobs.find((j) => j.pipeline?.stage === stage) ?? null;
@@ -199,7 +218,7 @@ export function simpleState(epArg, { light = false } = {}) {
     cover: coverOf(f), format: f.sb?.format ?? f.brief.format ?? null, aspect: f.sb ? `${f.sb.width}:${f.sb.height}` : null,
     duration_sec: f.sb?.audio?.total_frames ? Math.round(f.sb.audio.total_frames / 30) : null,
     updated: Math.max(f.m.script, f.m.sb, f.m.seo, f.m.broll, ...f.drafts.map((d) => d.mtime), ...f.masters.map((d) => d.mtime)) || null,
-    simple: !!auto, published,
+    simple: !!auto, published, reopened,
   };
   if (light) return out;
   // ---- kết quả để người dùng xem ----
@@ -211,7 +230,7 @@ export function simpleState(epArg, { light = false } = {}) {
   try { out.project_name = P.loadProject(project).name || project; } catch { out.project_name = project; }
   out.results = {
     research: submitted(st(f, 'G1')) ? G.GATE_FILES.G1 : null,
-    script: submitted(st(f, 'G2')) ? scriptView(read(path.join(dir, G.GATE_FILES.G2))) : null,
+    script: submitted(st(f, 'G2')) ? scriptView(read(path.join(dir, G.GATE_FILES.G2)), L.episodeLanguage(dir)) : null,
     script_status: st(f, 'G2'),
     voice_files: f.voice.length,
     images: f.broll.filter((b) => !b.path.includes('/_goc/')).slice(0, 80).map((b) => ({ path: b.path, mtime: b.mtime })),
@@ -257,7 +276,7 @@ function publishedOf(project, ep) {
 }
 
 /** Kịch bản dạng dễ đọc: lời hứa + các đoạn thoại theo chương (bỏ cột kỹ thuật). */
-export function scriptView(md) {
+export function scriptView(md, lang = 'vi') {
   const body = md.replace(/^---\n[\s\S]*?\n---\n?/, '');
   const fm = G.frontmatter(md) || {};
   const rows = [];
@@ -266,18 +285,20 @@ export function scriptView(md) {
     const t = line.trim();
     if (!t.startsWith('|')) { cols = null; continue; }
     const cells = t.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
-    if (cells.some((c) => /^thoại đọc/i.test(c))) { cols = { id: cells.findIndex((c) => /^id$/i.test(c)), ch: cells.findIndex((c) => /^chương/i.test(c)), voice: cells.findIndex((c) => /^thoại/i.test(c)), visual: cells.findIndex((c) => /hình/i.test(c)), ost: cells.findIndex((c) => /^chữ/i.test(c)) }; continue; }
+    if (cells.some((c) => /^thoại đọc/i.test(c))) { cols = { id: cells.findIndex((c) => /^id$/i.test(c)), ch: cells.findIndex((c) => /^chương/i.test(c)), voice: cells.findIndex((c) => /^thoại/i.test(c)), visual: cells.findIndex((c) => /hình/i.test(c)), ost: cells.findIndex((c) => /^chữ/i.test(c)), role: cells.findIndex((c) => /^vai$/i.test(c)), vi: cells.findIndex((c) => /^dịch/i.test(c)) }; continue; }
     if (!cols || !/^B\d{2,3}$/.test(cells[cols.id] ?? '')) continue;
-    rows.push({ id: cells[cols.id], chapter: cols.ch >= 0 ? cells[cols.ch] : '', voice: cells[cols.voice] ?? '', visual: cols.visual >= 0 ? cells[cols.visual] : '', onscreen: cols.ost >= 0 && cells[cols.ost] !== '—' ? cells[cols.ost] : '' });
+    rows.push({ id: cells[cols.id], chapter: cols.ch >= 0 ? cells[cols.ch] : '', voice: cells[cols.voice] ?? '', visual: cols.visual >= 0 ? cells[cols.visual] : '', onscreen: cols.ost >= 0 && cells[cols.ost] !== '—' ? cells[cols.ost] : '', role: cols.role >= 0 ? cells[cols.role] : '', vi: cols.vi >= 0 ? cells[cols.vi] : '' });
   }
   const sec = (name) => { const m = body.match(new RegExp(`^##\\s+${name}[^\\n]*\\n([\\s\\S]*?)(?=^##\\s|$(?![\\s\\S]))`, 'm')); return m ? m[1].trim() : ''; };
   const words = rows.reduce((n, r) => n + r.voice.split(/\s+/).filter(Boolean).length, 0);
+  // tiếng Việt: mỗi chữ một âm tiết (giữ cách tính cũ); ngôn ngữ khác đếm âm tiết như studio.mjs estimate-timing
+  const syl = lang === 'vi' ? words : rows.reduce((n, r) => n + L.syllableCount(r.voice, lang), 0);
   const title = scriptTitle(body.match(/^#\s+(.+)$/m)?.[1] ?? '', '');
   // phần Lời hứa của skill 03 có cả ghi chú kỹ thuật (DNA, nhịp, giọng) → người dùng thường chỉ cần lời hứa + thông điệp
   const pr = sec('Lời hứa');
   const pick = (re) => (pr.split('\n').map((l) => l.match(/^\s*[-*]\s+\*\*([^*]+?):?\*\*:?\s*(.+)$/)).find((m) => m && re.test(m[1]))?.[2] ?? '').trim();
   const promiseShort = pick(/lời hứa/i) || pr.replace(/^\s*[-*]\s+/gm, '').split('\n')[0].replace(/\*\*/g, '').slice(0, 400);
-  return { title, promise: promiseShort, message: pick(/thông điệp/i), promise_full: pr, rows, words, est_sec: Math.round(words / (Number(fm.speech_rate_sps) || 3.8)), status: fm.gate_status ?? null, notes: fm.gate_notes ?? '' };
+  return { title, promise: promiseShort, message: pick(/thông điệp/i), promise_full: pr, rows, words, lang, est_sec: Math.round(syl / (Number(fm.speech_rate_sps) || 3.8)), status: fm.gate_status ?? null, notes: fm.gate_notes ?? '' };
 }
 
 /** Gói đăng rút gọn: 3 tiêu đề, 3 chữ ảnh bìa, mô tả, tags, bình luận ghim, lưu ý khi đăng. */
@@ -286,10 +307,18 @@ export function seoView(md) {
   const blocks = (name) => [...md.matchAll(new RegExp('```' + name + '\\n([\\s\\S]*?)```', 'g'))].map((m) => m[1].trim());
   const sec = (re) => { const m = md.match(new RegExp(`^##\\s+\\d*\\.?\\s*${re}[^\\n]*\\n([\\s\\S]*?)(?=^##\\s|$(?![\\s\\S]))`, 'm')); return m ? m[1].trim() : ''; };
   const desc = blocks('yt-description')[0] ?? '';
+  // Kênh không nói tiếng Việt: dòng "- Dịch: …" ngay dưới mỗi khối yt-… là bản dịch cho chủ kênh (skill 06) — hiện kèm, không chép lên YouTube
+  const DICH = /^\s*[-*]\s*(?:\*\*)?Dịch:?(?:\*\*)?:?\s*/i;
+  const trans = (name) => [...md.matchAll(new RegExp('```' + name + '\\n[\\s\\S]*?```((?:\\n[ \\t]*(?:[-*][ \\t]*(?:\\*\\*)?Dịch[^\\n]*)?)*)', 'g'))]
+    .map((m) => m[1].split('\n').filter((l) => DICH.test(l)).map((l) => l.replace(DICH, '').trim()).join('\n'));
+  const pinnedAll = sec('Bình luận ghim').replace(/^>\s?/gm, '');
   return {
     titles: blocks('yt-title'), thumb_texts: blocks('yt-thumb-text'), description: desc, tags: blocks('yt-tags')[0] ?? '',
+    titles_vi: trans('yt-title'), thumb_texts_vi: trans('yt-thumb-text'), description_vi: trans('yt-description')[0] ?? '', tags_vi: trans('yt-tags')[0] ?? '',
     hashtags: (desc.match(/#[\p{L}\p{N}_]+/gu) ?? []).slice(0, 15),
-    pinned: sec('Bình luận ghim').replace(/^>\s?/gm, ''), compliance: sec('Tuân thủ'),
+    pinned: pinnedAll.split('\n').filter((l) => !DICH.test(l)).join('\n').trim(),
+    pinned_vi: pinnedAll.split('\n').filter((l) => DICH.test(l)).map((l) => l.replace(DICH, '').trim()).join('\n'),
+    compliance: sec('Tuân thủ'),
     chosen_title: Number(fm.chosen_title) || null, chosen_thumbnail: Number(fm.chosen_thumbnail) || null, status: fm.gate_status ?? null,
   };
 }
@@ -308,6 +337,7 @@ function imagesPrompt(ep, dir, f) {
 Chủ kênh đã bấm "Duyệt kịch bản" trên ứng dụng lúc ${c?.at ?? '?'} — ủy quyền trước bước sản xuất (STUDIO_RULES.md mục 4.1): được tạo ảnh khi G3 đang chờ duyệt; G3 sẽ được chủ kênh duyệt gộp khi xem bản nháp.
 1. Danh sách ảnh còn thiếu: \`node _workflows/bin/studio.mjs assets ${ep}\`.
 2. Vẽ theo prompt trong 03_broll_prompts.md, giao vai trò tao_anh theo cách gán hiện tại (\`node _workflows/bin/role_run.mjs tao_anh --ep ${ep}\`; hết hạn mức — mã 6 — thì dự phòng; Codex: \`node _workflows/bin/codex_image.mjs --ep ${ep} --out <file> -i <ảnh tham chiếu>…\`, prompt qua stdin). Giữ nhất quán nhân vật/phong cách theo luật dự án (ảnh tham chiếu).
+   Nhân vật tách lớp (assets/cast/*.png của cảnh anim_scene): lớp có trong thư viện tư thế dùng chung của dự án (kinh thánh nhân vật — mục ảnh tham chiếu) thì chép sang, không vẽ lại; tư thế/nhân vật mới vẽ theo 03_cast_prompts.md trên nền magenta, tách bằng \`uv run pipelines/cutout.py <ảnh gốc> --out assets/cast --split --parts <N>\` rồi đổi tên đúng như storyboard ghi.
 3. Lưu đúng tên file mà storyboard ghi (assets/broll/…), khổ ${w ?? '?'}×${h ?? '?'}; ảnh gốc giữ ở assets/broll/_goc/. Mở xem từng ảnh: sai rõ (chữ lạ, sai nhân vật, máu, người thật, logo) thì vẽ lại một lần; KHÔNG vẽ lại chỉ vì thẩm mỹ.
 4. Cảnh cần clip video (ai_video) mà xưởng không có công cụ tạo video tự động → dùng ảnh tĩnh thay (sửa asset trong storyboard cho khớp, giữ timing).
 5. Xong khi \`node _workflows/bin/studio.mjs assets ${ep}\` báo không còn thiếu. Ghi số ảnh đã vẽ (log-usage), cập nhật STATUS.md. Không dựng video — ứng dụng tự dựng bản nháp ngay sau bước này.`;
@@ -487,7 +517,7 @@ export function revise(epArg, { stage, text }) {
   const f = facts(hit.dir, hit.id);
   const cfg = R.loadConfig();
   const ep = hit.id;
-  const cur = readAuto(hit.dir)?.stage ?? stageFromGates(f, publishedOf(hit.project, ep));
+  const cur = currentStage(readAuto(hit.dir), f, publishedOf(hit.project, ep));
   if (stage !== cur) throw err(`Video đang ở chặng "${STAGE_NAME[cur]}"`);
   patchAuto(hit.dir, (a) => { (a.requests ??= []).push({ at: nowIso(), stage, text: ask }); });
   const quote = ask.replace(/\s+/g, ' ');

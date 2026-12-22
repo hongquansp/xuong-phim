@@ -10,6 +10,8 @@ import {ChapterCard} from './templates/ChapterCard';
 import {HookTitle} from './templates/HookTitle';
 import {ListReveal} from './templates/ListReveal';
 import {BattleMap} from './templates/BattleMap';
+import {AnimScene} from './templates/AnimScene';
+import {RubikCube} from './templates/RubikCube';
 import {OutroCta} from './templates/OutroCta';
 import {QuoteCard} from './templates/QuoteCard';
 import {ScreenDemo} from './templates/ScreenDemo';
@@ -32,6 +34,8 @@ export const TEMPLATES: Record<TemplateType, React.FC<TemplateProps>> = {
   screen_demo: ScreenDemo,
   chapter_card: ChapterCard,
   outro_cta: OutroCta,
+  anim_scene: AnimScene,
+  rubik_cube: RubikCube,
 };
 
 const SceneShell: React.FC<TemplateProps> = ({scene, sb}) => {
@@ -47,8 +51,12 @@ const SceneShell: React.FC<TemplateProps> = ({scene, sb}) => {
 /** Nhạc nền: nhỏ khi đang có lời (≈ -22 dB), lớn hơn ở khoảng lặng; chuyển mức trong 8 khung;
  *  tắt dần 15 khung (0,5 s) cuối video để không bị cắt ngang */
 const MUSIC_TAIL_FADE = 15;
-const musicVolume = (blocks: TimingBlock[], total: number) => (f: number) => {
-  const tail = interpolate(f, [total - MUSIC_TAIL_FADE, total - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+/** Cảnh có template_props.music = "off": tắt hẳn nhạc (khoảnh khắc lặng — thêm 2026-12-12, ep26), lên/xuống trong 6 khung; "low" = còn 30% (thêm 2026-12-14, ep31) */
+type MuteSpan = [from: number, to: number, level: number];
+const muteOf = (spans: MuteSpan[], f: number) =>
+  spans.reduce((m, [a, b, v]) => Math.min(m, f < a ? interpolate(f, [a - 6, a], [1, v], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : f > b ? interpolate(f, [b, b + 6], [v, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : v), 1);
+const musicVolume = (blocks: TimingBlock[], total: number, mutes: MuteSpan[] = [], gainDb = 0) => (f: number) => {
+  const tail = 10 ** (gainDb / 20) * interpolate(f, [total - MUSIC_TAIL_FADE, total - 1], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) * muteOf(mutes, f);
   if (!blocks.length) return 0.12 * tail;
   let d = Infinity;
   for (const b of blocks) {
@@ -77,18 +85,23 @@ export const Episode: React.FC<Storyboard> = (sb) => {
         );
       })}
       {has(sb.audio.voice_file) && <Audio src={assetSrc(sb.audio.voice_file)} />}
-      {has(sb.audio.music_file) && <Audio src={assetSrc(sb.audio.music_file)} volume={musicVolume(blocks, sb.audio.total_frames)} loop />}
-      {sb.scenes.map((s) => {
-        const file = s.sfx_cue ? sfxFile(s.sfx_cue.name) : null;
-        if (!s.sfx_cue || !file) return null;
-        return (
-          <Sequence key={`sfx-${s.scene_id}`} name={`SFX ${s.sfx_cue.name}`} from={s.start_frame + s.sfx_cue.offset_frames} durationInFrames={180}>
-            <Audio src={assetSrc(file)} volume={10 ** (s.sfx_cue.gain_db / 20)} />
-          </Sequence>
-        );
+      {has(sb.audio.music_file) && <Audio src={assetSrc(sb.audio.music_file)} volume={musicVolume(blocks, sb.audio.total_frames, sb.scenes.filter((s) => s.template_props?.music === 'off' || s.template_props?.music === 'low').map((s): MuteSpan => [s.start_frame, s.start_frame + s.duration_frames, s.template_props.music === 'off' ? 0 : 0.3]), sb.audio.music_gain_db ?? 0)} loop />}
+      {sb.scenes.flatMap((s) => {
+        // sfx_cue (một tiếng) + template_props.sfx_extra [{name, offset_frames, gain_db}] — cảnh cần thêm tiếng (thêm 2026-12-12, ep25)
+        const extra = Array.isArray(s.template_props?.sfx_extra) ? (s.template_props.sfx_extra as unknown[]) : [];
+        const cues = [s.sfx_cue, ...extra].filter((c): c is {name: string; offset_frames: number; gain_db: number} => !!c && typeof (c as {name?: unknown}).name === 'string');
+        return cues.map((c, k) => {
+          const file = sfxFile(c.name);
+          if (!file) return null;
+          return (
+            <Sequence key={`sfx-${s.scene_id}-${k}`} name={`SFX ${c.name}`} from={s.start_frame + (c.offset_frames ?? 0)} durationInFrames={180}>
+              <Audio src={assetSrc(file)} volume={10 ** ((c.gain_db ?? 0) / 20)} />
+            </Sequence>
+          );
+        });
       })}
-      <Subtitles sb={sb} />
-      {(sb.render?.draft ?? true) && <DraftBadge sb={sb} />}
+      {!sb.render?.clean && <Subtitles sb={sb} />}
+      {(sb.render?.draft ?? true) && !sb.render?.clean && <DraftBadge sb={sb} />}
     </AbsoluteFill>
   );
 };

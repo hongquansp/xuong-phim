@@ -1,0 +1,1281 @@
+{
+  "$schema": "../../../../_workflows/schemas/audio_timing.schema.json",
+  "episode_id": "ep34_nguyen_dia_lo",
+  "source": "measured",
+  "method": "per_block_files+ffmpeg_trim+atempo0.97+pause(B05=0.2,B06=0.3,B08=1.2,B09=0.3,B10=0.5,B12=0.4)+level-18",
+  "speech_rate_sps": 3.67,
+  "fps": 30,
+  "generated_at": "2026-12-16",
+  "voice_file": "assets/voice/voice_full.wav",
+  "total_frames": 1907,
+  "total_duration_sec": 63.567,
+  "blocks": [
+    {
+      "block_id": "B01",
+      "start_frame": 0,
+      "end_frame": 86,
+      "start_sec": 0.0,
+      "end_sec": 2.867,
+      "syllables": 8,
+      "words": [
+        {
+          "text": "Trần",
+          "start_frame": 1,
+          "end_frame": 6,
+          "join_next": true
+        },
+        {
+          "text": "Kiện,",
+          "start_frame": 11,
+          "end_frame": 24
+        },
+        {
+          "text": "cháu",
+          "start_frame": 31,
+          "end_frame": 36
+        },
+        {
+          "text": "vua",
+          "start_frame": 38,
+          "end_frame": 43,
+          "join_next": true
+        },
+        {
+          "text": "Trần,",
+          "start_frame": 45,
+          "end_frame": 53
+        },
+        {
+          "text": "theo",
+          "start_frame": 58,
+          "end_frame": 65,
+          "join_next": true
+        },
+        {
+          "text": "giặc",
+          "start_frame": 68,
+          "end_frame": 75
+        },
+        {
+          "text": "Nguyên.",
+          "start_frame": 76,
+          "end_frame": 86
+        }
+      ]
+    },
+    {
+      "block_id": "B02",
+      "start_frame": 93,
+      "end_frame": 168,
+      "start_sec": 3.1,
+      "end_sec": 5.6,
+      "syllables": 13,
+      "words": [
+        {
+          "text": "Quân",
+          "start_frame": 95,
+          "end_frame": 97,
+          "join_next": true
+        },
+        {
+          "text": "Nguyên",
+          "start_frame": 100,
+          "end_frame": 105
+        },
+        {
+          "text": "đưa",
+          "start_frame": 107,
+          "end_frame": 110
+        },
+        {
+          "text": "hắn",
+          "start_frame": 112,
+          "end_frame": 115
+        },
+        {
+          "text": "lên",
+          "start_frame": 117,
+          "end_frame": 120
+        },
+        {
+          "text": "phía",
+          "start_frame": 122,
+          "end_frame": 125,
+          "join_next": true
+        },
+        {
+          "text": "bắc",
+          "start_frame": 127,
+          "end_frame": 132
+        },
+        {
+          "text": "để",
+          "start_frame": 135,
+          "end_frame": 137
+        },
+        {
+          "text": "vào",
+          "start_frame": 139,
+          "end_frame": 142,
+          "join_next": true
+        },
+        {
+          "text": "chầu",
+          "start_frame": 143,
+          "end_frame": 147
+        },
+        {
+          "text": "Hốt",
+          "start_frame": 149,
+          "end_frame": 154,
+          "join_next": true
+        },
+        {
+          "text": "Tất",
+          "start_frame": 156,
+          "end_frame": 159,
+          "join_next": true
+        },
+        {
+          "text": "Liệt.",
+          "start_frame": 161,
+          "end_frame": 168
+        }
+      ]
+    },
+    {
+      "block_id": "B03",
+      "start_frame": 175,
+      "end_frame": 320,
+      "start_sec": 5.833,
+      "end_sec": 10.667,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "Hắn",
+          "start_frame": 177,
+          "end_frame": 180
+        },
+        {
+          "text": "giỏi",
+          "start_frame": 182,
+          "end_frame": 190
+        },
+        {
+          "text": "cưỡi",
+          "start_frame": 192,
+          "end_frame": 197,
+          "join_next": true
+        },
+        {
+          "text": "ngựa",
+          "start_frame": 198,
+          "end_frame": 202
+        },
+        {
+          "text": "bắn",
+          "start_frame": 205,
+          "end_frame": 207,
+          "join_next": true
+        },
+        {
+          "text": "cung.",
+          "start_frame": 210,
+          "end_frame": 226
+        },
+        {
+          "text": "Khi",
+          "start_frame": 234,
+          "end_frame": 237
+        },
+        {
+          "text": "giặc",
+          "start_frame": 238,
+          "end_frame": 242,
+          "join_next": true
+        },
+        {
+          "text": "Nguyên",
+          "start_frame": 244,
+          "end_frame": 249
+        },
+        {
+          "text": "tràn",
+          "start_frame": 252,
+          "end_frame": 257,
+          "join_next": true
+        },
+        {
+          "text": "sang,",
+          "start_frame": 259,
+          "end_frame": 274
+        },
+        {
+          "text": "hắn",
+          "start_frame": 281,
+          "end_frame": 284
+        },
+        {
+          "text": "dẫn",
+          "start_frame": 286,
+          "end_frame": 291
+        },
+        {
+          "text": "cả",
+          "start_frame": 294,
+          "end_frame": 299,
+          "join_next": true
+        },
+        {
+          "text": "nhà",
+          "start_frame": 301,
+          "end_frame": 306
+        },
+        {
+          "text": "ra",
+          "start_frame": 309,
+          "end_frame": 311,
+          "join_next": true
+        },
+        {
+          "text": "hàng.",
+          "start_frame": 314,
+          "end_frame": 320
+        }
+      ]
+    },
+    {
+      "block_id": "B04",
+      "start_frame": 326,
+      "end_frame": 387,
+      "start_sec": 10.867,
+      "end_sec": 12.9,
+      "syllables": 10,
+      "words": [
+        {
+          "text": "Qua",
+          "start_frame": 328,
+          "end_frame": 331
+        },
+        {
+          "text": "được",
+          "start_frame": 332,
+          "end_frame": 335
+        },
+        {
+          "text": "ải",
+          "start_frame": 338,
+          "end_frame": 340
+        },
+        {
+          "text": "Chi",
+          "start_frame": 343,
+          "end_frame": 345,
+          "join_next": true
+        },
+        {
+          "text": "Lăng",
+          "start_frame": 347,
+          "end_frame": 353
+        },
+        {
+          "text": "là",
+          "start_frame": 355,
+          "end_frame": 358
+        },
+        {
+          "text": "gần",
+          "start_frame": 360,
+          "end_frame": 365
+        },
+        {
+          "text": "tới",
+          "start_frame": 366,
+          "end_frame": 368
+        },
+        {
+          "text": "biên",
+          "start_frame": 369,
+          "end_frame": 373,
+          "join_next": true
+        },
+        {
+          "text": "giới.",
+          "start_frame": 375,
+          "end_frame": 387
+        }
+      ]
+    },
+    {
+      "block_id": "B05",
+      "start_frame": 393,
+      "end_frame": 542,
+      "start_sec": 13.1,
+      "end_sec": 18.067,
+      "syllables": 20,
+      "words": [
+        {
+          "text": "Tới",
+          "start_frame": 395,
+          "end_frame": 398
+        },
+        {
+          "text": "trại",
+          "start_frame": 399,
+          "end_frame": 403
+        },
+        {
+          "text": "Chi",
+          "start_frame": 405,
+          "end_frame": 408,
+          "join_next": true
+        },
+        {
+          "text": "Lăng,",
+          "start_frame": 410,
+          "end_frame": 420
+        },
+        {
+          "text": "giữa",
+          "start_frame": 425,
+          "end_frame": 430
+        },
+        {
+          "text": "hai",
+          "start_frame": 433,
+          "end_frame": 435,
+          "join_next": true
+        },
+        {
+          "text": "dãy",
+          "start_frame": 438,
+          "end_frame": 441,
+          "join_next": true
+        },
+        {
+          "text": "núi,",
+          "start_frame": 442,
+          "end_frame": 452
+        },
+        {
+          "text": "người",
+          "start_frame": 457,
+          "end_frame": 462
+        },
+        {
+          "text": "Lạng",
+          "start_frame": 464,
+          "end_frame": 466,
+          "join_next": true
+        },
+        {
+          "text": "Giang",
+          "start_frame": 467,
+          "end_frame": 475
+        },
+        {
+          "text": "kéo",
+          "start_frame": 476,
+          "end_frame": 480,
+          "join_next": true
+        },
+        {
+          "text": "ra",
+          "start_frame": 482,
+          "end_frame": 485
+        },
+        {
+          "text": "đánh.",
+          "start_frame": 486,
+          "end_frame": 503
+        },
+        {
+          "text": "Đoàn",
+          "start_frame": 504,
+          "end_frame": 509
+        },
+        {
+          "text": "bị",
+          "start_frame": 510,
+          "end_frame": 512
+        },
+        {
+          "text": "vây",
+          "start_frame": 514,
+          "end_frame": 519
+        },
+        {
+          "text": "suốt",
+          "start_frame": 522,
+          "end_frame": 527
+        },
+        {
+          "text": "ngày",
+          "start_frame": 528,
+          "end_frame": 532,
+          "join_next": true
+        },
+        {
+          "text": "đêm.",
+          "start_frame": 534,
+          "end_frame": 542
+        }
+      ]
+    },
+    {
+      "block_id": "B06",
+      "start_frame": 555,
+      "end_frame": 786,
+      "start_sec": 18.5,
+      "end_sec": 26.2,
+      "syllables": 26,
+      "words": [
+        {
+          "text": "Giặc",
+          "start_frame": 559,
+          "end_frame": 567
+        },
+        {
+          "text": "đánh",
+          "start_frame": 568,
+          "end_frame": 574
+        },
+        {
+          "text": "trong",
+          "start_frame": 575,
+          "end_frame": 581
+        },
+        {
+          "text": "đêm",
+          "start_frame": 583,
+          "end_frame": 589
+        },
+        {
+          "text": "để",
+          "start_frame": 591,
+          "end_frame": 596
+        },
+        {
+          "text": "phá",
+          "start_frame": 598,
+          "end_frame": 601,
+          "join_next": true
+        },
+        {
+          "text": "vây.",
+          "start_frame": 604,
+          "end_frame": 631
+        },
+        {
+          "text": "Gần",
+          "start_frame": 633,
+          "end_frame": 636,
+          "join_next": true
+        },
+        {
+          "text": "một",
+          "start_frame": 638,
+          "end_frame": 643,
+          "join_next": true
+        },
+        {
+          "text": "nửa",
+          "start_frame": 645,
+          "end_frame": 651
+        },
+        {
+          "text": "số",
+          "start_frame": 652,
+          "end_frame": 656
+        },
+        {
+          "text": "thuộc",
+          "start_frame": 657,
+          "end_frame": 661,
+          "join_next": true
+        },
+        {
+          "text": "hạ",
+          "start_frame": 662,
+          "end_frame": 666
+        },
+        {
+          "text": "của",
+          "start_frame": 667,
+          "end_frame": 671
+        },
+        {
+          "text": "Kiện",
+          "start_frame": 672,
+          "end_frame": 678
+        },
+        {
+          "text": "bị",
+          "start_frame": 679,
+          "end_frame": 682
+        },
+        {
+          "text": "giết.",
+          "start_frame": 683,
+          "end_frame": 708
+        },
+        {
+          "text": "Còn",
+          "start_frame": 709,
+          "end_frame": 713
+        },
+        {
+          "text": "hắn",
+          "start_frame": 714,
+          "end_frame": 730
+        },
+        {
+          "text": "ngồi",
+          "start_frame": 731,
+          "end_frame": 737
+        },
+        {
+          "text": "trên",
+          "start_frame": 739,
+          "end_frame": 742
+        },
+        {
+          "text": "lưng",
+          "start_frame": 743,
+          "end_frame": 747,
+          "join_next": true
+        },
+        {
+          "text": "ngựa,",
+          "start_frame": 748,
+          "end_frame": 765
+        },
+        {
+          "text": "ngay",
+          "start_frame": 767,
+          "end_frame": 772
+        },
+        {
+          "text": "giữa",
+          "start_frame": 774,
+          "end_frame": 778,
+          "join_next": true
+        },
+        {
+          "text": "trận.",
+          "start_frame": 779,
+          "end_frame": 786
+        }
+      ]
+    },
+    {
+      "block_id": "B07",
+      "start_frame": 802,
+      "end_frame": 885,
+      "start_sec": 26.733,
+      "end_sec": 29.5,
+      "syllables": 11,
+      "words": [
+        {
+          "text": "Trong",
+          "start_frame": 802,
+          "end_frame": 808
+        },
+        {
+          "text": "bóng",
+          "start_frame": 809,
+          "end_frame": 812,
+          "join_next": true
+        },
+        {
+          "text": "tối,",
+          "start_frame": 817,
+          "end_frame": 837
+        },
+        {
+          "text": "có",
+          "start_frame": 839,
+          "end_frame": 842
+        },
+        {
+          "text": "một",
+          "start_frame": 843,
+          "end_frame": 845
+        },
+        {
+          "text": "người",
+          "start_frame": 847,
+          "end_frame": 851,
+          "join_next": true
+        },
+        {
+          "text": "hầu",
+          "start_frame": 854,
+          "end_frame": 859
+        },
+        {
+          "text": "của",
+          "start_frame": 861,
+          "end_frame": 864
+        },
+        {
+          "text": "Trần",
+          "start_frame": 866,
+          "end_frame": 870,
+          "join_next": true
+        },
+        {
+          "text": "Hưng",
+          "start_frame": 871,
+          "end_frame": 874,
+          "join_next": true
+        },
+        {
+          "text": "Đạo.",
+          "start_frame": 876,
+          "end_frame": 885
+        }
+      ]
+    },
+    {
+      "block_id": "B08",
+      "start_frame": 892,
+      "end_frame": 966,
+      "start_sec": 29.733,
+      "end_sec": 32.2,
+      "syllables": 6,
+      "words": [
+        {
+          "text": "Ông",
+          "start_frame": 897,
+          "end_frame": 899
+        },
+        {
+          "text": "tên",
+          "start_frame": 904,
+          "end_frame": 909
+        },
+        {
+          "text": "là",
+          "start_frame": 913,
+          "end_frame": 917
+        },
+        {
+          "text": "Nguyễn",
+          "start_frame": 929,
+          "end_frame": 937,
+          "join_next": true
+        },
+        {
+          "text": "Địa",
+          "start_frame": 941,
+          "end_frame": 949,
+          "join_next": true
+        },
+        {
+          "text": "Lô.",
+          "start_frame": 951,
+          "end_frame": 966
+        }
+      ]
+    },
+    {
+      "block_id": "B09",
+      "start_frame": 1008,
+      "end_frame": 1135,
+      "start_sec": 33.6,
+      "end_sec": 37.833,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "Ông",
+          "start_frame": 1010,
+          "end_frame": 1013,
+          "join_next": true
+        },
+        {
+          "text": "hoàng",
+          "start_frame": 1015,
+          "end_frame": 1023
+        },
+        {
+          "text": "giỏi",
+          "start_frame": 1025,
+          "end_frame": 1030
+        },
+        {
+          "text": "bắn",
+          "start_frame": 1033,
+          "end_frame": 1035,
+          "join_next": true
+        },
+        {
+          "text": "cung",
+          "start_frame": 1038,
+          "end_frame": 1043
+        },
+        {
+          "text": "chết",
+          "start_frame": 1048,
+          "end_frame": 1055
+        },
+        {
+          "text": "ngay",
+          "start_frame": 1056,
+          "end_frame": 1060
+        },
+        {
+          "text": "trên",
+          "start_frame": 1062,
+          "end_frame": 1066
+        },
+        {
+          "text": "lưng",
+          "start_frame": 1067,
+          "end_frame": 1070,
+          "join_next": true
+        },
+        {
+          "text": "ngựa,",
+          "start_frame": 1072,
+          "end_frame": 1083
+        },
+        {
+          "text": "vì",
+          "start_frame": 1090,
+          "end_frame": 1097
+        },
+        {
+          "text": "cung",
+          "start_frame": 1098,
+          "end_frame": 1104,
+          "join_next": true
+        },
+        {
+          "text": "tên",
+          "start_frame": 1106,
+          "end_frame": 1112
+        },
+        {
+          "text": "của",
+          "start_frame": 1113,
+          "end_frame": 1114
+        },
+        {
+          "text": "một",
+          "start_frame": 1116,
+          "end_frame": 1119
+        },
+        {
+          "text": "người",
+          "start_frame": 1121,
+          "end_frame": 1124,
+          "join_next": true
+        },
+        {
+          "text": "hầu.",
+          "start_frame": 1126,
+          "end_frame": 1135
+        }
+      ]
+    },
+    {
+      "block_id": "B10",
+      "start_frame": 1151,
+      "end_frame": 1269,
+      "start_sec": 38.367,
+      "end_sec": 42.3,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "Chuyến",
+          "start_frame": 1158,
+          "end_frame": 1159
+        },
+        {
+          "text": "vào",
+          "start_frame": 1160,
+          "end_frame": 1162,
+          "join_next": true
+        },
+        {
+          "text": "chầu",
+          "start_frame": 1163,
+          "end_frame": 1168
+        },
+        {
+          "text": "Hốt",
+          "start_frame": 1171,
+          "end_frame": 1176,
+          "join_next": true
+        },
+        {
+          "text": "Tất",
+          "start_frame": 1177,
+          "end_frame": 1181,
+          "join_next": true
+        },
+        {
+          "text": "Liệt",
+          "start_frame": 1183,
+          "end_frame": 1188
+        },
+        {
+          "text": "dừng",
+          "start_frame": 1191,
+          "end_frame": 1196,
+          "join_next": true
+        },
+        {
+          "text": "lại",
+          "start_frame": 1198,
+          "end_frame": 1203
+        },
+        {
+          "text": "ở",
+          "start_frame": 1204,
+          "end_frame": 1205
+        },
+        {
+          "text": "Chi",
+          "start_frame": 1208,
+          "end_frame": 1213,
+          "join_next": true
+        },
+        {
+          "text": "Lăng,",
+          "start_frame": 1215,
+          "end_frame": 1228
+        },
+        {
+          "text": "khi",
+          "start_frame": 1235,
+          "end_frame": 1238
+        },
+        {
+          "text": "còn",
+          "start_frame": 1239,
+          "end_frame": 1245
+        },
+        {
+          "text": "chưa",
+          "start_frame": 1246,
+          "end_frame": 1250
+        },
+        {
+          "text": "ra",
+          "start_frame": 1252,
+          "end_frame": 1255
+        },
+        {
+          "text": "khỏi",
+          "start_frame": 1256,
+          "end_frame": 1260,
+          "join_next": true
+        },
+        {
+          "text": "nước.",
+          "start_frame": 1262,
+          "end_frame": 1269
+        }
+      ]
+    },
+    {
+      "block_id": "B11",
+      "start_frame": 1290,
+      "end_frame": 1555,
+      "start_sec": 43.0,
+      "end_sec": 51.833,
+      "syllables": 30,
+      "words": [
+        {
+          "text": "Đại",
+          "start_frame": 1297,
+          "end_frame": 1302,
+          "join_next": true
+        },
+        {
+          "text": "Việt",
+          "start_frame": 1304,
+          "end_frame": 1311
+        },
+        {
+          "text": "sử",
+          "start_frame": 1314,
+          "end_frame": 1319,
+          "join_next": true
+        },
+        {
+          "text": "ký",
+          "start_frame": 1321,
+          "end_frame": 1326
+        },
+        {
+          "text": "toàn",
+          "start_frame": 1331,
+          "end_frame": 1339,
+          "join_next": true
+        },
+        {
+          "text": "thư",
+          "start_frame": 1340,
+          "end_frame": 1344
+        },
+        {
+          "text": "chép:",
+          "start_frame": 1346,
+          "end_frame": 1363
+        },
+        {
+          "text": "Gia",
+          "start_frame": 1373,
+          "end_frame": 1378,
+          "join_next": true
+        },
+        {
+          "text": "nô",
+          "start_frame": 1381,
+          "end_frame": 1386
+        },
+        {
+          "text": "của",
+          "start_frame": 1388,
+          "end_frame": 1391
+        },
+        {
+          "text": "Trần",
+          "start_frame": 1392,
+          "end_frame": 1396,
+          "join_next": true
+        },
+        {
+          "text": "Hưng",
+          "start_frame": 1398,
+          "end_frame": 1403,
+          "join_next": true
+        },
+        {
+          "text": "Đạo",
+          "start_frame": 1404,
+          "end_frame": 1410
+        },
+        {
+          "text": "là",
+          "start_frame": 1413,
+          "end_frame": 1415
+        },
+        {
+          "text": "Nguyễn",
+          "start_frame": 1418,
+          "end_frame": 1423,
+          "join_next": true
+        },
+        {
+          "text": "Địa",
+          "start_frame": 1425,
+          "end_frame": 1430,
+          "join_next": true
+        },
+        {
+          "text": "Lô",
+          "start_frame": 1433,
+          "end_frame": 1440
+        },
+        {
+          "text": "bắn",
+          "start_frame": 1447,
+          "end_frame": 1450,
+          "join_next": true
+        },
+        {
+          "text": "chết",
+          "start_frame": 1455,
+          "end_frame": 1460
+        },
+        {
+          "text": "Kiện.",
+          "start_frame": 1462,
+          "end_frame": 1480
+        },
+        {
+          "text": "Cả",
+          "start_frame": 1490,
+          "end_frame": 1492,
+          "join_next": true
+        },
+        {
+          "text": "bộ",
+          "start_frame": 1494,
+          "end_frame": 1497,
+          "join_next": true
+        },
+        {
+          "text": "sử",
+          "start_frame": 1502,
+          "end_frame": 1507
+        },
+        {
+          "text": "chỉ",
+          "start_frame": 1509,
+          "end_frame": 1513
+        },
+        {
+          "text": "nhắc",
+          "start_frame": 1514,
+          "end_frame": 1519,
+          "join_next": true
+        },
+        {
+          "text": "tên",
+          "start_frame": 1520,
+          "end_frame": 1524
+        },
+        {
+          "text": "ông",
+          "start_frame": 1527,
+          "end_frame": 1534
+        },
+        {
+          "text": "đúng",
+          "start_frame": 1537,
+          "end_frame": 1539
+        },
+        {
+          "text": "một",
+          "start_frame": 1542,
+          "end_frame": 1546,
+          "join_next": true
+        },
+        {
+          "text": "lần.",
+          "start_frame": 1549,
+          "end_frame": 1555
+        }
+      ]
+    },
+    {
+      "block_id": "B12",
+      "start_frame": 1561,
+      "end_frame": 1710,
+      "start_sec": 52.033,
+      "end_sec": 57.0,
+      "syllables": 17,
+      "words": [
+        {
+          "text": "Bốn",
+          "start_frame": 1564,
+          "end_frame": 1567,
+          "join_next": true
+        },
+        {
+          "text": "năm",
+          "start_frame": 1569,
+          "end_frame": 1574,
+          "join_next": true
+        },
+        {
+          "text": "sau",
+          "start_frame": 1577,
+          "end_frame": 1579
+        },
+        {
+          "text": "khi",
+          "start_frame": 1582,
+          "end_frame": 1584
+        },
+        {
+          "text": "Kiện",
+          "start_frame": 1586,
+          "end_frame": 1591
+        },
+        {
+          "text": "chết,",
+          "start_frame": 1594,
+          "end_frame": 1605
+        },
+        {
+          "text": "triều",
+          "start_frame": 1611,
+          "end_frame": 1616,
+          "join_next": true
+        },
+        {
+          "text": "đình",
+          "start_frame": 1617,
+          "end_frame": 1621
+        },
+        {
+          "text": "còn",
+          "start_frame": 1622,
+          "end_frame": 1626
+        },
+        {
+          "text": "đổi",
+          "start_frame": 1629,
+          "end_frame": 1634,
+          "join_next": true
+        },
+        {
+          "text": "họ",
+          "start_frame": 1635,
+          "end_frame": 1638
+        },
+        {
+          "text": "hắn:",
+          "start_frame": 1641,
+          "end_frame": 1653
+        },
+        {
+          "text": "Trần",
+          "start_frame": 1661,
+          "end_frame": 1666,
+          "join_next": true
+        },
+        {
+          "text": "Kiện",
+          "start_frame": 1671,
+          "end_frame": 1678
+        },
+        {
+          "text": "thành",
+          "start_frame": 1685,
+          "end_frame": 1690
+        },
+        {
+          "text": "Mai",
+          "start_frame": 1693,
+          "end_frame": 1698,
+          "join_next": true
+        },
+        {
+          "text": "Kiện.",
+          "start_frame": 1703,
+          "end_frame": 1710
+        }
+      ]
+    },
+    {
+      "block_id": "B13",
+      "start_frame": 1728,
+      "end_frame": 1907,
+      "start_sec": 57.6,
+      "end_sec": 63.567,
+      "syllables": 21,
+      "words": [
+        {
+          "text": "Ông",
+          "start_frame": 1728,
+          "end_frame": 1733,
+          "join_next": true
+        },
+        {
+          "text": "hoàng",
+          "start_frame": 1735,
+          "end_frame": 1740
+        },
+        {
+          "text": "theo",
+          "start_frame": 1743,
+          "end_frame": 1748,
+          "join_next": true
+        },
+        {
+          "text": "giặc",
+          "start_frame": 1749,
+          "end_frame": 1755
+        },
+        {
+          "text": "mất",
+          "start_frame": 1758,
+          "end_frame": 1763
+        },
+        {
+          "text": "cả",
+          "start_frame": 1765,
+          "end_frame": 1768
+        },
+        {
+          "text": "họ",
+          "start_frame": 1770,
+          "end_frame": 1775,
+          "join_next": true
+        },
+        {
+          "text": "vua,",
+          "start_frame": 1777,
+          "end_frame": 1797
+        },
+        {
+          "text": "còn",
+          "start_frame": 1799,
+          "end_frame": 1802
+        },
+        {
+          "text": "người",
+          "start_frame": 1803,
+          "end_frame": 1807,
+          "join_next": true
+        },
+        {
+          "text": "hầu",
+          "start_frame": 1808,
+          "end_frame": 1815
+        },
+        {
+          "text": "bắn",
+          "start_frame": 1816,
+          "end_frame": 1822,
+          "join_next": true
+        },
+        {
+          "text": "chết",
+          "start_frame": 1823,
+          "end_frame": 1829
+        },
+        {
+          "text": "hắn",
+          "start_frame": 1831,
+          "end_frame": 1837
+        },
+        {
+          "text": "được",
+          "start_frame": 1844,
+          "end_frame": 1849
+        },
+        {
+          "text": "sử",
+          "start_frame": 1852,
+          "end_frame": 1857
+        },
+        {
+          "text": "ghi",
+          "start_frame": 1860,
+          "end_frame": 1864,
+          "join_next": true
+        },
+        {
+          "text": "tên:",
+          "start_frame": 1865,
+          "end_frame": 1878
+        },
+        {
+          "text": "Nguyễn",
+          "start_frame": 1884,
+          "end_frame": 1889,
+          "join_next": true
+        },
+        {
+          "text": "Địa",
+          "start_frame": 1891,
+          "end_frame": 1894,
+          "join_next": true
+        },
+        {
+          "text": "Lô.",
+          "start_frame": 1896,
+          "end_frame": 1907
+        }
+      ]
+    }
+  ]
+}

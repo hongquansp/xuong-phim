@@ -6,7 +6,7 @@ import {pArr, pBool, pStr} from '../lib/props';
 import {safePadding, theme, unit} from '../lib/theme';
 import type {TemplateProps} from '../lib/types';
 
-/** list_reveal — props: title?, items[] (3–5), numbered, reveal_frames?[] (khung tính từ đầu cảnh) */
+/** list_reveal — props: title?, items[] (3–5), numbered, reveal_frames?[] (khung tính từ đầu cảnh), max_width? (mặc định "85%") */
 export const ListReveal: React.FC<TemplateProps> = ({scene, sb}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -22,7 +22,7 @@ export const ListReveal: React.FC<TemplateProps> = ({scene, sb}) => {
     <AbsoluteFill>
       {isAvailable(sb, scene.asset.file) ? <Media scene={scene} sb={sb} dim={0.7} /> : <Backdrop />}
       <AbsoluteFill style={{padding: safePadding(sb), justifyContent: 'center', alignItems: 'center'}}>
-        <div style={{display: 'flex', flexDirection: 'column', gap: 26 * u, minWidth: '55%', maxWidth: '85%'}}>
+        <div style={{display: 'flex', flexDirection: 'column', gap: 26 * u, minWidth: '55%', maxWidth: pStr(p, 'max_width') ?? '85%'}}>
           {title && <div style={{fontFamily: theme.font, fontWeight: 800, fontSize: 60 * u, color: theme.accent, opacity: popIn(f, fps)}}>{title}</div>}
           {items.map((it, i) => {
             const s = popIn(f, fps, at(i));

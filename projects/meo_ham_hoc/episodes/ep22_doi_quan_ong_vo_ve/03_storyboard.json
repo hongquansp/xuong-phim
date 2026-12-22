@@ -1,0 +1,3967 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep22_doi_quan_ong_vo_ve",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1873,
+    "total_frames": 1948,
+    "total_duration_sec": 64.933,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-11",
+    "notes": "Claude dựng 2026-12-11 (skill 04): 41 cảnh (40 anim_scene + thẻ \"nhớ nhanh\"), 1948 khung = 64,93 s (giọng 62,43 s + thẻ 2,5 s), timing measured: audio_sync trên giọng ElevenLabs Tony Hoang eleven_v4, 11 khối, mỗi khối chọn bản đọc tốt nhất trong nhiều lượt (đo bằng Whisper và cao độ âm \"ong\"), --tempo 1.03, lặng thêm sau B08 và B06. Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): cụm gây tò mò \"Ong vò vẽ rượt cả trung đội lính.\" từ khung 0, hết khung 61 = 2,03 s. Hình 0–3 s: S001 quận trưởng chạy vào máy, mây ong ngay sau lưng → S002 lộ cả trung đội → S003 lia theo con ong tới hàng ong ngồi học; chỉ phụ đề. Khoảnh khắc mạnh nhất: S030, không lời gần 1,5 s. Hình cần vẽ sau G3: 18 nền 3D + 15 tờ tách lớp (03_cast_prompts.md), bằng Codex, không dùng Gemini. Khác gợi ý hình của kịch bản: (1) lính và quận trưởng mặc kaki vàng đất thay xám thép (kinh thánh nhân vật: xám thép chỉ dành cho quân xâm lược); (2) S006 con ong trừng mắt về phía mùi thay vì bịt mũi, để mùi nước hoa luôn có một nghĩa là \"có giặc\"; (3) S016 người em trai vẽ lúc đã già, đang kể lại (báo phỏng vấn năm 2013). ChatGPT xem thử phân cảnh trước G3, đã sửa S006, S008, S016, S026, S028, S030, S031, S039, S041. Cảnh báo validate giữ lại có lý do: 3 cảnh dưới 1 s là cắt nhanh theo câu ngắn; anim_scene lặp là phong cách kênh; kết bằng thẻ rồi cắt, không outro_cta (rules.md mục 5). Code đàn ong, sợi dây, làn hương, dòng nguồn nhỏ thêm ở bước dựng; vị trí lớp là dự kiến, đo lại trên ảnh thật. Nhạc và tiếng động làm sau G3. Chưa có tai người nghe kiểm giọng. · Chủ kênh gõ /approve ep22_doi_quan_ong_vo_ve G3 (2026-12-11), sau câu hỏi của Claude: duyệt storyboard gồm cả ba thay đổi hình, để vẽ khoảng 33 ảnh bằng ChatGPT rồi dựng bản nháp."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Ong đuổi lính",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 32,
+      "start_sec": 0,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.45
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/qt_chay.png",
+            "at": [
+              0.46,
+              0.84
+            ],
+            "h": 0.6,
+            "bob": "run",
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                34,
+                1.16
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/mu_qt.png",
+            "at": [
+              0.6,
+              0.3
+            ],
+            "h": 0.11,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.58,
+                0.27
+              ],
+              [
+                34,
+                0.86,
+                0.1
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -10
+              ],
+              [
+                34,
+                160
+              ]
+            ]
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 60,
+            "size": 0.052,
+            "path": [
+              [
+                0,
+                0.5,
+                0.17
+              ],
+              [
+                34,
+                0.5,
+                0.25
+              ]
+            ],
+            "spread": [
+              0.46,
+              0.15
+            ]
+          },
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 7,
+            "size": 0.125,
+            "path": [
+              [
+                0,
+                0.5,
+                0.2
+              ],
+              [
+                34,
+                0.5,
+                0.27
+              ]
+            ],
+            "spread": [
+              0.4,
+              0.1
+            ],
+            "z": 1
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 30,
+            "at": [
+              0.46,
+              0.86
+            ]
+          }
+        ]
+      },
+      "voice_text": "Ong vò vẽ rượt",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW wide-angle camera close to the ground in the middle of a straight red-brown earth village road in the Mekong Delta of southern Vietnam, early 1960s: the road starts at a far vanishing point at about 38% of the frame height and comes straight toward the viewer, very wide in the foreground; tall leaning coconut palms line both sides, a narrow irrigation ditch with green water on the left, dry coconut husks at the road edge. The whole road and the center of the frame are empty, ready for running characters to be added later. Bright hot midday sun, light dust in the air, strong diagonal perspective, energetic adventurous mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_duong_dua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "swarm_chase",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Khung 0, G-THAP: quận trưởng chạy thẳng vào máy, mũ văng khỏi đầu, ngay sau lưng là đám mây ong vò vẽ. Tắt tiếng vẫn hiểu. Nhân vật chung, không giống ai [F3]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Ong đuổi lính",
+      "script_ref": "B01",
+      "start_frame": 32,
+      "duration_frames": 38,
+      "start_sec": 1.067,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/linh_chay_b.png",
+            "at": [
+              0.8,
+              0.66
+            ],
+            "h": 0.27,
+            "bob": "run"
+          },
+          {
+            "file": "assets/cast/linh_chay_a.png",
+            "at": [
+              0.2,
+              0.68
+            ],
+            "h": 0.29,
+            "bob": "run"
+          },
+          {
+            "file": "assets/cast/linh_chay_b.png",
+            "at": [
+              0.62,
+              0.72
+            ],
+            "h": 0.33,
+            "bob": "run",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/qt_chay.png",
+            "at": [
+              0.4,
+              0.82
+            ],
+            "h": 0.46,
+            "bob": "run",
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                38,
+                1.08
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/linh_chay_a.png",
+            "at": [
+              0.82,
+              0.74
+            ],
+            "h": 0.36,
+            "bob": "run",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.8,
+                0.72
+              ],
+              [
+                38,
+                0.84,
+                0.97
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                38,
+                1.5
+              ]
+            ]
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 95,
+            "size": 0.042,
+            "path": [
+              [
+                0,
+                0.5,
+                0.16
+              ],
+              [
+                38,
+                0.5,
+                0.24
+              ]
+            ],
+            "spread": [
+              0.5,
+              0.15
+            ]
+          },
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 6,
+            "size": 0.09,
+            "path": [
+              [
+                0,
+                0.5,
+                0.2
+              ],
+              [
+                38,
+                0.5,
+                0.27
+              ]
+            ],
+            "spread": [
+              0.45,
+              0.08
+            ],
+            "z": 1
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 6,
+            "dur": 30,
+            "at": [
+              0.6,
+              0.9
+            ]
+          }
+        ]
+      },
+      "voice_text": "cả trung đội lính.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW wide-angle camera close to the ground in the middle of a straight red-brown earth village road in the Mekong Delta of southern Vietnam, early 1960s: the road starts at a far vanishing point at about 38% of the frame height and comes straight toward the viewer, very wide in the foreground; tall leaning coconut palms line both sides, a narrow irrigation ditch with green water on the left, dry coconut husks at the road edge. The whole road and the center of the frame are empty, ready for running characters to be added later. Bright hot midday sun, light dust in the air, strong diagonal perspective, energetic adventurous mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_duong_dua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "footsteps_run",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Máy lùi, lộ cả trung đội cắm đầu chạy; một người lính chạy vượt cả quận trưởng. Quân phục kaki vàng đất trơn, không phù hiệu [F3]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Ong đuổi lính",
+      "script_ref": "B01",
+      "start_frame": 70,
+      "duration_frames": 53,
+      "start_sec": 2.333,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.2,
+              0.635
+            ],
+            "h": 0.2,
+            "bob": "none",
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                38,
+                1
+              ],
+              [
+                44,
+                1.12
+              ],
+              [
+                51,
+                1.08
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.41,
+              0.63
+            ],
+            "h": 0.18,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.61,
+              0.63
+            ],
+            "h": 0.18,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.8,
+              0.63
+            ],
+            "h": 0.18,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/ong_bay_a.png",
+            "at": [
+              0.95,
+              0.4
+            ],
+            "h": 0.13,
+            "bob": "float",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                1.15,
+                0.2
+              ],
+              [
+                16,
+                0.96,
+                0.56
+              ],
+              [
+                51,
+                0.97,
+                0.6
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Du kích mở hẳn một lớp dạy ong.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up: ONE thick, smooth, almost perfectly horizontal bare tree branch crosses the whole width of the frame with its top edge at about 62% of the frame height, like a school bench; the top of the branch is empty, ready for small characters to be added later. Behind it, strongly blurred (shallow depth of field), a sunny coconut garden and, in the upper left third, a small dark-green school blackboard hanging on a palm trunk with one very simple white chalk doodle of a conical palm-leaf hat. Fresh warm morning light, playful classroom mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_canh_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "whoosh_fast",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "whip",
+      "notes": "P02 · G-VAT: lia nhanh theo một con ong tới hàng ong đậu thẳng tắp như học trò, con đầu hàng ưỡn ngực; bảng đen nhỏ phía sau có hình phấn chiếc nón lá (không chữ). Nói chung về du kích [F6]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Thầy giáo hình nộm",
+      "script_ref": "B02",
+      "start_frame": 123,
+      "duration_frames": 35,
+      "start_sec": 4.1,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.14,
+              0.537
+            ],
+            "h": 0.1,
+            "bob": "none",
+            "flip": true,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.235,
+              0.537
+            ],
+            "h": 0.1,
+            "bob": "none",
+            "flip": true,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.33,
+              0.537
+            ],
+            "h": 0.1,
+            "bob": "none",
+            "flip": true,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.425,
+              0.537
+            ],
+            "h": 0.1,
+            "bob": "none",
+            "flip": true,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/hinh_nom.png",
+            "at": [
+              0.77,
+              0.72
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "enter": "down",
+            "enter_at": 16
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 24,
+            "dur": 14,
+            "at": [
+              0.74,
+              0.73
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 24,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "Thầy giáo là hình nộm",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on eye-level view of a small clearing of bare light-brown earth in a southern Vietnamese coconut garden used as a funny outdoor classroom: in the LEFT half, one horizontal bamboo rail on two short posts, its top at about 56% of the frame height, empty; in the RIGHT half, an empty flat patch of earth at 70% of the frame height, ready for a standing scarecrow to be added later; a low woven bamboo fence and palm trunks behind, dappled sunlight on the ground. Cheerful morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "thud_soft",
+        "offset_frames": 22,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Nhìn ngang lớp học: hàng ong ngồi trên thanh tre bên trái, \"thầy giáo\" hình nộm rơi đúng chỗ bên phải khớp chữ \"hình nộm\" [F6]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Thầy giáo hình nộm",
+      "script_ref": "B02",
+      "start_frame": 158,
+      "duration_frames": 39,
+      "start_sec": 5.267,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.74,
+          0.5
+        ],
+        "bg_blur": 9,
+        "source_note": "Theo Bảo tàng Quân khu 9",
+        "layers": [
+          {
+            "file": "assets/cast/hinh_nom.png",
+            "at": [
+              0.5,
+              1.09
+            ],
+            "h": 0.88,
+            "bob": "none",
+            "rotate": [
+              [
+                0,
+                -2
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                39,
+                -1
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "mặc đồ rằn ri,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on eye-level view of a small clearing of bare light-brown earth in a southern Vietnamese coconut garden used as a funny outdoor classroom: in the LEFT half, one horizontal bamboo rail on two short posts, its top at about 56% of the frame height, empty; in the RIGHT half, an empty flat patch of earth at 70% of the frame height, ready for a standing scarecrow to be added later; a low woven bamboo fence and palm trunks behind, dappled sunlight on the ground. Cheerful morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P03 xóa phông · G-CAN góc thấp: lướt từ áo rằn ri rộng thùng thình lên mặt bao bố của hình nộm. Dòng nguồn nhỏ giữ suốt 2 cảnh [F6]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Thầy giáo hình nộm",
+      "script_ref": "B02",
+      "start_frame": 197,
+      "duration_frames": 42,
+      "start_sec": 6.567,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.4,
+          0.6
+        ],
+        "bg_blur": 5,
+        "source_note": "Theo Bảo tàng Quân khu 9",
+        "scent": {
+          "from": 0,
+          "dur": 40,
+          "path": [
+            [
+              0,
+              -0.15,
+              0.5
+            ],
+            [
+              20,
+              0.45,
+              0.5
+            ],
+            [
+              40,
+              1.15,
+              0.46
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.5,
+              0.72
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 15,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_gian.png",
+            "at": [
+              0.5,
+              0.72
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 15,
+            "shadow": false,
+            "scale": [
+              [
+                15,
+                1
+              ],
+              [
+                18,
+                1.1
+              ],
+              [
+                22,
+                1.05
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_gian.png",
+            "at": [
+              0.9,
+              0.7
+            ],
+            "h": 0.28,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 21,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_gian.png",
+            "at": [
+              0.12,
+              0.7
+            ],
+            "h": 0.28,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 24,
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "thơm phức mùi nước hoa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Macro close-up: ONE thick, smooth, almost perfectly horizontal bare tree branch crosses the whole width of the frame with its top edge at about 62% of the frame height, like a school bench; the top of the branch is empty, ready for small characters to be added later. Behind it, strongly blurred (shallow depth of field), a sunny coconut garden and, in the upper left third, a small dark-green school blackboard hanging on a palm trunk with one very simple white chalk doodle of a conical palm-leaf hat. Fresh warm morning light, playful classroom mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_canh_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "alert_sting",
+        "offset_frames": 15,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P02 · G-CAN: làn hương hồng bay ngang; con ong đầu hàng khựng lại, râu dựng đứng, trừng mắt về phía mùi, rồi cả hàng trừng theo. Làn hương hồng = dấu hiệu giặc, dùng lại ở bài hai và câu dặn. Nước hoa theo lời thuyết minh Bảo tàng Quân khu 9, có ghi nguồn trên hình [F7]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Người mở lớp",
+      "script_ref": "B03",
+      "start_frame": 239,
+      "duration_frames": 56,
+      "start_sec": 7.967,
+      "duration_sec": 1.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.8,
+              0.46
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                -2
+              ],
+              [
+                29,
+                2
+              ],
+              [
+                58,
+                -2
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tu_di.png",
+            "at": [
+              0.4,
+              0.86
+            ],
+            "h": 0.52,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.2,
+                0.86
+              ],
+              [
+                58,
+                0.45,
+                0.86
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Người mở lớp là anh Nguyễn Văn Tư,",
+      "on_screen_text": "MỎ CÀY, BẾN TRE",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level three-quarter view along a narrow earth path in a southern Vietnamese village of the early 1960s: a lush green hedge with a few red hibiscus flowers runs diagonally on the right, coconut palms and a thatched nipa-palm roof further back; from the upper right corner one strong tree branch reaches into the frame at about 18% of the height, its tip empty, ready for a hanging object to be added later; the path in the lower left and center is empty, ready for a walking character. Soft golden early-morning light, calm confident mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_loi_di_hang_rao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P04 · Ngang tầm mắt, máy đi cùng: anh Tư đội nón lá, khăn rằn, đi dọc hàng rào, điềm tĩnh ngước nhìn tổ ong. Người thật → khuôn chibi chung, không giống chân dung [F1]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Người mở lớp",
+      "script_ref": "B03",
+      "start_frame": 295,
+      "duration_frames": 35,
+      "start_sec": 9.833,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tu_lung.png",
+            "at": [
+              0.28,
+              1.02
+            ],
+            "h": 0.5,
+            "bob": "idle",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "du kích Bến Tre,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide view from a slightly high green river bank over the coconut country of Ben Tre in the Mekong Delta: in the near foreground a small empty grassy bank fills the lower left corner, ready for a character seen from behind to be added later; beyond it a broad calm silt-brown river and several narrow winding canals divide flat green islands completely covered with coconut palms, tiny thatched roofs, a few tiny empty wooden sampans, thin morning mist; the horizon at about 25% of the frame height. Fresh clear morning light, huge scale, beautiful and peaceful. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_toan_canh_xu_dua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P05 · G-VAI sau lưng anh Tư: trước mặt anh là xứ dừa Bến Tre, sông rạch đan nhau. Người và nơi chốn trong cùng một hình [F1]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Người mở lớp",
+      "script_ref": "B03",
+      "start_frame": 330,
+      "duration_frames": 37,
+      "start_sec": 11,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.5,
+          0.3
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.72,
+              0.53
+            ],
+            "h": 0.34,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                1
+              ],
+              [
+                31,
+                -1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tu_nhin_len.png",
+            "at": [
+              0.3,
+              1
+            ],
+            "h": 0.68,
+            "bob": "idle",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_gac.png",
+            "at": [
+              0.8,
+              0.46
+            ],
+            "h": 0.1,
+            "bob": "float",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "đầu những năm sáu mươi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view looking steeply UP into a big old fruit tree: one thick horizontal branch crosses the upper part of the frame from left to right at about 20% of the frame height, leaves around its ends, the middle of the branch is bare and empty, ready for a hanging nest to be added later; under it a large empty area of bright soft blue sky with a few small clouds and blurred leaf tips at the frame edges. Bright daylight, slight tension. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_canh_cay_nhin_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P06 · G-NGUOC: mặt anh Tư ngước lên, tổ ong to treo trên đầu, một con ong canh cửa tổ nhìn xuống [F1]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Bị đốt",
+      "script_ref": "B04",
+      "start_frame": 367,
+      "duration_frames": 48,
+      "start_sec": 12.233,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.5,
+              0.64
+            ],
+            "h": 0.44,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                -1
+              ],
+              [
+                12,
+                7
+              ],
+              [
+                17,
+                -8
+              ],
+              [
+                22,
+                9
+              ],
+              [
+                27,
+                -9
+              ],
+              [
+                32,
+                8
+              ],
+              [
+                37,
+                -8
+              ],
+              [
+                44,
+                9
+              ]
+            ]
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 46,
+            "size": 0.075,
+            "path": [
+              [
+                14,
+                0.5,
+                0.5
+              ],
+              [
+                44,
+                0.45,
+                0.95
+              ]
+            ],
+            "spread": [
+              0.35,
+              0.2
+            ],
+            "from": 14,
+            "grow": 1.8
+          }
+        ],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 44,
+            "dur": 8,
+            "color": "#FFE28A"
+          },
+          {
+            "kind": "shake",
+            "from": 28,
+            "dur": 16
+          }
+        ]
+      },
+      "voice_text": "Lần đầu dùng ong, chính anh",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view looking steeply UP into a big old fruit tree: one thick horizontal branch crosses the upper part of the frame from left to right at about 20% of the frame height, leaves around its ends, the middle of the branch is bare and empty, ready for a hanging nest to be added later; under it a large empty area of bright soft blue sky with a few small clouds and blurred leaf tips at the frame edges. Bright daylight, slight tension. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_canh_cay_nhin_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "nest_rustle",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P06 · Tổ ong rung bần bật, ong túa thẳng xuống máy quay rồi màn hình chớp vàng. Không thấy cảnh đốt [F2]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Bị đốt",
+      "script_ref": "B04",
+      "start_frame": 415,
+      "duration_frames": 41,
+      "start_sec": 13.833,
+      "duration_sec": 1.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/tu_chuom_ma.png",
+            "at": [
+              0.46,
+              0.74
+            ],
+            "h": 0.46,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/ong_bay_a.png",
+            "at": [
+              0.78,
+              0.4
+            ],
+            "h": 0.07,
+            "bob": "float",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.95,
+                0.3
+              ],
+              [
+                40,
+                0.74,
+                0.42
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "bị đốt sưng cả mặt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low eye-level view of the front step of a simple southern Vietnamese house of the early 1960s with a thatched nipa-palm roof and woven palm-leaf walls: a wide low earthen step runs across the frame at about 66% of the height, empty, ready for a sitting character to be added later; a few potted green plants at the right edge, a warm dark doorway behind. Late-afternoon warm light, quiet and homely. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_them_nha_la.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P07 · Bậc thềm nhà lá: anh Tư ngồi chườm khăn lên má, mặt bình thản, mắt dõi theo con ong mà suy nghĩ. Má chỉ phồng nhẹ dưới khăn, không vẽ méo mó [F2]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Bị đốt",
+      "script_ref": "B04",
+      "start_frame": 456,
+      "duration_frames": 48,
+      "start_sec": 15.2,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.5,
+          0.45
+        ],
+        "bg_blur": 8,
+        "layers": [
+          {
+            "file": "assets/cast/non_la.png",
+            "at": [
+              0.19,
+              0.42
+            ],
+            "h": 0.15,
+            "bob": "float",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 2
+          },
+          {
+            "file": "assets/cast/mu_qt.png",
+            "at": [
+              0.8,
+              0.4
+            ],
+            "h": 0.095,
+            "bob": "float",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 20
+          },
+          {
+            "file": "assets/cast/ong_ngo.png",
+            "at": [
+              0.5,
+              0.73
+            ],
+            "h": 0.44,
+            "bob": "none",
+            "shadow": false,
+            "turn_at": [
+              12,
+              24,
+              36
+            ]
+          }
+        ]
+      },
+      "voice_text": "Ong đâu biết ai là giặc!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on eye-level view of a small clearing of bare light-brown earth in a southern Vietnamese coconut garden used as a funny outdoor classroom: in the LEFT half, one horizontal bamboo rail on two short posts, its top at about 56% of the frame height, empty; in the RIGHT half, an empty flat patch of earth at 70% of the frame height, ready for a standing scarecrow to be added later; a low woven bamboo fence and palm trunks behind, dappled sunlight on the ground. Cheerful morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P03 xóa phông · G-CAN: con ong ngó bên này chiếc nón lá, bên kia chiếc mũ lính, nhún vai không hiểu. Cái hài để ở con ong, không ở anh Tư [F2]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Bài một",
+      "script_ref": "B05",
+      "start_frame": 504,
+      "duration_frames": 73,
+      "start_sec": 16.8,
+      "duration_sec": 2.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_style": "sticker",
+        "sticker_tone": "green",
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.5,
+              0.58
+            ],
+            "h": 0.25,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                -1
+              ],
+              [
+                37,
+                1
+              ],
+              [
+                75,
+                -1
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.2,
+              0.355
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "flip": true,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.31,
+              0.355
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "flip": true,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.69,
+              0.355
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.8,
+              0.355
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/tu_di.png",
+            "at": [
+              0.5,
+              0.9
+            ],
+            "h": 0.36,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                -0.15,
+                0.9
+              ],
+              [
+                60,
+                0.26,
+                0.9
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Bài một: làm quen người nhà.",
+      "on_screen_text": "BÀI 1: NGƯỜI NHÀ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide straight-on view of a homely yard in a southern Vietnamese coconut garden: a long horizontal bamboo drying pole is tied between two palm trunks at about 30% of the frame height, completely empty, with plenty of empty space below it, ready for clothes and a hanging nest to be added later; a leafy branch above the middle of the pole; swept light-brown earth yard in the lower third, empty; a thatched roof and banana plants behind. Warm gentle morning light, friendly mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_san_phoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pop_sticker",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P08 · Toàn cảnh sân vườn thành lớp học: tổ ong treo giữa dây phơi, ong ngồi hai bên, anh Tư bước vào [F5]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Bài một",
+      "script_ref": "B05",
+      "start_frame": 577,
+      "duration_frames": 38,
+      "start_sec": 19.233,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.3,
+          0.35
+        ],
+        "bg_blur": 3,
+        "layers": [
+          {
+            "file": "assets/cast/tu_treo_ao.png",
+            "at": [
+              0.27,
+              0.98
+            ],
+            "h": 0.6,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/ao_ba_ba.png",
+            "at": [
+              0.7,
+              0.54
+            ],
+            "h": 0.19,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "enter": "pop",
+            "enter_at": 8,
+            "rotate": [
+              [
+                8,
+                -8
+              ],
+              [
+                18,
+                6
+              ],
+              [
+                38,
+                -3
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Anh treo áo của mình,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide straight-on view of a homely yard in a southern Vietnamese coconut garden: a long horizontal bamboo drying pole is tied between two palm trunks at about 30% of the frame height, completely empty, with plenty of empty space below it, ready for clothes and a hanging nest to be added later; a leafy branch above the middle of the pole; swept light-brown earth yard in the lower third, empty; a thatched roof and banana plants behind. Warm gentle morning light, friendly mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_san_phoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P08 cận trái: anh Tư với tay treo chính chiếc áo bà ba của mình lên sào [F5]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Bài một",
+      "script_ref": "B05",
+      "start_frame": 615,
+      "duration_frames": 64,
+      "start_sec": 20.5,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "rope": {
+          "from": [
+            0.5,
+            0.24
+          ],
+          "to": [
+            0.5,
+            0.57
+          ],
+          "pull": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/ao_ba_ba.png",
+            "at": [
+              0.2,
+              0.4
+            ],
+            "h": 0.17,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "z": 0,
+            "rotate": [
+              [
+                0,
+                -4
+              ],
+              [
+                30,
+                4
+              ],
+              [
+                64,
+                -4
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/khan_ran.png",
+            "at": [
+              0.85,
+              0.43
+            ],
+            "h": 0.2,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "enter": "pop",
+            "enter_at": 2,
+            "rotate": [
+              [
+                2,
+                6
+              ],
+              [
+                34,
+                -5
+              ],
+              [
+                64,
+                4
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.52,
+              0.47
+            ],
+            "h": 0.27,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "z": 6
+          },
+          {
+            "file": "assets/cast/non_la.png",
+            "at": [
+              0.5,
+              0.73
+            ],
+            "h": 0.18,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "enter": "pop",
+            "enter_at": 22,
+            "rotate": [
+              [
+                22,
+                -6
+              ],
+              [
+                44,
+                6
+              ],
+              [
+                64,
+                -4
+              ]
+            ]
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 8,
+            "size": 0.035,
+            "path": [
+              [
+                0,
+                0.5,
+                0.42
+              ],
+              [
+                64,
+                0.5,
+                0.46
+              ]
+            ],
+            "spread": [
+              0.36,
+              0.14
+            ],
+            "calm": true
+          }
+        ]
+      },
+      "voice_text": "khăn rằn, nón lá quanh tổ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view looking steeply UP into a big old fruit tree: one thick horizontal branch crosses the upper part of the frame from left to right at about 20% of the frame height, leaves around its ends, the middle of the branch is bare and empty, ready for a hanging nest to be added later; under it a large empty area of bright soft blue sky with a few small clouds and blurred leaf tips at the frame edges. Bright daylight, slight tension. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_canh_cay_nhin_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P06 · G-NGUOC: khăn rằn, nón lá lần lượt hiện ra quanh tổ đúng nhịp đọc; vài con ong bay chậm, tò mò [F5]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Bài một",
+      "script_ref": "B05",
+      "start_frame": 679,
+      "duration_frames": 35,
+      "start_sec": 22.633,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.3,
+          0.5
+        ],
+        "bg_blur": 6,
+        "layers": [
+          {
+            "file": "assets/cast/em_trai_ke.png",
+            "at": [
+              0.5,
+              1
+            ],
+            "h": 0.66,
+            "bob": "idle",
+            "talk_blocks": [
+              "B05"
+            ]
+          }
+        ]
+      },
+      "voice_text": "Em trai anh kể:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low eye-level view of the front step of a simple southern Vietnamese house of the early 1960s with a thatched nipa-palm roof and woven palm-leaf walls: a wide low earthen step runs across the frame at about 66% of the height, empty, ready for a sitting character to be added later; a few potted green plants at the right edge, a warm dark doorway behind. Late-afternoon warm light, quiet and homely. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_them_nha_la.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P07 xóa phông · G-CAN: người em trai, nay đã già, ngồi kể lại với người xem, tay chỉ lên phía tổ ong (báo phỏng vấn ông năm 2013). Nhân vật theo khuôn chung, không giống ảnh [F5]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Bài một",
+      "script_ref": "B05",
+      "start_frame": 714,
+      "duration_frames": 29,
+      "start_sec": 23.8,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 2.1,
+        "bg_focus": [
+          0.5,
+          0.3
+        ],
+        "bg_blur": 8,
+        "layers": [
+          {
+            "file": "assets/cast/ao_ba_ba.png",
+            "at": [
+              0.98,
+              0.76
+            ],
+            "h": 0.52,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                -2
+              ],
+              [
+                29,
+                2
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_ngui.png",
+            "at": [
+              0.2,
+              0.6
+            ],
+            "h": 0.3,
+            "bob": "float",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                -0.1,
+                0.55
+              ],
+              [
+                14,
+                0.17,
+                0.6
+              ],
+              [
+                29,
+                0.2,
+                0.6
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "ong quen mùi,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide straight-on view of a homely yard in a southern Vietnamese coconut garden: a long horizontal bamboo drying pole is tied between two palm trunks at about 30% of the frame height, completely empty, with plenty of empty space below it, ready for clothes and a hanging nest to be added later; a leafy branch above the middle of the pole; swept light-brown earth yard in the lower third, empty; a thatched roof and banana plants behind. Warm gentle morning light, friendly mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_san_phoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "sniff",
+        "offset_frames": 6,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P08 xóa phông · G-VAT: con ong nhắm mắt ngửi ống tay áo [F5]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Bài một",
+      "script_ref": "B05",
+      "start_frame": 743,
+      "duration_frames": 33,
+      "start_sec": 24.767,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.6,
+          0.4
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.74,
+              0.42
+            ],
+            "h": 0.26,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ]
+          },
+          {
+            "file": "assets/cast/tu_di.png",
+            "at": [
+              0.46,
+              0.9
+            ],
+            "h": 0.56,
+            "bob": "walk",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.36,
+                0.9
+              ],
+              [
+                31,
+                0.5,
+                0.9
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_ngui.png",
+            "at": [
+              0.46,
+              0.36
+            ],
+            "h": 0.075,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.7,
+                0.3
+              ],
+              [
+                18,
+                0.44,
+                0.385
+              ],
+              [
+                31,
+                0.5,
+                0.385
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "không đốt anh nữa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level three-quarter view along a narrow earth path in a southern Vietnamese village of the early 1960s: a lush green hedge with a few red hibiscus flowers runs diagonally on the right, coconut palms and a thatched nipa-palm roof further back; from the upper right corner one strong tree branch reaches into the frame at about 18% of the height, its tip empty, ready for a hanging object to be added later; the path in the lower left and center is empty, ready for a walking character. Soft golden early-morning light, calm confident mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_loi_di_hang_rao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P04 · Anh Tư đi ngang dưới tổ, con ong đậu nhẹ lên vành nón rồi đi theo. Nhịp êm, không khoe [F5]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 776,
+      "duration_frames": 68,
+      "start_sec": 25.867,
+      "duration_sec": 2.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_style": "sticker",
+        "sticker_tone": "orange",
+        "layers": [
+          {
+            "file": "assets/cast/hinh_nom.png",
+            "at": [
+              0.5,
+              0.84
+            ],
+            "h": 0.62,
+            "bob": "none",
+            "enter": "down",
+            "enter_at": 0
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.14,
+              0.8
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "flip": true,
+            "path": [
+              [
+                0,
+                0.14,
+                0.8
+              ],
+              [
+                8,
+                0.14,
+                0.8
+              ],
+              [
+                11,
+                0.12,
+                0.76
+              ],
+              [
+                15,
+                0.12,
+                0.8
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.86,
+              0.8
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "path": [
+              [
+                0,
+                0.86,
+                0.8
+              ],
+              [
+                8,
+                0.86,
+                0.8
+              ],
+              [
+                11,
+                0.88,
+                0.76
+              ],
+              [
+                15,
+                0.88,
+                0.8
+              ]
+            ]
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 8,
+            "dur": 18,
+            "at": [
+              0.5,
+              0.84
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 8,
+            "dur": 8
+          }
+        ]
+      },
+      "voice_text": "Bài hai: nhận ra giặc.",
+      "on_screen_text": "BÀI 2: GIẶC",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle on the dusty earth of an open clearing at the edge of a coconut garden: bare light-brown ground in the lower third, the center completely empty, ready for a scarecrow figure to be added later; far palm trees and a bright hazy yellow-orange sky behind, long dramatic shadows of palms, dry straw scattered on the ground. Dramatic low golden light like a duel in a western film, playful tension. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_bai_dat_trong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "thud_heavy",
+        "offset_frames": 7,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P10 · G-THAP như phim cao bồi: hình nộm đóng xuống sừng sững, hai con ong giật nảy [F6]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 844,
+      "duration_frames": 38,
+      "start_sec": 28.133,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/linh_vuot_ao.png",
+            "at": [
+              0.42,
+              0.96
+            ],
+            "h": 0.74,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "Lính hay mặc rằn ri,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Medium close view inside the plain yard of a small rural military camp in southern Vietnam, early 1960s: a wooden plank wall painted pale grey-green fills the background, one small round shaving mirror hangs on a wooden post at the right at about 35% of the frame height, a row of sandbags at the bottom right, one metal wash basin on a stool; the left and center are empty, ready for a standing character. Clear hard noon light. No flags, no signs, no weapons. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_san_trai_linh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P09 · G-CAN: một người lính vuốt cổ áo rằn ri trước gương, rất ưng ý. Áo rằn ri trơn, không phù hiệu [F6]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 882,
+      "duration_frames": 26,
+      "start_sec": 29.4,
+      "duration_sec": 0.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.6,
+          0.35
+        ],
+        "bg_blur": 6,
+        "scent": {
+          "from": 2,
+          "dur": 24,
+          "path": [
+            [
+              2,
+              0.2,
+              0.5
+            ],
+            [
+              12,
+              0.5,
+              0.62
+            ],
+            [
+              24,
+              1.05,
+              0.54
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/linh_xit.png",
+            "at": [
+              0.56,
+              1.04
+            ],
+            "h": 0.86,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "xức nước hoa,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Medium close view inside the plain yard of a small rural military camp in southern Vietnam, early 1960s: a wooden plank wall painted pale grey-green fills the background, one small round shaving mirror hangs on a wooden post at the right at about 35% of the frame height, a row of sandbags at the bottom right, one metal wash basin on a stool; the left and center are empty, ready for a standing character. Clear hard noon light. No flags, no signs, no weapons. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_san_trai_linh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "spray",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P09 xóa phông · Cận: xịt nước hoa, làn hương hồng bay ra [F7]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 908,
+      "duration_frames": 48,
+      "start_sec": 30.267,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.6,
+          0.5
+        ],
+        "source_note": "Theo Bảo tàng Quân khu 9",
+        "layers": [
+          {
+            "file": "assets/cast/linh_xit.png",
+            "at": [
+              0.25,
+              0.84
+            ],
+            "h": 0.48,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/hinh_nom_dang.png",
+            "at": [
+              0.725,
+              0.84
+            ],
+            "h": 0.46,
+            "bob": "none",
+            "enter": "right",
+            "enter_at": 2
+          }
+        ]
+      },
+      "voice_text": "hình nộm cũng y vậy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Straight-on eye-level view of a small clearing of bare light-brown earth in a southern Vietnamese coconut garden used as a funny outdoor classroom: in the LEFT half, one horizontal bamboo rail on two short posts, its top at about 56% of the frame height, empty; in the RIGHT half, an empty flat patch of earth at 70% of the frame height, ready for a standing scarecrow to be added later; a low woven bamboo fence and palm trunks behind, dappled sunlight on the ground. Cheerful morning light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_vuon_lop_hoc.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P03 · Hai bên cạnh nhau: người lính và hình nộm bắt chước y hệt tư thế. So sánh bằng hình, không cần chữ [F6][F7]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 956,
+      "duration_frames": 28,
+      "start_sec": 31.867,
+      "duration_sec": 0.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.3,
+          0.55
+        ],
+        "bg_blur": 5,
+        "rope": {
+          "w": 2.6,
+          "from": [
+            [
+              0,
+              0.84,
+              0.36
+            ],
+            [
+              10,
+              0.84,
+              0.36
+            ],
+            [
+              16,
+              0.76,
+              0.42
+            ],
+            [
+              28,
+              0.78,
+              0.41
+            ]
+          ],
+          "to": [
+            1.2,
+            0.02
+          ],
+          "pull": [
+            [
+              0,
+              0
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              28,
+              0.8
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/tay_giat_day.png",
+            "at": [
+              0.36,
+              0.74
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.42,
+                0.7
+              ],
+              [
+                10,
+                0.42,
+                0.7
+              ],
+              [
+                16,
+                0.34,
+                0.76
+              ],
+              [
+                28,
+                0.36,
+                0.75
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Anh giật dây,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from a hiding place behind dense foliage: big dark-green nipa-palm leaves and bushes frame the left side and the whole bottom edge of the picture in the near foreground; through the opening, at the upper right, a strong tree branch at about 22% of the frame height in bright sunlight, its tip empty, ready for a hanging nest; the left center is an empty shaded patch of earth, ready for a crouching character to be added later. Cool green shade in front, bright light behind, hushed ambush mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_sau_bui_la.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "rope_pull",
+        "offset_frames": 10,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P11 · G-VAT: bàn tay kéo sợi dây, dây căng lên phía cành cây ngoài khung. Không chỉ cách buộc, không hướng dẫn [F6]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 984,
+      "duration_frames": 35,
+      "start_sec": 32.8,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "rope": {
+          "from": [
+            0.27,
+            0.24
+          ],
+          "to": [
+            -0.05,
+            0.72
+          ],
+          "pull": [
+            [
+              0,
+              1
+            ],
+            [
+              10,
+              0.4
+            ],
+            [
+              20,
+              1
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.5,
+              0.6
+            ],
+            "h": 0.4,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                8,
+                -10
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                16,
+                -9
+              ],
+              [
+                20,
+                6
+              ],
+              [
+                26,
+                0
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_gac.png",
+            "at": [
+              0.63,
+              0.42
+            ],
+            "h": 0.11,
+            "bob": "none",
+            "shadow": false,
+            "enter": "pop",
+            "enter_at": 20
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 2,
+            "dur": 18
+          }
+        ]
+      },
+      "voice_text": "tổ ong rung lên.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view looking steeply UP into a big old fruit tree: one thick horizontal branch crosses the upper part of the frame from left to right at about 20% of the frame height, leaves around its ends, the middle of the branch is bare and empty, ready for a hanging nest to be added later; under it a large empty area of bright soft blue sky with a few small clouds and blurred leaf tips at the frame edges. Bright daylight, slight tension. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_canh_cay_nhin_len.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "nest_rustle",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P06 · G-NGUOC: cành có tổ bị giật, tổ rung lắc rồi đứng im; một con ong ló ra. Nửa giây lặng trước khi đàn ong bung [F6]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Bài hai",
+      "script_ref": "B06",
+      "start_frame": 1019,
+      "duration_frames": 52,
+      "start_sec": 33.967,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hinh_nom.png",
+            "at": [
+              0.6,
+              0.84
+            ],
+            "h": 0.56,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 20,
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                17,
+                8
+              ],
+              [
+                20,
+                -6
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/hinh_nom_toi.png",
+            "at": [
+              0.6,
+              0.84
+            ],
+            "h": 0.56,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 20,
+            "rotate": [
+              [
+                20,
+                10
+              ],
+              [
+                24,
+                -9
+              ],
+              [
+                28,
+                9
+              ],
+              [
+                32,
+                -8
+              ],
+              [
+                36,
+                7
+              ],
+              [
+                44,
+                -5
+              ],
+              [
+                50,
+                3
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_lao.png",
+            "at": [
+              0.2,
+              0.4
+            ],
+            "h": 0.16,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                -0.2,
+                0.2
+              ],
+              [
+                16,
+                0.48,
+                0.42
+              ],
+              [
+                20,
+                1.2,
+                0.5
+              ]
+            ]
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 70,
+            "size": 0.04,
+            "path": [
+              [
+                0,
+                -0.35,
+                0.2
+              ],
+              [
+                16,
+                0.55,
+                0.45
+              ],
+              [
+                50,
+                0.6,
+                0.42
+              ]
+            ],
+            "spread": [
+              0.26,
+              0.2
+            ],
+            "z": 30,
+            "streak": true
+          }
+        ],
+        "fx": [
+          {
+            "kind": "straw",
+            "from": 17,
+            "dur": 33,
+            "at": [
+              0.6,
+              0.5
+            ]
+          },
+          {
+            "kind": "shake",
+            "from": 16,
+            "dur": 16
+          }
+        ]
+      },
+      "voice_text": "Cả đàn lao vào đốt thầy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle on the dusty earth of an open clearing at the edge of a coconut garden: bare light-brown ground in the lower third, the center completely empty, ready for a scarecrow figure to be added later; far palm trees and a bright hazy yellow-orange sky behind, long dramatic shadows of palms, dry straw scattered on the ground. Dramatic low golden light like a duel in a western film, playful tension. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_bai_dat_trong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "swarm_attack",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P10 · Cả đàn lao vào như mũi tên, hình nộm nghiêng ngả, rơm bay tứ tung. Chỉ là rơm, không có người. Giữ thêm 0,35 s cho người xem kịp cười [F6]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Bài hai",
+      "script_ref": "B07",
+      "start_frame": 1071,
+      "duration_frames": 53,
+      "start_sec": 35.7,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.4
+        ],
+        "bg_blur": 3,
+        "source_note": "Hướng dẫn an toàn ĐH Tulane",
+        "scent": {
+          "from": 14,
+          "dur": 38,
+          "path": [
+            [
+              14,
+              0.72,
+              0.5
+            ],
+            [
+              30,
+              0.84,
+              0.4
+            ],
+            [
+              52,
+              1.05,
+              0.28
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/ban_tre_xit.png",
+            "at": [
+              0.32,
+              1
+            ],
+            "h": 0.72,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/ong_gian.png",
+            "at": [
+              0.8,
+              0.5
+            ],
+            "h": 0.2,
+            "bob": "float",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                1.2,
+                0.1
+              ],
+              [
+                14,
+                0.95,
+                0.28
+              ],
+              [
+                24,
+                0.82,
+                0.4
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Tới giờ, người ta vẫn dặn:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level view of a small present-day home garden in a Vietnamese city: light tiled patio, many colorful flower pots, a trellis with green leaves and one tree branch entering from the upper right at about 25% of the frame height, a clean modern house wall and a glass door behind, softly blurred; the center and lower half are empty, ready for a standing character to be added later. Bright fresh daylight, cheerful modern mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_vuon_pho_hom_nay.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "spray",
+        "offset_frames": 8,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P12 cận, vào thẳng: một bạn trẻ thời nay vừa giơ lọ nước hoa, con ong lao tới trừng mắt. Nguồn: tờ hướng dẫn an toàn côn trùng đốt, ĐH Tulane [F11]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Bài hai",
+      "script_ref": "B07",
+      "start_frame": 1124,
+      "duration_frames": 61,
+      "start_sec": 37.467,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.45,
+        "bg_focus": [
+          0.5,
+          0.4
+        ],
+        "bg_blur": 6,
+        "source_note": "Hướng dẫn an toàn ĐH Tulane",
+        "layers": [
+          {
+            "file": "assets/cast/ban_tre_giau.png",
+            "at": [
+              0.3,
+              1.02
+            ],
+            "h": 0.72,
+            "bob": "idle"
+          },
+          {
+            "file": "assets/cast/ong_lac_dau.png",
+            "at": [
+              0.76,
+              0.52
+            ],
+            "h": 0.24,
+            "bob": "float",
+            "shadow": false,
+            "rotate": [
+              [
+                0,
+                -5
+              ],
+              [
+                10,
+                5
+              ],
+              [
+                20,
+                -5
+              ],
+              [
+                30,
+                5
+              ],
+              [
+                40,
+                -4
+              ],
+              [
+                52,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "gần tổ ong, đừng xịt nước hoa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Eye-level view of a small present-day home garden in a Vietnamese city: light tiled patio, many colorful flower pots, a trellis with green leaves and one tree branch entering from the upper right at about 25% of the frame height, a clean modern house wall and a glass door behind, softly blurred; the center and lower half are empty, ready for a standing character to be added later. Bright fresh daylight, cheerful modern mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_vuon_pho_hom_nay.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 4,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P12 cận: con ong xua tay lắc đầu, bạn trẻ từ từ giấu lọ ra sau lưng, cười ngượng [F11]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Trận đồn An Định",
+      "script_ref": "B08",
+      "start_frame": 1185,
+      "duration_frames": 70,
+      "start_sec": 39.5,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 130,
+            "size": 0.05,
+            "path": [
+              [
+                14,
+                0.3,
+                -0.15
+              ],
+              [
+                36,
+                0.5,
+                0.2
+              ],
+              [
+                70,
+                0.5,
+                0.36
+              ]
+            ],
+            "spread": [
+              0.44,
+              0.14
+            ],
+            "from": 14,
+            "shrink": 0.62,
+            "z": 30
+          }
+        ],
+        "layers": []
+      },
+      "voice_text": "Du kích còn dùng ong đánh cả đồn An Định.",
+      "on_screen_text": "ĐỒN AN ĐỊNH, MỎ CÀY",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High wide view over the tops of coconut palms in the foreground toward a small isolated rural outpost of the early 1960s in the middle distance: a low triangular earthen wall with a ditch and a bamboo-spike fence around it, one small wooden watchtower with a sheet-metal roof, two low roofs inside, empty gate; flat green gardens and canals around; the outpost sits at about 50% of the frame height; a large empty sky in the upper 35% of the frame, ready for a swarm to be added later. Hazy hot afternoon light, slightly ominous but playful. No flags, no people, no guns. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_don_nho.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "swarm_flyover",
+        "offset_frames": 10,
+        "gain_db": -10
+      },
+      "transition_in": "whip",
+      "notes": "P13 · G-CAO qua ngọn dừa: cái đồn nhỏ và tên đồn hiện rõ trước nửa giây, rồi đàn ong mới từ sau máy quay bay vượt lên phủ kín nóc đồn. Nói \"du kích\", không nói anh Tư chỉ huy trận này [F3]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Trận đồn An Định",
+      "script_ref": "B08",
+      "start_frame": 1255,
+      "duration_frames": 64,
+      "start_sec": 41.833,
+      "duration_sec": 2.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/linh_di.png",
+            "at": [
+              0.36,
+              0.6
+            ],
+            "h": 0.19,
+            "bob": "walk"
+          },
+          {
+            "file": "assets/cast/linh_di.png",
+            "at": [
+              0.64,
+              0.6
+            ],
+            "h": 0.19,
+            "bob": "walk",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/linh_di.png",
+            "at": [
+              0.24,
+              0.68
+            ],
+            "h": 0.26,
+            "bob": "walk"
+          },
+          {
+            "file": "assets/cast/linh_di.png",
+            "at": [
+              0.76,
+              0.68
+            ],
+            "h": 0.26,
+            "bob": "walk",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/linh_di.png",
+            "at": [
+              0.13,
+              0.79
+            ],
+            "h": 0.35,
+            "bob": "walk"
+          },
+          {
+            "file": "assets/cast/linh_di.png",
+            "at": [
+              0.87,
+              0.79
+            ],
+            "h": 0.35,
+            "bob": "walk",
+            "flip": true
+          },
+          {
+            "file": "assets/cast/qt_oai.png",
+            "at": [
+              0.5,
+              0.92
+            ],
+            "h": 0.5,
+            "bob": "walk",
+            "scale": [
+              [
+                0,
+                0.92
+              ],
+              [
+                60,
+                1.06
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Quận trưởng dẫn cả trung đội tới ứng cứu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW wide-angle camera close to the ground in the middle of a straight red-brown earth village road in the Mekong Delta of southern Vietnam, early 1960s: the road starts at a far vanishing point at about 38% of the frame height and comes straight toward the viewer, very wide in the foreground; tall leaning coconut palms line both sides, a narrow irrigation ditch with green water on the left, dry coconut husks at the road edge. The whole road and the center of the frame are empty, ready for running characters to be added later. Bright hot midday sun, light dust in the air, strong diagonal perspective, energetic adventurous mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_duong_dua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "march_steps",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Đúng con đường dừa ở khung 0, nhưng lúc này đang oai vệ: quận trưởng ưỡn ngực đi đầu, trung đội rầm rập phía sau. Người xem nhận ra con đường và biết chuyện gì sắp tới [F3]"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Trận đồn An Định",
+      "script_ref": "B08",
+      "start_frame": 1319,
+      "duration_frames": 44,
+      "start_sec": 43.967,
+      "duration_sec": 1.467,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.5,
+          0.35
+        ],
+        "bg_blur": 12,
+        "layers": [
+          {
+            "file": "assets/cast/qt_mat_thuong.png",
+            "at": [
+              0.5,
+              1.04
+            ],
+            "h": 0.86,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 13
+          },
+          {
+            "file": "assets/cast/qt_mat_lac.png",
+            "at": [
+              0.5,
+              1.04
+            ],
+            "h": 0.86,
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 13,
+            "scale": [
+              [
+                13,
+                1
+              ],
+              [
+                43,
+                1.08
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_hoc_tro.png",
+            "at": [
+              0.51,
+              0.722
+            ],
+            "h": 0.15,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.505,
+                0.722
+              ],
+              [
+                13,
+                0.505,
+                0.722
+              ],
+              [
+                43,
+                0.505,
+                0.697
+              ]
+            ],
+            "scale": [
+              [
+                13,
+                1
+              ],
+              [
+                43,
+                1.08
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW wide-angle camera close to the ground in the middle of a straight red-brown earth village road in the Mekong Delta of southern Vietnam, early 1960s: the road starts at a far vanishing point at about 38% of the frame height and comes straight toward the viewer, very wide in the foreground; tall leaning coconut palms line both sides, a narrow irrigation ditch with green water on the left, dry coconut husks at the road edge. The whole road and the center of the frame are empty, ready for running characters to be added later. Bright hot midday sun, light dust in the air, strong diagonal perspective, energetic adventurous mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_duong_dua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "buzz_rise",
+        "offset_frames": 0,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P01 xóa phông · KHOẢNH KHẮC MẠNH NHẤT, cận đầy khung, không lời gần 1,5 s: ngay khung đầu con ong đã đậu trên chóp mũi; nửa giây sau hai mắt quận trưởng lác dần vào nhau, rồi giữ nguyên một nhịp. Chỉ có tiếng vo ve lớn dần, nhạc tắt hẳn [F3, hình dựng minh họa]"
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Trận đồn An Định",
+      "script_ref": "B09",
+      "start_frame": 1363,
+      "duration_frames": 40,
+      "start_sec": 45.433,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.45
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/qt_chay.png",
+            "at": [
+              0.46,
+              0.84
+            ],
+            "h": 0.6,
+            "bob": "run",
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                42,
+                1.2
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/mu_qt.png",
+            "at": [
+              0.6,
+              0.3
+            ],
+            "h": 0.11,
+            "bob": "none",
+            "shadow": false,
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.58,
+                0.27
+              ],
+              [
+                42,
+                0.9,
+                0.06
+              ]
+            ],
+            "rotate": [
+              [
+                0,
+                -10
+              ],
+              [
+                42,
+                200
+              ]
+            ]
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 60,
+            "size": 0.052,
+            "path": [
+              [
+                0,
+                0.5,
+                0.17
+              ],
+              [
+                42,
+                0.5,
+                0.26
+              ]
+            ],
+            "spread": [
+              0.46,
+              0.15
+            ]
+          },
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 7,
+            "size": 0.125,
+            "path": [
+              [
+                0,
+                0.5,
+                0.2
+              ],
+              [
+                42,
+                0.5,
+                0.28
+              ]
+            ],
+            "spread": [
+              0.4,
+              0.1
+            ],
+            "z": 1
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 30,
+            "at": [
+              0.46,
+              0.86
+            ]
+          }
+        ]
+      },
+      "voice_text": "Cứu đâu chưa thấy,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very LOW wide-angle camera close to the ground in the middle of a straight red-brown earth village road in the Mekong Delta of southern Vietnam, early 1960s: the road starts at a far vanishing point at about 38% of the frame height and comes straight toward the viewer, very wide in the foreground; tall leaning coconut palms line both sides, a narrow irrigation ditch with green water on the left, dry coconut husks at the road edge. The whole road and the center of the frame are empty, ready for running characters to be added later. Bright hot midday sun, light dust in the air, strong diagonal perspective, energetic adventurous mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_duong_dua.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "swarm_chase",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "P01 · Lặp lại đúng khung 0, giữ nguyên bố cục và số ong để người xem nhận ra ngay \"à, đây là cảnh đầu phim\" [F3]"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Trận đồn An Định",
+      "script_ref": "B09",
+      "start_frame": 1403,
+      "duration_frames": 57,
+      "start_sec": 46.767,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/linh_lung_a.png",
+            "at": [
+              0.5,
+              0.44
+            ],
+            "h": 0.15,
+            "bob": "run",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.46,
+                0.6
+              ],
+              [
+                40,
+                0.62,
+                0.38
+              ],
+              [
+                55,
+                0.78,
+                0.36
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1.3
+              ],
+              [
+                55,
+                0.8
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/linh_lung_b.png",
+            "at": [
+              0.6,
+              0.5
+            ],
+            "h": 0.18,
+            "bob": "run",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.62,
+                0.68
+              ],
+              [
+                45,
+                0.6,
+                0.42
+              ],
+              [
+                55,
+                0.7,
+                0.38
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1.3
+              ],
+              [
+                55,
+                0.75
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/qt_chay_lung.png",
+            "at": [
+              0.42,
+              0.72
+            ],
+            "h": 0.3,
+            "bob": "run",
+            "ease": "linear",
+            "path": [
+              [
+                0,
+                0.4,
+                0.84
+              ],
+              [
+                55,
+                0.5,
+                0.5
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1.2
+              ],
+              [
+                55,
+                0.7
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/mu_qt.png",
+            "at": [
+              0.28,
+              0.72
+            ],
+            "h": 0.07,
+            "bob": "none",
+            "enter": "down",
+            "enter_at": 6
+          }
+        ],
+        "swarm": [
+          {
+            "files": [
+              "assets/cast/ong_bay_a.png",
+              "assets/cast/ong_bay_b.png"
+            ],
+            "n": 110,
+            "size": 0.055,
+            "path": [
+              [
+                0,
+                0.5,
+                1.12
+              ],
+              [
+                55,
+                0.55,
+                0.5
+              ]
+            ],
+            "spread": [
+              0.34,
+              0.13
+            ],
+            "z": 30,
+            "shrink": 0.55
+          }
+        ],
+        "fx": [
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 40,
+            "at": [
+              0.5,
+              0.7
+            ]
+          }
+        ]
+      },
+      "voice_text": "cả quan lẫn lính chạy tháo thân.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking DOWN along a red-brown earth village road lined with coconut palms, the same road as in the attached picture: the road starts wide at the bottom of the frame, runs away from the viewer and bends sharply to the right behind a thick clump of palms at about 30% of the frame height; a green irrigation ditch on the left; the road is completely empty, ready for characters running away to be added later. Hot bright midday light, dust in the air, comic chase mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_khuc_quanh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "footsteps_run",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P14 · G-CAO nhìn từ phía đàn ong: cả quan lẫn lính quay lưng chạy khuất khúc quanh, lính chạy vượt quận trưởng, chiếc mũ rơi lại trên đường. Không ai ngã gục, không nói thương vong [F3]"
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Cả tỉnh",
+      "script_ref": "B10",
+      "start_frame": 1460,
+      "duration_frames": 38,
+      "start_sec": 48.667,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.7,
+              0.56
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ]
+          },
+          {
+            "file": "assets/cast/ong_gac.png",
+            "at": [
+              0.36,
+              0.61
+            ],
+            "h": 0.16,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Năm một chín sáu mốt,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close eye-level view of a village hedge at dawn in the Mekong Delta: a fence of bamboo and green hedge plants crosses the lower half with its flat top rail at about 60% of the frame height; one strong short branch reaches in from the right at about 22% of the height, its tip empty, ready for a hanging nest; behind the fence, softly blurred, thatched roofs, palms and thin smoke from a kitchen. Cool-to-warm dawn light, proud watchful mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_hang_rao_co_to.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P15 · Bình minh ở hàng rào: một con ong đứng gác nghiêm trang cạnh tổ. Đổi nhịp sau đoạn rượt đuổi [F4]"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Cả tỉnh",
+      "script_ref": "B10",
+      "start_frame": 1498,
+      "duration_frames": 72,
+      "start_sec": 49.933,
+      "duration_sec": 2.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_style": "sticker",
+        "sticker_tone": "orange",
+        "multi": {
+          "file": "assets/cast/to_ong.png",
+          "n": 95,
+          "from": 4,
+          "to": 46,
+          "area": [
+            [
+              0.03,
+              0.235
+            ],
+            [
+              0.97,
+              0.72
+            ]
+          ],
+          "size": [
+            0.016,
+            0.066
+          ]
+        },
+        "layers": []
+      },
+      "voice_text": "cả tỉnh có hơn bốn nghìn tổ ong canh làng.",
+      "on_screen_text": "HƠN 4.000 TỔ ONG",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Very wide high-angle view, like from a low-flying bird, over an endless village landscape of the Mekong Delta: many long straight parallel rows of coconut palms and green hedges separated by narrow shining canals run from the foreground all the way to a far horizon at about 20% of the frame height; small thatched roofs between them. Simple clear shapes with visible gaps in the rows, ready for many small nests to be added later. Golden morning light, astonishing scale. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_xu_dua_nhieu_hang_rao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pop_run",
+        "offset_frames": 4,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P16 · G-TOAN bay trên cao: tổ ong hiện ra nối tiếp dọc các hàng dừa tới tận chân trời. Con số của lịch sử tỉnh Bến Tre cho năm 1961 [F4]"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Cả tỉnh",
+      "script_ref": "B10",
+      "start_frame": 1570,
+      "duration_frames": 53,
+      "start_sec": 52.333,
+      "duration_sec": 1.767,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "rope": {
+          "from": [
+            0.47,
+            0.655
+          ],
+          "to": [
+            0.57,
+            0.188
+          ],
+          "pull": [
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              0
+            ],
+            [
+              38,
+              1
+            ],
+            [
+              53,
+              0.6
+            ]
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/to_ong.png",
+            "at": [
+              0.75,
+              0.4
+            ],
+            "h": 0.22,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                0
+              ],
+              [
+                36,
+                0
+              ],
+              [
+                40,
+                9
+              ],
+              [
+                44,
+                -9
+              ],
+              [
+                48,
+                8
+              ],
+              [
+                53,
+                -5
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/tu_giat_day.png",
+            "at": [
+              0.32,
+              0.84
+            ],
+            "h": 0.44,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "Có trận, anh Tư giật dây,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from a hiding place behind dense foliage: big dark-green nipa-palm leaves and bushes frame the left side and the whole bottom edge of the picture in the near foreground; through the opening, at the upper right, a strong tree branch at about 22% of the frame height in bright sunlight, its tip empty, ready for a hanging nest; the left center is an empty shaded patch of earth, ready for a crouching character to be added later. Cool green shade in front, bright light behind, hushed ambush mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_sau_bui_la.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "rope_pull",
+        "offset_frames": 34,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P11 · Nấp sau bụi lá: anh Tư bình thản khẽ giật dây, súng vẫn khoác trên vai. Theo Báo QĐND 2024 về các trận của anh [F8]"
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Cả tỉnh",
+      "script_ref": "B10",
+      "start_frame": 1623,
+      "duration_frames": 35,
+      "start_sec": 54.1,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.35,
+          0.6
+        ],
+        "bg_blur": 9,
+        "layers": [
+          {
+            "file": "assets/cast/tui_dan.png",
+            "at": [
+              0.5,
+              0.7
+            ],
+            "h": 0.29,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/ong_ngui.png",
+            "at": [
+              0.6,
+              0.432
+            ],
+            "h": 0.16,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "khỏi tốn một viên đạn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. View from a hiding place behind dense foliage: big dark-green nipa-palm leaves and bushes frame the left side and the whole bottom edge of the picture in the near foreground; through the opening, at the upper right, a strong tree branch at about 22% of the frame height in bright sunlight, its tip empty, ready for a hanging nest; the left center is an empty shaded patch of earth, ready for a crouching character to be added later. Cool green shade in front, bright light behind, hushed ambush mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_sau_bui_la.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P11 xóa phông · G-VAT: túi đạn vải cài kín, một con ong ngủ gật bên trên. Không nêu số thương vong [F8]"
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Lắng lại",
+      "script_ref": "B11",
+      "start_frame": 1658,
+      "duration_frames": 50,
+      "start_sec": 55.267,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.75,
+        "bg_focus": [
+          0.5,
+          0.42
+        ],
+        "layers": []
+      },
+      "voice_text": "Nay, một tổ ong vò vẽ",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A quiet modern museum room in Vietnam: in the center a clean square glass showcase on a simple dark wooden pedestal, its glass box between about 28% and 55% of the frame height; inside it, under a small warm spotlight, one big pear-shaped greyish-brown paper hornet nest with wavy scalloped stripes on a short piece of branch, old and silent; a small completely blank label plate below it; dim warm-grey walls and a polished floor in the lower third, empty, ready for a visitor seen from behind to be added later. Respectful, calm, golden spotlight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_tu_kinh_bao_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P17 cận · Tổ ong im lìm trong tủ kính, ánh đèn vàng. Không nói đây là tổ của anh Tư [F13]"
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Lắng lại",
+      "script_ref": "B11",
+      "start_frame": 1708,
+      "duration_frames": 55,
+      "start_sec": 56.933,
+      "duration_sec": 1.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hoc_sinh_lung.png",
+            "at": [
+              0.3,
+              0.93
+            ],
+            "h": 0.42,
+            "bob": "idle"
+          }
+        ]
+      },
+      "voice_text": "nằm trong Bảo tàng Quân khu Chín.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. A quiet modern museum room in Vietnam: in the center a clean square glass showcase on a simple dark wooden pedestal, its glass box between about 28% and 55% of the frame height; inside it, under a small warm spotlight, one big pear-shaped greyish-brown paper hornet nest with wavy scalloped stripes on a short piece of branch, old and silent; a small completely blank label plate below it; dim warm-grey walls and a polished floor in the lower third, empty, ready for a visitor seen from behind to be added later. Respectful, calm, golden spotlight. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_tu_kinh_bao_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P17 rộng · Một bạn học sinh đứng nhìn tủ kính, thấy từ sau lưng: người xem đứng ở chỗ bạn ấy [F13]"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Lắng lại",
+      "script_ref": "B11",
+      "start_frame": 1763,
+      "duration_frames": 75,
+      "start_sec": 58.767,
+      "duration_sec": 2.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.5,
+          0.36
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/non_la.png",
+            "at": [
+              0.5,
+              0.568
+            ],
+            "h": 0.24,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                -3
+              ],
+              [
+                25,
+                3
+              ],
+              [
+                50,
+                -2
+              ],
+              [
+                78,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "Còn anh Tư, hy sinh năm một chín sáu tư,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. The homely yard of a southern Vietnamese coconut garden at dusk, the same yard as in the attached picture: the long horizontal bamboo drying pole tied between two palm trunks at about 30% of the frame height, completely empty, ready for one hanging hat to be added later; behind it low golden sun between the palms, long soft shadows on the empty swept earth, a few tiny light particles in the air. Very quiet, tender, respectful evening mood, large calm areas. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_vuon_chieu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "evening_wind",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "P18 · Chiều muộn: chiếc nón lá treo một mình trên sào, gió nhẹ, máy chỉ nhích rất chậm cho người xem đọc hết lời. Không vẽ cái chết, không mộ, không máu [F1]"
+    },
+    {
+      "scene_id": "S040",
+      "chapter": "Lắng lại",
+      "script_ref": "B11",
+      "start_frame": 1838,
+      "duration_frames": 35,
+      "start_sec": 61.267,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.5,
+          0.36
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/non_la.png",
+            "at": [
+              0.5,
+              0.625
+            ],
+            "h": 0.3,
+            "bob": "none",
+            "shadow": false,
+            "pivot": [
+              0.5,
+              0
+            ],
+            "rotate": [
+              [
+                0,
+                2
+              ],
+              [
+                40,
+                -2
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/ong_ngui.png",
+            "at": [
+              0.6,
+              0.45
+            ],
+            "h": 0.085,
+            "bob": "none",
+            "shadow": false,
+            "path": [
+              [
+                0,
+                0.98,
+                0.2
+              ],
+              [
+                20,
+                0.6,
+                0.452
+              ],
+              [
+                40,
+                0.6,
+                0.452
+              ]
+            ]
+          }
+        ]
+      },
+      "voice_text": "mới hai mươi chín tuổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. The homely yard of a southern Vietnamese coconut garden at dusk, the same yard as in the attached picture: the long horizontal bamboo drying pole tied between two palm trunks at about 30% of the frame height, completely empty, ready for one hanging hat to be added later; behind it low golden sun between the palms, long soft shadows on the empty swept earth, a few tiny light particles in the air. Very quiet, tender, respectful evening mood, large calm areas. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_vuon_chieu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P18 cận · Một con ong bay về đậu lên vành nón, như ở cảnh bài một. Câu cuối của phim, để lặng [F1]"
+    },
+    {
+      "scene_id": "S041",
+      "chapter": "Lắng lại",
+      "script_ref": "B11",
+      "start_frame": 1873,
+      "duration_frames": 75,
+      "start_sec": 62.433,
+      "duration_sec": 2.5,
+      "template_type": "list_reveal",
+      "template_props": {
+        "title": "Nhớ nhanh",
+        "items": [
+          "Đầu những năm 1960 · Bến Tre",
+          "Du kích Nguyễn Văn Tư",
+          "Luyện ong vò vẽ đánh giặc"
+        ],
+        "numbered": false,
+        "max_width": "100%",
+        "reveal_frames": [
+          0,
+          4,
+          8
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. The homely yard of a southern Vietnamese coconut garden at dusk, the same yard as in the attached picture: the long horizontal bamboo drying pole tied between two palm trunks at about 30% of the frame height, completely empty, ready for one hanging hat to be added later; behind it low golden sun between the palms, long soft shadows on the empty swept earth, a few tiny light particles in the air. Very quiet, tender, respectful evening mood, large calm areas. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no insects, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P18_vuon_chieu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, insects, bees, text, letters, numbers, flags with symbols, insignia, logos, watermark, photorealistic, blood, corpses, graves, gunfire",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "buzz_rise",
+        "offset_frames": 45,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P18 làm tối · Thẻ \"nhớ nhanh\", tập thử 3/3 (rules.md mục 5). Khoảng 1,5 s im lặng, giây cuối tiếng vo ve lớn dần rồi cắt về khung 0. ①② [F1] ③ [F6]"
+    }
+  ]
+}

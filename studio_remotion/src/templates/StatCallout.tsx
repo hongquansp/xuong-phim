@@ -6,7 +6,8 @@ import {firstNumber, pNum, pStr} from '../lib/props';
 import {safePadding, theme, unit} from '../lib/theme';
 import type {TemplateProps} from '../lib/types';
 
-/** stat_callout — props: value, prefix?, suffix?, decimals?, label, source (bắt buộc), fact_id */
+/** stat_callout — props: value, prefix?, suffix?, decimals?, label, source (bắt buộc), fact_id
+ *  value_text? — hiện NGUYÊN chuỗi (vd khoảng "300–500"), không đếm; cỡ chữ tự thu cho vừa một dòng */
 export const StatCallout: React.FC<TemplateProps> = ({scene, sb}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -23,11 +24,16 @@ export const StatCallout: React.FC<TemplateProps> = ({scene, sb}) => {
       ? null
       : (value * prog).toLocaleString('vi-VN', {minimumFractionDigits: decimals, maximumFractionDigits: decimals});
   const big = sb.format === 'short' ? 200 : 230;
+  const valueText = pStr(p, 'value_text', null);
   return (
     <AbsoluteFill>
       {isAvailable(sb, scene.asset.file) ? <Media scene={scene} sb={sb} dim={0.72} /> : <Backdrop tone="accent" />}
       <AbsoluteFill style={{padding: safePadding(sb), justifyContent: 'center', alignItems: 'center', gap: 10 * u}}>
-        {shown !== null && (
+        {valueText ? (
+          <div style={{fontFamily: theme.font, fontWeight: 800, fontSize: big * u * Math.min(1, 4.5 / Math.max(1, valueText.length)), lineHeight: 1.05, color: theme.accent, textShadow: theme.textShadow, whiteSpace: 'nowrap', opacity: popIn(f, fps, 2), transform: `scale(${0.85 + 0.15 * popIn(f, fps, 2)})`}}>
+            {valueText}
+          </div>
+        ) : shown !== null && (
           <div style={{fontFamily: theme.font, fontWeight: 800, fontSize: big * u, lineHeight: 1.05, color: theme.accent, textShadow: theme.textShadow, fontVariantNumeric: 'tabular-nums'}}>
             {prefix}
             {shown}

@@ -11,6 +11,7 @@ created: {{CREATED}}
 mode: B                     # A = Remodel từ video mẫu · B = Sản xuất từ chủ đề gốc
 format: long                # long (16:9) | short (9:16, ≤ 180 giây) — khớp storyboard_format của kiểu phim
 format_id: null             # kiểu phim: formats/<id>/ (format.json + rules.md) — /new-ep điền sẵn
+language: vi                # ngôn ngữ lời thoại, phụ đề, gói đăng (vi | en) — /new-ep điền theo project.json → channel.language
 target_duration_sec: 600    # thời lượng mục tiêu (giây)
 sample_url: null            # bắt buộc nếu mode A — link YouTube video mẫu
 dna_ref: null               # tùy chọn: templates_dna/dna_xxx.json để mượn nhịp độ (mode B)

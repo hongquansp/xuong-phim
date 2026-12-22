@@ -30,20 +30,26 @@ Video mẫu chỉ dùng để phân tích; xóa `raw_ref/` khi tập đã đăng
 
 ```bash
 uv run pipelines/audio_sync.py --ep <ep_id>
-# tùy chọn: --gap 0.25 (nghỉ giữa hai khối, giây) · --no-trim · --threshold -45dB
+# tùy chọn: --gap 0.25 (nghỉ giữa hai khối, giây) · --no-trim · --threshold -45dB · --tempo 1.0
+#          --chapter-gap 0 (nghỉ THÊM trước khối mở chương mới — cột "Chương" của kịch bản đổi)
 ```
+
+- **Video dài có thẻ chương:** `--chapter-gap 1.8` chèn thêm 1,8 giây lặng trước mỗi khối mở chương (khối đầu tiên không tính) → thẻ chương (`chapter_card`, ~60 khung) đặt vào khoảng lặng đó, không đè lên lời đọc của chương mới (lỗi AI kiểm ep18 draft_v2: thẻ 45 khung đè câu đầu rồi cắt cảnh giữa câu). Thẻ nên vào bằng `crossfade` và đặt `wipe_out: false` khi cảnh sau vào bằng `crossfade` (skill 05). Mặc định 0 — tập cũ không đổi.
+- **Khoảng lặng riêng sau một khối** (thêm 2026-12-11): `--pause B06=0.4,B11=1` chèn thêm giây lặng ngay SAU khối đó — chỗ cho câu đùa, tiếng động hay khoảnh khắc cảm xúc. Khối cuối không nhận (không có khối đứng sau).
+- **Cân âm lượng từng khối** (thêm 2026-12-11): `--level -18` đưa mỗi khối về quanh -18 LUFS, chừa ±1,5 dB cho câu to câu nhỏ. Nên bật khi kịch bản có cột `Diễn` hoặc nhiều vai: câu đọc thì thầm/thở dài có thể nhỏ hơn câu hô tới 17 dB. Không truyền hai tùy chọn này thì kết quả y hệt bản cũ.
 
 - **Cách thu:** mỗi khối thoại một file, đặt đúng ID kịch bản: `assets/voice/B01.wav`, `B02.wav`… (wav/flac/mp3/m4a/aac/ogg).
 - Script cắt khoảng lặng đầu/cuối mỗi file, chuẩn hóa 48 kHz mono, nối thành `assets/voice/voice_full.wav` (chèn `--gap` giữa các khối), ghi `audio_timing.json` (`source: "measured"`), đo loudness và **tốc độ đọc thật** (âm tiết/giây — đặt vào `speech_rate_sps` của brief tập sau), rồi tự kiểm schema.
 - Sau đó: `node _workflows/bin/studio.mjs scaffold-storyboard …` (storyboard mới) hoặc `retime …` (storyboard đã có).
 - **Mốc từng từ (phụ đề):** khi có `assets/voice/B01.align.json`… (giọng TTS tạo bằng `elevenlabs_tts.py synth`), script ghi thêm `words[]` cho từng khối — đã dời theo phần cắt lặng đầu, `--tempo` và vị trí khối. Remotion tự hiện phụ đề từng cụm khi có `words[]`. Giọng thu tay chưa có mốc từng từ (cần forced alignment — xem mục 4).
 - **Từ ghép trong phụ đề:** tiếng Việt viết tách âm tiết nên máy không biết "hạm đội" là một từ. Đặt `<thư_mục_tập>/subtitle_compounds.txt` (mỗi dòng một từ ghép/tên riêng, `#` là chú thích — Claude soạn theo kịch bản) → script đánh dấu `join_next` để phụ đề không ngắt đôi từ. Không có file thì phụ đề vẫn chạy, chỉ có thể tách đôi vài từ.
+- **Ngôn ngữ:** số âm tiết và tốc độ đọc đếm theo ngôn ngữ của tập — brief `language` → `project.json → channel.language` → `vi` (`speech_lang.py`, bản Node `_workflows/lib/lang.mjs`; kiểm hai bản khớp: `node _workflows/bin/studio.mjs syllables --selftest`). Tiếng Anh: đếm cụm nguyên âm mỗi từ, số đọc thành chữ ("1666" = sixteen sixty-six); `subtitle_compounds.txt` chỉ cần cho tên riêng nhiều chữ.
 - **Chưa hỗ trợ:** tự căn một file thu liền với kịch bản — hãy cắt thành từng khối (Audacity/CapCut: đánh dấu rồi xuất từng đoạn).
 
 ## 3. `elevenlabs_tts.py` — giọng đọc AI (khi brief đặt `voice: tts`)
 
 ```bash
-uv run pipelines/elevenlabs_tts.py account | models | voices --lang vi [--gender female]
+uv run pipelines/elevenlabs_tts.py account | models [--lang en] | voices --lang vi [--gender female]   # kênh tiếng Anh: --lang en
 uv run pipelines/elevenlabs_tts.py audition --ep <ep_id> --voices <id>,<owner_id:id>   # file thử → assets/voice/_audition/
 uv run pipelines/elevenlabs_tts.py synth --ep <ep_id>                                  # B01.mp3… theo tts_* trong brief
 uv run pipelines/audio_sync.py --ep <ep_id>                                            # rồi đo như giọng thu tay
@@ -51,9 +57,32 @@ uv run pipelines/audio_sync.py --ep <ep_id>                                     
 
 - **Key:** biến môi trường `ELEVENLABS_API_KEY`, hoặc dòng `ELEVENLABS_API_KEY=...` trong file `.env` ở gốc dự án (đã gitignore). Script không in key.
 - **Quyền cần bật cho key:** Text to Speech · Voices (Read; Write nếu muốn thêm giọng thư viện vào tài khoản) · Models (Read) · User (Read, để xem số ký tự còn lại).
-- `synth` chỉ tạo lại khối có lời thay đổi (lưu dấu trong `assets/voice/_tts_manifest.json`) để tiết kiệm ký tự. `[ngừng]` → khoảng nghỉ.
+- `synth` chỉ tạo lại khối có lời thay đổi (lưu dấu trong `assets/voice/_tts_manifest.json`) để tiết kiệm ký tự. `[ngừng]` / `[pause]` → khoảng nghỉ.
+- **Ngôn ngữ đọc:** `audition`/`synth` tự lấy ngôn ngữ của tập (brief `language` → `project.json → channel.language`), gửi `language_code` tương ứng, chọn model đọc được ngôn ngữ đó và câu nghe thử cùng ngôn ngữ. Tập tiếng Việt cũ không bị tạo lại giọng (chữ ký trong manifest giữ nguyên).
 - Brief: `tts_voice_id`, `tts_model` (mặc định `eleven_v3`), tùy chọn `tts_stability`, `tts_similarity`, `tts_style`, `tts_speed`.
 - Gói Free của ElevenLabs không có giấy phép thương mại — cần gói trả phí nếu video bật kiếm tiền. Không nhân bản giọng người khác.
+- **Nhiều vai (phim hoạt hình):** kịch bản có cột `Vai` + brief có `tts_voices: "Người dẫn=<id>; Gióng bé=<id>@1.22; …"` (kênh tiếng Anh: tên vai tiếng Anh, người dẫn là `Narrator`) → mỗi khối đọc bằng giọng của vai đó (`@hệ_số` = nâng/hạ cao độ giữ âm sắc, 0,5–2,0, qua ffmpeg `rubberband` — dùng cho giọng trẻ em). Kênh có dàn nhân vật cố định: ghi `project.json → voice.cast_voices`, `/new-ep` chép vào `tts_voices` của brief. Vai chỉ có trong một tập (vd nhân vật lịch sử): skill 03 chọn từ `voice.guest_voices` và ghi `tts_voices` ở frontmatter `02_script_voice.md` (trùng tên vai thì brief thắng). Thiếu giọng cho một vai → dừng trước khi tốn ký tự. Tập cũ không có cột Vai chạy như trước.
+
+## 3b. `cutout.py` — tách nền nhân vật (phim hoạt hình)
+
+```bash
+uv run pipelines/cutout.py <ảnh_nền_magenta.png> [...] --out <thư_mục_tập>/assets/cast [--split] [--preview]
+```
+
+- Ảnh nhân vật vẽ trên nền một màu magenta `#FF00FF` → PNG trong suốt, khử viền hồng, cắt sát hình (khuôn `anim_scene` neo nhân vật ở giữa cạnh dưới ảnh).
+- `--split`: tờ vẽ nhiều tư thế xếp hàng ngang → `<tên>_1.png`, `<tên>_2.png`… (trái → phải). `--preview`: ảnh soát viền trên nền xám/tối ở `_preview/`.
+- Nhân vật trên nền magenta không được có màu tím/hồng (sẽ bị thủng) — script cảnh báo khi còn ám màu nền > 0,3%. Nhân vật có tím/hồng (vd quân Ân viền tím than) → vẽ trên nền xanh lá `#00FF00` và chạy `--key green`.
+
+## 3c. `depth_motion.py` — tranh tĩnh thành clip có chiều sâu (cảnh `anim_scene` có `depth`)
+
+```bash
+uv run pipelines/depth_motion.py --ep <ep_id> --probe            # 3 khung mỗi cảnh → assets/motion/_thu/ (soi trước)
+uv run pipelines/depth_motion.py --ep <ep_id> [--scenes S001,S002] [--jobs 4] [--force]
+```
+
+Mặt nước: `depth.ripple {at, r, flat, beats, amp}` bẻ cong chính mặt nước trong tranh tại các khung `beats` — dùng thay `template_props.ripple` (vòng trắng phẳng, chỉ hợp tranh hoạt hình).
+
+Chạy hết trên máy (CPU), không gọi dịch vụ ngoài; lần đầu tải hai mô hình từ Hugging Face: Depth Anything V2 small và LaMa ONNX (đều Apache-2.0). Kết quả `assets/motion/<cảnh>.mp4` + `motion.json`; `_depth/`, `_va/` là bộ nhớ đệm. Cách dùng trong khuôn dựng: skill 05, mục "tranh có chiều sâu".
 
 ## 4. Dự kiến thêm
 

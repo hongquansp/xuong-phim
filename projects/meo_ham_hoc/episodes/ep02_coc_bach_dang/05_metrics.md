@@ -2,31 +2,31 @@
 ep_id: ep02_coc_bach_dang
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-05T01:01+07:00
+updated: 2026-12-17T14:59+07:00
 ---
 
 # Số liệu sau đăng — ep02_coc_bach_dang
 
 - Video: [Trận Bạch Đằng: Cắm cọc rồi rút quân để làm gì?](https://www.youtube.com/shorts/z6UMKRwAvXA) · đăng 2026-11-28 11:40 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-05T01:01+07:00 (video 157,4 giờ tuổi) · Analytics tính trong 2026-11-27 → 2026-12-04
+- Lần lấy gần nhất: 2026-12-17T14:59+07:00 (video 459,3 giờ tuổi) · Analytics tính trong 2026-11-27 → 2026-12-16
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 4.866 |
-| Lượt xem (Analytics) | 4.796 |
-| Lượt xem có tương tác (engaged) | 2.164 |
-| Giờ xem | 38,2 |
-| Thời lượng xem TB | 55 giây / 59 giây |
-| % xem TB | 93,3% |
-| Like · bình luận · chia sẻ | 38 · 2 · 0 |
+| Lượt xem (tức thời) | 5.165 |
+| Lượt xem (Analytics) | 5.149 |
+| Lượt xem có tương tác (engaged) | 2.331 |
+| Giờ xem | 40,6 |
+| Thời lượng xem TB | 54 giây / 59 giây |
+| % xem TB | 91,8% |
+| Like · bình luận · chia sẻ | 41 · 2 · 0 |
 | Sub tăng / giảm | +6 / −0 |
-| Ở lại xem (Studio, ghi tay) | 59,4% (2026-11-28T22:25+07:00); 59,5% (2026-11-29T10:52+07:00); 59,6% (2026-11-29T20:02+07:00) |
+| Ở lại xem (Studio, ghi tay) | 59,4% (2026-11-28T22:25+07:00); 59,5% (2026-11-29T10:52+07:00); 59,6% (2026-11-29T20:02+07:00); 61,1% (2026-12-14T19:07+07:00) |
 
-**Giữ chân theo % thời lượng:** 0%: 167% · 10%: 123% · 25%: 101% · 50%: 92% · 75%: 82% · 95%: 71%
+**Giữ chân theo % thời lượng:** 0%: 166% · 10%: 121% · 25%: 99% · 50%: 90% · 75%: 81% · 95%: 70%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 4.549 · Tìm kiếm YouTube 193 · Trang YouTube khác 31 · Trang kênh 12 · Người đăng ký 5 · Trực tiếp / không rõ 2 · Thông báo 2 · Bên ngoài 1 · Liên kết từ Shorts 1
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 4.572 · Tìm kiếm YouTube 504 · Trang YouTube khác 31 · Trang kênh 27 · Người đăng ký 7 · Trực tiếp / không rõ 4 · Thông báo 2 · Bên ngoài 1 · Liên kết từ Shorts 1
 
 ## Lịch sử các lần lấy
 
@@ -46,3 +46,15 @@ updated: 2026-12-05T01:01+07:00
 | 2026-12-01T19:25+07:00 | 79,8 | 4.619 | 38 | 2.409 | 77,7% | 4 |
 | 2026-12-04T22:47+07:00 | 155,1 | 4.866 | 39 | 4.796 | 93,3% | 6 |
 | 2026-12-05T01:01+07:00 | 157,4 | 4.866 | 39 | 4.796 | 93,3% | 6 |
+| 2026-12-05T14:16+07:00 | 170,6 | 4.889 | 39 | 4.827 | 93,2% | 6 |
+| 2026-12-07T14:11+07:00 | 218,5 | 4.955 | 39 | 4.902 | 93,2% | 6 |
+| 2026-12-07T19:33+07:00 | 223,9 | 4.960 | 39 | 4.902 | 93,2% | 6 |
+| 2026-12-09T22:15+07:00 | 274,6 | 5.018 | 39 | 4.960 | 92,8% | 6 |
+| 2026-12-11T18:33+07:00 | 318,9 | 5.052 | 39 | 5.015 | 92,6% | 6 |
+| 2026-12-12T01:44+07:00 | 326,1 | 5.061 | 39 | 5.015 | 92,6% | 6 |
+| 2026-12-12T11:34+07:00 | 335,9 | 5.068 | 39 | 5.029 | 92,4% | 6 |
+| 2026-12-12T11:38+07:00 | 336,0 | 5.068 | 39 | 5.029 | 92,4% | 6 |
+| 2026-12-12T16:13+07:00 | 340,6 | 5.085 | 40 | 5.029 | 92,4% | 6 |
+| 2026-12-14T13:15+07:00 | 385,6 | 5.135 | 41 | 5.088 | 91,7% | 6 |
+| 2026-12-17T09:53+07:00 | 454,2 | 5.165 | 41 | 5.149 | 91,8% | 6 |
+| 2026-12-17T14:59+07:00 | 459,3 | 5.165 | 41 | 5.149 | 91,8% | 6 |

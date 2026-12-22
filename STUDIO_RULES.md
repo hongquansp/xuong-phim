@@ -147,7 +147,7 @@ gate_notes: ""
 - Tổng cộng **≤ 500 ký tự**. Ưu tiên từ khóa chính + biến thể chính tả/không dấu.
 
 ### Thumbnail
-- Kích thước **1280×720** (16:9), chiều rộng tối thiểu 640 px, dung lượng **≤ 2 MB**, định dạng JPG/PNG.
+- Kích thước: video dài **1280×720** (16:9), chiều rộng tối thiểu 640 px; **Shorts 1080×1920 (9:16, khổ dọc)** — kệ Shorts trên kênh cắt ảnh bìa thành ô dọc (~2:3, cắt giữa), ảnh 16:9 chỉ còn một dải giữa (lỗi ep10, ep13 — chủ kênh phát hiện và yêu cầu sửa 2026-12-07). Chữ và chủ thể của ảnh bìa Shorts nằm trong khoảng 10–90% chiều cao, chữ ở phần trên, căn giữa. Dung lượng **≤ 2 MB**, định dạng JPG/PNG. Dựng: `node scripts/render.mjs <ep_id> --thumbs` (tự chọn khổ theo khung video).
 - Chữ trên thumbnail **≤ 5 từ**, đọc được ở kích thước nhỏ trên điện thoại.
 - Chữ tiếng Việt thêm bằng phần mềm thiết kế, không để AI tạo ảnh vẽ chữ (dễ sai dấu).
 

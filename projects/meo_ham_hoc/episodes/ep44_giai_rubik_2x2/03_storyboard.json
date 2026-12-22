@@ -1,0 +1,5428 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep44_giai_rubik_2x2",
+  "mode": "B_original",
+  "dna_ref": null,
+  "format": "long",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 19469,
+    "total_frames": 19949,
+    "total_duration_sec": 664.967,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-19",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại 2026-12-19, nguyên văn: \"ok\" — trả lời câu hỏi: \"Anh/chị có duyệt G3 cho storyboard tập Rubik 2x2 (file 03_storyboard.json: 87 cảnh, dài 11 phút 04 giây), để tôi bắt đầu vẽ ảnh bàn tròn, làm nhạc nền và tiếng động rồi dựng bản nháp không?\" (Claude ghi kèm nguyên văn). Claude 2026-12-19. 87 cảnh · 11:04 (19.949 khung, timing measured từ giọng thật 10:49). Giọng: 54 khối ElevenLabs, đọc lại 2 khối đọc sai (B02 seed 55, B50 seed 11 — assets/voice/_takes/CHON.md). 52 khẳng định về khối máy kiểm từ chuỗi X1 (assets/_cong_cu/dung_sb44.cjs). 1 ảnh AI (B16 bàn tròn) vẽ bằng Codex sau G3; nhạc nền + tiếng động làm sau G3. Bỏ bước tối ưu prompt bằng agy (chủ kênh dừng dùng Gemini). Giữ 24 cảnh báo validate (cảnh > 12 giây, rubik_cube lặp): khối là chủ thể và luôn chuyển động, như ep32."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Mở đầu",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 180,
+      "start_sec": 0,
+      "duration_sec": 6,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": {
+          "at": 12,
+          "dur": 124
+        },
+        "setup": "",
+        "spin": 110,
+        "scale": 1.1,
+        "arrows": false,
+        "strip": false,
+        "hl": [
+          "edges",
+          "centers"
+        ],
+        "hl_from": 2,
+        "phases": [
+          {
+            "at": 62,
+            "hl": []
+          },
+          {
+            "at": 154,
+            "ok": [
+              "all"
+            ]
+          }
+        ],
+        "caption_from": 154,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Tháo hết viên cạnh, viên tâm khỏi khối ba nhân ba. Tám viên góc còn lại chính là khối hai nhân hai.",
+      "on_screen_text": "3x3 → 2x2",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 16,
+        "gain_db": -18
+      },
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): 0–3 giây: khối 3x3 nguyên màu dựng bằng mã (vàng trên, đỏ trước, xanh lá phải) xoay chậm; 12 viên cạnh và 6 viên tâm bật ra, bay khỏi khung. 3–6 giây: 8 viên góc trượt vào giữa, khép lại thành khối 2x2 nguyên màu, lóe sáng."
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Mở đầu",
+      "script_ref": "B02",
+      "start_frame": 180,
+      "duration_frames": 157,
+      "start_sec": 6,
+      "duration_sec": 5.233,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "spin": 80,
+        "scale": 1.05,
+        "strip": false,
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "from": 46
+        },
+        "caption_from": 103,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Xem hết video, bạn sẽ tự giải xong khối của mình, chỉ với ba công thức xếp góc của khối lớn.",
+      "on_screen_text": "3 bước · 3 công thức",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối 2x2 xoay chậm giữa màn hình; thanh 3 ô bước ở cạnh dưới; dải 3 công thức mờ ở góc trên phải."
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Mở đầu",
+      "script_ref": "B03",
+      "start_frame": 337,
+      "duration_frames": 381,
+      "start_sec": 11.233,
+      "duration_sec": 12.7,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "",
+            "label": "Nguyên màu: xáo cùng 9 nước, giải cùng"
+          },
+          {
+            "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+            "label": "Đã rối sẵn: bỏ qua đoạn xáo",
+            "from": 223
+          }
+        ],
+        "caption_from": 86,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối của bạn còn nguyên màu, màu xếp giống hình? Xáo cùng video chín nước cho khối giống hệt trên màn hình, rồi giải cùng từng nước. Khối đã rối sẵn? Xem phần làm quen, bỏ qua đoạn xáo, bước nào cũng dạy đủ các trường hợp.",
+      "on_screen_text": "Xáo cùng 9 nước · giải cùng",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Chia đôi màn hình: trái khối 2x2 nguyên màu kèm số 9 và chữ \"giải cùng\"; phải khối rối kèm thanh chương \"Làm quen → Góc mốc\", đoạn \"Xáo khối\" gạch mờ."
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Mở đầu",
+      "script_ref": "B04",
+      "start_frame": 718,
+      "duration_frames": 178,
+      "start_sec": 23.933,
+      "duration_sec": 5.933,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "yaw": 148,
+        "pitch": -26,
+        "pos": [
+          0.42,
+          0.45
+        ],
+        "strip": false,
+        "hl": [
+          "DBL"
+        ],
+        "hl_from": 43,
+        "tags": [
+          {
+            "text": "?",
+            "at": [
+              0.76,
+              0.45
+            ],
+            "size": 220,
+            "color": "accent",
+            "from": 43
+          }
+        ],
+        "caption_from": 59,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Trong chín nước xáo ấy, có một góc không hề nhúc nhích, và cả lời giải dựa vào nó.",
+      "on_screen_text": "Một góc đứng yên?",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Lướt nhanh: khối X1 có một góc phủ dấu hỏi lớn (chưa lộ góc nào); rồi khối X1 lúc giữa bước 3 (sau 4 lượt vòng dưới, mặt dưới chỉ còn một ô trắng) kèm đồng hồ cát."
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Mở đầu",
+      "script_ref": "B04",
+      "start_frame": 896,
+      "duration_frames": 152,
+      "start_sec": 29.867,
+      "duration_sec": 5.067,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D",
+        "pos": [
+          0.42,
+          0.45
+        ],
+        "bottom": true,
+        "spin": 40,
+        "strip": false,
+        "bad": [
+          "layer:D"
+        ],
+        "tags": [
+          {
+            "text": "?",
+            "at": [
+              0.76,
+              0.45
+            ],
+            "size": 220,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Gần cuối, khối mẫu sẽ có lúc mặt trắng vừa làm xong rối tung. Đó lại là lúc sắp xong.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B04 (tiếp)"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B04",
+      "start_frame": 1048,
+      "duration_frames": 57,
+      "start_sec": 34.933,
+      "duration_sec": 1.9,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Làm quen\n8 viên góc, tên các nước",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B04 (tiếp)"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B05",
+      "start_frame": 1105,
+      "duration_frames": 170,
+      "start_sec": 36.833,
+      "duration_sec": 5.667,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "explode": 1,
+        "spin": 50,
+        "strip": false,
+        "hl": [
+          "corners"
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Tám viên của khối này đều là viên góc ba màu. Không viên tâm nào giữ màu cho một mặt.",
+      "on_screen_text": "8 viên góc · không viên tâm",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Sơ đồ nổ: 8 viên tách nhẹ, mỗi viên 3 màu; khối 3x3 mờ phía sau, 6 viên tâm gạch chéo."
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B05",
+      "start_frame": 1275,
+      "duration_frames": 133,
+      "start_sec": 42.5,
+      "duration_sec": 4.433,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "pos": [
+          0.42,
+          0.45
+        ],
+        "strip": false,
+        "tags": [
+          {
+            "text": "Mặt đỏ là mặt nào?",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 56,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Vậy mặt đỏ là mặt nào? Xáo xong khối, câu trả lời tự lộ ra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B05 (tiếp)"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B06",
+      "start_frame": 1408,
+      "duration_frames": 197,
+      "start_sec": 46.933,
+      "duration_sec": 6.567,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "moves": [
+          {
+            "m": "y",
+            "at": 120
+          },
+          {
+            "m": "y'",
+            "at": 160
+          }
+        ],
+        "strip": false,
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "tags": [
+          {
+            "text": "Trắng ở dưới",
+            "at": [
+              0.8,
+              0.62
+            ],
+            "color": "fg",
+            "size": 48,
+            "from": 18,
+            "to": 120
+          },
+          {
+            "text": "Vàng ở trên",
+            "at": [
+              0.8,
+              0.3
+            ],
+            "color": "accent",
+            "size": 48,
+            "from": 47,
+            "to": 120
+          },
+          {
+            "text": "ĐƯỢC: xoay ngang",
+            "at": [
+              0.8,
+              0.45
+            ],
+            "color": "green",
+            "size": 52,
+            "from": 120
+          },
+          {
+            "text": "KHÔNG: lật ngược",
+            "at": [
+              0.8,
+              0.62
+            ],
+            "color": "red",
+            "size": 52,
+            "from": 169
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Ta sẽ xếp trắng ở dưới, vàng ở trên. Chọn xong góc mốc thì chỉ xoay cả khối sang ngang, không lật ngược nữa.",
+      "on_screen_text": "Trắng dưới · vàng trên",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối 2x2 vàng trên; mũi tên xoay ngang (dấu tích xanh), mũi tên lật ngược (dấu gạch đỏ)."
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B07",
+      "start_frame": 1605,
+      "duration_frames": 484,
+      "start_sec": 53.5,
+      "duration_sec": 16.133,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "moves": [
+          {
+            "m": "R",
+            "at": 117
+          },
+          {
+            "m": "R'",
+            "at": 163
+          },
+          {
+            "m": "U",
+            "at": 237
+          },
+          {
+            "m": "U'",
+            "at": 295
+          },
+          {
+            "m": "L",
+            "at": 357
+          },
+          {
+            "m": "L'",
+            "at": 380
+          },
+          {
+            "m": "D'",
+            "at": 431
+          },
+          {
+            "m": "D",
+            "at": 459
+          }
+        ],
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "big_move": {
+          "pos": [
+            0.8,
+            0.5
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "strip": false,
+        "tags": [
+          {
+            "text": "Luôn nhìn từ mặt trước",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "to": 117
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Tên các nước, luôn nhìn từ mặt trước: nửa bên phải đẩy lên là phải lên, kéo xuống là phải xuống. Tầng trên gạt sang trái là trên sang trái, gạt sang phải là trên sang phải. Nửa bên trái gọi trái xuống, trái lên; tầng dưới gọi dưới sang trái, dưới sang phải.",
+      "on_screen_text": "Phải lên · trên sang trái",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối 2x2: R, R', U, U' lần lượt, mũi tên trắng to; rồi L', L, D', D, mũi tên bám mặt trước; chữ cái nhỏ ở góc."
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B08",
+      "start_frame": 2089,
+      "duration_frames": 222,
+      "start_sec": 69.633,
+      "duration_sec": 7.4,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "moves": [
+          {
+            "m": "F'",
+            "at": 93
+          },
+          {
+            "m": "F2",
+            "at": 163
+          }
+        ],
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "big_move": {
+          "pos": [
+            0.8,
+            0.5
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "strip": false,
+        "tags": [
+          {
+            "text": "Hai lần = nửa vòng",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 50,
+            "color": "accent",
+            "from": 122
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Nhìn thẳng mặt trước, quay nó ngược chiều kim đồng hồ là trước ngược. Thêm chữ hai lần là xoay hai nấc, tức nửa vòng.",
+      "on_screen_text": "Hai lần là nửa vòng",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): F' cạnh một mặt đồng hồ nhỏ; R2, U2. Bảng lời gọi và chữ cái hiện thoáng qua."
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B09",
+      "start_frame": 2311,
+      "duration_frames": 187,
+      "start_sec": 77.033,
+      "duration_sec": 6.233,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "moves": [
+          {
+            "m": "R",
+            "at": 69
+          },
+          {
+            "m": "U",
+            "at": 96
+          },
+          {
+            "m": "R'",
+            "at": 130
+          },
+          {
+            "m": "U'",
+            "at": 156
+          }
+        ],
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "big_move": {
+          "pos": [
+            0.8,
+            0.5
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "strip_label": "Vòng nhỏ",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Đây là vòng nhỏ, công thức thứ nhất: phải lên, trên sang trái, phải xuống, trên sang phải.",
+      "on_screen_text": "6 lượt về như cũ",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối nguyên màu làm 4 nước chậm, dải R U R' U' sáng từng chữ; rồi 5 lượt nữa tua nhanh trong lúc đọc, bộ đếm 1–6, lượt 6 khối sáng lên."
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B09",
+      "start_frame": 2498,
+      "duration_frames": 262,
+      "start_sec": 83.267,
+      "duration_sec": 8.733,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U R' U'",
+        "play": {
+          "alg": "(R U R' U')x5",
+          "from": 4,
+          "to": 166
+        },
+        "strip": false,
+        "pos": [
+          0.33,
+          0.45
+        ],
+        "scale": 0.92,
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            4,
+            36,
+            69,
+            101,
+            134
+          ],
+          "from": 2,
+          "of": 6
+        },
+        "loop": {
+          "stops": 6,
+          "done": 1,
+          "at": [
+            28,
+            60,
+            93,
+            125,
+            158
+          ],
+          "pos": [
+            0.76,
+            0.5
+          ],
+          "size": 0.25
+        },
+        "phases": [
+          {
+            "at": 168,
+            "ok": [
+              "all"
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "text": "Nhớ: 6",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 70,
+            "color": "accent",
+            "from": 180
+          }
+        ],
+        "caption_from": 2,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lặp đủ sáu lượt liền, khối về y như lúc bắt đầu. Muốn thử thì thử trên khối nguyên màu, trước khi xáo. Nhớ con số sáu, gần cuối nó quay lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B09 (tiếp)"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B10",
+      "start_frame": 2760,
+      "duration_frames": 168,
+      "start_sec": 92,
+      "duration_sec": 5.6,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "card": {
+          "title": "Bài 3x3 của kênh: 6 công thức",
+          "layout": "table",
+          "names": false,
+          "rows": [
+            {
+              "label": "Vòng nhỏ",
+              "alg": "R U R' U'",
+              "glow": [
+                55,
+                168
+              ]
+            },
+            {
+              "label": "Sang phải · sang trái",
+              "alg": "U R U' R' U' F' U F"
+            },
+            {
+              "label": "Bánh mì kẹp",
+              "alg": "F R U R' U' F'"
+            },
+            {
+              "label": "Khớp cạnh",
+              "alg": "R U R' U R U2 R' U"
+            },
+            {
+              "label": "Đổi góc",
+              "alg": "U R U' L' U R' U' L",
+              "glow": [
+                79,
+                168
+              ]
+            },
+            {
+              "label": "Vòng dưới",
+              "alg": "R' D' R D",
+              "glow": [
+                99,
+                168
+              ]
+            }
+          ]
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Đã xem bài ba nhân ba của kênh? Vòng nhỏ, đổi góc, vòng dưới, cả ba bạn đã làm rồi.",
+      "on_screen_text": "Dùng lại 3 trong 6",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): 6 thẻ công thức của video 3x3; 3 thẻ Vòng nhỏ, Đổi góc, Vòng dưới sáng lên; 3 thẻ còn lại mờ, kèm hình viên cạnh gạch chéo."
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Làm quen: 8 viên góc, tên các nước",
+      "script_ref": "B10",
+      "start_frame": 2928,
+      "duration_frames": 110,
+      "start_sec": 97.6,
+      "duration_sec": 3.667,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "",
+            "mini": false,
+            "hl": [
+              "edges"
+            ],
+            "grey": "rest",
+            "label": "3x3: 12 viên cạnh"
+          },
+          {
+            "setup": "",
+            "label": "2x2: không có viên cạnh",
+            "label_color": "green",
+            "from": 63
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Ba công thức kia dùng để xếp viên cạnh, mà khối này không có viên cạnh nào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B10 (tiếp)"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B10",
+      "start_frame": 3038,
+      "duration_frames": 57,
+      "start_sec": 101.267,
+      "duration_sec": 1.9,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Xáo khối giống hệt video",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B10 (tiếp)"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B11",
+      "start_frame": 3095,
+      "duration_frames": 77,
+      "start_sec": 103.167,
+      "duration_sec": 2.567,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "pos": [
+          0.5,
+          0.45
+        ],
+        "strip": false,
+        "tags": [
+          {
+            "text": "Khối đã rối: nhảy tới chương Góc mốc",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 48,
+            "color": "accent"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối đã rối thì nhảy tới chương góc mốc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Mốc chương \"Góc mốc\" nháy ở thanh tiến độ khi nói câu đầu. Rồi khối nguyên màu; mỗi nước hiện mũi tên và chữ cái lớn giữa màn hình; thanh đếm 1–9. Chưa tô sáng góc nào."
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B11",
+      "start_frame": 3172,
+      "duration_frames": 562,
+      "start_sec": 105.733,
+      "duration_sec": 18.733,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "moves": [
+          {
+            "m": "R",
+            "at": 199
+          },
+          {
+            "m": "U'",
+            "at": 270
+          },
+          {
+            "m": "F2",
+            "at": 343
+          },
+          {
+            "m": "R2",
+            "at": 418
+          },
+          {
+            "m": "F2",
+            "at": 493
+          }
+        ],
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "big_move": {
+          "pos": [
+            0.8,
+            0.52
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "strip_label": "Xáo",
+        "counter": {
+          "label": "Nước",
+          "at": [
+            199,
+            270,
+            343,
+            418,
+            493
+          ],
+          "from": 1,
+          "of": 9
+        },
+        "caption_from": 168,
+        "tags": [
+          {
+            "text": "Vàng trên\nĐỏ trước\nXanh lá phải",
+            "at": [
+              0.79,
+              0.45
+            ],
+            "size": 48,
+            "color": "fg",
+            "from": 26,
+            "to": 193
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối nguyên màu thì cầm vàng trên, đỏ trước, xanh lá bên phải, giữ cách cầm suốt chín nước. Năm nước đầu: phải lên, trên sang phải, trước hai lần, phải hai lần, trước hai lần.",
+      "on_screen_text": "Nước 1–5",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B11 (tiếp)"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B12",
+      "start_frame": 3734,
+      "duration_frames": 326,
+      "start_sec": 124.467,
+      "duration_sec": 10.867,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2",
+        "moves": [
+          {
+            "m": "U2",
+            "at": 38
+          },
+          {
+            "m": "F'",
+            "at": 111
+          },
+          {
+            "m": "R2",
+            "at": 183
+          },
+          {
+            "m": "F'",
+            "at": 256
+          }
+        ],
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "big_move": {
+          "pos": [
+            0.8,
+            0.52
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "strip_label": "Xáo",
+        "counter": {
+          "label": "Nước",
+          "at": [
+            38,
+            111,
+            183,
+            256
+          ],
+          "from": 6,
+          "of": 9
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Bốn nước cuối: trên hai lần, trước ngược, phải hai lần, trước ngược.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Như B11; rồi hình kiểm tra 3 mặt trên, trước, phải của khối X1 sau xáo, khung chữ \"Khối của bạn trông thế này\"."
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B12",
+      "start_frame": 4060,
+      "duration_frames": 326,
+      "start_sec": 135.333,
+      "duration_sec": 10.867,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "scale": 1.08,
+        "strip": false,
+        "phases": [
+          {
+            "at": 104,
+            "hl": [
+              "at:-1,1,1",
+              "at:1,1,1"
+            ]
+          },
+          {
+            "at": 161,
+            "hl": [
+              "at:-1,-1,1",
+              "at:1,-1,1"
+            ]
+          },
+          {
+            "at": 233,
+            "hl": []
+          }
+        ],
+        "caption_from": 27,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Xong. Mặt trước của bạn, đọc từ trái sang phải: hàng trên đỏ, xanh lá, hàng dưới xanh lá, xanh dương. Không giống hình? Cứ giữ khối đó, đi theo các trường hợp.",
+      "on_screen_text": "Giống hình này chưa?",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B12 (tiếp)"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B13",
+      "start_frame": 4386,
+      "duration_frames": 208,
+      "start_sec": 146.2,
+      "duration_sec": 6.933,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "yaw": 148,
+        "pitch": -26,
+        "strip": false,
+        "hl": [
+          "DBL"
+        ],
+        "hl_from": 37,
+        "tags": [
+          {
+            "text": "Góc dưới · sau · trái",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 50,
+            "color": "accent",
+            "from": 37
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Giờ nghiêng khối, nhìn góc dưới, phía sau, bên trái, rồi cầm lại như cũ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): ĐIỂM NHẤN SỚM: máy quay lượn ra sau rồi về chỗ cũ, góc trắng–cam–xanh dương viền sáng. Tua lại 9 nước xáo: mặt R, U, F lần lượt sáng lên khi xoay, mọi viên khác bay vòng, riêng góc ấy đứng yên."
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Xáo khối giống hệt video",
+      "script_ref": "B13",
+      "start_frame": 4594,
+      "duration_frames": 286,
+      "start_sec": 153.133,
+      "duration_sec": 9.533,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "yaw": 148,
+        "pitch": -26,
+        "play": {
+          "alg": "R U' F2 R2 F2 U2 F' R2 F'",
+          "from": 4,
+          "to": 77
+        },
+        "arrows": false,
+        "strip": false,
+        "ok": [
+          "DBL"
+        ],
+        "caption_from": 42,
+        "tags": [
+          {
+            "text": "Trắng úp xuống · cam sau · xanh dương trái",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 40,
+            "color": "fg",
+            "from": 81,
+            "to": 187
+          },
+          {
+            "text": "Phải · trên · trước: không chạm tới",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 40,
+            "color": "accent",
+            "from": 187
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Suốt chín nước vừa rồi, nó không hề nhúc nhích: trắng vẫn úp xuống, cam ở sau, xanh dương bên trái. Vì cả ba mặt phải, trên, trước đều không chạm vào nó.",
+      "on_screen_text": "Góc này đứng yên",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B13 (tiếp)"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B13",
+      "start_frame": 4880,
+      "duration_frames": 58,
+      "start_sec": 162.667,
+      "duration_sec": 1.933,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Góc mốc\nthay cho viên tâm",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B13 (tiếp)"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B14",
+      "start_frame": 4938,
+      "duration_frames": 103,
+      "start_sec": 164.6,
+      "duration_sec": 3.433,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "U' R2 U2 R2 F' U2 R",
+        "bottom": true,
+        "strip": false,
+        "phases": [
+          {
+            "at": 38,
+            "ok": [
+              "BDL"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối đã rối sẵn? Chọn một góc có ô trắng úp xuống.",
+      "on_screen_text": "Khối rối: chọn ô trắng úp xuống",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Một khối rối minh họa (dựng bằng mã) lật một lần cho ô trắng xuống đáy; góc ấy viền sáng; hai ô màu bên tỏa thành hai mặt bên nhạt màu."
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B14",
+      "start_frame": 5041,
+      "duration_frames": 82,
+      "start_sec": 168.033,
+      "duration_sec": 2.733,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "z2 U R' F U2",
+        "strip": false,
+        "hl": [
+          "DFR"
+        ],
+        "moves": [
+          {
+            "m": "z2",
+            "at": 24,
+            "dur": 20
+          }
+        ],
+        "arrows": false,
+        "tags": [
+          {
+            "text": "Lật khối: ô trắng xuống dưới",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 48,
+            "color": "accent",
+            "from": 24
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Chưa có thì lật khối cho ô trắng xuống dưới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B14 (tiếp)"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B14",
+      "start_frame": 5123,
+      "duration_frames": 166,
+      "start_sec": 170.767,
+      "duration_sec": 5.533,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "z2 U R' F U2 z2",
+        "bottom": true,
+        "strip": false,
+        "ok": [
+          "DFR"
+        ],
+        "tags": [
+          {
+            "text": "Góc mốc: thay cho viên tâm",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 50,
+            "color": "green"
+          },
+          {
+            "text": "Hai ô bên = màu hai mặt bên",
+            "at": [
+              0.5,
+              0.21
+            ],
+            "size": 42,
+            "color": "fg",
+            "from": 72
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Góc ấy là góc mốc, thay cho viên tâm. Hai ô màu bên của nó cho biết màu hai mặt bên nó đang nằm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B14 (tiếp)"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B15",
+      "start_frame": 5289,
+      "duration_frames": 69,
+      "start_sec": 176.3,
+      "duration_sec": 2.3,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "spin": 180,
+        "strip": false,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Mặt đối diện mang màu đối diện.",
+      "on_screen_text": "Mặt đối diện, màu đối diện",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Mũi tên từ hai mặt bên sang hai mặt đối diện; rồi khối X1: mặt sau phủ cam nhạt, mặt trái xanh dương nhạt, mặt trước đỏ nhạt, mặt phải xanh lá nhạt."
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B15",
+      "start_frame": 5358,
+      "duration_frames": 177,
+      "start_sec": 178.6,
+      "duration_sec": 5.9,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "yaw": 148,
+        "pitch": -26,
+        "strip": false,
+        "ok": [
+          "DBL"
+        ],
+        "tags": [
+          {
+            "text": "Góc mốc của khối mẫu",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 48,
+            "color": "green"
+          },
+          {
+            "text": "Sau: cam · Trái: xanh dương",
+            "at": [
+              0.5,
+              0.21
+            ],
+            "size": 44,
+            "color": "fg",
+            "from": 96
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối mẫu có sẵn góc mốc: chính góc đứng yên vừa rồi. Mặt sau màu cam, mặt trái xanh dương,",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B15 (tiếp)"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B15",
+      "start_frame": 5535,
+      "duration_frames": 72,
+      "start_sec": 184.5,
+      "duration_sec": 2.4,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "strip": false,
+        "tags": [
+          {
+            "text": "Trước: đỏ · Phải: xanh lá",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 50,
+            "color": "accent"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "vậy mặt trước đỏ, mặt phải xanh lá.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B15 (tiếp)"
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B16",
+      "start_frame": 5607,
+      "duration_frames": 161,
+      "start_sec": 186.9,
+      "duration_sec": 5.367,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "strip": false,
+        "bg_dim": 0.05,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Như bàn tròn không có ghế chủ tọa: người ngồi đầu tiên làm mốc cho chỗ của mọi người còn lại.",
+      "on_screen_text": "Góc mốc như ghế đầu tiên",
+      "visual_asset_prompt": "A warm, cozy illustration of a round wooden table seen from a high three-quarter angle, with six identical wooden chairs evenly spaced around it. No chair is bigger or special: there is no head seat. In front of exactly ONE chair sits a single place setting (a steaming teacup on a saucer and a neatly folded napkin), softly lit by a warm spotlight, showing that this seat was taken first. Faint glowing dotted lines run from that place setting to each of the five empty chairs, as if every other seat is measured from it. Soft painterly semi-realistic style, warm amber and walnut palette, gentle film grain, calm empty space at the top of the frame for captions. No people, no hands, no animals, no text, no letters, no numbers, no logos, no puzzle cube. 16:9.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_ban_tron.png",
+        "status": "generated",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu",
+        "negative_prompt": "people, person, hands, face, text, letters, numbers, writing, logo, brand, watermark, Rubik cube, puzzle cube, cat, animal, blood",
+        "aspect_ratio": "16:9"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Bàn tròn vẽ phẳng nhìn từ trên, các ghế giống nhau; một chấm ngồi xuống, các ghế còn lại lần lượt hiện màu. Rồi bảng 3 cặp màu đối diện."
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B16",
+      "start_frame": 5768,
+      "duration_frames": 164,
+      "start_sec": 192.267,
+      "duration_sec": 5.467,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "card": {
+          "title": "Khối màu chuẩn: màu đối diện",
+          "rows": [
+            {
+              "text": "Trắng ↔ Vàng",
+              "from": 38
+            },
+            {
+              "text": "Đỏ ↔ Cam",
+              "from": 79
+            },
+            {
+              "text": "Xanh lá ↔ Xanh dương",
+              "from": 117
+            }
+          ]
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Trên khối màu chuẩn, trắng đối diện vàng, đỏ đối diện cam, xanh lá đối diện xanh dương.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B16 (tiếp)"
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B17",
+      "start_frame": 5932,
+      "duration_frames": 158,
+      "start_sec": 197.733,
+      "duration_sec": 5.267,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "explode": 1,
+        "explode_in": false,
+        "spin": 60,
+        "strip": false,
+        "tags": [
+          {
+            "text": "Không viên nào có cả trắng lẫn vàng",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 50
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối xếp màu khác thì nhớ: hai màu không bao giờ nằm chung một viên là hai màu đối diện.",
+      "on_screen_text": "Vàng là màu đối diện trắng",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): 8 viên góc xếp hàng, không viên nào có cả trắng và vàng (hai màu ấy viền sáng, dấu gạch nối); chữ nhỏ \"vàng = màu đối diện trắng\"."
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Góc mốc thay viên tâm",
+      "script_ref": "B17",
+      "start_frame": 6090,
+      "duration_frames": 84,
+      "start_sec": 203,
+      "duration_sec": 2.8,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "",
+            "hl": [
+              "layer:U"
+            ],
+            "label": "Video nói: vàng"
+          },
+          {
+            "setup": "",
+            "colors": {
+              "U": "#1D5FD9",
+              "L": "#FFD21F"
+            },
+            "hl": [
+              "layer:U"
+            ],
+            "label": "Khối của bạn: màu đối diện trắng",
+            "from": 35
+          }
+        ],
+        "caption_from": 2,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Video nói vàng, bạn hiểu là màu đối diện trắng.",
+      "on_screen_text": "Vàng là màu đối diện trắng",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B17 (tiếp)"
+    },
+    {
+      "scene_id": "S034",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B17",
+      "start_frame": 6174,
+      "duration_frames": 58,
+      "start_sec": 205.8,
+      "duration_sec": 1.933,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Bước 1\nMặt trắng",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B17 (tiếp)"
+    },
+    {
+      "scene_id": "S035",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B18",
+      "start_frame": 6232,
+      "duration_frames": 284,
+      "start_sec": 207.733,
+      "duration_sec": 9.467,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "",
+            "bottom": true,
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Mặt dưới trắng hết",
+            "from": 107
+          },
+          {
+            "setup": "",
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Hàng dưới mỗi mặt: hai ô cùng màu",
+            "from": 144
+          }
+        ],
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "active": 1
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Bước một: làm xong mặt trắng bằng vòng nhỏ. Xong là khi mặt dưới trắng hết, và hàng dưới mỗi mặt bên là hai ô cùng màu. Khối đã như vậy thì sang thẳng bước hai.",
+      "on_screen_text": "Bước 1: mặt trắng",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Thanh 3 bước sáng ô 1; hình đích: mặt dưới trắng, hàng dưới mỗi mặt bên cùng màu (hai dấu tích), phần còn lại tô xám."
+    },
+    {
+      "scene_id": "S036",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B19",
+      "start_frame": 6516,
+      "duration_frames": 354,
+      "start_sec": 217.2,
+      "duration_sec": 11.8,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "U2 F U2 F' U",
+        "strip": false,
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "hl": [
+          "DFL"
+        ],
+        "hl_from": 26,
+        "moves": [
+          {
+            "m": "U",
+            "at": 280
+          }
+        ],
+        "phases": [
+          {
+            "at": 168,
+            "hl": [
+              "DFL",
+              "at:-1,-1,1"
+            ]
+          },
+          {
+            "at": 304,
+            "hl": [
+              "DFL"
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "text": "Trắng · đỏ · xanh dương",
+            "at": [
+              0.8,
+              0.3
+            ],
+            "size": 44,
+            "color": "fg",
+            "from": 96
+          },
+          {
+            "text": "Chỗ: giữa mặt đỏ\nvà mặt xanh dương",
+            "at": [
+              0.8,
+              0.55
+            ],
+            "size": 44,
+            "color": "accent",
+            "from": 168
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Chưa xong thì tìm một góc có màu trắng ở tầng trên. Hai màu ngoài trắng của nó cho biết chỗ: ở tầng dưới, giữa hai mặt mang hai màu ấy theo góc mốc. Xoay tầng trên tới khi nó nằm ngay phía trên chỗ đó.",
+      "on_screen_text": "Tìm chỗ theo hai màu",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Sơ đồ: góc trắng ở tầng trên, hai màu ngoài trắng nối tới hai mặt cùng màu; tầng trên xoay tới khi góc đứng trên chỗ của nó."
+    },
+    {
+      "scene_id": "S037",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B20",
+      "start_frame": 6870,
+      "duration_frames": 264,
+      "start_sec": 229,
+      "duration_sec": 8.8,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "U2 F U2 F' U U",
+        "moves": [
+          {
+            "m": "y'",
+            "at": 17
+          },
+          {
+            "m": "R",
+            "at": 148
+          },
+          {
+            "m": "U",
+            "at": 172
+          },
+          {
+            "m": "R'",
+            "at": 208
+          },
+          {
+            "m": "U'",
+            "at": 232
+          }
+        ],
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "strip_label": "Vòng nhỏ",
+        "big_move": {
+          "pos": [
+            0.8,
+            0.52
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "hl": [
+          "DFL"
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Rồi xoay cả khối để nó ở trên, trước, bên phải. Giờ làm vòng nhỏ: phải lên, trên sang trái, phải xuống, trên sang phải.",
+      "on_screen_text": "1 · 3 · 5 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Góc ở trên–trước–phải, mũi tên chui xuống; dải R U R' U' nhắc lại; 3 ô nhỏ hiện lần lượt theo lời: trắng nhìn phải (1), ngửa lên (3), nhìn ra trước (5)."
+    },
+    {
+      "scene_id": "S038",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B20",
+      "start_frame": 7134,
+      "duration_frames": 181,
+      "start_sec": 237.8,
+      "duration_sec": 6.033,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'",
+            "hl": [
+              "DFR"
+            ],
+            "grey": "rest",
+            "label": "Nhìn phải: 1 lượt",
+            "from": 0
+          },
+          {
+            "setup": "R U R' U' R U R' U' R U R' U'",
+            "hl": [
+              "DFR"
+            ],
+            "grey": "rest",
+            "label": "Ngửa lên: 3 lượt",
+            "from": 62
+          },
+          {
+            "setup": "R U R' U'",
+            "hl": [
+              "DFR"
+            ],
+            "grey": "rest",
+            "label": "Nhìn về bạn: 5 lượt",
+            "from": 120
+          }
+        ],
+        "caption_from": 2,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Ô trắng nhìn sang phải: một lượt. Ô trắng ngửa lên: ba lượt. Ô trắng nhìn về phía bạn: năm lượt.",
+      "on_screen_text": "1 · 3 · 5 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B20 (tiếp)"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B21",
+      "start_frame": 7315,
+      "duration_frames": 161,
+      "start_sec": 243.833,
+      "duration_sec": 5.367,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "",
+            "bottom": true,
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Đáy trắng hết?"
+          },
+          {
+            "setup": "",
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Hàng dưới cùng màu?"
+          }
+        ],
+        "tags": [
+          {
+            "text": "Chưa đủ: tìm góc trắng kế tiếp",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 91
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Mỗi lần một góc chui xuống, xem lại hai dấu hiệu. Chưa đủ thì tìm góc trắng kế tiếp.",
+      "on_screen_text": "Trắng ngửa lên: 3 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Sơ đồ vòng lặp nhỏ: góc chui xuống → kiểm hai dấu hiệu → góc kế tiếp. Rồi khối X1: góc trắng–đỏ–xanh lá ở trên–trước–phải viền sáng; chỗ của nó (dưới–trước–phải) viền nét đứt; ô trắng ngửa lên."
+    },
+    {
+      "scene_id": "S040",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B21",
+      "start_frame": 7476,
+      "duration_frames": 183,
+      "start_sec": 249.2,
+      "duration_sec": 6.1,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "strip": false,
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "hl": [
+          "DFR"
+        ],
+        "phases": [
+          {
+            "at": 86,
+            "hl": [
+              "DFR",
+              "at:1,-1,1"
+            ]
+          }
+        ],
+        "caption_from": 133,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối mẫu: góc trắng đỏ xanh lá nằm ngay phía trên chỗ của nó, trắng ngửa lên: ba lượt.",
+      "on_screen_text": "Trắng ngửa lên: 3 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B21 (tiếp)"
+    },
+    {
+      "scene_id": "S041",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B22",
+      "start_frame": 7659,
+      "duration_frames": 433,
+      "start_sec": 255.3,
+      "duration_sec": 14.433,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F'",
+        "moves": [
+          {
+            "m": "R",
+            "at": 29
+          },
+          {
+            "m": "U",
+            "at": 54
+          },
+          {
+            "m": "R'",
+            "at": 87
+          },
+          {
+            "m": "U'",
+            "at": 112
+          },
+          {
+            "m": "R",
+            "at": 178
+          },
+          {
+            "m": "U",
+            "at": 203
+          },
+          {
+            "m": "R'",
+            "at": 236
+          },
+          {
+            "m": "U'",
+            "at": 261
+          },
+          {
+            "m": "R",
+            "at": 324
+          },
+          {
+            "m": "U",
+            "at": 350
+          },
+          {
+            "m": "R'",
+            "at": 382
+          },
+          {
+            "m": "U'",
+            "at": 407
+          }
+        ],
+        "hl": [
+          "DFR"
+        ],
+        "strip_label": "Vòng nhỏ",
+        "phases": [
+          {
+            "at": 419,
+            "ok": [
+              "DFR"
+            ]
+          }
+        ],
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            29,
+            178,
+            324
+          ],
+          "of": 3,
+          "from": 1
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lượt một: phải lên, trên sang trái, phải xuống, trên sang phải. Lượt hai: phải lên, trên sang trái, phải xuống, trên sang phải. Lượt ba: phải lên, trên sang trái, phải xuống, trên sang phải.",
+      "on_screen_text": "Lượt 1 · 2 · 3",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối X1 làm 12 nước, mũi tên từng nước, bộ đếm lượt 1, 2, 3; góc chui xuống ở cuối."
+    },
+    {
+      "scene_id": "S042",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B23",
+      "start_frame": 8092,
+      "duration_frames": 311,
+      "start_sec": 269.733,
+      "duration_sec": 10.367,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U'",
+        "moves": [
+          {
+            "m": "y'",
+            "at": 172
+          }
+        ],
+        "hl": [
+          "DFL"
+        ],
+        "phases": [
+          {
+            "at": 121,
+            "hl": [
+              "DFL",
+              "at:-1,-1,1"
+            ]
+          },
+          {
+            "at": 170,
+            "hl": [
+              "DFL"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Góc trắng đỏ xanh dương đang ở trên, trước, bên trái, ngay phía trên chỗ của nó. Xoay cả khối cho mặt bên trái ra trước. Giờ trắng nhìn về phía bạn: năm lượt.",
+      "on_screen_text": "Trắng nhìn ra: 5 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Góc trắng–đỏ–xanh lá có dấu tích; góc trắng–đỏ–xanh dương viền sáng ở trên–trước–trái; xoay cả khối, mặt trái ra trước; ô trắng nhìn ra trước; năm chấm đếm ở góc màn hình."
+    },
+    {
+      "scene_id": "S043",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B24",
+      "start_frame": 8403,
+      "duration_frames": 433,
+      "start_sec": 280.1,
+      "duration_sec": 14.433,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y'",
+        "moves": [
+          {
+            "m": "R",
+            "at": 29
+          },
+          {
+            "m": "U",
+            "at": 55
+          },
+          {
+            "m": "R'",
+            "at": 87
+          },
+          {
+            "m": "U'",
+            "at": 112
+          },
+          {
+            "m": "R",
+            "at": 178
+          },
+          {
+            "m": "U",
+            "at": 205
+          },
+          {
+            "m": "R'",
+            "at": 236
+          },
+          {
+            "m": "U'",
+            "at": 261
+          },
+          {
+            "m": "R",
+            "at": 325
+          },
+          {
+            "m": "U",
+            "at": 350
+          },
+          {
+            "m": "R'",
+            "at": 382
+          },
+          {
+            "m": "U'",
+            "at": 406
+          }
+        ],
+        "hl": [
+          "DFL"
+        ],
+        "strip_label": "Vòng nhỏ",
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            29,
+            178,
+            325
+          ],
+          "of": 5,
+          "from": 1
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lượt một: phải lên, trên sang trái, phải xuống, trên sang phải. Lượt hai: phải lên, trên sang trái, phải xuống, trên sang phải. Lượt ba: phải lên, trên sang trái, phải xuống, trên sang phải.",
+      "on_screen_text": "Lượt 1 · 2 · 3",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối X1 làm 12 nước; chấm đếm sáng 1, 2, 3."
+    },
+    {
+      "scene_id": "S044",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B25",
+      "start_frame": 8836,
+      "duration_frames": 336,
+      "start_sec": 294.533,
+      "duration_sec": 11.2,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U'",
+        "moves": [
+          {
+            "m": "R",
+            "at": 32
+          },
+          {
+            "m": "U",
+            "at": 57
+          },
+          {
+            "m": "R'",
+            "at": 89
+          },
+          {
+            "m": "U'",
+            "at": 115
+          },
+          {
+            "m": "R",
+            "at": 178
+          },
+          {
+            "m": "U",
+            "at": 203
+          },
+          {
+            "m": "R'",
+            "at": 236
+          },
+          {
+            "m": "U'",
+            "at": 261
+          }
+        ],
+        "hl": [
+          "DFL"
+        ],
+        "strip_label": "Vòng nhỏ",
+        "phases": [
+          {
+            "at": 311,
+            "ok": [
+              "DFL",
+              "DFR"
+            ]
+          }
+        ],
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            32,
+            178
+          ],
+          "of": 5,
+          "from": 4
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lượt bốn: phải lên, trên sang trái, phải xuống, trên sang phải. Lượt năm: phải lên, trên sang trái, phải xuống, trên sang phải. Thêm một góc.",
+      "on_screen_text": "Lượt 4 · 5",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Chấm đếm sáng 4, 5; góc trắng–đỏ–xanh dương chui xuống, dấu tích."
+    },
+    {
+      "scene_id": "S045",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B26",
+      "start_frame": 9172,
+      "duration_frames": 300,
+      "start_sec": 305.733,
+      "duration_sec": 10,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "U R U' R' U R U' R'",
+            "bad": [
+              "DFR"
+            ],
+            "label": "Sai chiều: trắng không úp xuống",
+            "from": 139
+          },
+          {
+            "setup": "x2 R U R' U' R' F R2 U' R' U' R U R' F' x2",
+            "bad": [
+              "BDR",
+              "DFR"
+            ],
+            "label": "Đáy trắng hết, mặt bên lệch",
+            "from": 191
+          }
+        ],
+        "tags": [
+          {
+            "text": "Tầng trên hết góc trắng → kẹt",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 48,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Tầng trên hết góc trắng mà bước một chưa xong là bị kẹt. Có góc trắng ở tầng dưới sai chỗ hoặc sai chiều. Kể cả khi đáy trắng hết mà một mặt bên có hai ô dưới khác màu.",
+      "on_screen_text": "Kẹt: góc trắng sai ở dưới",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Hai ô nhỏ: góc trắng nằm dưới nhưng trắng nhìn ra ngoài; đáy trắng hết nhưng một mặt bên có hai ô dưới khác màu (viền đỏ)."
+    },
+    {
+      "scene_id": "S046",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B27",
+      "start_frame": 9472,
+      "duration_frames": 122,
+      "start_sec": 315.733,
+      "duration_sec": 4.067,
+      "template_type": "stat_callout",
+      "template_props": {
+        "value_text": "1/3",
+        "label": "khối xáo ngẫu nhiên gặp chỗ kẹt ở bước một",
+        "source": "Máy của kênh: 100.000 khối xáo ngẫu nhiên, giải đúng cách trong video (F12)",
+        "fact_id": "F12"
+      },
+      "voice_text": "Máy xáo thử ngẫu nhiên thì cứ khoảng ba khối có một khối gặp chỗ kẹt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Sơ đồ chung, hai ô: (1) góc có ô trắng nhìn ra ngoài viền đỏ; (2) đáy trắng hết, góc có hai màu bên khác màu hai mặt viền đỏ, góc mốc viền vàng để so. Rồi góc viền đỏ về dưới–trước–phải, vòng nhỏ, góc bật lên tầng trên, dấu hỏi \"chỗ của nó ở đâu?\"."
+    },
+    {
+      "scene_id": "S047",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B27",
+      "start_frame": 9594,
+      "duration_frames": 427,
+      "start_sec": 319.8,
+      "duration_sec": 14.233,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "y' U R U' R' U R U' R' y",
+        "strip_label": "Vòng nhỏ",
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "moves": [
+          {
+            "m": "y'",
+            "at": 209
+          },
+          {
+            "m": "R",
+            "at": 316,
+            "dur": 9
+          },
+          {
+            "m": "U",
+            "at": 326,
+            "dur": 9
+          },
+          {
+            "m": "R'",
+            "at": 336,
+            "dur": 9
+          },
+          {
+            "m": "U'",
+            "at": 346,
+            "dur": 9
+          }
+        ],
+        "phases": [
+          {
+            "at": 0,
+            "hl": []
+          },
+          {
+            "at": 29,
+            "bad": [
+              "DFL"
+            ]
+          },
+          {
+            "at": 356,
+            "bad": [],
+            "hl": [
+              "DFL"
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "text": "Rồi tìm lại chỗ, làm như thường",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 362
+          }
+        ],
+        "caption_from": 312,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Gỡ thế này: tìm góc dưới bị sai. Ô trắng không úp xuống, hoặc hai màu bên lệch màu hai mặt theo góc mốc. Xoay cả khối đưa góc ấy về dưới, trước, bên phải. Một lượt vòng nhỏ kéo nó lên, rồi tìm lại chỗ của nó và làm như thường.",
+      "on_screen_text": "Vòng nhỏ kéo góc kẹt lên",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B27 (tiếp)"
+    },
+    {
+      "scene_id": "S048",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B28",
+      "start_frame": 10021,
+      "duration_frames": 339,
+      "start_sec": 334.033,
+      "duration_sec": 11.3,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'",
+        "moves": [
+          {
+            "m": "y2",
+            "at": 156
+          },
+          {
+            "m": "R",
+            "at": 230
+          },
+          {
+            "m": "U",
+            "at": 256
+          },
+          {
+            "m": "R'",
+            "at": 290
+          },
+          {
+            "m": "U'",
+            "at": 313
+          }
+        ],
+        "bad": [
+          "DBR"
+        ],
+        "strip_label": "Vòng nhỏ",
+        "tags": [
+          {
+            "text": "Góc kẹt ở phía sau",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 0,
+            "to": 154
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối mẫu: góc trắng cam xanh lá đúng chỗ, nhưng trắng nhìn ra ngoài. Xoay cả khối nửa vòng, rồi kéo lên: phải lên, trên sang trái, phải xuống, trên sang phải.",
+      "on_screen_text": "Khối mẫu: kéo lên",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Tầng trên không còn ô trắng; góc trắng–cam–xanh lá ở dưới–sau–trái viền đỏ, ô trắng nhìn sang trái; xoay cả khối nửa vòng, vòng nhỏ, góc bật lên."
+    },
+    {
+      "scene_id": "S049",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B29",
+      "start_frame": 10360,
+      "duration_frames": 320,
+      "start_sec": 345.333,
+      "duration_sec": 10.667,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U'",
+        "moves": [
+          {
+            "m": "R",
+            "at": 156
+          },
+          {
+            "m": "U",
+            "at": 178
+          },
+          {
+            "m": "R'",
+            "at": 211
+          },
+          {
+            "m": "U'",
+            "at": 235
+          }
+        ],
+        "hl": [
+          "DBR"
+        ],
+        "strip_label": "Vòng nhỏ",
+        "phases": [
+          {
+            "at": 286,
+            "ok": [
+              "layer:D"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Với khối mẫu, nó lên ngay phía trên chỗ của nó, trắng nhìn sang phải. Một lượt: phải lên, trên sang trái, phải xuống, trên sang phải. Đủ bốn góc trắng.",
+      "on_screen_text": "Trắng nhìn phải: 1 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Góc trắng–cam–xanh lá ở trên–trước–phải, ô trắng nhìn phải; vòng nhỏ; góc chui xuống, dấu tích thứ tư."
+    },
+    {
+      "scene_id": "S050",
+      "chapter": "Bước 1: Mặt trắng",
+      "script_ref": "B30",
+      "start_frame": 10680,
+      "duration_frames": 259,
+      "start_sec": 356,
+      "duration_sec": 8.633,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+            "bottom": true,
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Mặt dưới trắng hết",
+            "label_color": "green"
+          },
+          {
+            "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Hàng dưới mỗi mặt cùng màu",
+            "label_color": "green",
+            "from": 74
+          }
+        ],
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "active": 1,
+          "done": 1,
+          "done_at": 0
+        },
+        "tags": [
+          {
+            "text": "Lưu video lại",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 52,
+            "color": "accent",
+            "from": 173
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Hình kiểm tra: mặt dưới trắng hết, hàng dưới mỗi mặt bên là hai ô cùng màu. Lưu video lại, lần sau quên thì mở đúng bước cần.",
+      "on_screen_text": "Xong mặt trắng",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ding",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Góc máy nhìn từ dưới lên: mặt trắng đủ 4 ô; hàng dưới mỗi mặt bên viền sáng; tầng trên tô xám; biểu tượng lưu video nhỏ."
+    },
+    {
+      "scene_id": "S051",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B30",
+      "start_frame": 10939,
+      "duration_frames": 58,
+      "start_sec": 364.633,
+      "duration_sec": 1.933,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Bước 2\nGóc vàng về đúng chỗ",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B30 (tiếp)"
+    },
+    {
+      "scene_id": "S052",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B31",
+      "start_frame": 10997,
+      "duration_frames": 144,
+      "start_sec": 366.567,
+      "duration_sec": 4.8,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+        "top2d": "all",
+        "strip": false,
+        "hl": [
+          "layer:U"
+        ],
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "active": 2,
+          "done": 1
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Bước hai: xếp bốn góc vàng vào đúng chỗ, màu vàng quay hướng nào cũng được.",
+      "on_screen_text": "Bước 2: góc vàng về chỗ",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Thanh 3 bước sáng ô 2; sơ đồ: góc vàng–đỏ–xanh lá đứng ngay trên góc trắng–đỏ–xanh lá, hai mũi tên nối hai màu ngoài; một màu ngoài vàng có thể đang ngửa lên."
+    },
+    {
+      "scene_id": "S053",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B31",
+      "start_frame": 11141,
+      "duration_frames": 142,
+      "start_sec": 371.367,
+      "duration_sec": 4.733,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "twist": [
+          {
+            "c": "UFR",
+            "by": 1
+          }
+        ],
+        "strip": false,
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "hl": [
+          "UFR"
+        ],
+        "phases": [
+          {
+            "at": 109,
+            "hl": [
+              "UFR",
+              "DFR"
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "text": "Vàng · đỏ · xanh lá",
+            "at": [
+              0.8,
+              0.32
+            ],
+            "size": 44,
+            "color": "accent",
+            "from": 34
+          },
+          {
+            "text": "Trắng · đỏ · xanh lá",
+            "at": [
+              0.8,
+              0.62
+            ],
+            "size": 44,
+            "color": "fg",
+            "from": 109
+          },
+          {
+            "text": "Cặp đỏ + xanh lá trùng: đúng chỗ",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 44,
+            "color": "green",
+            "from": 129
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Góc vàng đúng chỗ khi hai màu ngoài vàng của nó trùng cặp màu ngoài trắng của góc bên dưới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B31 (tiếp)"
+    },
+    {
+      "scene_id": "S054",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B31",
+      "start_frame": 11283,
+      "duration_frames": 89,
+      "start_sec": 376.1,
+      "duration_sec": 2.967,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+        "top2d": "all",
+        "strip": false,
+        "tags": [
+          {
+            "text": "?",
+            "at": [
+              0.5,
+              0.15
+            ],
+            "size": 160,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối mẫu sắp gặp một chỗ nhìn qua dễ tưởng khối hỏng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B31 (tiếp)"
+    },
+    {
+      "scene_id": "S055",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B32",
+      "start_frame": 11372,
+      "duration_frames": 285,
+      "start_sec": 379.067,
+      "duration_sec": 9.5,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "card": {
+          "title": "Đổi góc",
+          "rows": [
+            {
+              "label": "Nửa đầu",
+              "alg": "U R U' L'",
+              "at": [
+                40,
+                75,
+                103,
+                134
+              ]
+            },
+            {
+              "label": "Nửa sau",
+              "alg": "U R' U' L",
+              "at": [
+                165,
+                195,
+                225,
+                254
+              ]
+            }
+          ]
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Công thức đổi góc: trên sang trái, phải lên, trên sang phải, trái lên. Trên sang trái, phải xuống, trên sang phải, trái xuống.",
+      "on_screen_text": "3 góc đổi chỗ",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Dải công thức tám chữ; sơ đồ mặt trên: góc trước–phải đứng yên, 3 góc kia có mũi tên vòng tròn."
+    },
+    {
+      "scene_id": "S056",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B32",
+      "start_frame": 11657,
+      "duration_frames": 214,
+      "start_sec": 388.567,
+      "duration_sec": 7.133,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "play": {
+          "alg": "U R U' L' U R' U' L",
+          "from": 2,
+          "to": 44
+        },
+        "strip_label": "Đổi góc",
+        "top2d": "all",
+        "top2d_arrows": [
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              -1
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          [
+            [
+              -1,
+              -1
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "phases": [
+          {
+            "at": 46,
+            "ok": [
+              "at:1,1,1"
+            ]
+          },
+          {
+            "at": 152,
+            "ok": [
+              "at:1,1,1"
+            ],
+            "hl": [
+              "UFL",
+              "UBR",
+              "UBL"
+            ]
+          }
+        ],
+        "caption_from": 152,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Hết tám nước, góc trên, trước, bên phải về đúng chỗ cũ, đúng chiều. Ba góc kia đổi chỗ theo vòng tròn.",
+      "on_screen_text": "3 góc đổi chỗ",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B32 (tiếp)"
+    },
+    {
+      "scene_id": "S057",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B33",
+      "start_frame": 11871,
+      "duration_frames": 515,
+      "start_sec": 395.7,
+      "duration_sec": 17.167,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "U R U' L' U R' U' L U",
+        "moves": [
+          {
+            "m": "U",
+            "at": 86
+          },
+          {
+            "m": "y'",
+            "at": 331
+          },
+          {
+            "m": "U",
+            "at": 446,
+            "dur": 5
+          },
+          {
+            "m": "R",
+            "at": 452,
+            "dur": 5
+          },
+          {
+            "m": "U'",
+            "at": 458,
+            "dur": 5
+          },
+          {
+            "m": "L'",
+            "at": 464,
+            "dur": 5
+          },
+          {
+            "m": "U",
+            "at": 470,
+            "dur": 5
+          },
+          {
+            "m": "R'",
+            "at": 476,
+            "dur": 5
+          },
+          {
+            "m": "U'",
+            "at": 482,
+            "dur": 5
+          },
+          {
+            "m": "L",
+            "at": 488,
+            "dur": 5
+          }
+        ],
+        "strip_label": "Đổi góc",
+        "strip_from": 2,
+        "top2d": "all",
+        "phases": [
+          {
+            "at": 0,
+            "ok": [
+              "BRU",
+              "BLU"
+            ]
+          },
+          {
+            "at": 96,
+            "ok": [
+              "FLU"
+            ]
+          },
+          {
+            "at": 228,
+            "ok": [
+              "FLU"
+            ],
+            "hl": [
+              "FLU"
+            ]
+          },
+          {
+            "at": 496,
+            "ok": [
+              "FLU",
+              "BLU",
+              "FRU",
+              "BRU"
+            ],
+            "hl": []
+          }
+        ],
+        "tags": [
+          {
+            "text": "Nấc đang cầm: 2 góc",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "fg",
+            "to": 96
+          },
+          {
+            "text": "Xoay một nấc: 1 góc → dừng",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 96,
+            "to": 494
+          },
+          {
+            "text": "Chưa xong thì thêm một lượt",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 494
+          }
+        ],
+        "caption_from": 228,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Đếm góc đúng ở nấc đang cầm, rồi xoay tầng trên từng nấc, đếm thêm ba lần. Gặp nấc đủ bốn góc thì dừng, xong bước. Gặp nấc đúng một góc thì dừng xoay tầng trên ngay ở nấc đó. Rồi xoay cả khối đưa góc đúng về trên, trước, bên phải, và làm đổi góc. Chưa xong thì thêm một lượt.",
+      "on_screen_text": "Đúng một góc: đổi góc",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Sơ đồ vòng lặp: đếm nấc đang cầm → xoay tầng trên một nấc → đếm… · gặp đủ bốn: xong · gặp đúng một: DỪNG ở nấc đó (biển dừng) → xoay cả khối đưa góc đúng ra trước–phải → đổi góc → đếm lại."
+    },
+    {
+      "scene_id": "S058",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B34",
+      "start_frame": 12386,
+      "duration_frames": 269,
+      "start_sec": 412.867,
+      "duration_sec": 8.967,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+        "moves": [
+          {
+            "m": "U",
+            "at": 88
+          },
+          {
+            "m": "U",
+            "at": 139
+          },
+          {
+            "m": "U",
+            "at": 187
+          },
+          {
+            "m": "U",
+            "at": 227
+          }
+        ],
+        "top2d": "all",
+        "strip": false,
+        "phases": [
+          {
+            "at": 0,
+            "ok": []
+          },
+          {
+            "at": 98,
+            "ok": [
+              "BRU",
+              "FLU"
+            ]
+          },
+          {
+            "at": 149,
+            "ok": []
+          },
+          {
+            "at": 197,
+            "ok": [
+              "FRU",
+              "BLU"
+            ]
+          },
+          {
+            "at": 237,
+            "ok": []
+          }
+        ],
+        "tags": [
+          {
+            "text": "Nấc đầu: 0 góc",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 50,
+            "color": "red",
+            "from": 0,
+            "to": 98
+          },
+          {
+            "text": "2 góc",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 50,
+            "color": "green",
+            "from": 98,
+            "to": 149
+          },
+          {
+            "text": "0 góc",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 50,
+            "color": "red",
+            "from": 149,
+            "to": 197
+          },
+          {
+            "text": "2 góc",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 50,
+            "color": "green",
+            "from": 197,
+            "to": 237
+          },
+          {
+            "text": "Về nấc đầu",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 50,
+            "color": "red",
+            "from": 237,
+            "to": 1000000000
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối mẫu: nấc đang cầm không góc nào đúng. Trên sang trái, hai góc. Lần nữa, không góc nào. Lần nữa, hai góc. Lần nữa là về nấc đầu.",
+      "on_screen_text": "0 · 2 · 0 · 2",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối X1 xoay tầng trên 4 nấc; bộ đếm góc đúng 0 → 2 → 0 → 2 → về 0; góc đúng có dấu tích."
+    },
+    {
+      "scene_id": "S059",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B35",
+      "start_frame": 12655,
+      "duration_frames": 149,
+      "start_sec": 421.833,
+      "duration_sec": 4.967,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+        "top2d": "all",
+        "strip": false,
+        "tags": [
+          {
+            "text": "0 · 2 · 0 · 2",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 70,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Không có nấc một góc, cũng không có nấc đủ bốn. Nhìn qua dễ tưởng khối hỏng.",
+      "on_screen_text": "Không nấc nào có 1 góc",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Hai góc chéo nhau nhấp nháy đỏ; chữ \"khối hỏng?\" bị gạch."
+    },
+    {
+      "scene_id": "S060",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B35",
+      "start_frame": 12804,
+      "duration_frames": 103,
+      "start_sec": 426.8,
+      "duration_sec": 3.433,
+      "template_type": "stat_callout",
+      "template_props": {
+        "value_text": "1/6",
+        "label": "khối xáo ngẫu nhiên gặp kiểu “không nấc nào có một góc đúng”",
+        "source": "Máy của kênh: 100.000 khối xáo ngẫu nhiên, giải đúng cách trong video (F12)",
+        "fact_id": "F12"
+      },
+      "voice_text": "Máy xáo thử ngẫu nhiên thì cứ khoảng sáu khối có một khối như vậy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B35 (tiếp)"
+    },
+    {
+      "scene_id": "S061",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B36",
+      "start_frame": 12907,
+      "duration_frames": 443,
+      "start_sec": 430.233,
+      "duration_sec": 14.767,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+        "moves": [
+          {
+            "m": "U",
+            "at": 218
+          },
+          {
+            "m": "R",
+            "at": 248
+          },
+          {
+            "m": "U'",
+            "at": 276
+          },
+          {
+            "m": "L'",
+            "at": 304
+          },
+          {
+            "m": "U",
+            "at": 336
+          },
+          {
+            "m": "R'",
+            "at": 363
+          },
+          {
+            "m": "U'",
+            "at": 392
+          },
+          {
+            "m": "L",
+            "at": 420
+          }
+        ],
+        "top2d": "all",
+        "strip_label": "Đổi góc",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Cách thoát: đứng ở nấc không góc nào đúng, làm đổi góc một lượt, rồi kiểm lại bốn nấc. Khối mẫu đang đứng đúng nấc ấy. Trên sang trái, phải lên, trên sang phải, trái lên. Trên sang trái, phải xuống, trên sang phải, trái xuống.",
+      "on_screen_text": "Nấc 0 góc: đổi góc một lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Mũi tên chỉ nấc 0 góc đúng; khối X1 làm 8 nước chậm, dải công thức sáng từng chữ; mũi tên vòng về sơ đồ luật B33."
+    },
+    {
+      "scene_id": "S062",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B37",
+      "start_frame": 13350,
+      "duration_frames": 341,
+      "start_sec": 445,
+      "duration_sec": 11.367,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L",
+        "moves": [
+          {
+            "m": "y'",
+            "at": 208
+          }
+        ],
+        "top2d": "all",
+        "phases": [
+          {
+            "at": 55,
+            "ok": [
+              "FRU"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Với khối mẫu, ngay nấc đang cầm chỉ có một góc đúng: góc vàng đỏ xanh lá ở trên, trước, bên trái. Xoay cả khối cho mặt bên trái ra trước, đưa nó về trên, trước, bên phải.",
+      "on_screen_text": "Đúng một góc",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Góc vàng–đỏ–xanh lá viền xanh, đường nối xuống góc trắng–đỏ–xanh lá; xoay cả khối, mặt trái ra trước."
+    },
+    {
+      "scene_id": "S063",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B38",
+      "start_frame": 13691,
+      "duration_frames": 343,
+      "start_sec": 456.367,
+      "duration_sec": 11.433,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y'",
+        "moves": [
+          {
+            "m": "U",
+            "at": 40
+          },
+          {
+            "m": "R",
+            "at": 72
+          },
+          {
+            "m": "U'",
+            "at": 98
+          },
+          {
+            "m": "L'",
+            "at": 126
+          },
+          {
+            "m": "U",
+            "at": 156
+          },
+          {
+            "m": "R'",
+            "at": 186
+          },
+          {
+            "m": "U'",
+            "at": 213
+          },
+          {
+            "m": "L",
+            "at": 241
+          }
+        ],
+        "top2d": "all",
+        "strip_label": "Đổi góc",
+        "phases": [
+          {
+            "at": 293,
+            "ok": [
+              "layer:U"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Đổi góc lần nữa: trên sang trái, phải lên, trên sang phải, trái lên. Trên sang trái, phải xuống, trên sang phải, trái xuống. Cả bốn góc vàng đã đúng chỗ.",
+      "on_screen_text": "4 góc đúng chỗ",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối X1 làm 8 nước; 4 góc vàng lần lượt có dấu tích."
+    },
+    {
+      "scene_id": "S064",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B39",
+      "start_frame": 14034,
+      "duration_frames": 264,
+      "start_sec": 467.8,
+      "duration_sec": 8.8,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L",
+        "top2d": "all",
+        "strip": false,
+        "ok": [
+          "layer:U"
+        ],
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "active": 2,
+          "done": 2,
+          "done_at": 0
+        },
+        "tags": [
+          {
+            "text": "Vàng ngửa hay chưa: kệ",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 46,
+            "color": "accent",
+            "from": 168
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Hình kiểm tra: góc vàng nào cũng có hai màu ngoài vàng trùng cặp màu ngoài trắng của góc bên dưới. Màu vàng ngửa hay chưa cũng kệ, bước cuối lo phần đó.",
+      "on_screen_text": "Kiểm tra bước 2",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ding",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Hình kiểm tra bước 2: 4 cặp góc trên–dưới nối nhau bằng vạch xanh; ô vàng chưa ngửa nhấp nháy nhẹ. Thoáng qua một khối có một góc viền đỏ."
+    },
+    {
+      "scene_id": "S065",
+      "chapter": "Bước 2: Góc vàng về đúng chỗ",
+      "script_ref": "B39",
+      "start_frame": 14298,
+      "duration_frames": 74,
+      "start_sec": 476.6,
+      "duration_sec": 2.467,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "twist": [
+          {
+            "c": "UFR",
+            "by": 1
+          }
+        ],
+        "spin": 40,
+        "strip": false,
+        "pos": [
+          0.42,
+          0.45
+        ],
+        "bad": [
+          "UFR"
+        ],
+        "tags": [
+          {
+            "text": "?",
+            "at": [
+              0.76,
+              0.45
+            ],
+            "size": 220,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Cuối video còn một kiểu khối không ai giải nổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B39 (tiếp)"
+    },
+    {
+      "scene_id": "S066",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B39",
+      "start_frame": 14372,
+      "duration_frames": 57,
+      "start_sec": 479.067,
+      "duration_sec": 1.9,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Bước 3\nXoay góc vàng",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B39 (tiếp)"
+    },
+    {
+      "scene_id": "S067",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B40",
+      "start_frame": 14429,
+      "duration_frames": 386,
+      "start_sec": 480.967,
+      "duration_sec": 12.867,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L",
+        "top2d": "all",
+        "strip": false,
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "active": 3,
+          "done": 2
+        },
+        "tags": [
+          {
+            "text": "Hai luật",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 56,
+            "color": "red",
+            "from": 247
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Bước ba, bước cuối: xoay từng góc cho màu vàng ngửa lên. Bốn ô vàng đã ngửa sẵn thì bỏ qua, chỉ xoay tầng trên nếu các mặt chưa khớp. Bước này có hai luật. Quên một luật là chuỗi nước lệch đi, mặt trắng không tự lành được.",
+      "on_screen_text": "Bước 3: bước cuối",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Thanh 3 bước sáng ô 3; ô nhỏ \"4 ô vàng đã ngửa → chỉ xoay tầng trên\"; nhạc hạ thấp."
+    },
+    {
+      "scene_id": "S068",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B41",
+      "start_frame": 14815,
+      "duration_frames": 461,
+      "start_sec": 493.833,
+      "duration_sec": 15.367,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "card": {
+          "rows": [
+            {
+              "text": "Luật 1: chọn góc đầu, rồi cầm yên khối",
+              "from": 0
+            },
+            {
+              "text": "Luật 2: mỗi lượt trọn 4 nước",
+              "from": 247
+            },
+            {
+              "label": "Vòng dưới",
+              "alg": "R' D' R D",
+              "at": [
+                345,
+                370,
+                404,
+                425
+              ],
+              "from": 339
+            }
+          ]
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Luật một: xoay cả khối đưa một góc chưa xong tới trên, trước, bên phải. Từ đó cầm yên khối như vậy, không xoay cả khối nữa. Luật hai: mỗi lượt làm trọn bốn nước vòng dưới: phải xuống, dưới sang trái, phải lên, dưới sang phải.",
+      "on_screen_text": "Cầm yên khối · trọn 4 nước",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Hai thẻ luật lớn; dải R' D' R D; một góc trắng nhấc lên giữa lượt rồi về chỗ (dấu tích \"bình thường\")."
+    },
+    {
+      "scene_id": "S069",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B41",
+      "start_frame": 15276,
+      "duration_frames": 82,
+      "start_sec": 509.2,
+      "duration_sec": 2.733,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "moves": [
+          {
+            "m": "R'",
+            "at": 6,
+            "dur": 9
+          },
+          {
+            "m": "D'",
+            "at": 22,
+            "dur": 9
+          },
+          {
+            "m": "R",
+            "at": 38,
+            "dur": 9
+          },
+          {
+            "m": "D",
+            "at": 54,
+            "dur": 9
+          }
+        ],
+        "strip_label": "Vòng dưới",
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "hl": [
+          "BDR"
+        ],
+        "tags": [
+          {
+            "text": "Góc trắng tạm lên: bình thường",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 46,
+            "color": "green",
+            "from": 20
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Giữa lượt, góc trắng tạm rời tầng dưới là bình thường.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B41 (tiếp)"
+    },
+    {
+      "scene_id": "S070",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B42",
+      "start_frame": 15358,
+      "duration_frames": 237,
+      "start_sec": 511.933,
+      "duration_sec": 7.9,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "",
+            "twist": [
+              {
+                "c": "UFR",
+                "by": 2
+              }
+            ],
+            "hl": [
+              "UFR"
+            ],
+            "label": "Vàng nhìn phải: 2 lượt",
+            "from": 13
+          },
+          {
+            "setup": "",
+            "twist": [
+              {
+                "c": "UFR",
+                "by": 1
+              }
+            ],
+            "hl": [
+              "UFR"
+            ],
+            "label": "Vàng nhìn về bạn: 4 lượt",
+            "from": 62
+          }
+        ],
+        "tags": [
+          {
+            "text": "Xong một góc → chỉ xoay tầng trên → góc kế tiếp",
+            "at": [
+              0.5,
+              0.2
+            ],
+            "size": 42,
+            "color": "accent",
+            "from": 118
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Màu vàng nhìn sang phải thì hai lượt, nhìn về phía bạn thì bốn lượt. Xong một góc, chỉ xoay tầng trên đưa góc chưa xong kế tiếp vào chỗ ấy.",
+      "on_screen_text": "2 lượt · 4 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): 2 ô nhỏ: vàng nhìn phải (2 lượt), vàng nhìn ra trước (4 lượt); sơ đồ vòng lặp: xong góc → xoay tầng trên → góc kế tiếp."
+    },
+    {
+      "scene_id": "S071",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B43",
+      "start_frame": 15595,
+      "duration_frames": 402,
+      "start_sec": 519.833,
+      "duration_sec": 13.4,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L",
+        "moves": [
+          {
+            "m": "R'",
+            "at": 289
+          },
+          {
+            "m": "D'",
+            "at": 315
+          },
+          {
+            "m": "R",
+            "at": 351
+          },
+          {
+            "m": "D",
+            "at": 375
+          }
+        ],
+        "top2d": "all",
+        "strip_label": "Vòng dưới",
+        "music": "low",
+        "phases": [
+          {
+            "at": 65,
+            "ok": [
+              "FLU",
+              "BLU"
+            ]
+          },
+          {
+            "at": 130,
+            "hl": [
+              "at:1,1,1"
+            ]
+          }
+        ],
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            289
+          ],
+          "of": 4,
+          "from": 1
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối mẫu, mặt đỏ ở trước. Hai góc bên trái đã ngửa vàng sẵn. Góc trên, trước, bên phải có màu vàng nhìn về phía bạn: bốn lượt. Lượt một: phải xuống, dưới sang trái, phải lên, dưới sang phải.",
+      "on_screen_text": "Vàng nhìn ra: 4 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Hai góc trái có dấu tích; góc vàng–đỏ–xanh lá viền sáng, mũi tên chỉ ô vàng nhìn ra; khối làm 4 nước, bộ đếm lượt 1."
+    },
+    {
+      "scene_id": "S072",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B44",
+      "start_frame": 15997,
+      "duration_frames": 477,
+      "start_sec": 533.233,
+      "duration_sec": 15.9,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D",
+        "moves": [
+          {
+            "m": "R'",
+            "at": 31
+          },
+          {
+            "m": "D'",
+            "at": 57
+          },
+          {
+            "m": "R",
+            "at": 93
+          },
+          {
+            "m": "D",
+            "at": 120
+          },
+          {
+            "m": "R'",
+            "at": 184
+          },
+          {
+            "m": "D'",
+            "at": 211
+          },
+          {
+            "m": "R",
+            "at": 247
+          },
+          {
+            "m": "D",
+            "at": 272
+          },
+          {
+            "m": "R'",
+            "at": 332
+          },
+          {
+            "m": "D'",
+            "at": 361
+          },
+          {
+            "m": "R",
+            "at": 394
+          },
+          {
+            "m": "D",
+            "at": 420
+          }
+        ],
+        "hl": [
+          "FRU"
+        ],
+        "top2d": "all",
+        "strip_label": "Vòng dưới",
+        "music": "low",
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            31,
+            184,
+            332
+          ],
+          "of": 4,
+          "from": 2
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lượt hai: phải xuống, dưới sang trái, phải lên, dưới sang phải. Lượt ba: phải xuống, dưới sang trái, phải lên, dưới sang phải. Lượt bốn: phải xuống, dưới sang trái, phải lên, dưới sang phải.",
+      "on_screen_text": "Lượt 2 · 3 · 4",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối X1 làm 12 nước, bộ đếm lượt 2, 3, 4; mặt dưới rối dần."
+    },
+    {
+      "scene_id": "S073",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B45",
+      "start_frame": 16474,
+      "duration_frames": 48,
+      "start_sec": 549.133,
+      "duration_sec": 1.6,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D",
+        "top2d": "all",
+        "strip": false,
+        "ok": [
+          "FRU"
+        ],
+        "music": "low",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Màu vàng đã ngửa lên.",
+      "on_screen_text": "Đừng sửa!",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): KHOẢNH KHẮC MẠNH NHẤT: máy quay lượn xuống dưới khối, mặt dưới lộn xộn thật (chỉ một ô trắng); khung chữ đỏ lớn \"Đừng sửa!\" hiện đúng chữ \"Đừng\"; nhạc gần như tắt."
+    },
+    {
+      "scene_id": "S074",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B45",
+      "start_frame": 16522,
+      "duration_frames": 293,
+      "start_sec": 550.733,
+      "duration_sec": 9.767,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D",
+        "bottom": true,
+        "strip": false,
+        "pos": [
+          0.5,
+          0.45
+        ],
+        "phases": [
+          {
+            "at": 48,
+            "bad": [
+              "at:1,-1,1",
+              "at:1,-1,-1",
+              "at:-1,-1,-1"
+            ],
+            "ok": [
+              "at:-1,-1,1"
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "text": "Đừng sửa!",
+            "at": [
+              0.5,
+              0.15
+            ],
+            "size": 110,
+            "color": "red",
+            "solid": true,
+            "from": 215
+          }
+        ],
+        "caption_from": 215,
+        "music": "off",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Giờ nhìn đáy khối mẫu mà xem: chỉ còn một ô trắng, công sức bước một như mất sạch. Bạn sẽ muốn sửa ngay. Đừng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "buzz",
+        "offset_frames": 215,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "B45 (tiếp)"
+    },
+    {
+      "scene_id": "S075",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B46",
+      "start_frame": 16815,
+      "duration_frames": 216,
+      "start_sec": 560.5,
+      "duration_sec": 7.2,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D",
+        "strip": false,
+        "pos": [
+          0.4,
+          0.45
+        ],
+        "ok": [
+          "FRU"
+        ],
+        "tags": [
+          {
+            "text": "Mặt trắng chờ góc cuối",
+            "at": [
+              0.78,
+              0.6
+            ],
+            "size": 44,
+            "color": "fg",
+            "from": 89
+          }
+        ],
+        "music": "low",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Tay vẫn giữ nguyên cách cầm. Góc này xong rồi, mặt trắng chỉ đang chờ góc cuối. Cứ để nó rối như thế.",
+      "on_screen_text": "Giữ nguyên cách cầm",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Máy quay về hướng cầm cũ; hai bàn tay vẽ nét đơn giản giữ khối; mặt dưới rối vẫn thấy ở rìa khung."
+    },
+    {
+      "scene_id": "S076",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B47",
+      "start_frame": 17031,
+      "duration_frames": 407,
+      "start_sec": 567.7,
+      "duration_sec": 13.567,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D",
+        "moves": [
+          {
+            "m": "U",
+            "at": 45
+          },
+          {
+            "m": "R'",
+            "at": 294
+          },
+          {
+            "m": "D'",
+            "at": 320
+          },
+          {
+            "m": "R",
+            "at": 355
+          },
+          {
+            "m": "D",
+            "at": 380
+          }
+        ],
+        "top2d": "all",
+        "strip_label": "Vòng dưới",
+        "strip_from": 1,
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            294
+          ],
+          "from": 1,
+          "of": 2
+        },
+        "hl": [
+          "BRU"
+        ],
+        "caption_from": 178,
+        "music": "low",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Chỉ xoay tầng trên: trên sang trái, đưa góc chưa xong tới trên, trước, bên phải. Màu vàng nhìn sang phải: hai lượt. Lượt một của góc cuối: phải xuống, dưới sang trái, phải lên, dưới sang phải.",
+      "on_screen_text": "Vàng nhìn phải: 2 lượt",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Trên sang trái; góc vàng–cam–xanh lá viền sáng, vàng nhìn sang phải; khối làm 4 nước, bộ đếm lượt 1 của góc cuối."
+    },
+    {
+      "scene_id": "S077",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B48",
+      "start_frame": 17438,
+      "duration_frames": 299,
+      "start_sec": 581.267,
+      "duration_sec": 9.967,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D",
+        "moves": [
+          {
+            "m": "R'",
+            "at": 45
+          },
+          {
+            "m": "D'",
+            "at": 72
+          },
+          {
+            "m": "R",
+            "at": 105
+          },
+          {
+            "m": "D",
+            "at": 128
+          }
+        ],
+        "top2d": "all",
+        "strip_label": "Vòng dưới",
+        "counter": {
+          "label": "Lượt",
+          "at": [
+            45
+          ],
+          "from": 2,
+          "of": 2
+        },
+        "phases": [
+          {
+            "at": 182,
+            "ok": [
+              "layer:D"
+            ]
+          }
+        ],
+        "music": "low",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lượt hai của góc cuối: phải xuống, dưới sang trái, phải lên, dưới sang phải. Bốn ô trắng về đủ, mặt trắng lành lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối X1 làm 4 nước; ở nước cuối máy quay nhìn xuống, mặt dưới khớp lại trước mắt. Bộ đếm B09 quay lại: 4 + 2 = 6, nhãn nhỏ \"khối mẫu\"."
+    },
+    {
+      "scene_id": "S078",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B48",
+      "start_frame": 17737,
+      "duration_frames": 152,
+      "start_sec": 591.233,
+      "duration_sec": 5.067,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D R' D' R D",
+        "pos": [
+          0.3,
+          0.45
+        ],
+        "scale": 0.85,
+        "strip": false,
+        "ok": [
+          "layer:D"
+        ],
+        "loop": {
+          "stops": 6,
+          "done": 0,
+          "at": [
+            74,
+            82,
+            90,
+            98,
+            118,
+            126
+          ],
+          "pos": [
+            0.73,
+            0.5
+          ],
+          "size": 0.26
+        },
+        "caption_from": 123,
+        "music": "low",
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Nhớ con số sáu ở đầu video chứ? Khối mẫu vừa đi tròn sáu lượt vòng dưới, bốn cộng hai.",
+      "on_screen_text": "Khối mẫu: 4 + 2 = 6",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B48 (tiếp)"
+    },
+    {
+      "scene_id": "S079",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B49",
+      "start_frame": 17889,
+      "duration_frames": 388,
+      "start_sec": 596.3,
+      "duration_sec": 12.933,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D R' D' R D",
+        "moves": [
+          {
+            "m": "U'",
+            "at": 266
+          }
+        ],
+        "top2d": "all",
+        "music": "low",
+        "big_move": {
+          "pos": [
+            0.8,
+            0.52
+          ]
+        },
+        "move_names": {
+          "R": "phải lên",
+          "R'": "phải xuống",
+          "R2": "phải hai lần",
+          "L": "trái xuống",
+          "L'": "trái lên",
+          "U": "trên sang trái",
+          "U'": "trên sang phải",
+          "U2": "trên hai lần",
+          "D": "dưới sang phải",
+          "D'": "dưới sang trái",
+          "F": "trước xuôi",
+          "F'": "trước ngược",
+          "F2": "trước hai lần"
+        },
+        "phases": [
+          {
+            "at": 278,
+            "ok": [
+              "all"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Khối khác có thể cần số lượt khác. Cứ làm trọn từng lượt, xong góc cuối thì mặt trắng tự lành. Giờ vặn tầng trên nếu các mặt chưa liền màu, khối mẫu là trên sang phải.",
+      "on_screen_text": "Xong góc cuối: tự lành",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Sơ đồ nhỏ: các khối khác có số lượt khác nhau, cuối cùng đều liền màu; rồi khối X1 làm nước cuối."
+    },
+    {
+      "scene_id": "S080",
+      "chapter": "Bước 3: Xoay góc vàng",
+      "script_ref": "B50",
+      "start_frame": 18277,
+      "duration_frames": 179,
+      "start_sec": 609.233,
+      "duration_sec": 5.967,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D R' D' R D U'",
+        "strip": false,
+        "spin": 360,
+        "spin_from": 0,
+        "ok": [
+          "all"
+        ],
+        "ok_from": 0,
+        "confetti_at": 0,
+        "caption_from": 0,
+        "stepbar": {
+          "labels": [
+            "Mặt trắng",
+            "Góc vàng về chỗ",
+            "Xoay góc vàng"
+          ],
+          "active": 3,
+          "done": 2,
+          "done_at": 0
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Sáu mặt liền màu. Khối của bạn cũng thế? Bạn vừa tự tay giải xong khối hai nhân hai, từng nước một.",
+      "on_screen_text": "Xong!",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "tada",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Trước tiên một nhịp kiểm tra: khối lật chậm cho thấy đủ 6 mặt liền màu (~3 giây). Rồi khối xoay một vòng ăn mừng, pháo giấy nhẹ, thanh 3 bước sáng đủ. Nhân vật chibi giơ khối 2x2 (khối dựng bằng mã) nếu dùng."
+    },
+    {
+      "scene_id": "S081",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B50",
+      "start_frame": 18456,
+      "duration_frames": 58,
+      "start_sec": 615.2,
+      "duration_sec": 1.933,
+      "template_type": "chapter_card",
+      "template_props": {
+        "title": "Khối không giải được\nvà 3 công thức",
+        "wipe_out": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "crossfade",
+      "notes": "B50 (tiếp)"
+    },
+    {
+      "scene_id": "S082",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B51",
+      "start_frame": 18514,
+      "duration_frames": 291,
+      "start_sec": 617.133,
+      "duration_sec": 9.7,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "twist": [
+          {
+            "c": "UFR",
+            "by": 1
+          }
+        ],
+        "spin": 40,
+        "strip": false,
+        "pos": [
+          0.42,
+          0.45
+        ],
+        "phases": [
+          {
+            "at": 108,
+            "ok": [
+              "UFL",
+              "UBR",
+              "UBL",
+              "DFR",
+              "DFL",
+              "DBR",
+              "DBL"
+            ]
+          },
+          {
+            "at": 143,
+            "bad": [
+              "UFR"
+            ]
+          }
+        ],
+        "caption_from": 143,
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Còn kiểu khối không ai giải nổi. Nhìn đủ sáu mặt mà thấy bảy góc đều đúng, chỉ một góc đúng chỗ mà sai chiều? Không cách xoay nào sửa được. Khối đang lệch đúng một góc.",
+      "on_screen_text": "7 góc đúng · 1 góc vặn",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Gợi ý hình ảnh (kịch bản): Khối gần xong xoay đủ 6 mặt; 7 góc có dấu tích, một góc viền đỏ, ô vàng lệch sang bên."
+    },
+    {
+      "scene_id": "S083",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B52",
+      "start_frame": 18805,
+      "duration_frames": 125,
+      "start_sec": 626.833,
+      "duration_sec": 4.167,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "setup": "",
+        "twist": [
+          {
+            "c": "UFR",
+            "by": 1
+          }
+        ],
+        "strip": false,
+        "pos": [
+          0.45,
+          0.45
+        ],
+        "bad": [
+          "UFR"
+        ],
+        "pop": {
+          "c": "UFR",
+          "at": 38,
+          "dur": 46,
+          "fix": 2
+        },
+        "phases": [
+          {
+            "at": 84,
+            "bad": [],
+            "ok": [
+              "all"
+            ]
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Gặp đúng ca đó thì tháo riêng góc ấy ra, lắp lại cho đúng chiều.",
+      "on_screen_text": "Tháo góc, lắp đúng chiều",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop",
+        "offset_frames": 38,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Hoạt ảnh cạy góc lỗi ra, xoay đúng chiều, lắp vào; rồi khối liền màu."
+    },
+    {
+      "scene_id": "S084",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B52",
+      "start_frame": 18930,
+      "duration_frames": 72,
+      "start_sec": 631,
+      "duration_sec": 2.4,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "panels": [
+          {
+            "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U'",
+            "hl": [
+              "layer:D"
+            ],
+            "grey": "rest",
+            "label": "Hình kiểm tra bước 1"
+          },
+          {
+            "setup": "R U' F2 R2 F2 U2 F' R2 F' R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L",
+            "top2d": "all",
+            "label": "Hình kiểm tra bước 2"
+          },
+          {
+            "setup": "",
+            "ok": [
+              "all"
+            ],
+            "label": "Sáu mặt liền màu"
+          }
+        ],
+        "tags": [
+          {
+            "text": "Lệch hơn một góc: quay lại hình kiểm tra",
+            "at": [
+              0.5,
+              0.12
+            ],
+            "size": 44,
+            "color": "red"
+          }
+        ],
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Lệch hơn một góc thì quay lại các hình kiểm tra.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B52 (tiếp)"
+    },
+    {
+      "scene_id": "S085",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B53",
+      "start_frame": 19002,
+      "duration_frames": 191,
+      "start_sec": 633.4,
+      "duration_sec": 6.367,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "card": {
+          "title": "3 công thức · chụp lại để dành",
+          "layout": "table",
+          "names": false,
+          "rows": [
+            {
+              "label": "Bước 1 · Vòng nhỏ",
+              "alg": "R U R' U'",
+              "glow": [
+                116,
+                143
+              ]
+            },
+            {
+              "label": "Bước 2 · Đổi góc",
+              "alg": "U R U' L' U R' U' L",
+              "glow": [
+                143,
+                167
+              ]
+            },
+            {
+              "label": "Bước 3 · Vòng dưới",
+              "alg": "R' D' R D",
+              "glow": [
+                167,
+                227
+              ]
+            }
+          ]
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Còn đây là cả ba công thức trên một màn hình, chụp lại để dành: vòng nhỏ, đổi góc, vòng dưới.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Bảng tóm tắt 3 bước, 3 công thức: tên, chữ cái, lời gọi. Giữ đứng yên ít nhất 8 giây."
+    },
+    {
+      "scene_id": "S086",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B54",
+      "start_frame": 19193,
+      "duration_frames": 238,
+      "start_sec": 639.767,
+      "duration_sec": 7.933,
+      "template_type": "rubik_cube",
+      "template_props": {
+        "mini": true,
+        "cube": false,
+        "card": {
+          "title": "Thêm 3 công thức là giải được 3x3",
+          "layout": "table",
+          "names": false,
+          "rows": [
+            {
+              "label": "Sang phải · sang trái",
+              "alg": "U R U' R' U' F' U F",
+              "from": 127
+            },
+            {
+              "label": "Bánh mì kẹp",
+              "alg": "F R U R' U' F'",
+              "from": 172
+            },
+            {
+              "label": "Khớp cạnh",
+              "alg": "R U R' U R U2 R' U",
+              "from": 196
+            }
+          ]
+        },
+        "subtitle_y": 0.87
+      },
+      "voice_text": "Bạn đã có ba trong sáu công thức của bài khối ba nhân ba trên kênh. Học thêm sang phải và sang trái, bánh mì kẹp, khớp cạnh là đủ.",
+      "on_screen_text": "Thêm 3 công thức là giải 3x3",
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Gợi ý hình ảnh (kịch bản): Bảng 6 công thức của khối 3x3: 3 ô đã học có dấu tích, 3 ô còn thiếu sáng lên; màn hình kết thúc ~15 giây (khung video 3x3, nút đăng ký của YouTube)."
+    },
+    {
+      "scene_id": "S087",
+      "chapter": "Khối không giải được và 3 công thức",
+      "script_ref": "B54",
+      "start_frame": 19431,
+      "duration_frames": 518,
+      "start_sec": 647.7,
+      "duration_sec": 17.267,
+      "template_type": "outro_cta",
+      "template_props": {
+        "cta_text": "Giờ thử khối 3x3!",
+        "next_video_hint": "Bài giải 3x3: video bên trái",
+        "end_screen_layout": "video_left_subscribe_right"
+      },
+      "voice_text": "Video ấy đang ở trên màn hình.",
+      "on_screen_text": null,
+      "visual_asset_prompt": null,
+      "asset": {
+        "kind": "text_only",
+        "generator": "none",
+        "file": null,
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "16:9",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "B54 (tiếp)"
+    }
+  ]
+}

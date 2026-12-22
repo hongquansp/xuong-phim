@@ -1,0 +1,1462 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep15_bep_hoang_cam",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1957,
+    "total_frames": 1975,
+    "total_duration_sec": 65.833,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-07",
+    "notes": "Shorts mới — kiểm 0–3 s theo timing đo (measured, mốc từng từ words[] từ ElevenLabs): cụm gây tò mò \"Nấu cơm không khói\" khung 0–38 (1.27 s); cả câu \"Nấu cơm không khói, ngay dưới máy bay địch.\" xong khung 72 (2.40 s) — đạt mục tiêu ≤ 3 s. Hình 0–3 s: 2 cảnh (S001 nồi cơm sôi không khói · S002 lia lên máy bay trinh sát lướt qua), phụ đề từng cụm, không headline. Giọng thật 65,2 s (Tony Hoang, eleven_v4; khối B04 lồng tiếng lại 2026-12-07 vì bản đầu ngắt 0,24 s giữa \"anh | nuôi\" — AI kiểm bản nháp v1 phát hiện) + 0,6 s đuôi = 65,8 s — hơi quá khoảng 63–65 s của kênh, giữ nhịp đọc tự nhiên, không tăng tốc. Cảnh cắt ngang S020–S024 gắn nhãn \"Hình minh họa, không theo tỉ lệ\". AI kiểm bản nháp v2 (agy, gemini-4-carbon-high): 1 lỗi — phụ đề S021 đè cửa bếp → hạ bg_focus 0.45→0.53, zoom 2.0→1.85; đã sửa trong bản nháp v3."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Không một làn khói",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 41,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Nấu cơm không khói,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme macro close-up of an object at ground level in a sunny jungle clearing: a round dented black army cooking pot with its lid on sits snugly in a hole dug into the dark earth, and a bright orange fire glows through a small arched opening (a fire door) cut into the earth just below the pot. The air above the pot and above the ground is perfectly clear — absolutely NO smoke and no steam anywhere. Dappled bright sunlight through green leaves, fresh morning, crisp and clean, shallow depth of field, the pot in the lower-middle of the frame. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E01_noi_khong_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pot_bubble",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Khung 0 — G-VAT: nồi cơm sôi trên bếp đào chìm, phía trên trong veo, không khói [F4, F10, B11]",
+      "start_sec": 0,
+      "duration_sec": 1.367
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Không một làn khói",
+      "script_ref": "B01",
+      "start_frame": 41,
+      "duration_frames": 45,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/may_bay_tim.png",
+            "at": [
+              -0.35,
+              0.42
+            ],
+            "h": 0.14,
+            "path": [
+              [
+                0,
+                -0.35,
+                0.42
+              ],
+              [
+                45,
+                1.35,
+                0.3
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "ngay dưới máy bay địch.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Worm's-eye view looking straight up from the jungle floor: tall tree trunks rise on all sides into a ring of leafy green canopy, opening onto a bright blue sky with a few white clouds; a large clear patch of open sky in the upper middle is empty, ready for an airplane to be added later. Sunbeams through the leaves, vivid greens. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E02_ngua_tan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "plane_pass",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "whip",
+      "notes": "Lia nhanh lên — G-NGUOC: máy bay trinh sát Pháp (phi công chibi phe địch, nhân vật chung) lướt qua tán rừng [F4]",
+      "start_sec": 1.367,
+      "duration_sec": 1.5
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Không một làn khói",
+      "script_ref": "B01",
+      "start_frame": 86,
+      "duration_frames": 36,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_dung.png",
+            "at": [
+              0.33,
+              0.93
+            ],
+            "h": 0.46
+          }
+        ]
+      },
+      "voice_text": "Người nghĩ ra cách ấy",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens, deep perspective, at ground level in a hidden army field-kitchen clearing under tall jungle trees in northern Vietnam, 1951: on the right a stove pit dug into the earth with a black cooking pot on it, a neat stack of firewood, bamboo baskets of rice, and a low woven-bamboo shelter roofed with leaves; the lower-middle foreground is open bare brown earth, empty, ready for a character to be added later; a patch of pale sky visible above through the canopy. Clear cool daylight, green and earthy tones. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E03_bep_lan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-THAP: anh nuôi (anh Hoàng Cầm — khuôn chibi chung, không giống ảnh thật) đứng bên bếp lán, ngước nhìn trời [F3]",
+      "start_sec": 2.867,
+      "duration_sec": 1.2
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Không một làn khói",
+      "script_ref": "B01",
+      "start_frame": 122,
+      "duration_frames": 36,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_dung.png",
+            "at": [
+              0.5,
+              1.08
+            ],
+            "h": 0.78,
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.55,
+          0.5
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "chỉ là một anh nuôi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens, deep perspective, at ground level in a hidden army field-kitchen clearing under tall jungle trees in northern Vietnam, 1951: on the right a stove pit dug into the earth with a black cooking pot on it, a neat stack of firewood, bamboo baskets of rice, and a low woven-bamboo shelter roofed with leaves; the lower-middle foreground is open bare brown earth, empty, ready for a character to be added later; a patch of pale sky visible above through the canopy. Clear cool daylight, green and earthy tones. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E03_bep_lan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN: cận mặt anh nuôi, điềm tĩnh — nhấn \"anh nuôi\" [F3, B11]",
+      "start_sec": 4.067,
+      "duration_sec": 1.2
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Không một làn khói",
+      "script_ref": "B02",
+      "start_frame": 158,
+      "duration_frames": 85,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Mùa đông năm một chín năm mốt, chiến dịch Hòa Bình.",
+      "on_screen_text": "HÒA BÌNH · ĐÔNG 1951",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Wide establishing shot, dramatic scale: endless steep forested mountain ranges of northwest Vietnam, a narrow newly cut dirt track snaking along the slopes and over a high pass, morning mist in the valleys, warm sunrise light. The track is empty. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_nui_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu · Dùng lại nền ep13"
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "G-TOAN: núi rừng mùa đông sương lạnh (dùng lại nền ep13) — chiến dịch Hòa Bình, mùa đông 1951 [F6, B11]",
+      "start_sec": 5.267,
+      "duration_sec": 2.833
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Không một làn khói",
+      "script_ref": "B02",
+      "start_frame": 243,
+      "duration_frames": 78,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/may_bay_tim.png",
+            "at": [
+              0.18,
+              0.36
+            ],
+            "h": 0.17,
+            "path": [
+              [
+                0,
+                0.18,
+                0.36
+              ],
+              [
+                78,
+                0.58,
+                0.32
+              ]
+            ],
+            "ease": "linear",
+            "bob": "float"
+          }
+        ]
+      },
+      "voice_text": "Máy bay trinh sát Pháp săn từng làn khói bếp.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle looking down from the sky onto a dense green jungle canopy covering misty winter hills in northern Vietnam; from one small gap in the trees in the lower middle a single thin grey thread of cooking smoke rises straight up, clearly visible against the green. Cold grey-blue light, a tense mood. The upper third of the image is open hazy sky, empty, ready for an airplane to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E04_rung_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "plane_circle",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-CAO: máy bay trinh sát Pháp lượn trên tán rừng, phi công nhoài nhìn xuống dò khói [F4, B11 — không dùng tên \"Đầm già\"]",
+      "start_sec": 8.1,
+      "duration_sec": 2.6
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Không một làn khói",
+      "script_ref": "B02",
+      "start_frame": 321,
+      "duration_frames": 51,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.9,
+        "bg_focus": [
+          0.55,
+          0.68
+        ]
+      },
+      "voice_text": "Thấy khói là thấy người,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle looking down from the sky onto a dense green jungle canopy covering misty winter hills in northern Vietnam; from one small gap in the trees in the lower middle a single thin grey thread of cooking smoke rises straight up, clearly visible against the green. Cold grey-blue light, a tense mood. The upper third of the image is open hazy sky, empty, ready for an airplane to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E04_rung_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Phóng vào sợi khói mảnh bốc lên khỏi tán cây — thấy khói là thấy người [F4]",
+      "start_sec": 10.7,
+      "duration_sec": 1.7
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Không một làn khói",
+      "script_ref": "B02",
+      "start_frame": 372,
+      "duration_frames": 45,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/may_bay_tim.png",
+            "at": [
+              1.3,
+              0.24
+            ],
+            "h": 0.16,
+            "path": [
+              [
+                0,
+                1.3,
+                0.24
+              ],
+              [
+                44,
+                -0.3,
+                0.46
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "flip": true
+          }
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 14,
+            "dur": 22
+          }
+        ]
+      },
+      "voice_text": "rồi bom đạn dội xuống.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Worm's-eye view looking straight up from the jungle floor: tall tree trunks rise on all sides into a ring of leafy green canopy, opening onto a bright blue sky with a few white clouds; a large clear patch of open sky in the upper middle is empty, ready for an airplane to be added later. Sunbeams through the leaves, vivid greens. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E02_ngua_tan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "distant_bombs",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-NGUOC: máy bay bổ nhào qua tán rừng, đất rung, tiếng bom xa — không cảnh nổ, không thương vong [F4]",
+      "start_sec": 12.4,
+      "duration_sec": 1.5
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Không một làn khói",
+      "script_ref": "B03",
+      "start_frame": 417,
+      "duration_frames": 72,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Thế nên bộ đội chỉ dám nấu ban đêm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Wide establishing shot at night in a jungle: a small open cooking fire under a big tree, a black pot on three stones, the warm red-orange glow lighting the ground in a circle; the rest is a deep blue night forest with a faint moonlit sky between the leaves; a little smoke rising from the fire. The ground on the left of the fire is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E05_bep_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-TOAN đêm: bếp lửa nhỏ dưới tán rừng — chỉ dám nấu ban đêm [F5, B11]",
+      "start_sec": 13.9,
+      "duration_sec": 2.4
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Không một làn khói",
+      "script_ref": "B03",
+      "start_frame": 489,
+      "duration_frames": 24,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.15,
+          0.2
+        ]
+      },
+      "voice_text": "Nghe tiếng máy bay",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Wide establishing shot at night in a jungle: a small open cooking fire under a big tree, a black pot on three stones, the warm red-orange glow lighting the ground in a circle; the rest is a deep blue night forest with a faint moonlit sky between the leaves; a little smoke rising from the fire. The ground on the left of the fire is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E05_bep_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": {
+        "name": "plane_circle",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Ngước lên vòm lá đêm, trăng sáng — chỉ NGHE tiếng máy bay (không thấy máy bay) [F5]",
+      "start_sec": 16.3,
+      "duration_sec": 0.8
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Không một làn khói",
+      "script_ref": "B03",
+      "start_frame": 513,
+      "duration_frames": 36,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/nuoi_phu_dap_lua.png",
+            "at": [
+              0.55,
+              0.72
+            ],
+            "h": 0.38
+          }
+        ],
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.75,
+          0.62
+        ]
+      },
+      "voice_text": "là phải dập lửa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Wide establishing shot at night in a jungle: a small open cooking fire under a big tree, a black pot on three stones, the warm red-orange glow lighting the ground in a circle; the rest is a deep blue night forest with a faint moonlit sky between the leaves; a little smoke rising from the fire. The ground on the left of the fire is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E05_bep_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "dirt_throw",
+        "offset_frames": 8,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-CAN: anh nuôi phụ (hư cấu, không phải anh Hoàng Cầm) hốt đất dập lửa khi nghe tiếng máy bay — biểu cảm meme chỉ ở nhân vật phụ [F5]",
+      "start_sec": 17.1,
+      "duration_sec": 1.2
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Không một làn khói",
+      "script_ref": "B03",
+      "start_frame": 549,
+      "duration_frames": 58,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Nồi cơm lúc khê, lúc sống.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Macro close-up of an object at night by a warm small oil-lamp glow: an open black army cooking pot seen from above at an angle, its lid tipped aside; the rice inside is burnt black and crusty on one half and hard raw white grains on the other half; a wooden ladle resting on the rim; dark earth around. A gently comic feeling. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E06_noi_khe.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT: mở vung — nửa nồi cơm cháy đen, nửa còn sống [F5, B11]",
+      "start_sec": 18.3,
+      "duration_sec": 1.933
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Không một làn khói",
+      "script_ref": "B04",
+      "start_frame": 607,
+      "duration_frames": 52,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/may_bay_tim.png",
+            "at": [
+              -0.2,
+              0.2
+            ],
+            "h": 0.07,
+            "path": [
+              [
+                0,
+                -0.2,
+                0.2
+              ],
+              [
+                54,
+                1.2,
+                0.14
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.5,
+          0.45
+        ]
+      },
+      "voice_text": "Phải nấu cả ngày lẫn đêm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens, deep perspective, at ground level in a hidden army field-kitchen clearing under tall jungle trees in northern Vietnam, 1951: on the right a stove pit dug into the earth with a black cooking pot on it, a neat stack of firewood, bamboo baskets of rice, and a low woven-bamboo shelter roofed with leaves; the lower-middle foreground is open bare brown earth, empty, ready for a character to be added later; a patch of pale sky visible above through the canopy. Clear cool daylight, green and earthy tones. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E03_bep_lan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "plane_circle",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "Bếp lán giữa ban ngày, máy bay vẫn lượn trên cao — phải nấu cả ngày lẫn đêm [F4, F5, B11]",
+      "start_sec": 20.233,
+      "duration_sec": 1.733
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Không một làn khói",
+      "script_ref": "B04",
+      "start_frame": 659,
+      "duration_frames": 51,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.6
+        ]
+      },
+      "voice_text": "mà không lộ một làn khói.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme macro close-up of an object at ground level in a sunny jungle clearing: a round dented black army cooking pot with its lid on sits snugly in a hole dug into the dark earth, and a bright orange fire glows through a small arched opening (a fire door) cut into the earth just below the pot. The air above the pot and above the ground is perfectly clear — absolutely NO smoke and no steam anywhere. Dappled bright sunlight through green leaves, fresh morning, crisp and clean, shallow depth of field, the pot in the lower-middle of the frame. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E01_noi_khong_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "pot_bubble",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT: nồi cơm trên bếp đất — mà không lộ một làn khói [F4, B11]",
+      "start_sec": 21.967,
+      "duration_sec": 1.7
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Không một làn khói",
+      "script_ref": "B04",
+      "start_frame": 710,
+      "duration_frames": 73,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_dung.png",
+            "at": [
+              0.3,
+              0.94
+            ],
+            "h": 0.5
+          }
+        ]
+      },
+      "voice_text": "Bài toán ấy đặt lên vai anh nuôi Hoàng Cầm.",
+      "on_screen_text": "ĐẠI ĐOÀN 308",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens, deep perspective, at ground level in a hidden army field-kitchen clearing under tall jungle trees in northern Vietnam, 1951: on the right a stove pit dug into the earth with a black cooking pot on it, a neat stack of firewood, bamboo baskets of rice, and a low woven-bamboo shelter roofed with leaves; the lower-middle foreground is open bare brown earth, empty, ready for a character to be added later; a patch of pale sky visible above through the canopy. Clear cool daylight, green and earthy tones. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E03_bep_lan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-THAP: anh Hoàng Cầm đứng giữa khu bếp, cầm muôi, nhìn trời — điềm tĩnh; đơn vị hiện bằng chữ [F1, F3, B11]",
+      "start_sec": 23.667,
+      "duration_sec": 2.433
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B05",
+      "start_frame": 783,
+      "duration_frames": 70,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_dung.png",
+            "at": [
+              0.2,
+              0.9
+            ],
+            "h": 0.4,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Anh để ý khói bếp nhà dân.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Over-the-shoulder viewpoint from a grassy stream bank — the near bottom-left foreground is left soft, blurred and empty, ready for a character's back to be added later. Across a small clear mountain stream stands a wooden stilt house of the northern Vietnamese mountains with a thick thatched roof, early morning. Grey-white kitchen smoke seeps out from under the eaves and creeps slowly along and around the thatched roof, curling low, thinning out and fading away instead of rising straight up into the sky. Soft misty morning light, green hills behind. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E07_nha_san_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "night_wind",
+        "offset_frames": 0,
+        "gain_db": -20
+      },
+      "transition_in": "crossfade",
+      "notes": "G-VAI: anh Hoàng Cầm (tiền cảnh trái) nhìn sang nếp nhà sàn bên suối buổi sớm [F7, B11]",
+      "start_sec": 26.1,
+      "duration_sec": 2.333
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B05",
+      "start_frame": 853,
+      "duration_frames": 91,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.3,
+          0.3
+        ]
+      },
+      "voice_text": "Khói không vọt lên trời, mà lượn quanh mái nhà.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Over-the-shoulder viewpoint from a grassy stream bank — the near bottom-left foreground is left soft, blurred and empty, ready for a character's back to be added later. Across a small clear mountain stream stands a wooden stilt house of the northern Vietnamese mountains with a thick thatched roof, early morning. Grey-white kitchen smoke seeps out from under the eaves and creeps slowly along and around the thatched roof, curling low, thinning out and fading away instead of rising straight up into the sky. Soft misty morning light, green hills behind. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E07_nha_san_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Phóng vào mái tranh: khói không vọt lên trời mà lượn quanh mái nhà rồi loãng dần [F7, B11 — không dùng chuyện nấu cám lợn, hun chuột]",
+      "start_sec": 28.433,
+      "duration_sec": 3.033
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B05",
+      "start_frame": 944,
+      "duration_frames": 24,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_y_tuong.png",
+            "at": [
+              0.5,
+              1.06
+            ],
+            "h": 0.78,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 12
+      },
+      "voice_text": "Từ đó,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Over-the-shoulder viewpoint from a grassy stream bank — the near bottom-left foreground is left soft, blurred and empty, ready for a character's back to be added later. Across a small clear mountain stream stands a wooden stilt house of the northern Vietnamese mountains with a thick thatched roof, early morning. Grey-white kitchen smoke seeps out from under the eaves and creeps slowly along and around the thatched roof, curling low, thinning out and fading away instead of rising straight up into the sky. Soft misty morning light, green hills behind. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E07_nha_san_khoi.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN: anh Hoàng Cầm tay chạm cằm, mắt sáng — nảy ý (điềm tĩnh, không meme) [F7]",
+      "start_sec": 31.467,
+      "duration_sec": 0.8
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B05",
+      "start_frame": 968,
+      "duration_frames": 50,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_dao.png",
+            "at": [
+              0.35,
+              0.94
+            ],
+            "h": 0.5
+          }
+        ],
+        "bg_zoom": 1.2,
+        "bg_focus": [
+          0.45,
+          0.6
+        ]
+      },
+      "voice_text": "anh nghĩ ra một chiếc bếp lạ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens, deep perspective, at ground level in a hidden army field-kitchen clearing under tall jungle trees in northern Vietnam, 1951: on the right a stove pit dug into the earth with a black cooking pot on it, a neat stack of firewood, bamboo baskets of rice, and a low woven-bamboo shelter roofed with leaves; the lower-middle foreground is open bare brown earth, empty, ready for a character to be added later; a patch of pale sky visible above through the canopy. Clear cool daylight, green and earthy tones. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E03_bep_lan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "shovel_dig",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Anh Hoàng Cầm cầm xẻng đào đất — một chiếc bếp lạ [F7, F8]",
+      "start_sec": 32.267,
+      "duration_sec": 1.667
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B06",
+      "start_frame": 1018,
+      "duration_frames": 49,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_ngoi_dun.png",
+            "at": [
+              0.24,
+              0.66
+            ],
+            "h": 0.22,
+            "bob": "none"
+          }
+        ],
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.25,
+          0.55
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Bếp đào chìm dưới đất,",
+      "on_screen_text": "HÌNH MINH HỌA, KHÔNG THEO TỈ LỆ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. A side cross-section cutaway diorama of the ground, like a clear educational 3D game illustration, viewed straight from the side. The top part of the image is the forest-floor surface with grass, a few bushes and tree trunks, and daylight sky above. Below the surface the earth is cut open to show the inside: on the left, a dug cooking pit with an earthen step and a black pot seated snugly on top of an underground fire chamber with orange flames and a small glowing arched fire door (the pit has an empty spot where a crouching cook will be added later). From behind the fire chamber an underground channel slopes gently upward to the right, then splits into three long branching trenches running to the right just under the surface; the trenches are roofed with green leafy branches and a layer of moist brown soil. Dark grey smoke enters the channel near the fire, gradually turns lighter grey and then soft white as it travels along the branches, and at the far right ends, hidden in bushes, it seeps out of the ground as a thin, low white mist hugging the grass. Clear, simplified, readable shapes; warm earth browns, green leaves, orange fire. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E08_cat_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "whip",
+      "notes": "Hình cắt ngang (nhãn \"Hình minh họa, không theo tỉ lệ\"): bếp đào chìm dưới đất, anh nuôi ngồi trong hố đẩy củi [F8, B11]",
+      "start_sec": 33.933,
+      "duration_sec": 1.633
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B06",
+      "start_frame": 1067,
+      "duration_frames": 57,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.85,
+        "bg_focus": [
+          0.35,
+          0.53
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "cửa bếp che kín ánh lửa.",
+      "on_screen_text": "HÌNH MINH HỌA, KHÔNG THEO TỈ LỆ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. A side cross-section cutaway diorama of the ground, like a clear educational 3D game illustration, viewed straight from the side. The top part of the image is the forest-floor surface with grass, a few bushes and tree trunks, and daylight sky above. Below the surface the earth is cut open to show the inside: on the left, a dug cooking pit with an earthen step and a black pot seated snugly on top of an underground fire chamber with orange flames and a small glowing arched fire door (the pit has an empty spot where a crouching cook will be added later). From behind the fire chamber an underground channel slopes gently upward to the right, then splits into three long branching trenches running to the right just under the surface; the trenches are roofed with green leafy branches and a layer of moist brown soil. Dark grey smoke enters the channel near the fire, gradually turns lighter grey and then soft white as it travels along the branches, and at the far right ends, hidden in bushes, it seeps out of the ground as a thin, low white mist hugging the grass. Clear, simplified, readable shapes; warm earth browns, green leaves, orange fire. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E08_cat_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận cửa bếp hình vòm che kín ánh lửa [F8, B11]",
+      "start_sec": 35.567,
+      "duration_sec": 1.9
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B06",
+      "start_frame": 1124,
+      "duration_frames": 105,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Khói không lên thẳng được, phải bò qua những đường rãnh dài nhiều mét.",
+      "on_screen_text": "HÌNH MINH HỌA, KHÔNG THEO TỈ LỆ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. A side cross-section cutaway diorama of the ground, like a clear educational 3D game illustration, viewed straight from the side. The top part of the image is the forest-floor surface with grass, a few bushes and tree trunks, and daylight sky above. Below the surface the earth is cut open to show the inside: on the left, a dug cooking pit with an earthen step and a black pot seated snugly on top of an underground fire chamber with orange flames and a small glowing arched fire door (the pit has an empty spot where a crouching cook will be added later). From behind the fire chamber an underground channel slopes gently upward to the right, then splits into three long branching trenches running to the right just under the surface; the trenches are roofed with green leafy branches and a layer of moist brown soil. Dark grey smoke enters the channel near the fire, gradually turns lighter grey and then soft white as it travels along the branches, and at the far right ends, hidden in bushes, it seeps out of the ground as a thin, low white mist hugging the grass. Clear, simplified, readable shapes; warm earth browns, green leaves, orange fire. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E08_cat_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "Toàn hình cắt ngang: khói không lên thẳng được, bò qua rãnh ngầm rồi tỏa thành nhiều nhánh rãnh dài (không đọc số đo — thông số kiểu bếp được dạy về sau) [F9, B11]",
+      "start_sec": 37.467,
+      "duration_sec": 3.5
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B07",
+      "start_frame": 1229,
+      "duration_frames": 74,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.75,
+          0.45
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Rãnh phủ cành lá tươi và đất ẩm.",
+      "on_screen_text": "HÌNH MINH HỌA, KHÔNG THEO TỈ LỆ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. A side cross-section cutaway diorama of the ground, like a clear educational 3D game illustration, viewed straight from the side. The top part of the image is the forest-floor surface with grass, a few bushes and tree trunks, and daylight sky above. Below the surface the earth is cut open to show the inside: on the left, a dug cooking pit with an earthen step and a black pot seated snugly on top of an underground fire chamber with orange flames and a small glowing arched fire door (the pit has an empty spot where a crouching cook will be added later). From behind the fire chamber an underground channel slopes gently upward to the right, then splits into three long branching trenches running to the right just under the surface; the trenches are roofed with green leafy branches and a layer of moist brown soil. Dark grey smoke enters the channel near the fire, gradually turns lighter grey and then soft white as it travels along the branches, and at the far right ends, hidden in bushes, it seeps out of the ground as a thin, low white mist hugging the grass. Clear, simplified, readable shapes; warm earth browns, green leaves, orange fire. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E08_cat_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận lớp phủ cành lá tươi và đất ẩm trên các rãnh [F10, B11]",
+      "start_sec": 40.967,
+      "duration_sec": 2.467
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B07",
+      "start_frame": 1303,
+      "duration_frames": 88,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.5,
+        "bg_focus": [
+          0.9,
+          0.42
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Khói đi qua, nguội dần, loãng dần,",
+      "on_screen_text": "HÌNH MINH HỌA, KHÔNG THEO TỈ LỆ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. A side cross-section cutaway diorama of the ground, like a clear educational 3D game illustration, viewed straight from the side. The top part of the image is the forest-floor surface with grass, a few bushes and tree trunks, and daylight sky above. Below the surface the earth is cut open to show the inside: on the left, a dug cooking pit with an earthen step and a black pot seated snugly on top of an underground fire chamber with orange flames and a small glowing arched fire door (the pit has an empty spot where a crouching cook will be added later). From behind the fire chamber an underground channel slopes gently upward to the right, then splits into three long branching trenches running to the right just under the surface; the trenches are roofed with green leafy branches and a layer of moist brown soil. Dark grey smoke enters the channel near the fire, gradually turns lighter grey and then soft white as it travels along the branches, and at the far right ends, hidden in bushes, it seeps out of the ground as a thin, low white mist hugging the grass. Clear, simplified, readable shapes; warm earth browns, green leaves, orange fire. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E08_cat_ngang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Lia theo dòng khói: xám đậm → xám nhạt → trắng mờ — nguội dần, loãng dần [F10, B11]",
+      "start_sec": 43.433,
+      "duration_sec": 2.933
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B07",
+      "start_frame": 1391,
+      "duration_frames": 76,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.1,
+          0.7
+        ]
+      },
+      "voice_text": "rồi thoát ra sát mặt đất như sương sớm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. High angle looking down from the sky onto a dense green jungle canopy covering misty winter hills in northern Vietnam; NO smoke column anywhere — only a few thin, soft patches of low white mist lying among the trees close to the ground, looking like natural morning fog. Calm daylight, cool green tones. The upper third of the image is open hazy sky, empty, ready for an airplane to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E09_rung_suong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAO: tán rừng chỉ còn vài dải sương mỏng là là sát đất, không cột khói nào [F10, B11]",
+      "start_sec": 46.367,
+      "duration_sec": 2.533
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Chiếc bếp lạ",
+      "script_ref": "B07",
+      "start_frame": 1467,
+      "duration_frames": 73,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/may_bay_ngo.png",
+            "at": [
+              -0.35,
+              0.36
+            ],
+            "h": 0.15,
+            "path": [
+              [
+                0,
+                -0.35,
+                0.36
+              ],
+              [
+                72,
+                1.35,
+                0.3
+              ]
+            ],
+            "ease": "linear",
+            "bob": "float"
+          }
+        ]
+      },
+      "voice_text": "Máy bay lượn trên đầu, chẳng thấy gì.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Worm's-eye view looking straight up from the jungle floor: tall tree trunks rise on all sides into a ring of leafy green canopy, opening onto a bright blue sky with a few white clouds; a large clear patch of open sky in the upper middle is empty, ready for an airplane to be added later. Sunbeams through the leaves, vivid greens. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E02_ngua_tan_rung.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "plane_pass",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-NGUOC: máy bay lượn ngay trên đầu, phi công phe địch gãi đầu ngơ ngác (meme cho phe địch) — chẳng thấy gì; đóng vòng L1, L3",
+      "start_sec": 48.9,
+      "duration_sec": 2.433
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B08",
+      "start_frame": 1540,
+      "duration_frames": 91,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Năm sau, Bác Hồ viết riêng một bài báo về anh.",
+      "on_screen_text": "18/9/1952",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference image. Macro close-up at night inside a simple bamboo-and-thatch jungle hut: a rough wooden table with a lit oil lamp, a folded paper order and a rolled map beside a pencil, warm lamplight against the deep blue night outside the doorway. No readable writing, no people. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N08_lenh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu · Dùng lại nền ep13"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "paper_hall",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "crossfade",
+      "notes": "G-VAT: trang giấy, đèn dầu trên bàn tre (dùng lại nền ep13, không chữ đọc được, không vẽ người) — Bác Hồ viết riêng một bài báo về anh (bài \"Chiến sĩ nấu bếp Hoàng Cầm\"), không trích câu nào [F14, B11]",
+      "start_sec": 51.333,
+      "duration_sec": 3.033
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B08",
+      "start_frame": 1631,
+      "duration_frames": 42,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/hc_bung_noi.png",
+            "at": [
+              0.17,
+              0.62
+            ],
+            "h": 0.3
+          }
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "Đơn vị lấy tên anh đặt cho chiếc",
+      "on_screen_text": "10/1952",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens at golden dusk in a jungle clearing: a neat earthen cooking pit with a black pot on it, glowing softly from a small arched fire door below; beside it a completely blank wooden signboard on a stake (no writing at all); low trenches covered with leafy branches run away from the pit into the bushes. Warm orange-gold light, a proud and peaceful mood. The foreground ground is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E10_bep_bang_go.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "G-THAP hoàng hôn: anh Hoàng Cầm bưng nồi cơm bên bếp đỏ lửa và tấm bảng gỗ để trống — tháng 10/1952 Đại đoàn 308 lấy tên anh đặt cho bếp [F12, B11]",
+      "start_sec": 54.367,
+      "duration_sec": 1.4
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B08",
+      "start_frame": 1673,
+      "duration_frames": 54,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/bang_bep_hoang_cam.png",
+            "at": [
+              0.519,
+              0.554
+            ],
+            "h": 0.117,
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 21
+          }
+        ],
+        "bg_zoom": 1.8,
+        "bg_focus": [
+          1,
+          0.23
+        ]
+      },
+      "voice_text": "bếp: bếp Hoàng Cầm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens at golden dusk in a jungle clearing: a neat earthen cooking pit with a black pot on it, glowing softly from a small arched fire door below; beside it a completely blank wooden signboard on a stake (no writing at all); low trenches covered with leafy branches run away from the pit into the bushes. Warm orange-gold light, a proud and peaceful mood. The foreground ground is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E10_bep_bang_go.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Phóng vào tấm bảng gỗ — chữ \"BẾP HOÀNG CẦM\" hiện dần trên bảng đúng lúc đọc tên bếp (lớp chữ sơn bang_bep_hoang_cam.png, chữ dựng bằng máy, không để AI vẽ chữ; thay kiểu sticker vì rules.md mục 1: chữ phụ dùng hộp chữ thường) [F12]",
+      "start_sec": 55.767,
+      "duration_sec": 1.8
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B09",
+      "start_frame": 1727,
+      "duration_frames": 62,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "caption_position": "top"
+      },
+      "voice_text": "Rồi bếp Hoàng Cầm theo bộ đội ra",
+      "on_screen_text": "ĐIỆN BIÊN PHỦ, 1954",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. HIGH ANGLE at night over a wide flat field: many dark zig-zag trench lines dug into the earth creep from the dark edges of the picture toward a long military runway in the distance, moonlight, a few parachute flares hanging in the sky, tense and quiet. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/D05_hao_dem.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu · Dùng lại nền ep14"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-TOAN: chiến hào Điện Biên Phủ (dùng lại nền ep14) — bếp theo bộ đội ra khắp mặt trận [F12, B11 — không nói \"cách hào địch vài chục mét\", không nói số quân]",
+      "start_sec": 57.567,
+      "duration_sec": 2.067
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B09",
+      "start_frame": 1789,
+      "duration_frames": 43,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/bd_nhan_com.png",
+            "at": [
+              0.36,
+              0.8
+            ],
+            "h": 0.4
+          }
+        ]
+      },
+      "voice_text": "khắp mặt trận Điện Biên Phủ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Close view inside a deep zigzag trench dug in red-brown earth at Dien Bien Phu in 1954, daytime: in the trench wall on the right, a small dugout kitchen niche roofed with logs and earth, a pot steaming gently over a low glowing fire inside; thin soft mist lying low along the trench floor, no smoke column above; sandbags on the trench edge, green hills in the distance. The trench floor in the foreground is empty, ready for two characters to be added later. Soft warm daylight. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E11_hao_bep.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "pot_bubble",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "G-CAN trong hào: chiến sĩ cầm cặp lồng cơm nóng, ngách bếp có mái gỗ đất, sương mỏng sát đất — không vẽ anh Hoàng Cầm ở Điện Biên Phủ (chưa có nguồn) [F12]",
+      "start_sec": 59.633,
+      "duration_sec": 1.433
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B10",
+      "start_frame": 1832,
+      "duration_frames": 54,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/bang_bep_hoang_cam.png",
+            "at": [
+              0.791,
+              0.375
+            ],
+            "h": 0.081,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none"
+          }
+        ],
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.5,
+          0.55
+        ]
+      },
+      "voice_text": "Mãi hơn bảy mươi năm sau,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens at golden dusk in a jungle clearing: a neat earthen cooking pit with a black pot on it, glowing softly from a small arched fire door below; beside it a completely blank wooden signboard on a stake (no writing at all); low trenches covered with leafy branches run away from the pit into the bushes. Warm orange-gold light, a proud and peaceful mood. The foreground ground is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E10_bep_bang_go.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -18
+      },
+      "transition_in": "crossfade",
+      "notes": "G-THAP hoàng hôn: bếp đất lặng lẽ đỏ lửa, bảng gỗ đã mang tên bếp — thời gian trôi, \"hơn bảy mươi năm sau\" [F6, F15]",
+      "start_sec": 61.067,
+      "duration_sec": 1.8
+    },
+    {
+      "scene_id": "S033",
+      "chapter": "Bếp Hoàng Cầm",
+      "script_ref": "B10",
+      "start_frame": 1886,
+      "duration_frames": 89,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/bang_bep_hoang_cam.png",
+            "at": [
+              0.733,
+              0.41
+            ],
+            "h": 0.065,
+            "bob": "none",
+            "shadow": false,
+            "enter": "none"
+          },
+          {
+            "file": "assets/cast/hc_dung.png",
+            "at": [
+              0.22,
+              0.94
+            ],
+            "h": 0.46,
+            "bob": "none"
+          },
+          {
+            "file": "assets/cast/huy_hieu.png",
+            "at": [
+              0.55,
+              0.37
+            ],
+            "h": 0.15,
+            "glow": true,
+            "enter": "pop",
+            "enter_at": 56,
+            "bob": "float"
+          }
+        ],
+        "caption_position": "top"
+      },
+      "voice_text": "người anh nuôi ấy mới được truy tặng danh hiệu Anh hùng.",
+      "on_screen_text": "ANH HÙNG · 9/2026",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens at golden dusk in a jungle clearing: a neat earthen cooking pit with a black pot on it, glowing softly from a small arched fire door below; beside it a completely blank wooden signboard on a stake (no writing at all); low trenches covered with leafy branches run away from the pit into the bushes. Warm orange-gold light, a proud and peaceful mood. The foreground ground is open and empty, ready for characters to be added later. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/E10_bep_bang_go.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 56,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Anh Hoàng Cầm đứng lặng bên bếp; huy hiệu ngôi sao vàng hiện lên đúng chữ \"Anh hùng\" — biểu tượng, không vẽ buổi lễ, không người thật; giữ khung cuối rồi cắt [F15, B11] · chữ rút còn \"ANH HÙNG · 9/2026\" (một dòng) để hộp chữ không che huy hiệu — lời đọc đã nói \"truy tặng danh hiệu Anh hùng\"",
+      "start_sec": 62.867,
+      "duration_sec": 2.967
+    }
+  ],
+  "subtitle_style": "phrase"
+}

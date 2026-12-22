@@ -1,0 +1,1531 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep37_b52_12_ngay_dem",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1926,
+    "total_frames": 1950,
+    "total_duration_sec": 65,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-17",
+    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-17): \"OK\" — trả lời câu hỏi \"Anh/chị có duyệt G3 storyboard Short ep37 (29 cảnh, 64,8 giây, 17 tranh cần vẽ cùng 3 khung ảnh thật) để tôi bắt đầu vẽ tranh và dựng bản nháp không?\" · Claude 2026-12-17 (sau duyệt): chạy lại sb37.mjs để cập nhật trạng thái ảnh todo → generated sau khi vẽ xong 17 tranh; lần chạy đó lỡ đưa chốt về review — đã khôi phục ghi nhận duyệt vì nội dung cảnh, lời, thời gian, prompt không đổi (chỉ đổi tranh tham chiếu khi vẽ P11: K1, P10 → K1, P02, vì P10 chưa có); sb37.mjs đã sửa để giữ chốt đã duyệt. · Claude 2026-12-17: 29 cảnh · 1944 khung = 64,80 giây (giọng 1926 khung + 18 khung lặng cuối) · timing measured (giọng Tony Hoang eleven_v4 đo thật; chọn lượt đọc bằng Whisper large-v3 — assets/voice/_takes/CHON.md; chưa có tai người nghe). Mở đầu (luật Short mục 1): cụm gây tò mò \"Xác B-52 nằm giữa hồ\" từ khung 7 đến khung 74 (0,23–2,47 s), cả câu tới khung 108 (3,60 s), đo bằng words[] của audio_timing.json. Khung 0 là ẢNH THẬT hồ Hữu Tiệp 2023 (Commons, Pdhadam, CC BY-SA 4.0, đã cắt khung dọc); chữ lớn B-52 GIỮA PHỐ có ngay từ khung 0, dòng nguồn ảnh chữ nhỏ; phụ đề bắt đầu từ B02. Đổi so với kịch bản G2: bỏ bản đồ 2 giây ở B10, thay bằng tranh nhìn từ trên cao (một điểm lửa giữa nội thành, lửa khác ở xa ngoại thành) — bản đồ vẽ bằng AI dễ sai vị trí hồ. Thêm chữ nhỏ \"Năm 2021\" ở hai cảnh tu bổ (B13) [F8]. Chữ 12 NGÀY ĐÊM, TIỂU ĐOÀN 72, DUY NHẤT TRONG NỘI THÀNH, CHIẾC CUỐI CÙNG Ở HÀ NỘI, VẪN NẰM GIỮA PHỐ thay phụ đề ở cảnh có cùng lời. Cần vẽ sau G3 (Codex): 17 tranh sử thi; 3 khung ảnh thật (P01, P18, P19) đã có, cắt từ 2 ảnh Commons. Vòng lặp: cảnh cuối giữ đúng ảnh và chữ của khung 0. Tiếng động cần tạo sau G3 (ElevenLabs sfx): city_today, siren_far, jet_drone, missile_launch, explosion_big, debris_whoosh, water_splash, fire_crackle, villagers_murmur, metal_crash, mud_buckets; dùng lại: low_boom, war_drum, soft_chime, tension_hold (ep28/ep34/ep35), wind_low, dawn_birds. Sau cú rơi xuống hồ (B06) nhạc tắt, lặng 1 giây. Nhạc nền làm sau G3. Khai báo nội dung tổng hợp khi đăng: Có (giọng AI + tranh AI); ghi nguồn ảnh Commons trong mô tả. Cảnh báo validate giữ lại có chủ đích: S008 \"Phóng\" 0,83 s (cắt nhanh đúng tiếng phóng), S023 0,97 s (máy tiến sát cặp bánh), S029 0,63 s (khung lặng cuối để Short vòng lại); mọi cảnh là anim_scene như ep35 (tranh có chiều sâu), không outro_cta vì Short không có lời kêu gọi."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Hôm nay",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 81,
+      "start_sec": 0,
+      "duration_sec": 2.7,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.2
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0",
+        "source_note_y": 0.7
+      },
+      "voice_text": "Xác B-52 nằm giữa hồ,",
+      "on_screen_text": "B-52 GIỮA PHỐ",
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16 từ bản dọc 3024×4032. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P01_ho_hom_nay.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "city_today",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu —) · KHUNG 0, ẢNH THẬT 2023, tắt tiếng vẫn hiểu: khúc thân máy bay xám và cặp bánh nhô giữa mặt hồ, quanh là nhà ống [F6][F15]"
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Hôm nay",
+      "script_ref": "B01",
+      "start_frame": 81,
+      "duration_frames": 33,
+      "start_sec": 2.7,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0",
+        "source_note_y": 0.7,
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.42,
+          0.62
+        ]
+      },
+      "voice_text": "giữa phố Hà Nội.",
+      "on_screen_text": "B-52 GIỮA PHỐ",
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16 từ bản dọc 3024×4032. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P01_ho_hom_nay.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu —) · Máy tiến sát khúc thân và cặp bánh — \"giữa phố Hà Nội\" [F6][F15]"
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Đêm ấy",
+      "script_ref": "B02",
+      "start_frame": 114,
+      "duration_frames": 60,
+      "start_sec": 3.8,
+      "duration_sec": 2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "source_note": "Đêm 27/12/1972",
+        "air": {
+          "embers": 0,
+          "haze": 0.4,
+          "color": "#E8EEF8"
+        }
+      },
+      "voice_text": "Nó rơi xuống đây gần nửa đêm,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The SAME small lake seen from the SAME camera position and angle as the attached photo P01, but on a winter night in December 1972 BEFORE anything fell: around the lake, instead of modern houses, low tiled roofs and a few thatched roofs of the flower village, bamboo clumps and bare trees; the lake surface is dark and still; above, several cold white searchlight beams sweep and cross the night sky; on the far horizon a dull orange glow of distant fires. Ominous calm before the storm. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_ho_dem_1972.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "siren_far",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P02 (tham chiếu P01, K1) · Ảnh thật hòa dần thành tranh: cùng góc hồ nhưng là đêm 1972 — mái ngói, mái lá thấp, đèn pha quét trời; phụ đề bắt đầu từ đây [F1][F5]"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Đêm ấy",
+      "script_ref": "B02",
+      "start_frame": 174,
+      "duration_frames": 37,
+      "start_sec": 5.8,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Đêm 27/12/1972",
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.25
+        ],
+        "air": {
+          "embers": 0,
+          "haze": 0.35,
+          "color": "#E8EEF8"
+        }
+      },
+      "voice_text": "sau khi trúng tên lửa.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. The SAME small lake seen from the SAME camera position and angle as the attached photo P01, but on a winter night in December 1972 BEFORE anything fell: around the lake, instead of modern houses, low tiled roofs and a few thatched roofs of the flower village, bamboo clumps and bare trees; the lake surface is dark and still; above, several cold white searchlight beams sweep and cross the night sky; on the far horizon a dull orange glow of distant fires. Ominous calm before the storm. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_ho_dem_1972.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "jet_drone",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P02 (tham chiếu P01, K1) · Máy ngước lên bầu trời có đèn pha đan chéo — \"sau khi trúng tên lửa\" (chưa lộ cú nổ) [F1]"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Đêm ấy",
+      "script_ref": "B03",
+      "start_frame": 211,
+      "duration_frames": 88,
+      "start_sec": 7.033,
+      "duration_sec": 2.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.16
+          ],
+          "pan": [
+            0,
+            -0.02
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Theo lời nhân chứng",
+        "air": {
+          "embers": 0,
+          "haze": 0.3,
+          "color": "#E8EEF8"
+        }
+      },
+      "voice_text": "Lúc trúng đạn, nó còn chưa kịp thả bom.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Extreme low angle from among the village roofs at night: ONE giant bomber passes overhead, huge, filling the upper middle of the frame from 18% to 52% of the height, its black underside and closed bomb bay lit from below by two crossing searchlight beams; the dark tiled roof edges and bamboo tips frame the bottom of the picture. Menacing, enormous, silent. THE BOMBER: a giant strategic jet bomber shaped exactly like a Vietnam-war B-52D Stratofortress: very long slender fuselage, long high-mounted swept wings that droop slightly, EIGHT jet engines in FOUR twin pods hanging under the wings, a very tall vertical tail fin, small outrigger wheels near the wing tips, GLOSSY BLACK underside and lower sides, tan-and-green camouflage on top. Absolutely NO markings: no stars, no roundels, no numbers, no letters, no flags. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_b52_tren_lang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "jet_drone",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P03 (tham chiếu K1) · Chiếc B-52 khổng lồ (không phù hiệu) lướt ngay trên mái làng, bụng đen, khoang bom đóng [F13]"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Đêm ấy",
+      "script_ref": "B04",
+      "start_frame": 299,
+      "duration_frames": 103,
+      "start_sec": 9.967,
+      "duration_sec": 3.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            -0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 6,
+          "haze": 0.35,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Đó là đêm thứ mười, trong mười hai ngày đêm.",
+      "on_screen_text": "12 NGÀY ĐÊM",
+      "visual_asset_prompt": "Create one image. A wide view of the night sky over Hanoi in December 1972: many bombers of the same type fly high in formation, small dark shapes against a sky crossed by white searchlight beams and dotted red streams of anti-aircraft tracers; on the horizon a long red-orange glow of fires; along the bottom edge the dark silhouette of the city roofs and trees. Epic scale, tragic and tense. THE BOMBER: a giant strategic jet bomber shaped exactly like a Vietnam-war B-52D Stratofortress: very long slender fuselage, long high-mounted swept wings that droop slightly, EIGHT jet engines in FOUR twin pods hanging under the wings, a very tall vertical tail fin, small outrigger wheels near the wing tips, GLOSSY BLACK underside and lower sides, tan-and-green camouflage on top. Absolutely NO markings: no stars, no roundels, no numbers, no letters, no flags. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_doi_hinh.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "war_drum",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P04 (tham chiếu K1, P03) · Toàn cảnh trời Hà Nội: nhiều vệt B-52, đèn pha, đạn phòng không, lửa xa — điểm neo \"mười hai ngày đêm\". Chữ thay phụ đề (cùng lời) [F4]"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Đêm ấy",
+      "script_ref": "B05",
+      "start_frame": 402,
+      "duration_frames": 46,
+      "start_sec": 13.4,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 0,
+          "haze": 0.35,
+          "color": "#E8EEF8"
+        }
+      },
+      "voice_text": "Tiểu đoàn tên lửa 72.",
+      "on_screen_text": "TIỂU ĐOÀN 72",
+      "visual_asset_prompt": "Create one image. A dug-in missile battalion position in flat fields outside Hanoi at night: three missiles on their launchers point steeply up toward the dark sky, each inside a round earth revetment with camouflage nets; small figures of soldiers run between the launchers; far away on the horizon, searchlights and the orange glow of the city. Tense waiting. THE MISSILES: Soviet-built SA-2 surface-to-air missiles: long slim pale-grey/white two-stage missiles with a large finned booster at the back and small fins along the body, resting on angled launch rails of olive-green launchers inside round earth revetments, camouflage nets. No markings, no letters. SOLDIERS: North Vietnamese air-defence soldiers in olive-green uniforms and green pith helmets, seen small, from behind or in profile, faces in shadow and indistinct — never a portrait of a real person. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_tran_dia.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tension_hold",
+        "offset_frames": 0,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "P05 (tham chiếu K1) · Trận địa tên lửa đêm: ba quả trên bệ chĩa lên trời, bộ đội nhỏ chạy giữa các bệ; rồi lặng [ngừng] trước chữ \"Phóng\". Chữ thay phụ đề [F1]"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Đêm ấy",
+      "script_ref": "B05",
+      "start_frame": 448,
+      "duration_frames": 40,
+      "start_sec": 14.933,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.12
+          ],
+          "sway": 2
+        },
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 10,
+            "dur": 5,
+            "color": "#FFF2C0"
+          },
+          {
+            "kind": "shake",
+            "from": 12,
+            "dur": 8
+          },
+          {
+            "kind": "flash",
+            "from": 16,
+            "dur": 6,
+            "color": "#FFE0B0"
+          }
+        ],
+        "air": {
+          "embers": 30,
+          "haze": 0.5,
+          "color": "#FFB060"
+        },
+        "sfx_extra": [
+          {
+            "name": "explosion_big",
+            "offset_frames": 16,
+            "gain_db": -8
+          }
+        ]
+      },
+      "voice_text": "Phóng.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE LAUNCH: a missile leaps off its launcher rail into the night sky with a blinding yellow-white flame and a huge rolling cloud of smoke and dust that lights the whole position bright gold; the missile is in the upper middle at 20–45% of the height, the launcher and revetment below; tiny soldiers crouch away. Power and noise. THE MISSILES: Soviet-built SA-2 surface-to-air missiles: long slim pale-grey/white two-stage missiles with a large finned booster at the back and small fins along the body, resting on angled launch rails of olive-green launchers inside round earth revetments, camouflage nets. No markings, no letters. SOLDIERS: North Vietnamese air-defence soldiers in olive-green uniforms and green pith helmets, seen small, from behind or in profile, faces in shadow and indistinct — never a portrait of a real person. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_phong.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "missile_launch",
+        "offset_frames": 10,
+        "gain_db": -7
+      },
+      "transition_in": "cut",
+      "notes": "P07 (tham chiếu P05, K1) · \"Phóng\": tên lửa rời bệ, lửa vàng trắng, khói cuộn — tiếng phóng là tiếng to nhất tập (vẫn dưới giọng) [F1]"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Đêm ấy",
+      "script_ref": "B06",
+      "start_frame": 488,
+      "duration_frames": 61,
+      "start_sec": 16.267,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 40,
+          "haze": 0.4,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Một tiếng nổ rất to.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. High in the night sky above the city: a huge orange-white EXPLOSION fireball bursts against the wing of one giant bomber at 30–48% of the height; the wing is torn, flames stream back, fragments fly; searchlight beams converge on it; far below, tiny dark roofs. A turning point, tremendous. THE BOMBER: a giant strategic jet bomber shaped exactly like a Vietnam-war B-52D Stratofortress: very long slender fuselage, long high-mounted swept wings that droop slightly, EIGHT jet engines in FOUR twin pods hanging under the wings, a very tall vertical tail fin, small outrigger wheels near the wing tips, GLOSSY BLACK underside and lower sides, tan-and-green camouflage on top. Absolutely NO markings: no stars, no roundels, no numbers, no letters, no flags. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_no.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P08 (tham chiếu P03, K1) · Quả cầu lửa nổ ngay cánh chiếc B-52 — \"Một tiếng nổ rất to\" (lời bà Hiền) [F11]"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Đêm ấy",
+      "script_ref": "B06",
+      "start_frame": 549,
+      "duration_frames": 43,
+      "start_sec": 18.3,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            0.03
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 50,
+          "haze": 0.45,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Thân máy bay bốc cháy,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A long burning section of the bomber's black fuselage falls through the night sky toward a small lake surrounded by low village roofs, trailing fire and thick black smoke; the falling wreck at 22–50% of the height, the lake and roofs below lit orange by it; searchlights above. Seen from the village. THE BOMBER: a giant strategic jet bomber shaped exactly like a Vietnam-war B-52D Stratofortress: very long slender fuselage, long high-mounted swept wings that droop slightly, EIGHT jet engines in FOUR twin pods hanging under the wings, a very tall vertical tail fin, small outrigger wheels near the wing tips, GLOSSY BLACK underside and lower sides, tan-and-green camouflage on top. Absolutely NO markings: no stars, no roundels, no numbers, no letters, no flags. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P09_than_chay.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "debris_whoosh",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "P09 (tham chiếu P08, P02) · Khối thân máy bay bốc cháy lao xuống phía cái hồ nhỏ giữa làng [F1]"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Đêm ấy",
+      "script_ref": "B06",
+      "start_frame": 592,
+      "duration_frames": 62,
+      "start_sec": 19.733,
+      "duration_sec": 2.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0.12,
+            0
+          ],
+          "sway": 2
+        },
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 17,
+            "dur": 6
+          }
+        ],
+        "air": {
+          "embers": 35,
+          "haze": 0.5,
+          "color": "#FFB060"
+        },
+        "music": "off",
+        "sfx_extra": [
+          {
+            "name": "fire_crackle",
+            "offset_frames": 32,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "rơi xuống giữa hồ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE STRONGEST IMAGE: the moment the burning chunk of fuselage has crashed into the MIDDLE of the small village lake — the same lake and angle as P02: a huge splash of water and white steam thrown high, fire burning on the black water, broken dark metal half sunk; the low tiled and thatched roofs all around the lake are still standing, lit orange; no people. Then silence. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_mat_ho_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "water_splash",
+        "offset_frames": 17,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "P10 (tham chiếu P02, P09) · KHOẢNH KHẮC MẠNH NHẤT: khối thân rơi trúng giữa hồ, nước bắn tung, lửa trên mặt nước, nhà quanh hồ vẫn đứng — rồi lặng 1 giây, nhạc tắt, chỉ còn tiếng lửa [F1]"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Đêm ấy",
+      "script_ref": "B07",
+      "start_frame": 654,
+      "duration_frames": 109,
+      "start_sec": 21.8,
+      "duration_sec": 3.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.16
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "source_note": "Đoàn Thị Hiền, 19 tuổi",
+        "air": {
+          "embers": 12,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Đoàn Thị Hiền khi ấy là dân quân, mới mười chín tuổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. On the bank of the lake at night: a medium shot of THE MILITIA GIRL from the side, standing at 42% of the width, face at 34% of the height, just come out of a shelter trench; firelight from the middle of the lake lights her face orange, her eyes wide; behind her the dark roofs and bamboo. THE MILITIA GIRL (as imagined by an artist, NOT a portrait of any real person): a young Vietnamese village militia woman of about nineteen, slim, hair in a simple braid, plain light-brown blouse, dark trousers, a woven straw helmet covered with leaves, a rifle on a strap over her shoulder; simple, brave, honest face, never glamorous, never comic. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_co_dan_quan.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P11 (tham chiếu K1, P02) · Cô dân quân trẻ bên bờ hồ, ánh lửa hắt lên mặt (vẽ theo khuôn chung, không giống mặt người thật) [F11]"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Đêm ấy",
+      "script_ref": "B07",
+      "start_frame": 763,
+      "duration_frames": 73,
+      "start_sec": 25.433,
+      "duration_sec": 2.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 12,
+          "haze": 0.35,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Cô nhìn ra, thấy máy bay nằm giữa hồ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Over-the-shoulder view from behind THE MILITIA GIRL (her helmet and shoulder dark in the lower right foreground): across the dark water, the burning wreck sits in the MIDDLE of the lake, flames reflected on the water; around the lake the low roofs are untouched; a few villagers' silhouettes with lanterns come out of their houses at a distance. THE MILITIA GIRL (as imagined by an artist, NOT a portrait of any real person): a young Vietnamese village militia woman of about nineteen, slim, hair in a simple braid, plain light-brown blouse, dark trousers, a woven straw helmet covered with leaves, a rifle on a strap over her shoulder; simple, brave, honest face, never glamorous, never comic. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_nhin_ra.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "villagers_murmur",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P12 (tham chiếu P11, P10) · Qua vai cô: xác máy bay cháy giữa hồ, mái nhà quanh hồ vẫn nguyên, người làng cầm đèn đi ra [F11][F14]"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Đêm ấy",
+      "script_ref": "B08",
+      "start_frame": 836,
+      "duration_frames": 71,
+      "start_sec": 27.867,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.35
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 8,
+          "haze": 0.25,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "\"Rất may,\" cô kể,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. CLOSE-UP of THE MILITIA GIRL's face lit warm by the fire on the lake, at 50% of the width and 36% of the height: she lets out a breath of relief, eyes glistening, the beginning of a relieved smile; soft out-of-focus roofs and smoke behind her. THE MILITIA GIRL (as imagined by an artist, NOT a portrait of any real person): a young Vietnamese village militia woman of about nineteen, slim, hair in a simple braid, plain light-brown blouse, dark trousers, a woven straw helmet covered with leaves, a rifle on a strap over her shoulder; simple, brave, honest face, never glamorous, never comic. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P13_nhe_nhom.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 4,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P13 (tham chiếu P11) · Cận gương mặt cô dân quân nhẹ nhõm — \"Rất may,\" cô kể [F11]"
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Đêm ấy",
+      "script_ref": "B08",
+      "start_frame": 907,
+      "duration_frames": 48,
+      "start_sec": 30.233,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.42
+        ],
+        "air": {
+          "embers": 10,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "\"nó rơi giữa hồ.\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Over-the-shoulder view from behind THE MILITIA GIRL (her helmet and shoulder dark in the lower right foreground): across the dark water, the burning wreck sits in the MIDDLE of the lake, flames reflected on the water; around the lake the low roofs are untouched; a few villagers' silhouettes with lanterns come out of their houses at a distance. THE MILITIA GIRL (as imagined by an artist, NOT a portrait of any real person): a young Vietnamese village militia woman of about nineteen, slim, hair in a simple braid, plain light-brown blouse, dark trousers, a woven straw helmet covered with leaves, a rifle on a strap over her shoulder; simple, brave, honest face, never glamorous, never comic. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_nhin_ra.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P12 (tham chiếu P11, P10) · Máy tiến sát xác máy bay cháy giữa mặt hồ — \"nó rơi giữa hồ\" [F11]"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Đêm ấy",
+      "script_ref": "B09",
+      "start_frame": 955,
+      "duration_frames": 90,
+      "start_sec": 31.833,
+      "duration_sec": 3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 25,
+          "haze": 0.45,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Nhưng một người dân khác kể, có mảnh vỡ",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A narrow street of 1970s Hanoi at night, seen from street level: a jagged, glowing-red piece of aircraft metal has smashed onto the tiled roof of a three-storey old house; smoke and sparks rise; a broken roof edge; far down the street a few small silhouettes run with buckets. No injured people shown. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_manh_tren_mai.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P14 (tham chiếu K1, P02) · Ngoài phố: một mảnh kim loại cháy đỏ trên mái ngôi nhà ba tầng, khói bốc; không vẽ người bị thương [F12]"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Đêm ấy",
+      "script_ref": "B09",
+      "start_frame": 1045,
+      "duration_frames": 50,
+      "start_sec": 34.833,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.5,
+          0.36
+        ],
+        "air": {
+          "embers": 20,
+          "haze": 0.4,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "rơi trúng một ngôi nhà.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A narrow street of 1970s Hanoi at night, seen from street level: a jagged, glowing-red piece of aircraft metal has smashed onto the tiled roof of a three-storey old house; smoke and sparks rise; a broken roof edge; far down the street a few small silhouettes run with buckets. No injured people shown. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_manh_tren_mai.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "metal_crash",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "P14 (tham chiếu K1, P02) · Máy tiến sát mảnh kim loại trên mái — \"rơi trúng một ngôi nhà\" [F12]"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Vì sao đặc biệt",
+      "script_ref": "B10",
+      "start_frame": 1095,
+      "duration_frames": 73,
+      "start_sec": 36.5,
+      "duration_sec": 2.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.2
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "source_note": "Theo báo Nhân Dân",
+        "air": {
+          "embers": 0,
+          "haze": 0.3,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Theo báo Nhân Dân, đó là chiếc B-52",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. A high aerial view at night over the dense dark roofs of inner Hanoi in 1972 — tiled roofs, tree-lined streets, a few lakes reflecting searchlights: in the MIDDLE of the city, ONE small lake glows with a burning wreck, a single bright point of fire among the dark roofs at 50% of the width and 42% of the height; far away, at the very edges of the city, a few small fires on the outskirts. The city is enormous and the fire inside it is unique. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_tren_cao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "wind_low",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P15 (tham chiếu P02, K1) · Nhìn từ trên cao: giữa nội thành chỉ một điểm lửa trong cái hồ nhỏ, lửa khác ở xa ngoại thành — thay cho bản đồ (bản đồ AI dễ sai vị trí) [F2]"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Vì sao đặc biệt",
+      "script_ref": "B10",
+      "start_frame": 1168,
+      "duration_frames": 60,
+      "start_sec": 38.933,
+      "duration_sec": 2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "caption_position": "top",
+        "subtitles": false,
+        "bg_zoom": 1.4,
+        "bg_focus": [
+          0.5,
+          0.42
+        ],
+        "air": {
+          "embers": 0,
+          "haze": 0.25,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "duy nhất rơi giữa nội thành thời ấy.",
+      "on_screen_text": "DUY NHẤT TRONG NỘI THÀNH",
+      "visual_asset_prompt": "Create one image. A high aerial view at night over the dense dark roofs of inner Hanoi in 1972 — tiled roofs, tree-lined streets, a few lakes reflecting searchlights: in the MIDDLE of the city, ONE small lake glows with a burning wreck, a single bright point of fire among the dark roofs at 50% of the width and 42% of the height; far away, at the very edges of the city, a few small fires on the outskirts. The city is enormous and the fire inside it is unique. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P15_tren_cao.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "low_boom",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "P15 (tham chiếu P02, K1) · Máy dí vào điểm lửa duy nhất. Chữ thay phụ đề (cùng lời) [F2]"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Vì sao đặc biệt",
+      "script_ref": "B10",
+      "start_frame": 1228,
+      "duration_frames": 75,
+      "start_sec": 40.933,
+      "duration_sec": 2.5,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0,
+            -0.02
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "air": {
+          "embers": 0,
+          "haze": 0.3,
+          "color": "#E8EEF8"
+        }
+      },
+      "voice_text": "Và cũng là chiếc cuối cùng bị bắn rơi ở Hà Nội.",
+      "on_screen_text": "CHIẾC CUỐI CÙNG Ở HÀ NỘI",
+      "visual_asset_prompt": "Create one image. The night sky over the roofs of Hanoi slowly emptying: the last two searchlight beams sweep an EMPTY sky, a few fading smoke trails dissolve, no aircraft at all; the city roofs dark and quiet along the bottom. Calm returning, a held breath. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_troi_trong.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "tension_hold",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P16 (tham chiếu P04) · Bầu trời đêm Hà Nội trống dần, đèn pha cuối cùng quét trời không còn máy bay. Chữ thay phụ đề [F3]"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Vì sao đặc biệt",
+      "script_ref": "B11",
+      "start_frame": 1303,
+      "duration_frames": 112,
+      "start_sec": 43.433,
+      "duration_sec": 3.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.16
+          ],
+          "pan": [
+            0.03,
+            0
+          ],
+          "zoom": [
+            0,
+            0.06
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 0,
+          "haze": 0.5,
+          "color": "#FFF4D8"
+        }
+      },
+      "voice_text": "Hai ngày sau, Mỹ tuyên bố chấm dứt chiến dịch ném bom ấy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. DAWN over the tiled roofs of Hanoi in misty grey-pink winter light, December 1972: quiet, thin smoke rising, a few birds over the roofs, a single old bicycle in an empty lane, bare trees. No aircraft. Peace after the storm, solemn. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_rang_sang.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_left",
+      "sfx_cue": {
+        "name": "dawn_birds",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P17 (tham chiếu P02, P16) · Rạng sáng: mái ngói Hà Nội trong sương, không còn tiếng máy bay — \"Hai ngày sau, Mỹ tuyên bố chấm dứt chiến dịch ném bom ấy\"; không hiện ngày [F3][F4]"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Hôm nay",
+      "script_ref": "B12",
+      "start_frame": 1415,
+      "duration_frames": 69,
+      "start_sec": 47.167,
+      "duration_sec": 2.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0"
+      },
+      "voice_text": "Giờ trong hồ chỉ còn một khúc thân",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16, cận khúc thân và cặp bánh, từ bản ngang 4032×3024. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P18_xac_can.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "city_today",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "crossfade",
+      "notes": "P18 (tham chiếu —) · Quay về hôm nay, ẢNH THẬT: cận khúc thân máy bay trong hồ [F6][F15]"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Hôm nay",
+      "script_ref": "B12",
+      "start_frame": 1484,
+      "duration_frames": 29,
+      "start_sec": 49.467,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0",
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.36,
+          0.62
+        ]
+      },
+      "voice_text": "và cặp bánh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16, cột đài kỷ niệm màu đỏ và cặp bánh, từ bản ngang 4032×3024. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P19_bia_di_tich.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P19 (tham chiếu —) · ẢNH THẬT (khung có cột đài kỷ niệm): máy dí sát cặp bánh máy bay giữa mặt hồ — \"và cặp bánh\" [F6][F15]"
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Hôm nay",
+      "script_ref": "B13",
+      "start_frame": 1513,
+      "duration_frames": 95,
+      "start_sec": 50.433,
+      "duration_sec": 3.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4,
+            0.16
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0.08,
+            0
+          ],
+          "sway": 2
+        },
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0"
+      },
+      "voice_text": "Hồ và phần xác được giữ lại làm di tích quốc gia.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16, cột đài kỷ niệm màu đỏ và cặp bánh, từ bản ngang 4032×3024. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P19_bia_di_tich.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 0,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "P19 (tham chiếu —) · ẢNH THẬT: cột đài kỷ niệm màu đỏ bên hồ, cặp bánh — \"di tích quốc gia\" [F7][F15]"
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Hôm nay",
+      "script_ref": "B13",
+      "start_frame": 1608,
+      "duration_frames": 103,
+      "start_sec": 53.6,
+      "duration_sec": 3.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0.02,
+            0
+          ],
+          "zoom": [
+            0,
+            0.08
+          ],
+          "sway": 2
+        },
+        "source_note": "Năm 2021",
+        "air": {
+          "embers": 0,
+          "haze": 0.2,
+          "color": "#FFF4D8"
+        }
+      },
+      "voice_text": "Khi tu bổ, người ta hút cạn hồ, lọc từng xô bùn",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Hanoi today, during the 2021 restoration, bright daylight: the small lake has been DRAINED; workers in work clothes and conical hats stand in the muddy lake bed filling buckets with mud and sieving out small rusty pieces of metal; in the middle the large grey wreck section (exactly like in the attached photo P18) stands on a new base with scaffolding around it; modern tube houses around the lake. Honest, everyday, careful work. SETTING: present-day Hanoi residential neighbourhood, daylight. Workers seen at medium distance, faces indistinct. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P20_ho_can.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "mud_buckets",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "P20 (tham chiếu P18, K1) · Tranh: năm 2021 hồ hút cạn, công nhân múc bùn vào xô, lọc mảnh kim loại rỉ [F8]"
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Hôm nay",
+      "script_ref": "B13",
+      "start_frame": 1711,
+      "duration_frames": 43,
+      "start_sec": 57.033,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.4
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0,
+            0.1
+          ],
+          "sway": 2
+        },
+        "source_note": "Năm 2021",
+        "air": {
+          "embers": 0,
+          "haze": 0.3,
+          "color": "#FFF4D8"
+        }
+      },
+      "voice_text": "tìm lại mảnh của nó.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. Inside a simple corrugated-roof worksite shed in daylight: the pair of huge rusty aircraft landing-gear wheels from the lake (exactly like the pair of wheels in the attached photo P18) rests on wooden pallets, cleaned of mud, waiting for restoration; dust floating in sunbeams; a few tools. Quiet, respectful. SETTING: present-day Hanoi, daylight. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P21_banh_trong_lan.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P21 (tham chiếu P18) · Cặp bánh máy bay đặt trong lán, chờ bảo dưỡng — \"tìm lại mảnh của nó\" [F8]"
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Hôm nay",
+      "script_ref": "B14",
+      "start_frame": 1754,
+      "duration_frames": 112,
+      "start_sec": 58.467,
+      "duration_sec": 3.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.18
+          ],
+          "pan": [
+            0,
+            0
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2
+        },
+        "air": {
+          "embers": 20,
+          "haze": 0.4,
+          "color": "#FFB060"
+        }
+      },
+      "voice_text": "Một phần xác chiếc B-52 cuối cùng bị bắn rơi ở Hà Nội,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image. THE STRONGEST IMAGE: the moment the burning chunk of fuselage has crashed into the MIDDLE of the small village lake — the same lake and angle as P02: a huge splash of water and white steam thrown high, fire burning on the black water, broken dark metal half sunk; the low tiled and thatched roofs all around the lake are still standing, lit orange; no people. Then silence. SETTING: Hanoi, North Vietnam, a winter night in late December 1972, wartime: the old flower village of Ngoc Ha inside the city — low tiled roofs and some thatched roofs, bamboo clumps, bare winter trees, garden plots, a small village lake; NO modern buildings, no neon, no cars except an old bicycle. Clothing of North Vietnam in the 1970s. LIGHT: night; deep indigo-black sky; cold white searchlight beams; warm orange fire light; strong contrast, smoke. LAYOUT: vertical portrait 9:16, full-bleed, one single continuous scene painted to all four edges. Clear separation between foreground, middle ground and background. Keep every important subject between 16% and 66% of the image height and inside the central 84% of the width; the top 14% is calm sky or haze (a small caption goes there); the lowest quarter is calmer and darker because subtitles are placed there, but it is still painted scene, not an empty black band. STYLE (match the attached style reference exactly in brushwork and finish, NOT in content): epic historical digital painting, painterly realism like premium key art for a grand war film, rich visible brushwork, anatomically correct adult proportions, dramatic low angles, rim light, volumetric smoke and haze. Original design, not based on any film, photograph, game, artist or real person. FORBIDDEN: any text, letters, numbers, insignia, stars, roundels, flags, logos, signs; blood, wounds, bodies, injured or dead people, airmen, parachutes; modern buildings in the 1972 scenes; cartoon or chibi look, anime eyes, extra fingers or limbs, plastic 3D-render skin.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_mat_ho_lua.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, insignia, star, roundel, flag, logo, sign, watermark, blood, wounds, corpse, injured person, airman, parachute, cartoon, chibi, anime eyes, 3D render skin, extra fingers, extra limbs, modern skyscraper",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "fire_crackle",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "crossfade",
+      "notes": "P10 (tham chiếu P02, P09) · CÂU ĐÁNG KỂ LẠI, vế 1: nhắc lại khoảnh khắc 1972 — khối thân cháy giữa hồ [F3][F6]"
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Hôm nay",
+      "script_ref": "B14",
+      "start_frame": 1866,
+      "duration_frames": 65,
+      "start_sec": 62.2,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.2
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0.1,
+            0
+          ],
+          "sway": 2
+        },
+        "caption_position": "top",
+        "subtitles": false,
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0",
+        "source_note_y": 0.7
+      },
+      "voice_text": "vẫn nằm giữa phố, trong hồ Hữu Tiệp.",
+      "on_screen_text": "VẪN NẰM GIỮA PHỐ",
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16 từ bản dọc 3024×4032. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P01_ho_hom_nay.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "city_today",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "crossfade",
+      "notes": "P01 (tham chiếu —) · CÂU ĐÁNG KỂ LẠI, vế 2 trên đúng ảnh thật của khung 0, máy lùi chậm cho thấy nhà dân quanh hồ. Chữ thay phụ đề [F6][F15]"
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Hôm nay",
+      "script_ref": "B14",
+      "start_frame": 1931,
+      "duration_frames": 19,
+      "start_sec": 64.367,
+      "duration_sec": 0.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "depth": {
+          "cuts": [
+            0.45,
+            0.2
+          ],
+          "pan": [
+            0,
+            0.02
+          ],
+          "zoom": [
+            0,
+            0.04
+          ],
+          "sway": 2
+        },
+        "caption_instant": true,
+        "caption_position": "top",
+        "subtitles": false,
+        "source_note": "Ảnh: Pdhadam · Wikimedia Commons · CC BY-SA 4.0",
+        "source_note_y": 0.7
+      },
+      "voice_text": "",
+      "on_screen_text": "B-52 GIỮA PHỐ",
+      "visual_asset_prompt": "(Ảnh chụp thật, không vẽ bằng AI.) Wikimedia Commons \"B52 wreckage, Hữu Tiệp Lake, Hanoi\" — tác giả Pdhadam, 12/7/2023, giấy phép CC BY-SA 4.0; cắt khung dọc 9:16 từ bản dọc 3024×4032. Ghi nguồn trên hình và trong mô tả.",
+      "asset": {
+        "kind": "stock",
+        "generator": "other",
+        "file": "assets/broll/P01_ho_hom_nay.jpg",
+        "status": "generated",
+        "negative_prompt": null,
+        "aspect_ratio": "9:16",
+        "source_license": "Wikimedia Commons, \"B52 wreckage, Hữu Tiệp Lake, Hanoi\", Pdhadam, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) — đã cắt khung dọc; ghi nguồn trên hình và trong mô tả"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "P01 (tham chiếu —) · Không lời, sau khi câu kết dứt: giữ ảnh thật như khung 0 (cùng chữ B-52 GIỮA PHỐ) để Short vòng lại liền mạch vào câu mở [F15]"
+    }
+  ]
+}

@@ -56,7 +56,8 @@ Liệt kê từng vấn đề theo dạng "B## · vấn đề · đề xuất s�
 2. Mở đầu: Shorts — kế hoạch 0–3 giây theo formats/short_giai_thich/rules.md mục 1 (một lời hứa, vào hành động ngay, ý gây tò mò nghe trọn ≤ 2–3 giây); video dài — lời hứa trước giây 15.
 3. Một lời hứa: hook, tiêu đề dự kiến và phần kết cùng một trọng tâm.
 4. Chế độ A (nếu có <D>/raw_ref/transcript.txt): đoạn nào nghe giống lời video mẫu.
-5. Tiếng Việt: câu khó đọc thành tiếng, từ/tên riêng/số dễ đọc sai.
+5. Ngôn ngữ của kênh (brief `language`; mặc định tiếng Việt): câu khó đọc thành tiếng, từ/tên riêng/số dễ đọc sai; kênh tiếng Anh — câu không tự nhiên như người bản xứ nói, và (nếu `rules.md` của dự án yêu cầu) cột `Dịch tiếng Việt` dịch sai/thiếu nghĩa.
+6. Luật riêng của dự án (<P>/rules.md): đối chiếu từng điều bắt buộc về câu mở, câu thứ hai, câu kết và các dòng phải ghi trong kịch bản. Thiếu dòng hoặc trái luật = lỗi nặng, dẫn số mục của luật.
 
 Dòng cuối: "KẾT LUẬN: ĐẠT để trình G2" hoặc "KẾT LUẬN: CẦN SỬA — <n> lỗi nặng".
 AGY_PROMPT_EOF

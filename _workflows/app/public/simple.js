@@ -121,6 +121,7 @@ function profileHtml(c) {
   const val = (x) => (x == null || x === '' || /^\[ĐIỀN/.test(String(x)) ? '<span class="faint">— chưa có (AI tự chọn theo chủ đề)</span>' : esc(x));
   return `<div class="kv2">
     <div>Tên kênh</div><div><b>${esc(c.name)}</b></div>
+    <div>Ngôn ngữ video</div><div>${langName(ch.language)}${ch.language === 'en' ? ' <span class="faint small">— lời, phụ đề, tiêu đề tiếng Anh</span>' : ''}</div>
     <div>Chủ đề</div><div>${val(ch.niche)}</div>
     <div>Khán giả</div><div>${val(ch.audience)}</div>
     <div>Giọng điệu</div><div>${val(ch.tone)}</div>
@@ -210,6 +211,12 @@ function stepper(v) {
   }).join('')}<li class="${v.stage === 'done' ? 'done' : ''}"><span class="sd">${icon(v.stage === 'done' ? 'check' : 'film')}</span><span class="sl">${v.published ? 'Đã đăng' : 'Hoàn tất'}</span></li></ol>`;
 }
 
+/** Video đã qua "Xuất bản" nhưng kịch bản/phân cảnh được sửa lại sau đó → phải xem bản nháp mới và Xuất bản lại. */
+function reopenedNote(v) {
+  if (!v.reopened) return '';
+  return `<div class="callout warn">${icon('alert')}<div><b>Phân cảnh đã được sửa sau lần bạn bấm Xuất bản</b><p>Lần duyệt trước áp cho bản cũ. Xem bản nháp dựng từ phân cảnh mới; ưng thì bấm <b>Xuất bản</b> lần nữa để xưởng làm bản cuối.</p></div></div>`;
+}
+
 function stepList(v) {
   return `<ol class="tl">${v.steps.map((s) => {
     const cls = s.done ? 'done' : s.running ? 'run' : '';
@@ -251,9 +258,9 @@ function scriptReader(s, { showVisual = false } = {}) {
   for (const r of s.rows) { const last = chapters.at(-1); if (!last || (r.chapter && r.chapter !== last.name)) chapters.push({ name: r.chapter || '', rows: [r] }); else last.rows.push(r); }
   return `<article class="script ${showVisual ? 'show-vis' : ''}">
     ${s.title ? `<h2 class="script-title">${esc(s.title)}</h2>` : ''}
-    <div class="script-meta"><span>${icon('mic')}~${clock(s.est_sec)} khi đọc</span><span>${icon('list')}${s.rows.length} đoạn</span><span>${s.words} chữ</span></div>
+    <div class="script-meta"><span>${icon('mic')}~${clock(s.est_sec)} khi đọc</span><span>${icon('list')}${s.rows.length} đoạn</span><span>${s.words} ${s.lang && s.lang !== 'vi' ? 'từ' : 'chữ'}</span></div>
     ${s.promise ? `<div class="promise"><span>Xem xong, người xem sẽ</span><p>${esc(s.promise.replace(/[*][*]/g, ''))}</p>${s.message ? `<span>Thông điệp chính</span><p>${esc(s.message.replace(/[*][*]/g, ''))}</p>` : ''}</div>` : ''}
-    ${chapters.map((c) => `<section class="chap">${c.name ? `<h3>${esc(c.name)}</h3>` : ''}${c.rows.map((r) => `<div class="line"><p>${esc(r.voice)}</p>${r.onscreen ? `<span class="ost">Chữ trên hình: ${esc(r.onscreen)}</span>` : ''}${r.visual ? `<div class="vis">${icon('image')}${esc(r.visual)}</div>` : ''}</div>`).join('')}</section>`).join('')}
+    ${chapters.map((c) => `<section class="chap">${c.name ? `<h3>${esc(c.name)}</h3>` : ''}${c.rows.map((r) => `<div class="line"><p>${r.role && !/^(người dẫn|narrator)/i.test(r.role) ? `<b>${esc(r.role)}:</b> ` : ''}${esc(r.voice)}</p>${r.vi && r.vi !== '—' ? `<span class="dich">Dịch: ${esc(r.vi)}</span>` : ''}${r.onscreen ? `<span class="ost">Chữ trên hình: ${esc(r.onscreen)}</span>` : ''}${r.visual ? `<div class="vis">${icon('image')}${esc(r.visual)}</div>` : ''}</div>`).join('')}</section>`).join('')}
   </article>`;
 }
 async function showScript(v) { await modal('Kịch bản', scriptReader(v.results.script), { wide: true }); }
@@ -313,6 +320,7 @@ async function viewVideo(ep) {
       const d = v.results.draft;
       return `<div class="card panel">
         <div class="panel-head">${icon('play', 'pico')}<div><h2>Bản nháp đã xong — mời bạn xem</h2><p class="muted small">Xem hết một lượt. Ưng thì bấm Xuất bản để có bản cuối, ảnh bìa và mô tả; chưa ưng thì ghi điều muốn sửa.</p></div></div>
+        ${reopenedNote(v)}
         <div class="player-wrap ${v.format === 'short' ? 'tall' : ''}"><video class="player" controls preload="metadata" src="${media(ep, d.path, d.mtime)}"></video></div>
         <div class="small faint center">${esc(d.name)} · ${size(d.size)} · dựng ${ago(d.mtime / 1000)}</div>
         <div class="actbar"><button class="btn lg" data-a="rev-draft">${icon('edit')}Yêu cầu sửa</button><button class="btn primary lg" data-a="publish">${icon('send')}Xuất bản</button></div>
@@ -338,7 +346,8 @@ async function viewVideo(ep) {
     ready() {
       const what = { script: 'tự tìm hiểu chủ đề và viết kịch bản', draft: 'lồng tiếng, lên phân cảnh, vẽ ảnh minh họa (tốn hạn mức vẽ ảnh) và dựng bản nháp', publish: 'dựng bản cuối, viết tiêu đề & mô tả, làm ảnh bìa' }[v.stage] ?? 'làm tiếp';
       return `<div class="card panel">
-        <div class="panel-head">${icon('refresh', 'pico')}<div><h2>Video đang tạm dừng</h2><p class="muted small">Chặng <b>${esc(v.stage_name)}</b> còn dở. Bấm Tiếp tục để xưởng ${esc(what)}.</p></div></div>
+        <div class="panel-head">${icon('refresh', 'pico')}<div><h2>Video đang tạm dừng</h2><p class="muted small">Chặng <b>${esc(v.stage_name)}</b> còn dở. Bấm Tiếp tục để xưởng ${v.reopened ? 'làm nốt phần còn dở và dựng lại bản nháp từ phân cảnh mới' : esc(what)}.</p></div></div>
+        ${reopenedNote(v)}
         ${stepList(v)}
         <div class="actbar"><button class="btn primary lg" data-a="resume">${icon('play')}Tiếp tục</button></div>
       </div>`;
@@ -461,6 +470,9 @@ function kitHtml(v) {
   const thumbs = r.thumbs ?? [];
   const chosenT = seo?.chosen_title ?? 1, chosenTh = seo?.chosen_thumbnail ?? 1;
   const hasKit = m && seo && thumbs.length;
+  // Kênh không nói tiếng Việt: bản dịch cho chủ kênh đọc — chỉ để hiểu, nút Chép vẫn chép bản gốc
+  const vi = (s, cls = 'dich') => s ? `<span class="${cls}">Dịch: ${esc(s)}</span>` : '';
+  const viBox = (s) => s ? `<div class="dich-box">Dịch: ${esc(s)}</div>` : '';
   if (!hasKit) return `<div class="card panel"><div class="panel-head">${icon('alert', 'pico')}<div><h2>Gói đăng chưa đủ</h2><p class="muted small">Thiếu ${[!m && 'bản cuối', !seo && 'tiêu đề & mô tả', !thumbs.length && 'ảnh bìa'].filter(Boolean).join(', ')}.</p></div></div>${v.status !== 'done' ? `<div class="actbar"><button class="btn primary" data-a="resume">${icon('play')}Làm nốt</button></div>` : ''}</div>`;
   return `<div class="kit">
     <div class="card panel">
@@ -473,16 +485,16 @@ function kitHtml(v) {
       </div>
     </div>
     <div class="card panel"><h3 class="kh">${icon('pen')}Tiêu đề ${done ? '' : '<span class="faint small">— chọn một</span>'}</h3>
-      <div class="choices">${ttl.map((t, i) => `<label class="choice ${i + 1 === chosenT ? 'on' : ''}"><input type="radio" name="ktitle" value="${i + 1}" ${i + 1 === chosenT ? 'checked' : ''} ${done ? 'disabled' : ''}><span class="ct">${esc(t)}</span><span class="cc ${t.length > 60 ? 'warn' : ''}" title="Nên ≤ 60 ký tự để không bị cắt trên điện thoại">${t.length}/100</span><button type="button" class="icon-btn" data-copy="${esc(t)}" title="Chép">${icon('copy')}</button></label>`).join('')}</div></div>
+      <div class="choices">${ttl.map((t, i) => `<label class="choice ${i + 1 === chosenT ? 'on' : ''}"><input type="radio" name="ktitle" value="${i + 1}" ${i + 1 === chosenT ? 'checked' : ''} ${done ? 'disabled' : ''}><span class="ct">${esc(t)}${vi(seo.titles_vi?.[i])}</span><span class="cc ${t.length > 60 ? 'warn' : ''}" title="Nên ≤ 60 ký tự để không bị cắt trên điện thoại">${t.length}/100</span><button type="button" class="icon-btn" data-copy="${esc(t)}" title="Chép">${icon('copy')}</button></label>`).join('')}</div></div>
     <div class="card panel"><h3 class="kh">${icon('image')}Ảnh bìa ${done ? '' : '<span class="faint small">— chọn một</span>'}</h3>
-      <div class="thumbs3">${thumbs.map((t, i) => `<label class="tchoice ${i + 1 === chosenTh ? 'on' : ''}"><input type="radio" name="kthumb" value="${i + 1}" ${i + 1 === chosenTh ? 'checked' : ''} ${done ? 'disabled' : ''}><img src="${media(v.id, t.path, t.mtime)}" alt=""><span class="tfoot"><span>Ảnh ${i + 1}</span><span class="row">${!done && thumbs.length === 3 ? `<button type="button" class="btn small ghost" data-bg="${i + 1}">Đổi ảnh nền</button>` : ''}<a class="btn small ghost" href="${media(v.id, t.path)}" download="thumb_${i + 1}.jpg" title="Tải xuống">${icon('download')}</a></span></span></label>`).join('')}</div>
-      <p class="small faint">1280×720 · chữ dựng bằng font tiếng Việt chuẩn (không để AI vẽ chữ).</p></div>
+      <div class="thumbs3">${thumbs.map((t, i) => `<label class="tchoice ${i + 1 === chosenTh ? 'on' : ''}"><input type="radio" name="kthumb" value="${i + 1}" ${i + 1 === chosenTh ? 'checked' : ''} ${done ? 'disabled' : ''}><img src="${media(v.id, t.path, t.mtime)}" alt=""><span class="tfoot"><span>Ảnh ${i + 1}</span><span class="row">${!done && thumbs.length === 3 ? `<button type="button" class="btn small ghost" data-bg="${i + 1}">Đổi ảnh nền</button>` : ''}<a class="btn small ghost" href="${media(v.id, t.path)}" download="thumb_${i + 1}.jpg" title="Tải xuống">${icon('download')}</a></span></span>${seo.thumb_texts_vi?.[i] ? `<span class="dich" style="padding:0 10px 8px">Dịch chữ trên ảnh: ${esc(seo.thumb_texts_vi[i])}</span>` : ''}</label>`).join('')}</div>
+      <p class="small faint">1280×720 · chữ dựng bằng font chuẩn (không để AI vẽ chữ).</p></div>
     <div class="card panel"><div class="row spread"><h3 class="kh">${icon('list')}Mô tả</h3><button class="btn small" data-copy-el="kdesc">${icon('copy')}Chép mô tả</button></div>
-      <pre class="desc" id="kdesc">${esc(seo.description)}</pre>
+      <pre class="desc" id="kdesc">${esc(seo.description)}</pre>${viBox(seo.description_vi)}
       <div class="row spread"><h3 class="kh">Thẻ (tags)</h3><button class="btn small" data-copy-el="ktags">${icon('copy')}Chép thẻ</button></div>
-      <div class="tags" id="ktags">${esc(seo.tags)}</div>
+      <div class="tags" id="ktags">${esc(seo.tags)}</div>${viBox(seo.tags_vi)}
       ${seo.hashtags.length ? `<div class="row small">${seo.hashtags.slice(0, 3).map((h) => `<span class="chip">${esc(h)}</span>`).join('')}<span class="faint">3 hashtag đầu hiện cạnh tiêu đề</span></div>` : ''}
-      ${seo.pinned ? `<div class="row spread"><h3 class="kh">Bình luận ghim</h3><button class="btn small" data-copy-el="kpin">${icon('copy')}Chép</button></div><div class="pinned" id="kpin">${esc(seo.pinned)}</div>` : ''}
+      ${seo.pinned ? `<div class="row spread"><h3 class="kh">Bình luận ghim</h3><button class="btn small" data-copy-el="kpin">${icon('copy')}Chép</button></div><div class="pinned" id="kpin">${esc(seo.pinned)}</div>${viBox(seo.pinned_vi)}` : ''}
     </div>
     ${done && !v.published ? `<div class="card panel"><h3 class="kh">${icon('tv')}Đăng lên YouTube</h3><ol class="howto">
         <li>Mở <a href="https://studio.youtube.com" target="_blank" rel="noopener">YouTube Studio</a> → <b>Tạo</b> → <b>Tải video lên</b> → chọn file bản cuối.</li>
@@ -581,6 +593,9 @@ const NICHES = ['Lịch sử Việt Nam kể bằng hoạt hình', 'Khoa học v
 const AUDIENCES = ['Học sinh, sinh viên 13–24 tuổi', 'Người đi làm 22–35 tuổi', 'Phụ huynh và trẻ em 6–12 tuổi', 'Người lớn tuổi thích tìm hiểu'];
 const TONES = ['Kể chuyện cuốn hút, gần gũi', 'Hài hước, nhanh, nhiều bất ngờ', 'Điềm tĩnh, sâu sắc, đáng tin', 'Sôi nổi, truyền cảm hứng'];
 const ADDRESSES = ['mình – bạn', 'tôi – các bạn', 'chúng ta', 'anh/chị – em'];
+const ADDRESSES_EN = ['I – you', 'we – you', 'nhân vật dẫn chuyện tự xưng tên'];
+const LANGS = [['vi', 'Tiếng Việt', 'Cho khán giả Việt Nam'], ['en', 'Tiếng Anh', 'Cho khán giả nước ngoài — kịch bản và gói đăng kèm bản dịch tiếng Việt để bạn duyệt']];
+const langName = (l) => (l === 'en' ? 'Tiếng Anh' : 'Tiếng Việt');
 const VISUALS = [
   ['Hoạt hình 2D màu nước', 'Tranh hoạt hình 2D phong cách màu nước, nét mềm, màu ấm, ánh sáng dịu; nhân vật đơn giản, biểu cảm rõ.'],
   ['Minh họa phẳng hiện đại', 'Minh họa phẳng (flat) hiện đại, khối màu rõ, ít chi tiết, nền gọn; dễ đọc trên điện thoại.'],
@@ -591,7 +606,7 @@ const VISUALS = [
 async function viewCreate() {
   const meta = await api('/api/wizard');
   const fmts = meta.formats.filter((f) => f.status !== 'draft');
-  let d = { name: '', niche: '', audience: '', tone: '', address: 'mình – bạn', formats: fmts[0] ? [fmts[0].id] : [], visual: '', theme: 'default', voice: { mode: 'tts' } };
+  let d = { name: '', language: 'vi', niche: '', audience: '', tone: '', address: 'mình – bạn', formats: fmts[0] ? [fmts[0].id] : [], visual: '', theme: 'default', voice: { mode: 'tts' } };
   try { d = { ...d, ...JSON.parse(localStorage.getItem(CKEY) || '{}') }; } catch { /* nháp hỏng */ }
   const save = () => localStorage.setItem(CKEY, JSON.stringify(d));
   const STEPS = ['Kênh', 'Kiểu video', 'Hình ảnh', 'Giọng đọc', 'Xem lại'];
@@ -601,16 +616,17 @@ async function viewCreate() {
   const field = (key, label, hint, ex, { area = false, ph = '' } = {}) => `<label class="fld"><b>${label}</b>${hint ? `<div class="hint">${hint}</div>` : ''}${area ? `<textarea data-k="${key}" rows="3" placeholder="${esc(ph)}">${esc(d[key])}</textarea>` : `<input data-k="${key}" value="${esc(d[key])}" placeholder="${esc(ph)}">`}${ex ? chips(ex, key) : ''}</label>`;
   const bodies = [
     () => `${field('name', 'Tên kênh', 'Tên hiện trên YouTube. Đổi sau được.', null, { ph: 'Ví dụ: Sử Việt Hoạt Hình' })}
+      <div class="fld"><b>Video nói tiếng gì?</b><div class="hint">Lời đọc, phụ đề, tiêu đề và mô tả trên YouTube làm bằng ngôn ngữ này. Bạn vẫn làm việc với xưởng bằng tiếng Việt.</div><div class="opts2">${LANGS.map(([id, n, h]) => `<button type="button" class="opt ${d.language === id ? 'on' : ''}" data-lang="${id}"><b>${n}</b><span class="small muted">${h}</span></button>`).join('')}</div></div>
       ${field('niche', 'Kênh nói về gì?', 'Một câu về chủ đề chính.', NICHES, { ph: 'Ví dụ: Lịch sử Việt Nam kể bằng hoạt hình' })}
       ${field('audience', 'Ai sẽ xem?', 'Khán giả chính — giúp AI chọn cách nói và ví dụ.', AUDIENCES)}
       ${field('tone', 'Giọng điệu', '', TONES)}
-      <div class="fld"><b>Xưng hô với người xem</b><div class="chips">${ADDRESSES.map((a) => `<button type="button" class="chip-btn ${d.address === a ? 'on' : ''}" data-addr="${esc(a)}">${esc(a)}</button>`).join('')}</div></div>`,
+      <div class="fld"><b>Xưng hô với người xem</b><div class="chips">${(d.language === 'en' ? ADDRESSES_EN : ADDRESSES).map((a) => `<button type="button" class="chip-btn ${d.address === a ? 'on' : ''}" data-addr="${esc(a)}">${esc(a)}</button>`).join('')}</div></div>`,
     () => `<p class="muted">Chọn kiểu video kênh sẽ làm (chọn được cả hai).</p><div class="opts2">${fmts.map((f) => `<button type="button" class="opt big ${d.formats.includes(f.id) ? 'on' : ''}" data-fmt="${f.id}"><span class="fmt-ico ${f.aspect === '9:16' ? 'tall' : ''}"></span><b>${esc(f.name)}</b><span class="small muted">${f.aspect === '9:16' ? 'Dọc 9:16 · 15 giây – 3 phút' : 'Ngang 16:9 · từ 1 phút'}</span><span class="small">${esc(f.suits || f.description || '')}</span></button>`).join('')}</div>`,
     () => `<div class="fld"><b>Phong cách hình ảnh</b><div class="hint">AI vẽ mọi ảnh minh họa theo phong cách này. Chọn một mẫu rồi sửa thêm nếu muốn.</div><div class="examples">${VISUALS.map(([n, t]) => `<span class="ex" data-vis="${esc(t)}">${esc(n)}</span>`).join('')}</div><textarea data-k="visual" rows="3" placeholder="Mô tả phong cách hình…">${esc(d.visual)}</textarea></div>
       <div class="fld"><b>Bảng màu của chữ & khung</b><div class="hint">Màu nền, chữ và màu nhấn khi dựng video, ảnh bìa.</div><div class="swatches">${meta.themes.map((t) => `<button type="button" class="swatch ${d.theme === t.id ? 'on' : ''}" data-theme="${t.id}" title="${esc(t.description)}"><span class="sw" style="background:linear-gradient(135deg,${t.colors.bg2} 0%,${t.colors.bg} 70%)"><span style="color:${t.colors.fg}">Aa</span><i style="background:${t.colors.accent}"></i></span><span class="small">${esc(t.name)}</span></button>`).join('')}</div></div>`,
     () => `<div class="opts2"><button type="button" class="opt ${d.voice.mode === 'tts' ? 'on' : ''}" data-vmode="tts"><b>${icon('spark')}Giọng AI</b><span class="small muted">Xưởng tự lồng tiếng bằng ElevenLabs — nhanh, đều giọng. Cần khóa ElevenLabs.</span></button><button type="button" class="opt ${d.voice.mode === 'human' ? 'on' : ''}" data-vmode="human"><b>${icon('mic')}Tôi tự thu âm</b><span class="small muted">Bạn đọc kịch bản rồi tải file lên, xưởng tự khớp giọng.</span></button></div>
       <div id="voices">${d.voice.mode === 'tts' ? '<div class="loading small">Đang tải danh sách giọng…</div>' : ''}</div>`,
-    () => `${profileHtml({ name: d.name, formats: fmts.filter((f) => d.formats.includes(f.id)), profile: { channel: { niche: d.niche, audience: d.audience, tone: d.tone, address: d.address }, style: { visual: d.visual, theme: meta.themes.find((t) => t.id === d.theme)?.name }, voice: { mode: d.voice.mode, voice_name: d.voice.voice_name } } })}
+    () => `${profileHtml({ name: d.name, formats: fmts.filter((f) => d.formats.includes(f.id)), profile: { channel: { language: d.language, niche: d.niche, audience: d.audience, tone: d.tone, address: d.address }, style: { visual: d.visual, theme: meta.themes.find((t) => t.id === d.theme)?.name }, voice: { mode: d.voice.mode, voice_name: d.voice.voice_name } } })}
       <div class="callout info small" style="margin-top:16px">${icon('check')}<div>Bấm <b>Tạo kênh</b> = bạn xác nhận hồ sơ kênh này (chốt P0). Sửa chi tiết sau ở chế độ chuyên gia.</div></div>`,
   ];
   const valid = (i) => (i === 0 ? d.name.trim().length >= 2 && d.niche.trim().length >= 3 : i === 1 ? d.formats.length > 0 : i === 3 ? d.voice.mode === 'human' || !!d.voice.voice_id : true);
@@ -626,9 +642,9 @@ async function viewCreate() {
     if (!voiceList) return '<div class="loading small">Đang tải danh sách giọng…</div>';
     if (voiceList.need_key) return `<div class="callout info"><div><b>Kết nối ElevenLabs</b><p class="small">Dán khóa API ElevenLabs (elevenlabs.io → Profile → API Keys). Khóa lưu mã hóa trên máy này.</p><div class="keyrow"><input type="password" id="elkey" placeholder="Khóa API ElevenLabs"><button class="btn primary small" data-elkey>Lưu & tải giọng</button></div></div></div>`;
     if (!voiceList.ok) return `<div class="callout warn small">${esc(voiceList.message ?? 'Không tải được danh sách giọng')}</div>`;
-    return `<div class="voices">${voiceList.voices.map((x) => `<div class="voice ${d.voice.voice_id === x.id ? 'on' : ''}" data-voice="${x.id}" data-vname="${esc(x.name)}"><button type="button" class="icon-btn play" data-prev="${esc(x.preview ?? '')}" ${x.preview ? '' : 'disabled'} title="Nghe thử">${icon('play')}</button><div><b>${esc(x.name)}</b><div class="small muted">${esc([x.labels?.gender, x.labels?.accent, x.labels?.age, x.labels?.use_case ?? x.labels?.description].filter(Boolean).join(' · ') || x.category || '')}</div></div>${d.voice.voice_id === x.id ? icon('check', 'okc') : ''}</div>`).join('')}</div><p class="small faint">Giọng tiếng Việt: chọn giọng có nhãn Vietnamese, hoặc giọng đa ngôn ngữ — nghe thử trước.</p>`;
+    return `<div class="voices">${voiceList.voices.map((x) => `<div class="voice ${d.voice.voice_id === x.id ? 'on' : ''}" data-voice="${x.id}" data-vname="${esc(x.name)}"><button type="button" class="icon-btn play" data-prev="${esc(x.preview ?? '')}" ${x.preview ? '' : 'disabled'} title="Nghe thử">${icon('play')}</button><div><b>${esc(x.name)}</b><div class="small muted">${esc([x.labels?.gender, x.labels?.accent, x.labels?.age, x.labels?.use_case ?? x.labels?.description].filter(Boolean).join(' · ') || x.category || '')}</div></div>${d.voice.voice_id === x.id ? icon('check', 'okc') : ''}</div>`).join('')}</div><p class="small faint">${d.language === 'en' ? 'Giọng tiếng Anh: chọn giọng có nhãn American/British, hoặc giọng đa ngôn ngữ — nghe thử trước.' : 'Giọng tiếng Việt: chọn giọng có nhãn Vietnamese, hoặc giọng đa ngôn ngữ — nghe thử trước.'}</p>`;
   };
-  const loadVoices = async () => { if (!voiceList) { try { voiceList = await api('/api/simple/voices'); } catch (e) { voiceList = { ok: false, message: e.message }; } } const el = $('#voices'); if (el && d.voice.mode === 'tts') el.innerHTML = voiceHtml(); };
+  const loadVoices = async () => { if (!voiceList || voiceList.lang !== d.language) { try { voiceList = { ...(await api(`/api/simple/voices?lang=${d.language}`)), lang: d.language }; } catch (e) { voiceList = { ok: false, message: e.message }; } } const el = $('#voices'); if (el && d.voice.mode === 'tts') el.innerHTML = voiceHtml(); };
   const audio = new Audio();
   main.oninput = (e) => { const k = e.target.dataset.k; if (k) { d[k] = e.target.value; save(); } };
   main.onclick = async (e) => {
@@ -636,6 +652,7 @@ async function viewCreate() {
     const fill = t.closest('[data-fill]'); if (fill) { d[fill.dataset.fill] = fill.textContent; save(); draw(); return; }
     const vis = t.closest('[data-vis]'); if (vis) { d.visual = vis.dataset.vis; save(); draw(); return; }
     const addr = t.closest('[data-addr]'); if (addr) { d.address = addr.dataset.addr; save(); draw(); return; }
+    const lg = t.closest('[data-lang]'); if (lg) { d.language = lg.dataset.lang; const opts = d.language === 'en' ? ADDRESSES_EN : ADDRESSES; if (!opts.includes(d.address)) d.address = opts[0]; save(); draw(); return; }
     const fm = t.closest('[data-fmt]'); if (fm) { const id = fm.dataset.fmt; d.formats = d.formats.includes(id) ? d.formats.filter((x) => x !== id) : [...d.formats, id]; save(); draw(); return; }
     const th = t.closest('[data-theme]'); if (th) { d.theme = th.dataset.theme; save(); draw(); return; }
     const vm = t.closest('[data-vmode]'); if (vm) { d.voice = { ...d.voice, mode: vm.dataset.vmode }; save(); draw(); return; }
@@ -648,7 +665,7 @@ async function viewCreate() {
     if (cr) {
       cr.disabled = true; cr.classList.add('busy');
       try {
-        const r = await api('/api/simple/channel', { name: d.name, niche: d.niche, audience: d.audience, tone: d.tone, address: d.address, formats: d.formats, visual: d.visual, theme: d.theme, voice: d.voice });
+        const r = await api('/api/simple/channel', { name: d.name, language: d.language, niche: d.niche, audience: d.audience, tone: d.tone, address: d.address, formats: d.formats, visual: d.visual, theme: d.theme, voice: d.voice });
         localStorage.removeItem(CKEY);
         toast(r.p0 ? 'Đã tạo kênh — gửi ý tưởng đầu tiên nhé!' : `Đã tạo kênh. ${r.warning ?? ''}`, r.p0 ? 'ok' : '');
         location.hash = `#/kenh/${r.id}`;

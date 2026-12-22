@@ -1,0 +1,18 @@
+{
+  "mode": "don_gian",
+  "created": "2026-12-06T18:33:45",
+  "consents": [
+    {
+      "id": "ban_nhap",
+      "covers": [
+        "G3"
+      ],
+      "by": "Chủ kênh",
+      "at": "2026-12-06T18:33:45",
+      "via": "ứng dụng Xưởng Phim (chế độ đơn giản)",
+      "text": "Duyệt kịch bản: cho phép xưởng tự lồng tiếng, lên phân cảnh, vẽ ảnh minh họa (tốn hạn mức tạo ảnh) và dựng bản nháp — phân cảnh (G3) được duyệt gộp khi chủ kênh duyệt bản nháp."
+    }
+  ],
+  "requests": [],
+  "stage": "draft"
+}

@@ -1,0 +1,1990 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep16_dinh_doc_lap",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1893,
+    "total_frames": 1911,
+    "total_duration_sec": 63.7,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "approved",
+    "approved_by": "Chủ kênh",
+    "approved_at": "2026-12-08",
+    "notes": "Claude dựng 2026-12-08 (skill 04): 32 cảnh (30 anim_scene + 2 battle_map), 1911 khung = 63,7 s (giọng 63,1 s + 0,6 s kết), timing measured. Mở đầu 0–3 s (đo từng từ, audio_timing words[], ±1 khung): cụm gây tò mò \"Xe tăng đi đầu kẹt cứng\" từ khung 0, hết \"cứng\" khung 43 = 1,43 s; cả câu \"…ở cổng Dinh Độc Lập\" hết khung 73 = 2,43 s. Hình: xe tăng lao tới từ khung 0 → khung 28 cắt vào mũi xe kẹt giữa cổng phụ cong vênh → khung 49 lùi ra thấy mặt tiền dinh; chỉ phụ đề, không chữ khác. Giọng: eleven_v4 bỏ qua --speed; lần đo đầu 59,4 s (dưới 63–65 s của rules.md mục 3) → audio_sync --tempo 0.95 (giữ cao độ) --gap 0.35 → 63,1 s, ~3,6 âm tiết/giây như ep15; lời đọc không đổi. Hình: 13 nền 3D + 3 tờ nhân vật (Codex, mỗi ảnh 1 lượt); số hiệu 843/390, vòng sóng phát thanh, đèn đỏ phòng thu là lớp dựng bằng máy. Người thật (trung úy Bùi Quang Thận, ông Dương Văn Minh) vẽ theo khuôn chung; ông Dương Văn Minh trung tính, không ai chĩa súng. Bản đồ: 5 mũi tên đỏ, chỉ ghi tên Dinh Độc Lập, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\". Cảnh B09 hai xe đứng cạnh nhau là hình cách điệu (thực tế ở hai bảo tàng; lời đọc không nói cùng chỗ). Cảnh báo validate giữ lại có lý do: S001 0,93 s và S002 0,7 s là nhịp cắt có chủ đích của 0–3 s; anim_scene lặp là phong cách kênh (mỗi cảnh một góc máy); battle_map tự zoom nhẹ nên camera static; kết bằng cắt, không outro (rules.md mục 5). AI xem-nghe kiểm (kiem_ban_dung → agy Gemini 4 Carbon high): draft_v1 CẦN SỬA 5 lỗi (bản đồ thiếu mũi tên thứ 5 + mũi tên cũ nháy lại; số 843 thiếu ở các cảnh xe kẹt và đè lá; Thận bị cắt mép/phụ đề đè người; phụ đề tách \"Dinh Độc Lập\"; cờ gấp lơ lửng trên quai) → Claude sửa hết, draft_v2 kiểm lại: ĐẠT (cả 5 điểm đã sửa, 0–3 s đạt có tiếng và tắt tiếng). AI kiểm không thay chủ kênh duyệt."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 28,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 28
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 24,
+            "at": [
+              0.5,
+              0.66
+            ]
+          }
+        ]
+      },
+      "voice_text": "Xe tăng đi đầu",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle at road level with a very wide-angle lens, on a wide straight city avenue in Saigon at noon on a hot sunny day in 1975: a single olive-green battle tank (classic 1950s Soviet medium-tank design: rounded dome-shaped cast turret, long gun barrel, low hull, five large road wheels per side, wide tracks) covered with leafy green camouflage branches drives fast straight toward the camera, head-on, big in the lower-middle of the frame, its gun barrel angled slightly to the side (not pointing at the camera), dust kicking up from the tracks; rows of tall tropical trees and low pale-yellow buildings line both sides of the empty avenue; bright blue sky with white clouds. Dynamic, urgent, heroic mood, warm midday light. The turret is plain olive with no markings. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_xe_tang_lao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "tank_rumble",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "Khung 0 — G-THAP sát mặt đường, trưa nắng: xe tăng xanh ô liu phủ cành lá lao về phía ống kính trên đại lộ Sài Gòn [F6, B3.1]",
+      "start_sec": 0,
+      "duration_sec": 0.933
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B01",
+      "start_frame": 28,
+      "duration_frames": 21,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p02.png",
+            "at": [
+              0.3277,
+              0.4094
+            ],
+            "h": 0.0401,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          }
+        ],
+        "bg_zoom": 1.75,
+        "bg_focus": [
+          0.8,
+          0.52
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 0,
+            "dur": 12
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 20,
+            "at": [
+              0.71,
+              0.66
+            ]
+          }
+        ]
+      },
+      "voice_text": "kẹt cứng ở",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "metal_scrape",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT: mũi xe 843 (số trên hông tháp pháo dựng bằng máy) chúi vào cánh cổng phụ cong vênh, xe khựng lại, bụi tung — \"kẹt cứng\" (không người bị thương) [F6, B11]",
+      "start_sec": 0.933,
+      "duration_sec": 0.7
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B01",
+      "start_frame": 49,
+      "duration_frames": 37,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p02.png",
+            "at": [
+              0.5337,
+              0.4756
+            ],
+            "h": 0.0256,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          }
+        ],
+        "bg_zoom": 1.12,
+        "bg_focus": [
+          0.5,
+          0.3
+        ]
+      },
+      "voice_text": "cổng Dinh Độc Lập.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_up",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cùng nền (vẫn thấy số 843), lùi ra lia lên: thấy mặt tiền trắng của Dinh Độc Lập phía sau hàng rào [F6]",
+      "start_sec": 1.633,
+      "duration_sec": 1.233
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B01",
+      "start_frame": 86,
+      "duration_frames": 76,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Trưa ba mươi tháng tư, năm một chín bảy lăm.",
+      "on_screen_text": "30/4/1975",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High-angle wide establishing shot from the sky in front of a palace in Saigon in 1975: a long, white modern three-storey palace building with a wide flat projecting roof and a rooftop terrace with one tall slender flagpole at its center (the pole is EMPTY, no flag), its long façade covered by white vertical stone-lattice screens shaped like rows of bamboo segments; in front of it a large ROUND green lawn ringed by a curved driveway, rows of tall dark-green trees on both sides; across the bottom of the frame a long iron fence along a wide empty boulevard, with a large double main iron gate in the middle of the fence and a smaller single side gate a little to the left of it. The streets are empty and quiet at noon, bright hot sunlight, vivid blue sky. Calm before a historic moment. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_dinh_toan.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-TOAN từ trên cao: Dinh Độc Lập trắng, bãi cỏ tròn, hàng rào và cổng sắt, phố vắng buổi trưa, cột cờ trên nóc để trống [F1, F5, B3.1]",
+      "start_sec": 2.867,
+      "duration_sec": 2.533
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B01",
+      "start_frame": 162,
+      "duration_frames": 85,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Sau cánh cổng ấy là nơi cuộc chiến khép lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle with a very wide-angle lens from the middle of the empty boulevard, looking at a large CLOSED double iron main gate (tall vertical iron bars, two leaves meeting in the middle, square stone pillars) set in a long fence; through the bars, across a big round green lawn, stands the long white modern palace from the attached image under a bright noon sky. Deep perspective, the closed gate looms large. Solemn, heavy, quiet mood; hot white noon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_cong_chinh.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-THAP giữa đại lộ: cánh cổng chính đóng kín, dinh phía sau — \"sau cánh cổng ấy\" (đặt cược) [F1]",
+      "start_sec": 5.4,
+      "duration_sec": 2.833
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B02",
+      "start_frame": 247,
+      "duration_frames": 97,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dvm_doc.png",
+            "at": [
+              0.33,
+              0.86
+            ],
+            "h": 0.46,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "Sáng hôm ấy, ông Dương Văn Minh lên đài phát thanh Sài Gòn,",
+      "on_screen_text": "SÁNG 30/4 · ĐÀI SÀI GÒN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up inside a small 1970s radio broadcast studio: in the right half of the frame an old chrome broadcast microphone on a desk stand on a wooden desk, a big reel-to-reel tape recorder with two large tape reels, a small mixing console with knobs; acoustic-tile walls in muted warm grey and beige; high on the right wall a small round lamp in a plain metal housing, switched OFF (dull dark red glass, no letters); a window with soft daylight. The left half of the frame in front of the desk is open floor space, empty, ready for a standing character to be added later. Soft warm indoor light, serious, quiet mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_phong_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "radio_static",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-CAN phòng thu đài phát thanh cách điệu (micro cũ, máy ghi âm cuộn băng, đèn tắt): ông Dương Văn Minh — khuôn chibi chung, comple xám nhạt, trung tính, không giống ảnh thật — đọc trước micro [F4, rules.md mục 1]",
+      "start_sec": 8.233,
+      "duration_sec": 3.233
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B02",
+      "start_frame": 344,
+      "duration_frames": 42,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/song_radio.png",
+            "at": [
+              0.575,
+              0.585
+            ],
+            "h": 0.42,
+            "pivot": [
+              0.5,
+              0.5
+            ],
+            "scale": [
+              [
+                0,
+                0.08
+              ],
+              [
+                34,
+                1.15
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 0,
+            "exit": "fade",
+            "exit_at": 30
+          },
+          {
+            "file": "assets/cast/song_radio.png",
+            "at": [
+              0.575,
+              0.585
+            ],
+            "h": 0.42,
+            "pivot": [
+              0.5,
+              0.5
+            ],
+            "scale": [
+              [
+                12,
+                0.08
+              ],
+              [
+                46,
+                1.15
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 12,
+            "exit": "fade",
+            "exit_at": 42
+          },
+          {
+            "file": "assets/cast/song_radio.png",
+            "at": [
+              0.575,
+              0.585
+            ],
+            "h": 0.42,
+            "pivot": [
+              0.5,
+              0.5
+            ],
+            "scale": [
+              [
+                24,
+                0.08
+              ],
+              [
+                58,
+                1.15
+              ]
+            ],
+            "ease": "linear",
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 24,
+            "exit": "fade",
+            "exit_at": 54
+          }
+        ],
+        "bg_zoom": 1.25,
+        "bg_focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "voice_text": "kêu gọi ngừng bắn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Stylized 3D terrain diorama map of a big tropical city and its surroundings in 1975, seen from a high angle almost straight from above, like a colorful strategy-game board: dense city blocks of small low buildings with green trees fill the center; a wide blue river curves from the top-right down along the right side of the city to the bottom-right; a large flat airfield with long grey runways in the upper-left; one long highway bridge crosses the river at the right-center; a few wide straight roads radiate from the center toward the edges in all directions; in the EXACT CENTER of the image a small white palace building with a round green lawn in front stands out clearly; green rice fields and plantations around the edges of the map. Absolutely no arrows, no text, no labels, no flags, no military units, no vehicles. Clear bright daylight, vivid colors. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAO: sóng phát thanh lan thành vòng tròn trên sa bàn thành phố — lời kêu gọi ngừng bắn phát khắp Sài Gòn (vòng sóng dựng bằng máy) [F4]",
+      "start_sec": 11.467,
+      "duration_sec": 1.4
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B02",
+      "start_frame": 386,
+      "duration_frames": 78,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dvm_dung.png",
+            "at": [
+              0.5,
+              1.05
+            ],
+            "h": 0.8,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "Ông nói đang chờ để bàn giao chính quyền.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up inside a small 1970s radio broadcast studio: in the right half of the frame an old chrome broadcast microphone on a desk stand on a wooden desk, a big reel-to-reel tape recorder with two large tape reels, a small mixing console with knobs; acoustic-tile walls in muted warm grey and beige; high on the right wall a small round lamp in a plain metal housing, switched OFF (dull dark red glass, no letters); a window with soft daylight. The left half of the frame in front of the desk is open floor space, empty, ready for a standing character to be added later. Soft warm indoor light, serious, quiet mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_phong_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN cận: ông Dương Văn Minh đứng nghiêm, mặt trung tính, nền phòng thu xóa phông — \"chờ để bàn giao chính quyền\" (không mỉa, không biểu cảm hài) [F4]",
+      "start_sec": 12.867,
+      "duration_sec": 2.6
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B03",
+      "start_frame": 464,
+      "duration_frames": 103,
+      "template_type": "battle_map",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.52,
+                0.12
+              ],
+              [
+                0.5,
+                0.27
+              ],
+              [
+                0.487,
+                0.41
+              ]
+            ],
+            "from": 30,
+            "dur": 30
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.04,
+                0.26
+              ],
+              [
+                0.19,
+                0.29
+              ],
+              [
+                0.32,
+                0.37
+              ],
+              [
+                0.42,
+                0.44
+              ]
+            ],
+            "from": 37,
+            "dur": 30
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.95,
+                0.29
+              ],
+              [
+                0.78,
+                0.33
+              ],
+              [
+                0.63,
+                0.39
+              ],
+              [
+                0.55,
+                0.44
+              ]
+            ],
+            "from": 44,
+            "dur": 30
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.04,
+                0.71
+              ],
+              [
+                0.19,
+                0.65
+              ],
+              [
+                0.32,
+                0.58
+              ],
+              [
+                0.42,
+                0.51
+              ]
+            ],
+            "from": 51,
+            "dur": 30
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.97,
+                0.62
+              ],
+              [
+                0.93,
+                0.53
+              ],
+              [
+                0.8,
+                0.497
+              ],
+              [
+                0.66,
+                0.49
+              ],
+              [
+                0.545,
+                0.478
+              ]
+            ],
+            "from": 58,
+            "dur": 30
+          }
+        ],
+        "places": [
+          {
+            "text": "Dinh Độc Lập",
+            "at": [
+              0.48,
+              0.6
+            ]
+          }
+        ],
+        "legend_ta": "Năm cánh quân giải phóng",
+        "legend_pos": "tl",
+        "safe_top": 0.09,
+        "note": "Sơ đồ minh họa, không theo tỉ lệ"
+      },
+      "voice_text": "Cùng lúc ấy, năm cánh quân giải phóng đã tiến vào Sài Gòn.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Stylized 3D terrain diorama map of a big tropical city and its surroundings in 1975, seen from a high angle almost straight from above, like a colorful strategy-game board: dense city blocks of small low buildings with green trees fill the center; a wide blue river curves from the top-right down along the right side of the city to the bottom-right; a large flat airfield with long grey runways in the upper-left; one long highway bridge crosses the river at the right-center; a few wide straight roads radiate from the center toward the edges in all directions; in the EXACT CENTER of the image a small white palace building with a round green lawn in front stands out clearly; green rice fields and plantations around the edges of the map. Absolutely no arrows, no text, no labels, no flags, no military units, no vehicles. Clear bright daylight, vivid colors. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh",
+        "offset_frames": 28,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "Bản đồ tiến quân (sa bàn 3D Sài Gòn – Gia Định, nhãn \"Sơ đồ minh họa, không theo tỉ lệ\"): 5 mũi tên đỏ vẽ dần (khớp \"năm cánh\") đúng lúc đọc \"năm cánh quân giải phóng đã tiến vào Sài Gòn\"; chỉ ghi tên Dinh Độc Lập; không vẽ khối quân phía bên kia [F2 ⚠ hướng từng cánh, F3, B3.1]",
+      "start_sec": 15.467,
+      "duration_sec": 3.433
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B03",
+      "start_frame": 567,
+      "duration_frames": 43,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.3,
+        "bg_focus": [
+          0.5,
+          0.55
+        ],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 42
+          }
+        ]
+      },
+      "voice_text": "Mũi xe tăng của Quân đoàn hai",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle at road level with a very wide-angle lens, on a wide straight city avenue in Saigon at noon on a hot sunny day in 1975: a single olive-green battle tank (classic 1950s Soviet medium-tank design: rounded dome-shaped cast turret, long gun barrel, low hull, five large road wheels per side, wide tracks) covered with leafy green camouflage branches drives fast straight toward the camera, head-on, big in the lower-middle of the frame, its gun barrel angled slightly to the side (not pointing at the camera), dust kicking up from the tracks; rows of tall tropical trees and low pale-yellow buildings line both sides of the empty avenue; bright blue sky with white clouds. Dynamic, urgent, heroic mood, warm midday light. The turret is plain olive with no markings. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_xe_tang_lao.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tank_rumble",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "G-THAP: mũi xe tăng phủ cành lá lao trên đại lộ — \"mũi xe tăng của Quân đoàn hai\" (cùng nền mở đầu, khung chặt hơn) [F3]",
+      "start_sec": 18.9,
+      "duration_sec": 1.433
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Chờ bàn giao",
+      "script_ref": "B03",
+      "start_frame": 610,
+      "duration_frames": 45,
+      "template_type": "battle_map",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "arrows": [
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.52,
+                0.12
+              ],
+              [
+                0.5,
+                0.27
+              ],
+              [
+                0.487,
+                0.41
+              ]
+            ],
+            "from": -1,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.04,
+                0.26
+              ],
+              [
+                0.19,
+                0.29
+              ],
+              [
+                0.32,
+                0.37
+              ],
+              [
+                0.42,
+                0.44
+              ]
+            ],
+            "from": -1,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.95,
+                0.29
+              ],
+              [
+                0.78,
+                0.33
+              ],
+              [
+                0.63,
+                0.39
+              ],
+              [
+                0.55,
+                0.44
+              ]
+            ],
+            "from": -1,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.04,
+                0.71
+              ],
+              [
+                0.19,
+                0.65
+              ],
+              [
+                0.32,
+                0.58
+              ],
+              [
+                0.42,
+                0.51
+              ]
+            ],
+            "from": -1,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.97,
+                0.62
+              ],
+              [
+                0.93,
+                0.53
+              ],
+              [
+                0.8,
+                0.497
+              ],
+              [
+                0.66,
+                0.49
+              ],
+              [
+                0.545,
+                0.478
+              ]
+            ],
+            "from": -1,
+            "dur": 1
+          },
+          {
+            "side": "ta",
+            "pts": [
+              [
+                0.97,
+                0.62
+              ],
+              [
+                0.93,
+                0.53
+              ],
+              [
+                0.8,
+                0.497
+              ],
+              [
+                0.66,
+                0.49
+              ],
+              [
+                0.545,
+                0.478
+              ]
+            ],
+            "from": 0,
+            "dur": 20,
+            "width": 24,
+            "label": "Quân đoàn 2",
+            "label_at": [
+              0.8,
+              0.585
+            ]
+          }
+        ],
+        "places": [
+          {
+            "text": "Dinh Độc Lập",
+            "at": [
+              0.48,
+              0.6
+            ]
+          }
+        ],
+        "legend_ta": "Năm cánh quân giải phóng",
+        "legend_pos": "tl",
+        "safe_top": 0.09,
+        "note": "Sơ đồ minh họa, không theo tỉ lệ"
+      },
+      "voice_text": "lao thẳng tới Dinh Độc Lập.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Stylized 3D terrain diorama map of a big tropical city and its surroundings in 1975, seen from a high angle almost straight from above, like a colorful strategy-game board: dense city blocks of small low buildings with green trees fill the center; a wide blue river curves from the top-right down along the right side of the city to the bottom-right; a large flat airfield with long grey runways in the upper-left; one long highway bridge crosses the river at the right-center; a few wide straight roads radiate from the center toward the edges in all directions; in the EXACT CENTER of the image a small white palace building with a round green lawn in front stands out clearly; green rice fields and plantations around the edges of the map. Absolutely no arrows, no text, no labels, no flags, no military units, no vehicles. Clear bright daylight, vivid colors. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_ban_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Bản đồ (tiếp): mũi tên Quân đoàn 2 từ hướng đông nam, vượt sông, nổi bật nhất, vẽ sau cùng và chạm Dinh Độc Lập đúng chữ \"Dinh Độc Lập\" [F3, B3.1]",
+      "start_sec": 20.333,
+      "duration_sec": 1.5
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B04",
+      "start_frame": 655,
+      "duration_frames": 53,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.15,
+        "bg_focus": [
+          0.3,
+          0.45
+        ]
+      },
+      "voice_text": "Xe tăng tám bốn ba đi đầu,",
+      "on_screen_text": "XE 843 · CỔNG PHỤ",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down from the rooftop of the white palace from the second attached image at noon, onto its front fence and the boulevard: the curved driveway and the round green lawn in the near foreground; beyond them a long iron fence with a big double main gate in the middle and a smaller narrow side gate to its left; on the boulevard outside, one olive-green tank with camouflage branches (same design as the first attached image) is turning toward the small side gate, and a second identical tank follows some distance behind it, both small in the frame; tall trees and empty streets beyond. Bright hot noon light, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_tu_noc_nhin.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "tank_rumble",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "G-CAO từ nóc dinh nhìn xuống: hai xe tăng tới gần hàng rào, chiếc đi đầu rẽ vào cổng phụ nhỏ [F6, B11]",
+      "start_sec": 21.833,
+      "duration_sec": 1.767
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B04",
+      "start_frame": 708,
+      "duration_frames": 38,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p02.png",
+            "at": [
+              0.4356,
+              0.4347
+            ],
+            "h": 0.0309,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          }
+        ],
+        "bg_zoom": 1.35,
+        "bg_focus": [
+          0.8,
+          0.52
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 2,
+            "dur": 12
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 24,
+            "at": [
+              0.73,
+              0.63
+            ]
+          }
+        ]
+      },
+      "voice_text": "lao vào cổng phụ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "metal_thud",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Xe 843 (số dựng bằng máy) lao vào cổng phụ — rung khung, bụi tung [F6]",
+      "start_sec": 23.6,
+      "duration_sec": 1.267
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B04",
+      "start_frame": 746,
+      "duration_frames": 35,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p02.png",
+            "at": [
+              0.5392,
+              0.4719
+            ],
+            "h": 0.0435,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          }
+        ],
+        "bg_zoom": 1.9,
+        "bg_focus": [
+          0.52,
+          0.44
+        ]
+      },
+      "voice_text": "Và kẹt cứng,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "metal_scrape",
+        "offset_frames": 6,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT: số 843 trên hông tháp pháo (lớp chữ dựng bằng máy), mũi xe kẹt giữa hai cánh cổng phụ cong vênh — \"và kẹt cứng\" [F6, B11]",
+      "start_sec": 24.867,
+      "duration_sec": 1.167
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B04",
+      "start_frame": 781,
+      "duration_frames": 30,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p02.png",
+            "at": [
+              0.5442,
+              0.5246
+            ],
+            "h": 0.0389,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          },
+          {
+            "file": "assets/cast/than_thap_phao.png",
+            "at": [
+              0.5134,
+              0.4212
+            ],
+            "h": 0.204,
+            "bob": "none",
+            "enter": "up",
+            "z": 5
+          }
+        ],
+        "bg_zoom": 1.7,
+        "bg_focus": [
+          0.51,
+          0.36
+        ]
+      },
+      "voice_text": "ngay trước đích.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN: trưởng xe chibi (mũ lính tăng, quân phục xanh — khuôn chung, không giống ảnh thật) nhô lên khỏi nắp tháp pháo, mặt căng mà điềm tĩnh; dinh ngay phía trước — \"ngay trước đích\" [F6]",
+      "start_sec": 26.033,
+      "duration_sec": 1
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B05",
+      "start_frame": 811,
+      "duration_frames": 43,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.6,
+        "bg_focus": [
+          0.78,
+          0.34
+        ]
+      },
+      "voice_text": "Thấy xe đầu bị kẹt,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High angle looking down from the rooftop of the white palace from the second attached image at noon, onto its front fence and the boulevard: the curved driveway and the round green lawn in the near foreground; beyond them a long iron fence with a big double main gate in the middle and a smaller narrow side gate to its left; on the boulevard outside, one olive-green tank with camouflage branches (same design as the first attached image) is turning toward the small side gate, and a second identical tank follows some distance behind it, both small in the frame; tall trees and empty streets beyond. Bright hot noon light, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_tu_noc_nhin.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAO: phóng vào chiếc xe thứ hai phía sau — thấy xe đầu bị kẹt [F7]",
+      "start_sec": 27.033,
+      "duration_sec": 1.433
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B05",
+      "start_frame": 854,
+      "duration_frames": 83,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_390_p10.png",
+            "at": [
+              0.5653,
+              0.5109
+            ],
+            "h": 0.0318,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "speed_lines",
+            "from": 0,
+            "dur": 80
+          },
+          {
+            "kind": "dust",
+            "from": 0,
+            "dur": 30,
+            "at": [
+              0.5,
+              0.86
+            ]
+          }
+        ]
+      },
+      "voice_text": "chiếc ba chín không phía sau lao thẳng vào cổng chính.",
+      "on_screen_text": "XE 390 · CỔNG CHÍNH",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Extreme LOW camera angle just behind the rear of an olive-green tank with leafy camouflage branches (same design as the first attached image), seen from behind and slightly to the left; the turret's left side is visible, a large plain flat olive area with no markings; the tank charges forward toward a large closed double iron main gate (tall bars, square stone pillars) of a long fence, beyond which the white palace from the second attached image rises; dust kicking up from the tracks; on the far left, small in the distance, another tank is stuck at a narrow side gate. Dynamic, determined mood, bright noon sun. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P10_sau_xe_390.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "tank_rumble",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "G-THAP sau đuôi xe 390 (số dựng bằng máy): xe chuyển hướng, tăng tốc về cổng chính hai cánh [F7, D2, B11 — không trích lệnh, không đọc giờ]",
+      "start_sec": 28.467,
+      "duration_sec": 2.767
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Hai chiếc xe tăng",
+      "script_ref": "B05",
+      "start_frame": 937,
+      "duration_frames": 53,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 18,
+            "dur": 14
+          },
+          {
+            "kind": "dust",
+            "from": 18,
+            "dur": 30,
+            "at": [
+              0.5,
+              0.62
+            ]
+          },
+          {
+            "kind": "flash",
+            "from": 18,
+            "dur": 6
+          }
+        ]
+      },
+      "voice_text": "Cánh cổng sắt đổ xuống.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low angle from INSIDE the palace grounds, on the green lawn, looking back at a big double iron main gate at the exact moment an olive-green tank with camouflage branches (same design as the first attached image) smashes through it head-on: the two iron gate leaves burst inward and fall flat, bent bars, a broken hinge flying, a big cloud of pale dust and small chunks of debris (no fire, no explosion), the tank's front and gun barrel bursting through the center of the gate. Dramatic, powerful, bright noon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P11_cong_do.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "gate_crash",
+        "offset_frames": 16,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "G-VAT cực cận từ trong sân: hai cánh cổng sắt bật tung, đổ xuống đúng chữ \"đổ\" — rung khung, bụi (không lửa, không nổ) [F7]",
+      "start_sec": 31.233,
+      "duration_sec": 1.767
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B06",
+      "start_frame": 990,
+      "duration_frames": 93,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p02.png",
+            "at": [
+              0.5301,
+              0.4568
+            ],
+            "h": 0.0229,
+            "bob": "none",
+            "shadow": false,
+            "z": 0
+          },
+          {
+            "file": "assets/cast/than_thap_phao.png",
+            "at": [
+              0.512,
+              0.396
+            ],
+            "h": 0.12,
+            "bob": "none",
+            "exit": "none",
+            "exit_at": 48,
+            "z": 3
+          },
+          {
+            "file": "assets/cast/than_nhay.png",
+            "at": [
+              0.5,
+              0.42
+            ],
+            "h": 0.26,
+            "path": [
+              [
+                48,
+                0.5,
+                0.42
+              ],
+              [
+                58,
+                0.4,
+                0.5
+              ],
+              [
+                70,
+                0.28,
+                0.72
+              ]
+            ],
+            "scale": [
+              [
+                48,
+                0.55
+              ],
+              [
+                70,
+                0.8
+              ]
+            ],
+            "bob": "none",
+            "enter": "none",
+            "enter_at": 48,
+            "z": 3
+          }
+        ]
+      },
+      "voice_text": "Còn trưởng xe tám bốn ba, trung úy Bùi Quang Thận,",
+      "on_screen_text": "TRUNG ÚY BÙI QUANG THẬN",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-THAP bên chiếc xe 843 kẹt ở cổng phụ: trung úy Bùi Quang Thận (khuôn chibi chung, không giống ảnh thật) nhảy xuống, ôm lá cờ cuộn tròn, đáp xuống mặt đường trên dòng phụ đề (số 843 vẫn trên tháp pháo) [F6, F8, B11]",
+      "start_sec": 33,
+      "duration_sec": 3.1
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B06",
+      "start_frame": 1083,
+      "duration_frames": 43,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/than_chay.png",
+            "at": [
+              0.24,
+              0.72
+            ],
+            "h": 0.3,
+            "path": [
+              [
+                0,
+                0.24,
+                0.72
+              ],
+              [
+                42,
+                0.72,
+                0.7
+              ]
+            ],
+            "ease": "linear",
+            "bob": "run"
+          }
+        ],
+        "bg_blur": 6
+      },
+      "voice_text": "rời chiếc xe bị kẹt.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High three-quarter front view from slightly above: at a narrow side entrance of a long fence, the same olive-green tank as in the first attached image (rounded dome turret, long gun barrel, leafy green camouflage branches) has rammed its front into a SMALL narrow iron side gate between two square stone gate pillars — the small gate's leaves are bent and twisted around the tank's nose and the tank is stuck, wedged at an angle, a little dust in the air; the turret's round hatch on top is OPEN; the left side of the turret faces the viewer, a large plain flat olive area with no markings. Behind the fence and a green lawn, in the upper part of the frame, rises the long white modern palace façade from the second attached image (white stone-lattice screens like rows of bamboo segments, a wide flat projecting roof). Open paved ground in the lower-left foreground, empty, ready for a character to be added later. Bright noon sun, tense mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_cong_phu_ket.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "footsteps_run",
+        "offset_frames": 4,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Trung úy Thận rời chiếc xe bị kẹt, kẹp lá cờ chạy về phía dinh [F8]",
+      "start_sec": 36.1,
+      "duration_sec": 1.433
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B06",
+      "start_frame": 1126,
+      "duration_frames": 75,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/than_chay.png",
+            "at": [
+              0.42,
+              0.72
+            ],
+            "h": 0.24,
+            "path": [
+              [
+                0,
+                0.42,
+                0.72
+              ],
+              [
+                74,
+                0.52,
+                0.58
+              ]
+            ],
+            "scale": [
+              [
+                0,
+                1
+              ],
+              [
+                74,
+                0.6
+              ]
+            ],
+            "ease": "linear",
+            "bob": "run"
+          }
+        ]
+      },
+      "voice_text": "Anh mang lá cờ, chạy thẳng lên nóc dinh.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view from the bottom of the wide white stone front steps of the palace from the attached image, looking up the steps toward the tall white façade with its stone-lattice screens and a dark open entrance at the top; the steps rise steeply away from the camera; bright noon sunlight and crisp shadows; the steps in the lower center are empty, ready for a running character to be added later. Determined, rising mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P12_bac_them.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "footsteps_run",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-NGUOC từ chân bậc thềm trắng: anh mang lá cờ chạy thẳng lên — \"chạy thẳng lên nóc dinh\" (không kể chi tiết đường lên, người dẫn đường — B2.2) [F8]",
+      "start_sec": 37.533,
+      "duration_sec": 2.5
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B07",
+      "start_frame": 1201,
+      "duration_frames": 53,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": []
+      },
+      "voice_text": "Mười một giờ ba mươi.",
+      "on_screen_text": "11 GIỜ 30",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view from the round green lawn looking up at the top of the white palace from the attached image: the flat projecting roof edge and the rooftop terrace above, with one tall slender white flagpole rising from the center of the roof into a deep blue sky with a few white clouds; the flagpole is EMPTY (no flag). The upper part of the frame is mostly open blue sky around the top of the pole, ready for a flag to be added later. Solemn, hopeful, bright noon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_noc_co.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-NGUOC từ sân cỏ ngửa nhìn nóc dinh: cột cờ giữa sân thượng, trời xanh — mốc 11 giờ 30 (mốc chính thống) [F8, F5, B11]",
+      "start_sec": 40.033,
+      "duration_sec": 1.767
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B07",
+      "start_frame": 1254,
+      "duration_frames": 54,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/co_bay.png",
+            "at": [
+              0.7165,
+              0.772
+            ],
+            "h": 0.144,
+            "path": [
+              [
+                0,
+                0.7165,
+                0.772
+              ],
+              [
+                30,
+                0.7165,
+                0.313
+              ]
+            ],
+            "bob": "float",
+            "shadow": false,
+            "enter": "none"
+          }
+        ],
+        "bg_zoom": 1.8,
+        "bg_focus": [
+          0.75,
+          0.16
+        ]
+      },
+      "voice_text": "Lá cờ nửa đỏ nửa xanh,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low angle on the flat open rooftop terrace of the white palace from the attached image: one tall slender white flagpole rises from a small square base, slightly right of center, up into a deep blue sky; the white terrace floor and a low white parapet with green city treetops beyond at the bottom; the pole is EMPTY (no flag) and the sky around the pole top is open, ready for a flag to be added later; the terrace floor to the left of the pole base is empty, ready for a standing character to be added later. Bright noon sun, solemn and proud. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_san_thuong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "flag_wind",
+        "offset_frames": 4,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "G-NGUOC cận đỉnh cột cờ: lá cờ Mặt trận (nửa trên đỏ, nửa dưới xanh dương, sao vàng giữa) kéo lên và bung trong gió trưa; lá cờ cũ không vẽ [F8, B3.1]",
+      "start_sec": 41.8,
+      "duration_sec": 1.8
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B07",
+      "start_frame": 1308,
+      "duration_frames": 38,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.4,
+        "layers": [
+          {
+            "file": "assets/cast/co_bay.png",
+            "at": [
+              0.7315,
+              0.245
+            ],
+            "h": 0.08,
+            "bob": "float",
+            "shadow": false,
+            "enter": "none"
+          },
+          {
+            "file": "assets/cast/than_chao.png",
+            "at": [
+              0.4,
+              0.95
+            ],
+            "h": 0.42,
+            "bob": "none"
+          }
+        ]
+      },
+      "voice_text": "sao vàng ở giữa,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Low angle on the flat open rooftop terrace of the white palace from the attached image: one tall slender white flagpole rises from a small square base, slightly right of center, up into a deep blue sky; the white terrace floor and a low white parapet with green city treetops beyond at the bottom; the pole is EMPTY (no flag) and the sky around the pole top is open, ready for a flag to be added later; the terrace floor to the left of the pole base is empty, ready for a standing character to be added later. Bright noon sun, solemn and proud. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P16_san_thuong.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-THAP trên sân thượng: trung úy Thận đứng nghiêm chào bên chân cột cờ, lá cờ bay trên đỉnh — trang trọng, điềm tĩnh [F8]",
+      "start_sec": 43.6,
+      "duration_sec": 1.267
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B07",
+      "start_frame": 1346,
+      "duration_frames": 52,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/co_bay.png",
+            "at": [
+              0.571,
+              0.365
+            ],
+            "h": 0.07,
+            "bob": "float",
+            "shadow": false,
+            "enter": "none"
+          }
+        ]
+      },
+      "voice_text": "tung bay trên nóc Dinh Độc Lập.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Worm's-eye view from the round green lawn looking up at the top of the white palace from the attached image: the flat projecting roof edge and the rooftop terrace above, with one tall slender white flagpole rising from the center of the roof into a deep blue sky with a few white clouds; the flagpole is EMPTY (no flag). The upper part of the frame is mostly open blue sky around the top of the pole, ready for a flag to be added later. Solemn, hopeful, bright noon light. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P14_noc_co.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "flag_wind",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "G-NGUOC toàn: lá cờ tung bay trên nóc Dinh Độc Lập [F8]",
+      "start_sec": 44.867,
+      "duration_sec": 1.733
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B08",
+      "start_frame": 1398,
+      "duration_frames": 56,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [],
+        "bg_zoom": 1.9,
+        "bg_focus": [
+          0.625,
+          0.42
+        ]
+      },
+      "voice_text": "Không có cuộc bàn giao nào.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up inside a small 1970s radio broadcast studio: in the right half of the frame an old chrome broadcast microphone on a desk stand on a wooden desk, a big reel-to-reel tape recorder with two large tape reels, a small mixing console with knobs; acoustic-tile walls in muted warm grey and beige; high on the right wall a small round lamp in a plain metal housing, switched OFF (dull dark red glass, no letters); a window with soft daylight. The left half of the frame in front of the desk is open floor space, empty, ready for a standing character to be added later. Soft warm indoor light, serious, quiet mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_phong_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT: micro đứng lặng trong phòng thu — \"không có cuộc bàn giao nào\" (diễn ý, không trích lời ai) [F10, F11]",
+      "start_sec": 46.6,
+      "duration_sec": 1.867
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B08",
+      "start_frame": 1454,
+      "duration_frames": 75,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/den_do.png",
+            "at": [
+              0.895,
+              0.157
+            ],
+            "h": 0.09,
+            "bob": "none",
+            "shadow": false,
+            "enter": "fade",
+            "enter_at": 6
+          },
+          {
+            "file": "assets/cast/bd75_dung.png",
+            "at": [
+              0.21,
+              0.86
+            ],
+            "h": 0.36,
+            "bob": "none",
+            "z": 1
+          },
+          {
+            "file": "assets/cast/dvm_doc.png",
+            "at": [
+              0.47,
+              0.92
+            ],
+            "h": 0.5,
+            "bob": "none",
+            "z": 2
+          }
+        ]
+      },
+      "voice_text": "Đầu giờ chiều, trên chính đài phát thanh ấy,",
+      "on_screen_text": "ĐẦU GIỜ CHIỀU 30/4",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up inside a small 1970s radio broadcast studio: in the right half of the frame an old chrome broadcast microphone on a desk stand on a wooden desk, a big reel-to-reel tape recorder with two large tape reels, a small mixing console with knobs; acoustic-tile walls in muted warm grey and beige; high on the right wall a small round lamp in a plain metal housing, switched OFF (dull dark red glass, no letters); a window with soft daylight. The left half of the frame in front of the desk is open floor space, empty, ready for a standing character to be added later. Soft warm indoor light, serious, quiet mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_phong_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "radio_static",
+        "offset_frames": 4,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "G-CAN cùng phòng thu, đèn đỏ sáng (lớp dựng bằng máy): ông Dương Văn Minh đứng đọc trước micro, trung tính; một chiến sĩ giải phóng đứng nghiêm phía sau (súng đeo vai, không chĩa súng, không trói) [F12 ⚠ giờ, F10]",
+      "start_sec": 48.467,
+      "duration_sec": 2.5
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B08",
+      "start_frame": 1529,
+      "duration_frames": 84,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/dvm_doc.png",
+            "at": [
+              0.5,
+              1.05
+            ],
+            "h": 0.8,
+            "bob": "none"
+          }
+        ],
+        "bg_blur": 10
+      },
+      "voice_text": "ông Dương Văn Minh đọc lời đầu hàng không điều kiện.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Close-up inside a small 1970s radio broadcast studio: in the right half of the frame an old chrome broadcast microphone on a desk stand on a wooden desk, a big reel-to-reel tape recorder with two large tape reels, a small mixing console with knobs; acoustic-tile walls in muted warm grey and beige; high on the right wall a small round lamp in a plain metal housing, switched OFF (dull dark red glass, no letters); a window with soft daylight. The left half of the frame in front of the desk is open floor space, empty, ready for a standing character to be added later. Soft warm indoor light, serious, quiet mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_phong_thu.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-CAN cận: ông Dương Văn Minh đọc lời đầu hàng không điều kiện — mặt trung tính, không biểu cảm hài [F12]",
+      "start_sec": 50.967,
+      "duration_sec": 2.8
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B08",
+      "start_frame": 1613,
+      "duration_frames": 42,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/co_bay.png",
+            "at": [
+              0.55,
+              0.221
+            ],
+            "h": 0.045,
+            "bob": "float",
+            "shadow": false,
+            "enter": "none"
+          }
+        ]
+      },
+      "voice_text": "Cuộc chiến khép lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. High-angle wide establishing shot from the sky in front of a palace in Saigon in 1975: a long, white modern three-storey palace building with a wide flat projecting roof and a rooftop terrace with one tall slender flagpole at its center (the pole is EMPTY, no flag), its long façade covered by white vertical stone-lattice screens shaped like rows of bamboo segments; in front of it a large ROUND green lawn ringed by a curved driveway, rows of tall dark-green trees on both sides; across the bottom of the frame a long iron fence along a wide empty boulevard, with a large double main iron gate in the middle of the fence and a smaller single side gate a little to the left of it. The streets are empty and quiet at noon, bright hot sunlight, vivid blue sky. Calm before a historic moment. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_dinh_toan.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "G-TOAN từ trên cao: Dinh Độc Lập lặng yên, lá cờ trên nóc — \"cuộc chiến khép lại\" (đóng cược câu mở) [F1, F5]",
+      "start_sec": 53.767,
+      "duration_sec": 1.4
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B09",
+      "start_frame": 1655,
+      "duration_frames": 88,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p17.png",
+            "at": [
+              0.2801,
+              0.5328
+            ],
+            "h": 0.0234,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/so_390_p17.png",
+            "at": [
+              0.669,
+              0.5328
+            ],
+            "h": 0.0234,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/co_gap.png",
+            "at": [
+              0.282,
+              0.5016
+            ],
+            "h": 0.016,
+            "bob": "none",
+            "shadow": false
+          }
+        ]
+      },
+      "voice_text": "Hai chiếc xe tăng ấy nay là Bảo vật quốc gia.",
+      "on_screen_text": "BẢO VẬT QUỐC GIA · 2012",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing view inside a calm, softly lit museum hall: two identical olive-green tanks (same design as the attached image, but without camouflage branches, clean and preserved) stand side by side on low display platforms, both facing toward the right at a slight angle, so the LEFT side of each turret faces the viewer as a large plain flat olive area with no markings; each tank under its own warm spotlight beam from the ceiling; polished floor reflecting the lights, simple rope barriers on short posts, plain walls without any signs or pictures. Warm, proud, reverent mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_bao_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "soft_chime",
+        "offset_frames": 44,
+        "gain_db": -10
+      },
+      "transition_in": "crossfade",
+      "notes": "G-TOAN ấm: hai chiếc xe tăng cách điệu (843 và 390, số dựng bằng máy) đứng cạnh nhau trong sảnh bảo tàng, lá cờ gấp đặt trên nắp tháp pháo xe 843 — hình cách điệu để kết (thực tế hai xe ở hai bảo tàng ở Hà Nội; lời đọc không nói cùng chỗ) [F13, F14, B11]",
+      "start_sec": 55.167,
+      "duration_sec": 2.933
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B09",
+      "start_frame": 1743,
+      "duration_frames": 64,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_390_p17.png",
+            "at": [
+              0.4318,
+              0.445
+            ],
+            "h": 0.0515,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "bg_zoom": 2.2,
+        "bg_focus": [
+          0.8667,
+          0.606
+        ]
+      },
+      "voice_text": "Một chiếc từng húc đổ cổng chính.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing view inside a calm, softly lit museum hall: two identical olive-green tanks (same design as the attached image, but without camouflage branches, clean and preserved) stand side by side on low display platforms, both facing toward the right at a slight angle, so the LEFT side of each turret faces the viewer as a large plain flat olive area with no markings; each tank under its own warm spotlight beam from the ceiling; polished floor reflecting the lights, simple rope barriers on short posts, plain walls without any signs or pictures. Warm, proud, reverent mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_bao_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Phóng vào xe 390 — \"một chiếc từng húc đổ cổng chính\" [F7, F13]",
+      "start_sec": 58.1,
+      "duration_sec": 2.133
+    },
+    {
+      "scene_id": "S032",
+      "chapter": "Lá cờ trên nóc dinh",
+      "script_ref": "B09",
+      "start_frame": 1807,
+      "duration_frames": 104,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "layers": [
+          {
+            "file": "assets/cast/so_843_p17.png",
+            "at": [
+              0.4893,
+              0.445
+            ],
+            "h": 0.0515,
+            "bob": "none",
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/co_gap.png",
+            "at": [
+              0.4934,
+              0.3763
+            ],
+            "h": 0.0352,
+            "bob": "none",
+            "shadow": false
+          }
+        ],
+        "bg_zoom": 2.2,
+        "bg_focus": [
+          0.1058,
+          0.606
+        ]
+      },
+      "voice_text": "Một chiếc từng kẹt cứng, nhưng chở theo lá cờ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Wide establishing view inside a calm, softly lit museum hall: two identical olive-green tanks (same design as the attached image, but without camouflage branches, clean and preserved) stand side by side on low display platforms, both facing toward the right at a slight angle, so the LEFT side of each turret faces the viewer as a large plain flat olive area with no markings; each tank under its own warm spotlight beam from the ceiling; polished floor reflecting the lights, simple rope barriers on short posts, plain walls without any signs or pictures. Warm, proud, reverent mood. Keep the important content inside the central 80% of the width. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P17_bao_tang.png",
+        "status": "generated",
+        "negative_prompt": "people, characters, animals, text, letters, numbers, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "G-VAT: lá cờ Mặt trận gấp gọn trên nắp tháp pháo xe 843 — \"một chiếc từng kẹt cứng, nhưng chở theo lá cờ\"; giữ khung cuối rồi cắt (nối về câu mở) [F6, F8, F13]",
+      "start_sec": 60.233,
+      "duration_sec": 3.467
+    }
+  ],
+  "subtitle_style": "phrase"
+}

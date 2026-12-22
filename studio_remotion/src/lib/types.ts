@@ -12,7 +12,9 @@ export type TemplateType =
   | 'screen_demo'
   | 'chapter_card'
   | 'outro_cta'
-  | 'battle_map';
+  | 'battle_map'
+  | 'anim_scene'
+  | 'rubik_cube';
 
 export type CameraMotion =
   | 'static'
@@ -69,6 +71,8 @@ export type Storyboard = {
   width: number;
   height: number;
   theme?: string;
+  /** Kiểu phụ đề: phrase (mặc định) | karaoke — components/Subtitles.tsx */
+  subtitle_style?: 'phrase' | 'karaoke';
   timing_source: 'measured' | 'estimated';
   audio: {
     voice_file: string | null;
@@ -76,6 +80,8 @@ export type Storyboard = {
     total_frames: number;
     total_duration_sec: number;
     music_file: string | null;
+    /** nâng/hạ cả nhạc nền so với mức chuẩn (dB) — mặc định 0 */
+    music_gain_db?: number;
     lufs_target: number;
   };
   scenes: Scene[];
@@ -85,6 +91,12 @@ export type Storyboard = {
     available_files: string[];
     timing_blocks: TimingBlock[];
     missing_assets: number;
+    /** mã khối → tên vai (cột Vai của kịch bản phim hoạt hình); không có cột Vai thì rỗng */
+    block_roles?: Record<string, string>;
+    /** ảnh kiểm --clean: không phụ đề, không nhãn NHÁP (ảnh dùng lại trong phim, vd thẻ hồi tưởng) */
+    clean?: boolean;
+    /** ngôn ngữ lời thoại của tập ("vi" | "en"…) — chữ cố định của khuôn dựng theo ngôn ngữ này (src/lib/i18n.ts) */
+    lang?: string;
   };
 };
 

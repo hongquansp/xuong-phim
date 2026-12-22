@@ -1,0 +1,2845 @@
+{
+  "$schema": "../../../../_workflows/schemas/storyboard.schema.json",
+  "schema_version": "1.0",
+  "episode_id": "ep21_viet_nam_1_sao",
+  "mode": "B_original",
+  "dna_ref": "templates_dna/dna_kechuyen_nghichly_nhanvat_short.json",
+  "format": "short",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "default",
+  "timing_source": "measured",
+  "audio": {
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 1470,
+    "total_frames": 1488,
+    "total_duration_sec": 49.6,
+    "music_file": "assets/music/bed.mp3",
+    "lufs_target": -14
+  },
+  "gate": {
+    "gate": "G3",
+    "status": "review",
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "31 cảnh, phim rối nước (ngoại lệ riêng tập, chủ kênh đồng ý 2026-12-10). Cụm gây tò mò \"Việt Nam bị chấm một sao\": khung 3–62 = 0.10–2.07 giây, đo theo mốc từng ký tự của ElevenLabs (measured), chưa có tai người kiểm. Giọng: Anh Duy + vị khách (Long nâng 12%), riêng câu \"Vẫn còn cọc\" đọc tỉnh bơ thay cho thở dài vì tiếng thở nuốt mất chữ \"cọc\". Lặng: 0,4 s sau B06, 1 s sau B11, 2 s sau B15. Vẽ sau G3: 8 nền mới + 11 tờ rối. anim_scene lặp liên tục là chủ ý: đổi góc bằng template_props.cam."
+  },
+  "scenes": [
+    {
+      "scene_id": "S001",
+      "chapter": "Mở",
+      "script_ref": "B01",
+      "start_frame": 0,
+      "duration_frames": 36,
+      "start_sec": 0,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            34,
+            1.06,
+            0.5,
+            0.45
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tuong938_gian.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.47,
+            "dip": 0.12,
+            "rise_at": 1,
+            "rise": "burst",
+            "from_lift": 0.2,
+            "taps": [
+              29
+            ],
+            "z": 10
+          }
+        ],
+        "star_row": {
+          "y": 0.625,
+          "lit": 0
+        },
+        "badge": "Đánh giá hư cấu · sự kiện có thật"
+      },
+      "voice_text": "Việt Nam bị chấm",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(ĐÃ CÓ từ bản thử — style_test/mt_nen.png, chép sang, không vẽ lại) \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. A river stage after the battle: dark bamboo blind behind, two small broken red-and-gold wooden warships and sharpened wooden stakes at the far left and far right, the centre empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P00_bai_coc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "nuoc_bat",
+        "offset_frames": 1,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Khung 0: chùm lông mũ đỏ đã nhô khỏi mặt nước, cả người bật lên ngay trong 0,4 giây đầu. Năm ngôi sao rỗng nằm sẵn."
+    },
+    {
+      "scene_id": "S002",
+      "chapter": "Mở",
+      "script_ref": "B01",
+      "start_frame": 36,
+      "duration_frames": 30,
+      "start_sec": 1.2,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.765,
+        "cam": [
+          [
+            0,
+            1.42,
+            0.5,
+            0.36
+          ],
+          [
+            30,
+            1.5,
+            0.5,
+            0.36
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tuong938_gian.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.47,
+            "dip": 0.12,
+            "taps": [
+              2,
+              10
+            ],
+            "z": 10
+          }
+        ],
+        "star_row": {
+          "y": 0.625,
+          "lit": 1,
+          "at": 10
+        }
+      },
+      "voice_text": "một sao.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(ĐÃ CÓ từ bản thử — style_test/mt_nen.png, chép sang, không vẽ lại) \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. A river stage after the battle: dark bamboo blind behind, two small broken red-and-gold wooden warships and sharpened wooden stakes at the far left and far right, the centre empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P00_bai_coc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "ting",
+        "offset_frames": 10,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Cận mặt hầm hầm. Ngón tay gõ, MỘT ngôi sao đập xuống đúng chữ \"sao\"."
+    },
+    {
+      "scene_id": "S003",
+      "chapter": "Mở",
+      "script_ref": "B01",
+      "start_frame": 66,
+      "duration_frames": 47,
+      "start_sec": 2.2,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.16,
+            0.5,
+            0.5
+          ],
+          [
+            44,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tuong938_gian.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.4,
+            "dip": 0.12,
+            "z": 10
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.16,
+              0.6
+            ],
+            "h": 0.3,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.9,
+              0.6
+            ],
+            "h": 0.26,
+            "flip": true,
+            "wy": 0.63,
+            "dip": 0.12,
+            "z": 30
+          }
+        ],
+        "drip": [
+          [
+            0.39,
+            0.2
+          ],
+          [
+            0.6,
+            0.22
+          ]
+        ]
+      },
+      "voice_text": "Suốt một nghìn năm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(ĐÃ CÓ từ bản thử — style_test/mt_nen.png, chép sang, không vẽ lại) \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. A river stage after the battle: dark bamboo blind behind, two small broken red-and-gold wooden warships and sharpened wooden stakes at the far left and far right, the centre empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P00_bai_coc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "nho_giot",
+        "offset_frames": 4,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Máy lùi ra: thuyền vỡ, bãi cọc, nước nhỏ tong tỏng từ mũ."
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Mở",
+      "script_ref": "B01",
+      "start_frame": 113,
+      "duration_frames": 35,
+      "start_sec": 3.767,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.79,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            38,
+            1.05,
+            0.5,
+            0.55
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tuong938_gian.png",
+            "at": [
+              0.35
+            ],
+            "h": 0.28,
+            "dip": 0.12,
+            "z": 5
+          },
+          {
+            "file": "assets/cast/khach1954_chup.png",
+            "at": [
+              0.67
+            ],
+            "h": 0.27,
+            "dip": 0.1,
+            "rise_at": 0,
+            "rise": "burst",
+            "z": 6
+          },
+          {
+            "file": "assets/cast/khach1288_vui.png",
+            "at": [
+              0.17
+            ],
+            "h": 0.28,
+            "wy": 0.71,
+            "dip": 0.12,
+            "rise_at": 10,
+            "rise": "burst",
+            "z": 20
+          },
+          {
+            "file": "assets/cast/khach1789_an.png",
+            "at": [
+              0.84
+            ],
+            "h": 0.28,
+            "wy": 0.71,
+            "dip": 0.12,
+            "rise_at": 23,
+            "rise": "burst",
+            "z": 21
+          }
+        ]
+      },
+      "voice_text": "Toàn khách không mời.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "(ĐÃ CÓ từ bản thử — style_test/mt_nen.png, chép sang, không vẽ lại) \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. A river stage after the battle: dark bamboo blind behind, two small broken red-and-gold wooden warships and sharpened wooden stakes at the far left and far right, the centre empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P00_bai_coc.png",
+        "status": "generated",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "bat_ba_lan",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Ba vị khách nữa lần lượt thò đầu lên đúng nhịp chữ \"Toàn · khách · mời\"."
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "938",
+      "script_ref": "B02",
+      "start_frame": 148,
+      "duration_frames": 71,
+      "start_sec": 4.933,
+      "duration_sec": 2.367,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            70,
+            1.07,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/thuyen.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.16,
+            "dip": 0.2,
+            "wy": 0.585,
+            "path": [
+              [
+                0,
+                -0.35
+              ],
+              [
+                46,
+                0.5
+              ]
+            ],
+            "z": 12,
+            "rock": 2
+          },
+          {
+            "file": "assets/cast/tuong938_khoanh_tay.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.31,
+            "dip": 0,
+            "lift_px": 0.05,
+            "path": [
+              [
+                0,
+                -0.35
+              ],
+              [
+                46,
+                0.5
+              ]
+            ],
+            "wy": 0.585,
+            "z": 11,
+            "rock": 2
+          }
+        ]
+      },
+      "voice_text": "Năm chín trăm ba mươi tám, sông Bạch Đằng.",
+      "on_screen_text": "938 · Sông Bạch Đằng",
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "thuyen_luot",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Thuyền lướt vào, viên tướng khoanh tay đắc ý. Mặt nước phẳng, chưa thấy cọc nào."
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "938",
+      "script_ref": "B03",
+      "start_frame": 219,
+      "duration_frames": 50,
+      "start_sec": 7.3,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.07,
+            0.5,
+            0.5
+          ],
+          [
+            50,
+            1.1,
+            0.5,
+            0.52
+          ]
+        ],
+        "shake": [
+          8,
+          18
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/thuyen.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.16,
+            "dip": 0.2,
+            "wy": 0.585,
+            "tilt": [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                -13
+              ]
+            ],
+            "z": 12
+          },
+          {
+            "file": "assets/cast/tuong938_khoanh_tay.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.31,
+            "dip": 0,
+            "lift_px": 0.05,
+            "wy": 0.585,
+            "tilt": [
+              [
+                8,
+                0
+              ],
+              [
+                22,
+                -9
+              ]
+            ],
+            "exit_at": 24,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/tuong938_soc.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.36,
+            "dip": 0,
+            "lift_px": 0.03,
+            "wy": 0.585,
+            "enter_at": 24,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2,
+            "rise_at": 8,
+            "rise": "burst"
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2,
+            "rise_at": 8,
+            "rise": "burst"
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30,
+            "rise_at": 8,
+            "rise": "burst"
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30,
+            "rise_at": 8,
+            "rise": "burst"
+          }
+        ],
+        "review": {
+          "who": "Một vị khách",
+          "when": "năm 938",
+          "blocks": [
+            "B03"
+          ],
+          "from": 2
+        },
+        "subtitles": false
+      },
+      "voice_text": "Nước rút không báo trước.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "ken_burns",
+      "sfx_cue": {
+        "name": "nuoc_rut",
+        "offset_frames": 6,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Mực nước tụt \"ọc\" một phát, cọc mọc lên quanh thuyền, thuyền nghiêng. Lời khách gõ ra trên thẻ đánh giá."
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "938",
+      "script_ref": "B03",
+      "start_frame": 269,
+      "duration_frames": 37,
+      "start_sec": 8.967,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.36,
+            0.5,
+            0.4
+          ],
+          [
+            37,
+            1.42,
+            0.5,
+            0.4
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tuong938_soc.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.36,
+            "dip": 0,
+            "lift_px": 0.03,
+            "wy": 0.585,
+            "tremble": [
+              0,
+              30
+            ],
+            "z": 11
+          },
+          {
+            "file": "assets/cast/thuyen.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.16,
+            "dip": 0.2,
+            "wy": 0.585,
+            "tilt": -13,
+            "z": 12
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          }
+        ],
+        "review": {
+          "who": "Một vị khách",
+          "when": "năm 938",
+          "blocks": [
+            "B03"
+          ],
+          "star_at": 33
+        },
+        "subtitles": false
+      },
+      "voice_text": "Dưới đáy toàn cọc!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "ting",
+        "offset_frames": 33,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Cận mặt chết lặng giữa bãi cọc. Ngôi sao rơi."
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "1288",
+      "script_ref": "B04",
+      "start_frame": 306,
+      "duration_frames": 58,
+      "start_sec": 10.2,
+      "duration_sec": 1.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            58,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "flicker": [
+          14,
+          54
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/tuong938_soc.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.36,
+            "dip": 0.1,
+            "sink_at": 0,
+            "sink_steps": 3,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/mu_938.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.1,
+            "dip": 0.25,
+            "float": true,
+            "enter_at": 24,
+            "rise_at": 24,
+            "path": [
+              [
+                24,
+                0.5
+              ],
+              [
+                58,
+                0.68
+              ]
+            ],
+            "z": 14
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          }
+        ]
+      },
+      "voice_text": "Ba trăm năm mươi năm sau.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "chim_oc",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Khách cũ chìm \"ọc ọc\", chỉ còn chiếc mũ nổi. Ngày đêm nháy qua nhanh: 350 năm trong hai giây, MÁY ĐỨNG YÊN."
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "1288",
+      "script_ref": "B04",
+      "start_frame": 364,
+      "duration_frames": 36,
+      "start_sec": 12.133,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            36,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "tint": "#6fa6c8",
+        "tint_o": 0.16,
+        "layers": [
+          {
+            "file": "assets/cast/khach1288_vui.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.39,
+            "dip": 0.12,
+            "rise_at": 1,
+            "rise": "burst",
+            "z": 11
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          }
+        ]
+      },
+      "voice_text": "Vẫn sông Bạch Đằng.",
+      "on_screen_text": "1288 · Sông Bạch Đằng",
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "nuoc_bat",
+        "offset_frames": 1,
+        "gain_db": -11
+      },
+      "transition_in": "cut",
+      "notes": "Cùng góc máy, cùng mặt nước, cùng bãi cọc. Con rối thứ hai trồi lên hớn hở."
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "1288",
+      "script_ref": "B05",
+      "start_frame": 400,
+      "duration_frames": 47,
+      "start_sec": 13.333,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.22,
+            0.5,
+            0.42
+          ],
+          [
+            26,
+            1.28,
+            0.5,
+            0.42
+          ]
+        ],
+        "tint": "#6fa6c8",
+        "tint_o": 0.16,
+        "layers": [
+          {
+            "file": "assets/cast/khach1288_ngo.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.45,
+            "dip": 0.12,
+            "exit_at": 11,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/khach1288_ngo.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.45,
+            "dip": 0.12,
+            "flip": true,
+            "enter_at": 11,
+            "exit_at": 22,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/khach1288_ngao_ngan.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.45,
+            "dip": 0.12,
+            "enter_at": 22,
+            "droop": [
+              22,
+              34
+            ],
+            "z": 11
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          }
+        ],
+        "review": {
+          "who": "Một vị khách khác",
+          "when": "năm 1288",
+          "blocks": [
+            "B05"
+          ],
+          "from": 18,
+          "star_at": 41
+        },
+        "subtitles": false
+      },
+      "voice_text": "Vẫn còn cọc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "ting",
+        "offset_frames": 41,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Quay trái: cọc. Quay phải: cọc. Xìu xuống, nói một câu tỉnh bơ. Có gần 1 giây im lặng trước câu này."
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "1288",
+      "script_ref": "B06",
+      "start_frame": 447,
+      "duration_frames": 49,
+      "start_sec": 14.9,
+      "duration_sec": 1.633,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.79,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.5,
+            0.46
+          ],
+          [
+            44,
+            1.18,
+            0.5,
+            0.5
+          ]
+        ],
+        "tint": "#6fa6c8",
+        "tint_o": 0.16,
+        "layers": [
+          {
+            "file": "assets/cast/khach1288_ngao_ngan.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.42,
+            "dip": 0.12,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/mu_938.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.1,
+            "dip": 0.25,
+            "float": true,
+            "path": [
+              [
+                0,
+                1.12
+              ],
+              [
+                44,
+                0.72
+              ]
+            ],
+            "z": 34
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          }
+        ],
+        "review": {
+          "who": "Một vị khách",
+          "when": "năm 938",
+          "text": "Nước rút không báo trước. Dưới đáy toàn cọc!",
+          "stars": 1,
+          "wet": true,
+          "from": 2,
+          "y": 0.585,
+          "scale": 0.82
+        }
+      },
+      "voice_text": "Ai bảo không đọc đánh giá",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "troi_len",
+        "offset_frames": 2,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Tờ đánh giá năm 938 ướt sũng nổi lên ngay trước mũi. Chiếc mũ của khách trước trôi ngang."
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "1288",
+      "script_ref": "B06",
+      "start_frame": 496,
+      "duration_frames": 33,
+      "start_sec": 16.533,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.5,
+            0.5,
+            0.36
+          ],
+          [
+            10,
+            1.56,
+            0.5,
+            0.36
+          ],
+          [
+            20,
+            1.2,
+            0.5,
+            0.46
+          ],
+          [
+            40,
+            1.16,
+            0.5,
+            0.46
+          ]
+        ],
+        "tint": "#6fa6c8",
+        "tint_o": 0.16,
+        "layers": [
+          {
+            "file": "assets/cast/khach1288_giat_minh.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.44,
+            "dip": 0.12,
+            "sink_at": 15,
+            "sink_steps": 3,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/mu_938.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.1,
+            "dip": 0.25,
+            "float": true,
+            "path": [
+              [
+                0,
+                0.72
+              ],
+              [
+                38,
+                0.6
+              ]
+            ],
+            "z": 34
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.17,
+              0.56
+            ],
+            "h": 0.2,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.84,
+              0.56
+            ],
+            "h": 0.23,
+            "dip": 0.12,
+            "z": 2
+          },
+          {
+            "file": "assets/cast/coc_1.png",
+            "at": [
+              0.07,
+              0.6
+            ],
+            "h": 0.27,
+            "flip": true,
+            "wy": 0.61,
+            "dip": 0.12,
+            "z": 30
+          },
+          {
+            "file": "assets/cast/coc_2.png",
+            "at": [
+              0.95,
+              0.6
+            ],
+            "h": 0.25,
+            "flip": true,
+            "wy": 0.62,
+            "dip": 0.12,
+            "z": 30
+          }
+        ]
+      },
+      "voice_text": "trước!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Edit of the attached stage picture: keep EXACTLY the same bamboo blind, rope, lighting, waterline, reflections and camera, but remove every broken boat and every wooden stake, leaving clean empty water from edge to edge. \"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P01_bach_dang.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "chim_oc",
+        "offset_frames": 15,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "Mắt mở to, rồi chìm nghỉm. 0,4 giây trống cho người xem cười."
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "1789",
+      "script_ref": "B07",
+      "start_frame": 529,
+      "duration_frames": 46,
+      "start_sec": 17.633,
+      "duration_sec": 1.533,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.8,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.5,
+            0.4
+          ],
+          [
+            48,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/mam_co.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.16,
+            "dip": 0.12,
+            "wy": 0.66,
+            "float": true,
+            "z": 20
+          },
+          {
+            "file": "assets/cast/khach1789_an.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.4,
+            "dip": 0.12,
+            "rise_at": 2,
+            "rise": "burst",
+            "z": 11
+          }
+        ]
+      },
+      "voice_text": "Tết năm một bảy tám chín.",
+      "on_screen_text": "1789 · Thăng Long",
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: the old citadel of Thang Long during Tet in 1789, built as carved painted wooden stage props standing in water: a modest Vietnamese wooden palace hall with a gently curved dark tiled roof and vermilion pillars in the centre background, a blossoming pink peach tree on the left, a kumquat tree in a pot on the right, plain red paper strips without any writing, warm festive golden evening light. Behind the hall a tall pale bamboo blind glows softly so silhouettes can appear on it. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_thang_long_tet.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "trong_tet",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Kinh thành ngày Tết: đào, quất, mâm cỗ có bánh chưng nổi trên nước."
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "1789",
+      "script_ref": "B07",
+      "start_frame": 575,
+      "duration_frames": 48,
+      "start_sec": 19.167,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.8,
+        "cam": [
+          [
+            0,
+            1.3,
+            0.5,
+            0.46
+          ],
+          [
+            46,
+            1.36,
+            0.5,
+            0.48
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/mam_co.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.16,
+            "dip": 0.12,
+            "wy": 0.66,
+            "float": true,
+            "z": 20
+          },
+          {
+            "file": "assets/cast/khach1789_an.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.4,
+            "dip": 0.12,
+            "chew": true,
+            "z": 11
+          }
+        ]
+      },
+      "voice_text": "Khách vào nhà người ta ăn cỗ.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: the old citadel of Thang Long during Tet in 1789, built as carved painted wooden stage props standing in water: a modest Vietnamese wooden palace hall with a gently curved dark tiled roof and vermilion pillars in the centre background, a blossoming pink peach tree on the left, a kumquat tree in a pot on the right, plain red paper strips without any writing, warm festive golden evening light. Behind the hall a tall pale bamboo blind glows softly so silhouettes can appear on it. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_thang_long_tet.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "nhai_nhom_nhoam",
+        "offset_frames": 4,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Cận: ăn ngon lành, đũa gắp liên tục, không để ý phía sau."
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "1789",
+      "script_ref": "B08",
+      "start_frame": 623,
+      "duration_frames": 43,
+      "start_sec": 20.767,
+      "duration_sec": 1.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.04,
+            0.5,
+            0.5
+          ],
+          [
+            43,
+            1.1,
+            0.5,
+            0.46
+          ]
+        ],
+        "shake": [
+          4,
+          40
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/voi.png",
+            "at": [
+              0.24,
+              0.56
+            ],
+            "h": 0.4,
+            "dry": true,
+            "silhouette": true,
+            "path": [
+              [
+                0,
+                0.02
+              ],
+              [
+                43,
+                0.26
+              ]
+            ],
+            "z": 1
+          },
+          {
+            "file": "assets/cast/voi.png",
+            "at": [
+              0.8,
+              0.56
+            ],
+            "h": 0.34,
+            "dry": true,
+            "silhouette": true,
+            "flip": true,
+            "path": [
+              [
+                4,
+                1.02
+              ],
+              [
+                43,
+                0.8
+              ]
+            ],
+            "z": 1
+          },
+          {
+            "file": "assets/cast/khach1789_hoang.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.4,
+            "dip": 0.12,
+            "tremble": [
+              0,
+              43
+            ],
+            "z": 11
+          },
+          {
+            "file": "assets/cast/mam_co.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.16,
+            "dip": 0.12,
+            "wy": 0.66,
+            "float": true,
+            "tilt": [
+              [
+                6,
+                0
+              ],
+              [
+                16,
+                9
+              ],
+              [
+                26,
+                -7
+              ],
+              [
+                40,
+                5
+              ]
+            ],
+            "z": 20
+          }
+        ],
+        "review": {
+          "who": "Khách ăn Tết",
+          "when": "năm 1789",
+          "blocks": [
+            "B08"
+          ],
+          "from": 2,
+          "y": 0.665
+        },
+        "subtitles": false
+      },
+      "voice_text": "Đang ăn thì chủ nhà về!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: the old citadel of Thang Long during Tet in 1789, built as carved painted wooden stage props standing in water: a modest Vietnamese wooden palace hall with a gently curved dark tiled roof and vermilion pillars in the centre background, a blossoming pink peach tree on the left, a kumquat tree in a pot on the right, plain red paper strips without any writing, warm festive golden evening light. Behind the hall a tall pale bamboo blind glows softly so silhouettes can appear on it. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_thang_long_tet.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "shake_light",
+      "sfx_cue": {
+        "name": "trong_don",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "Bóng voi hiện sau mành tre, trống dồn, mâm cỗ chao đảo. Voi chỉ là bóng, không hiện mặt ai."
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "1789",
+      "script_ref": "B08",
+      "start_frame": 666,
+      "duration_frames": 38,
+      "start_sec": 22.2,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.1,
+            0.5,
+            0.5
+          ],
+          [
+            38,
+            1.1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ngua_go.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.27,
+            "dip": 0.16,
+            "path": [
+              [
+                0,
+                0.42
+              ],
+              [
+                38,
+                1.25
+              ]
+            ],
+            "rock": 4,
+            "z": 12
+          },
+          {
+            "file": "assets/cast/khach1789_yen.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.36,
+            "dip": 0.14,
+            "path": [
+              [
+                0,
+                -0.1
+              ],
+              [
+                38,
+                0.72
+              ]
+            ],
+            "rock": 6,
+            "z": 13
+          }
+        ],
+        "review": {
+          "who": "Khách ăn Tết",
+          "when": "năm 1789",
+          "blocks": [
+            "B08"
+          ],
+          "star_at": 25,
+          "y": 0.665
+        },
+        "subtitles": false
+      },
+      "voice_text": "Ngựa chưa kịp đóng yên!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: the old citadel of Thang Long during Tet in 1789, built as carved painted wooden stage props standing in water: a modest Vietnamese wooden palace hall with a gently curved dark tiled roof and vermilion pillars in the centre background, a blossoming pink peach tree on the left, a kumquat tree in a pot on the right, plain red paper strips without any writing, warm festive golden evening light. Behind the hall a tall pale bamboo blind glows softly so silhouettes can appear on it. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P02_thang_long_tet.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": {
+        "name": "ting",
+        "offset_frames": 25,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Ngựa gỗ bơi trước, khách ôm yên đuổi theo sau."
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "1954",
+      "script_ref": "B09",
+      "start_frame": 704,
+      "duration_frames": 61,
+      "start_sec": 23.467,
+      "duration_sec": 2.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            60,
+            1.1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/khach1954_chup.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.34,
+            "dip": 0.06,
+            "rise_at": 3,
+            "rise": "soft",
+            "z": 11
+          }
+        ]
+      },
+      "voice_text": "Năm một chín năm tư, Điện Biên Phủ.",
+      "on_screen_text": "1954 · Điện Biên Phủ",
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a wide ring of carved green wooden mountains surrounding a round basin of still water, like a bowl seen from inside; layered rounded peaks with carved little trees, bright pleasant holiday daylight, pale blue-teal sky backdrop, almost like a resort postcard. The slopes are smooth and innocent: NO cannons, no openings, no buildings. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_long_chao.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "chim_hot",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "Núi xanh vây quanh lòng chảo, nắng đẹp như bưu thiếp. Khách ngồi ghế xếp giữa lòng chảo."
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "1954",
+      "script_ref": "B10",
+      "start_frame": 765,
+      "duration_frames": 70,
+      "start_sec": 25.5,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.3,
+            0.5,
+            0.46
+          ],
+          [
+            70,
+            1.22,
+            0.5,
+            0.46
+          ]
+        ],
+        "photo_at": 47,
+        "layers": [
+          {
+            "file": "assets/cast/khach1954_chup.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.36,
+            "dip": 0.06,
+            "nod": [
+              47,
+              56
+            ],
+            "z": 11
+          }
+        ],
+        "review": {
+          "who": "Khách nghỉ dưỡng",
+          "when": "năm 1954",
+          "blocks": [
+            "B10"
+          ],
+          "from": 3
+        },
+        "subtitles": false
+      },
+      "voice_text": "Phòng view núi, đẹp lắm.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a wide ring of carved green wooden mountains surrounding a round basin of still water, like a bowl seen from inside; layered rounded peaks with carved little trees, bright pleasant holiday daylight, pale blue-teal sky backdrop, almost like a resort postcard. The slopes are smooth and innocent: NO cannons, no openings, no buildings. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_long_chao.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "chup_anh",
+        "offset_frames": 47,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "Giơ điện thoại chụp núi, tách một cái, gật gù."
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "1954",
+      "script_ref": "B11",
+      "start_frame": 835,
+      "duration_frames": 27,
+      "start_sec": 27.833,
+      "duration_sec": 0.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.1,
+            0.5,
+            0.45
+          ],
+          [
+            31,
+            1.2,
+            0.5,
+            0.4
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/phao_1.png",
+            "at": [
+              0.2,
+              0.4
+            ],
+            "h": 0.12,
+            "dry": true,
+            "enter_at": 5,
+            "enter": "pop",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/phao_2.png",
+            "at": [
+              0.8,
+              0.36
+            ],
+            "h": 0.12,
+            "dry": true,
+            "enter_at": 11,
+            "enter": "pop",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/phao_1.png",
+            "at": [
+              0.5,
+              0.24
+            ],
+            "h": 0.1,
+            "dry": true,
+            "flip": true,
+            "enter_at": 17,
+            "enter": "pop",
+            "z": 2
+          },
+          {
+            "file": "assets/cast/khach1954_chet_lang.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.36,
+            "dip": 0.06,
+            "z": 11
+          }
+        ],
+        "review": {
+          "who": "Khách nghỉ dưỡng",
+          "when": "năm 1954",
+          "blocks": [
+            "B10",
+            "B11"
+          ]
+        },
+        "subtitles": false
+      },
+      "voice_text": "Nhưng núi…",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a wide ring of carved green wooden mountains surrounding a round basin of still water, like a bowl seen from inside; layered rounded peaks with carved little trees, bright pleasant holiday daylight, pale blue-teal sky backdrop, almost like a resort postcard. The slopes are smooth and innocent: NO cannons, no openings, no buildings. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_long_chao.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "lach_cach",
+        "offset_frames": 5,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "Từng ô trên sườn núi bật mở: cạch, cạch, cạch. Khách từ từ hạ điện thoại."
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "1954",
+      "script_ref": "B11",
+      "start_frame": 862,
+      "duration_frames": 37,
+      "start_sec": 28.733,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.8
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.6
+          ],
+          [
+            14,
+            1.02,
+            0.5,
+            0.6
+          ],
+          [
+            19,
+            1.16,
+            0.5,
+            0.5
+          ],
+          [
+            40,
+            1.18,
+            0.5,
+            0.5
+          ]
+        ],
+        "shake": [
+          14,
+          30
+        ],
+        "flash_at": [
+          14
+        ],
+        "smoke": [
+          18,
+          "fill"
+        ],
+        "layers": [],
+        "review": {
+          "who": "Khách nghỉ dưỡng",
+          "when": "năm 1954",
+          "blocks": [
+            "B10",
+            "B11"
+          ]
+        },
+        "subtitles": false
+      },
+      "voice_text": "biết bắn!",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Very LOW camera angle just above the water, looking steeply UP at towering carved green wooden mountains that lean over the viewer. All over the slopes round red-rimmed wooden hatches have just popped open and about nine dark-green carved wooden cannon barrels stick out, pointing up and outward to the sky over the viewer's head, not at anybody. Dramatic stormy teal light, rim light on every barrel, comic menace. A narrow strip of water at the very bottom of the frame, waterline at 80 percent of the height. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P04_nui_biet_ban.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "punch_in",
+      "sfx_cue": {
+        "name": "phao_no",
+        "offset_frames": 14,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Góc thấp nhìn ngược lên: cả dãy núi chĩa nòng. Nổ đúng chữ \"bắn\", khói trắng phủ kín. Không có người trong cảnh bắn."
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "1954",
+      "script_ref": "B11",
+      "start_frame": 899,
+      "duration_frames": 20,
+      "start_sec": 29.967,
+      "duration_sec": 0.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            27,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "smoke": [
+          0,
+          "hold"
+        ],
+        "layers": [],
+        "review": {
+          "who": "Khách nghỉ dưỡng",
+          "when": "năm 1954",
+          "blocks": [
+            "B10",
+            "B11"
+          ],
+          "star_at": 2
+        },
+        "subtitles": false
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a wide ring of carved green wooden mountains surrounding a round basin of still water, like a bowl seen from inside; layered rounded peaks with carved little trees, bright pleasant holiday daylight, pale blue-teal sky backdrop, almost like a resort postcard. The slopes are smooth and innocent: NO cannons, no openings, no buildings. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P03_long_chao.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ting",
+        "offset_frames": 2,
+        "gain_db": -6
+      },
+      "transition_in": "cut",
+      "notes": "Nhạc TẮT HẲN. Trong khói trắng chỉ còn ngôi sao rơi và tiếng nước. Khói này thành sương sớm của cảnh sau."
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "1995",
+      "script_ref": "B12",
+      "start_frame": 919,
+      "duration_frames": 47,
+      "start_sec": 30.633,
+      "duration_sec": 1.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.08,
+            0.5,
+            0.45
+          ],
+          [
+            47,
+            1.03,
+            0.5,
+            0.48
+          ]
+        ],
+        "smoke": [
+          0,
+          "clear"
+        ],
+        "layers": [],
+        "calm": true
+      },
+      "voice_text": "Năm một chín chín lăm.",
+      "on_screen_text": "1995 · Hà Tĩnh",
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a quiet village lotus pond at sunrise in central Vietnam, 1995: thin white morning mist over perfectly calm water, a few pink carved lotus flowers and big round leaves at the far left and far right edges, a simple thatched house and areca palms as soft carved silhouettes far behind, warm peach-gold sunlight, tender and peaceful. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ho_sen.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": {
+        "name": "sao_truc",
+        "offset_frames": 6,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "Khói tan thành sương trên hồ sen. Phẳng lặng, ấm. Sáo trúc vào rất khẽ."
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "1995",
+      "script_ref": "B12",
+      "start_frame": 966,
+      "duration_frames": 38,
+      "start_sec": 32.2,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.03,
+            0.5,
+            0.48
+          ],
+          [
+            38,
+            1.08,
+            0.5,
+            0.46
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ong1995.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.42,
+            "dip": 0.1,
+            "rise_at": 0,
+            "rise": "soft",
+            "z": 11
+          }
+        ],
+        "calm": true
+      },
+      "voice_text": "Có khách cũ quay lại.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a quiet village lotus pond at sunrise in central Vietnam, 1995: thin white morning mist over perfectly calm water, a few pink carved lotus flowers and big round leaves at the far left and far right edges, a simple thatched house and areca palms as soft carved silhouettes far behind, warm peach-gold sunlight, tender and peaceful. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ho_sen.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ông trồi lên chậm, không bắn nước, hai tay không. Người xem vẫn chờ câu đùa thứ năm."
+    },
+    {
+      "scene_id": "S024",
+      "chapter": "1995",
+      "script_ref": "B13",
+      "start_frame": 1004,
+      "duration_frames": 42,
+      "start_sec": 33.467,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.3,
+            0.5,
+            0.4
+          ],
+          [
+            42,
+            1.26,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ong1995.png",
+            "at": [
+              0.5
+            ],
+            "h": 0.42,
+            "dip": 0.1,
+            "z": 11
+          }
+        ],
+        "calm": true
+      },
+      "voice_text": "Ba mươi năm trước,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a quiet village lotus pond at sunrise in central Vietnam, 1995: thin white morning mist over perfectly calm water, a few pink carved lotus flowers and big round leaves at the far left and far right edges, a simple thatched house and areca palms as soft carved silhouettes far behind, warm peach-gold sunlight, tender and peaceful. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ho_sen.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Ông nhìn xuống mặt nước. Máy hạ theo ánh mắt."
+    },
+    {
+      "scene_id": "S025",
+      "chapter": "1995",
+      "script_ref": "B13",
+      "start_frame": 1046,
+      "duration_frames": 73,
+      "start_sec": 34.867,
+      "duration_sec": 2.433,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.8,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            73,
+            1.08,
+            0.45,
+            0.45
+          ]
+        ],
+        "ripple_all": true,
+        "layers": [
+          {
+            "file": "assets/cast/linh1965.png",
+            "at": [
+              0.4,
+              0.74
+            ],
+            "h": 0.56,
+            "memory": true,
+            "enter_at": 4,
+            "z": 5
+          }
+        ],
+        "rings": [
+          [
+            4,
+            0.4,
+            0.45
+          ],
+          [
+            30,
+            0.4,
+            0.45
+          ]
+        ]
+      },
+      "voice_text": "ông là lính Mỹ, bị bắt ở đây.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Camera looking straight DOWN at the surface of the same lotus pond at sunrise: the whole frame is calm dark emerald water with soft golden light streaks and faint ripples; only a few lotus leaves and one pink flower touch the top-left and bottom-right corners. The centre is clean, dark, empty water, like a mirror waiting for a reflection. No horizon. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_mat_nuoc.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "giot_nuoc",
+        "offset_frames": 3,
+        "gain_db": -14
+      },
+      "transition_in": "crossfade",
+      "notes": "Trong làn nước hiện ra ông ngày trẻ: một người lính cao lớn, đứng thẳng, không trói, không máu."
+    },
+    {
+      "scene_id": "S026",
+      "chapter": "1995",
+      "script_ref": "B13",
+      "start_frame": 1119,
+      "duration_frames": 65,
+      "start_sec": 37.3,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0
+        },
+        "subtitle_y": 0.8,
+        "cam": [
+          [
+            0,
+            1.08,
+            0.45,
+            0.45
+          ],
+          [
+            64,
+            1.12,
+            0.62,
+            0.5
+          ]
+        ],
+        "ripple_all": true,
+        "layers": [
+          {
+            "file": "assets/cast/linh1965.png",
+            "at": [
+              0.36,
+              0.74
+            ],
+            "h": 0.56,
+            "memory": true,
+            "opacity": 0.8,
+            "z": 5
+          },
+          {
+            "file": "assets/cast/co_gai1965.png",
+            "at": [
+              0.72,
+              0.74
+            ],
+            "h": 0.38,
+            "memory": true,
+            "enter_at": 4,
+            "z": 6
+          }
+        ],
+        "rings": [
+          [
+            4,
+            0.72,
+            0.55
+          ]
+        ]
+      },
+      "voice_text": "Áp giải ông là cô gái mười bảy tuổi.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Camera looking straight DOWN at the surface of the same lotus pond at sunrise: the whole frame is calm dark emerald water with soft golden light streaks and faint ripples; only a few lotus leaves and one pink flower touch the top-left and bottom-right corners. The centre is clean, dark, empty water, like a mirror waiting for a reflection. No horizon. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P08_mat_nuoc.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_right",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cô gái nhỏ hiện ra bên cạnh, chỉ cao tới khuỷu tay ông. Hai người đứng cạnh nhau nhìn thẳng — bố cục riêng, KHÔNG theo bức ảnh năm 1965."
+    },
+    {
+      "scene_id": "S027",
+      "chapter": "1995",
+      "script_ref": "B14",
+      "start_frame": 1184,
+      "duration_frames": 57,
+      "start_sec": 39.467,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.66,
+            0.5
+          ],
+          [
+            55,
+            1.06,
+            0.6,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ba1995.png",
+            "at": [
+              0.7
+            ],
+            "h": 0.36,
+            "dip": 0.08,
+            "z": 11
+          }
+        ],
+        "calm": true
+      },
+      "voice_text": "Giờ cô đã là bà,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a quiet village lotus pond at sunrise in central Vietnam, 1995: thin white morning mist over perfectly calm water, a few pink carved lotus flowers and big round leaves at the far left and far right edges, a simple thatched house and areca palms as soft carved silhouettes far behind, warm peach-gold sunlight, tender and peaceful. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ho_sen.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "crossfade",
+      "notes": "Cùng chỗ cô gái vừa đứng, nay là một người phụ nữ trung niên bế em bé."
+    },
+    {
+      "scene_id": "S028",
+      "chapter": "1995",
+      "script_ref": "B14",
+      "start_frame": 1241,
+      "duration_frames": 35,
+      "start_sec": 41.367,
+      "duration_sec": 1.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.62,
+            0.7,
+            0.46
+          ],
+          [
+            37,
+            1.7,
+            0.7,
+            0.46
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ba1995.png",
+            "at": [
+              0.7
+            ],
+            "h": 0.36,
+            "dip": 0.08,
+            "z": 11
+          }
+        ],
+        "calm": true
+      },
+      "voice_text": "đang bế cháu.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a quiet village lotus pond at sunrise in central Vietnam, 1995: thin white morning mist over perfectly calm water, a few pink carved lotus flowers and big round leaves at the far left and far right edges, a simple thatched house and areca palms as soft carved silhouettes far behind, warm peach-gold sunlight, tender and peaceful. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ho_sen.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Cận hai bà cháu. Em bé nhìn ra ngoài khung, về phía ông."
+    },
+    {
+      "scene_id": "S029",
+      "chapter": "1995",
+      "script_ref": "B15",
+      "start_frame": 1276,
+      "duration_frames": 99,
+      "start_sec": 42.533,
+      "duration_sec": 3.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.74
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            99,
+            1.1,
+            0.5,
+            0.46
+          ]
+        ],
+        "layers": [],
+        "calm": true,
+        "stars_up": {
+          "at": [
+            40,
+            51,
+            62,
+            73,
+            84
+          ],
+          "y": 0.17
+        }
+      },
+      "voice_text": "Ông ôm cả hai.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. THE EMOTIONAL HERO SHOT of the film, medium close shot at sunrise in the lotus pond: two MIDDLE-AGED carved wooden puppets hug gently. On the left a tall Western man about 52 years old, short sandy hair with a little grey at the temples, clean-shaven, plain light cream shirt, his long arms wrapped around BOTH of the others, eyes closed, soft relieved smile. On the right a small Vietnamese woman about 47 years old, black hair in a low bun with just a few grey strands, plain brown blouse, eyes closed, smiling warmly, and in her arms between them a chubby baby about one year old in a soft yellow cloth, looking up curiously. Nobody is old: no white hair, no beard, no wrinkles like grandparents. Round vermilion cheeks. They stand in calm water up to the waist, water only in the lowest quarter of the frame, waterline at 74 percent of the height. Warm golden back light, thin mist, lotus flowers softly blurred behind. The upper quarter of the picture is empty soft sky. Generic faces, not any real person. Vertical 9:16 full-bleed.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P06_cai_om.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_in",
+      "sfx_cue": {
+        "name": "nam_ting",
+        "offset_frames": 40,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "KHOẢNH KHẮC MẠNH NHẤT, giữ 3,3 giây không cắt. Lời dứt, im lặng 2 giây; năm ngôi sao nổi lên từ mặt nước, từng ngôi một. Sao của người kể, không có thẻ mang tên ai. Không ai chìm xuống."
+    },
+    {
+      "scene_id": "S030",
+      "chapter": "Kết",
+      "script_ref": "B16",
+      "start_frame": 1375,
+      "duration_frames": 48,
+      "start_sec": 45.833,
+      "duration_sec": 1.6,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.56
+        },
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1.06,
+            0.5,
+            0.5
+          ],
+          [
+            45,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/ong1995.png",
+            "at": [
+              0.36
+            ],
+            "h": 0.3,
+            "dip": 0.1,
+            "z": 11
+          },
+          {
+            "file": "assets/cast/ba1995.png",
+            "at": [
+              0.64
+            ],
+            "h": 0.26,
+            "dip": 0.08,
+            "z": 12
+          }
+        ],
+        "calm": true
+      },
+      "voice_text": "Việt Nam vẫn vậy.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Scenery: a quiet village lotus pond at sunrise in central Vietnam, 1995: thin white morning mist over perfectly calm water, a few pink carved lotus flowers and big round leaves at the far left and far right edges, a simple thatched house and areca palms as soft carved silhouettes far behind, warm peach-gold sunlight, tender and peaceful. The centre stays open and empty. The far edge of the water is a straight, perfectly horizontal waterline at exactly 56 percent of the image height from the top; below it the calm water fills the whole lower part, dark and uncluttered. EMPTY STAGE: absolutely no puppets, no people, no faces, no animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P05_ho_sen.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "slow_zoom_out",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "Toàn cảnh hồ sen, mọi người vẫn đứng đó."
+    },
+    {
+      "scene_id": "S031",
+      "chapter": "Kết",
+      "script_ref": "B16",
+      "start_frame": 1423,
+      "duration_frames": 65,
+      "start_sec": 47.433,
+      "duration_sec": 2.167,
+      "template_type": "anim_scene",
+      "template_props": {
+        "water": {
+          "y": 0.3
+        },
+        "subtitle_y": 0.2,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.5,
+            0.2
+          ],
+          [
+            68,
+            1.06,
+            0.5,
+            0.75
+          ]
+        ],
+        "under": true,
+        "layers": [],
+        "bubbles": [
+          10,
+          68
+        ]
+      },
+      "voice_text": "Chỉ khác cách người ta đến.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "\"Vietnamese water-puppet cinema\": a traditional Vietnamese WATER PUPPET stage (mua roi nuoc) filmed like a premium stop-motion movie. Everything is hand-carved, hand-painted LACQUERED WOOD: visible wood grain, tiny paint chips, glossy varnish with wet highlights, standing in REAL emerald-green water with ripples and mirror reflections. Cinematic macro photography, bright punchy warm key light, colourful rim light, deep teal background, saturated vermilion, gold and jade green. One single coherent world. Split-level shot, half above and half UNDER the water: the waterline crosses the frame at 30 percent of the height. Above it: pink lotus flowers and green leaves in warm morning sun. Below it: clear deep emerald water with slanting sun rays, and on the sandy bottom four forgotten things lie quietly side by side: a steel ancient war helmet with a red horsehair plume, a fur-trimmed pointed steel helmet, a dark conical hat with a red tassel, and a grey round military cap; between them lie a few old smartphones with dark blank screens. Small fish swim past. Peaceful, a little funny. EMPTY STAGE: absolutely no puppets, no people, no faces, no big animals. Vertical 9:16 full-bleed image, no border, no frame.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P07_day_nuoc.png",
+        "status": "todo",
+        "negative_prompt": "text, letters, numbers, watermark, logo, user-interface elements, stars, flags with symbols, Chinese or Japanese style lanterns and architecture, blood, wounds, dead bodies, weapons pointed at people, likeness of any real person, exaggerated ethnic features, realistic human skin, strings from above",
+        "aspect_ratio": "9:16",
+        "source_license": null
+      },
+      "camera_motion": "pan_down",
+      "sfx_cue": {
+        "name": "bong_bong",
+        "offset_frames": 12,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "Máy chìm xuống: mũ và điện thoại của khách cũ nằm im dưới đáy, sen nở phía trên. Bong bóng nổi lên → nối về khung 0 (viên tướng bật khỏi mặt nước) khi video tự phát lại."
+    }
+  ]
+}

@@ -30,8 +30,11 @@ export function resolveRole(roleId, projectId, ctx = {}) {
   const base = cfg.assignments?.[roleId];
   const a = over ?? base ?? null;
   const conn = (id, model) => (id ? { id, model: model ?? null, ...(cfg.connections?.[id] ?? { missing: true }) } : null);
+  // Khả năng bắt buộc theo ngôn ngữ của dự án (vd kênh tiếng Anh: biên kịch cần viet_dai_en thay cho viet_dai_vi)
+  const lang = String(pj.channel?.language ?? 'vi').slice(0, 2).toLowerCase();
+  const requires = role.requires_by_language?.[lang] ?? role.requires;
   return {
-    role: { id: roleId, ...role },
+    role: { id: roleId, ...role, requires },
     source: over ? `dự án ${projectId}` : base ? 'xưởng' : null,
     primary: a ? conn(a.primary, a.model) : null,
     backup: a?.backup ? conn(a.backup, a.backup_model) : null,
@@ -58,7 +61,7 @@ export function checkAll(projectId) {
   const problems = [];
   const unknownCap = new Set();
   for (const c of Object.values(cfg.connections ?? {})) for (const x of c.capabilities ?? []) if (!cat.capabilities[x]) unknownCap.add(x);
-  for (const [, r] of Object.entries(cat.roles)) for (const x of r.requires ?? []) if (!cat.capabilities[x]) unknownCap.add(x);
+  for (const [, r] of Object.entries(cat.roles)) for (const x of [...(r.requires ?? []), ...Object.values(r.requires_by_language ?? {}).flat()]) if (!cat.capabilities[x]) unknownCap.add(x);
   if (unknownCap.size) problems.push(`khả năng không có trong roles.json → capabilities: ${[...unknownCap].join(', ')}`);
   for (const id of Object.keys(cfg.assignments ?? {})) if (!cat.roles[id]) problems.push(`studio.config.json gán vai trò lạ "${id}"`);
   if (projectId) for (const id of Object.keys(P.loadProject(projectId).roles ?? {})) if (!cat.roles[id]) problems.push(`project.json (${projectId}) gán vai trò lạ "${id}"`);
