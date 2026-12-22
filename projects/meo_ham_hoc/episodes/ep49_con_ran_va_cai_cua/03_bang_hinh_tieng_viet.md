@@ -1,0 +1,45 @@
+# Bảng hình tiếng Việt — Con rắn và cái cưa (ep49)
+
+> Để chủ kênh xem nhanh trước khi duyệt G3. Thời gian đo trên giọng đọc thật (55,27 giây) + giữ hình cuối 1,30 giây = **56,57 giây**, 37 cảnh. Con rắn, cái cưa, đèn dầu và mọi cái bóng do máy dựng bằng mã nên trườn, quấn, siết được thật. Cần vẽ mới sau khi duyệt: 7 nền và 7 tờ nhân vật (ngựa, dơi, người, xe máy). Không máu, không vết thương.
+>
+> **Mốc đo:** câu mở đầu nghe trọn ở giây 2,47 · bóng con rắn đứt khúc giây 21,43 (nhạc tắt) · câu đáng kể lại từ giây 48,00 · khung cuối trở về đúng góc máy khung đầu.
+
+| Cảnh | Lúc | Dài | Lời đọc | Nền | Thấy gì trên hình |
+|---|---|---|---|---|---|
+| S001 | 0:00,0 | 1,9 s | Con rắn này chỉ bị xước hai phân, | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | KHUNG 0: cận con rắn xanh nằm vắt trên hàng răng cưa, mặt đau, nhìn xuống bụng; trên bụng có một vết xước mảnh như sợi chỉ, cây thước gỗ đo ngay dưới vết, chữ đỏ "2 cm" có sẵn từ khung đầu · **Chữ: 2 cm** |
+| S002 | 0:01,9 | 0,8 s | vậy mà chết. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Trên tường chỉ còn cái bóng: bóng con rắn há miệng như quái vật, quấn siết cái cưa; đúng chữ "chết" thì bóng rũ xuống, đầu gục |
+| S003 | 0:02,7 | 1,5 s | Nó bò lên một cái cưa. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Tua ngược thời gian: đêm trong xưởng mộc nhỏ, ngọn đèn dầu trên sàn, cái cưa ai đó để quên. Con rắn bò vào, trườn lên cưa. Bóng nó trên tường lúc này còn nhỏ và hiền |
+| S004 | 0:04,2 | 1,9 s | Lưỡi cưa cứa một vết nhỏ trên bụng. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Cận bụng rắn trườn trên hàng răng cưa: "xoẹt" — đúng chữ "cứa" một vết mảnh như sợi chỉ hiện ra, con rắn khựng lại, liếc về sau |
+| S005 | 0:06,1 | 2,3 s | Hơi rát thôi, bò tiếp là xong. | Cũng xưởng mộc đó, bên phải là cửa mở ra vườn trăng | Ngay trước mặt là cánh cửa mở ra vườn trăng: một vệt sáng chạy từ con rắn tới cửa — lối ra chỉ cách vài bước, vết xước bé tí |
+| S006 | 0:08,5 | 1,6 s | Nhưng nó tưởng cái cưa tấn công mình. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Nó ngoái đầu lại. Trên tường, một cái bóng khổng lồ dựng lên, há miệng đầy răng — nó tưởng cái cưa đang tấn công mình |
+| S007 | 0:10,0 | 1,3 s | Nó quay lại cắn cái cưa. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Cận: nó há miệng lao tới, cắn phập vào lưỡi cưa — tia lửa bắn ra, máy rung |
+| S008 | 0:11,3 | 0,8 s | Miệng bị cứa, | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Toàn cảnh: nó giật bắn ra, miệng mím chặt, nước mắt ứa; cái bóng trên tường cũng giật lùi (không máu, không vết thương) |
+| S009 | 0:12,1 | 1,1 s | còn đau hơn lúc nãy. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Rất cận mặt rắn: đau hơn vết xước lúc nãy, nước mắt chảy — rồi mắt liếc xuống cái cưa, căm tức |
+| S010 | 0:13,2 | 0,9 s | Nó nổi điên, | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Cận đôi mắt: đúng chữ "điên" hai mắt đỏ rực, khung hình lóe đỏ |
+| S011 | 0:14,1 | 1,6 s | lấy cả thân mình quấn chặt cái cưa, | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Nó phóng cả thân mình quấn quanh cái cưa: một vòng, hai vòng, ba vòng; cái bóng trên tường cứ lớn dần |
+| S012 | 0:15,7 | 1,2 s | dồn hết sức mà siết. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Nó nhắm nghiền mắt, nghiến răng, dồn hết sức siết; ba vòng thân thắt lại, bụi gỗ rung lên, bóng quái vật trùm kín tường |
+| S013 | 0:17,0 | 0,5 s | Càng đau | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Chớp nhanh: cận mặt nhăn nhúm vì đau |
+| S014 | 0:17,5 | 0,9 s | càng siết. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Cận ba vòng thân đang thắt lại quanh lưỡi cưa |
+| S015 | 0:18,3 | 0,7 s | Càng siết, | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Trên tường, cái bóng gầm lên, siết chặt hơn nữa |
+| S016 | 0:19,1 | 1,3 s | lưỡi cưa càng ngập sâu. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Sát vòng thân đè lên răng cưa: mỗi lần siết, hàng răng lút sâu thêm một chút, khung hình tối dần (không thấy da thịt bị cắt, không máu) |
+| S017 | 0:20,4 | 2,4 s | Rồi thân nó đứt thành nhiều khúc. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | KHOẢNH KHẮC NẶNG NHẤT: vẫn chỉ là cái bóng trên tường. Những vạch sáng xé ngang thân bóng, đúng chữ "đứt" bóng con rắn vỡ thành nhiều khúc, bay chậm lên rồi rơi xuống; bóng cái cưa không hề nhúc nhích. Nhạc tắt hẳn từ chữ "đứt" |
+| S018 | 0:22,8 | 1,6 s | Nó chết. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Toàn cảnh lặng ngắt: chỉ còn cái cưa. Ba chiếc vảy xanh lả tả rơi xuống. Ngọn đèn dầu chao rồi tắt, tối hẳn — giữ im lặng hơn một giây |
+| S019 | 0:24,5 | 2,4 s | Còn cái cưa, từ đầu tới cuối, | Cũng xưởng mộc đó, sáng hôm sau | Sáng hôm sau, vẫn đúng chỗ đó: nắng vàng, chim hót, cái cưa nằm y nguyên. Còn lại ba chiếc vảy nhỏ. Không nhạc |
+| S020 | 0:26,8 | 1,8 s | vẫn nằm im. | Cũng xưởng mộc đó, sáng hôm sau | Máy tiến lại gần: cái cưa im lìm, một vệt nắng lướt qua lưỡi, một chiếc vảy nằm trên răng cưa — giữ thêm một nhịp lặng |
+| S021 | 0:28,6 | 2,2 s | Người ta kể, có con ngựa hoang cũng vậy: | Đồng cỏ lúc hoàng hôn, trời cam rộng | Đồng cỏ mênh mông lúc hoàng hôn, một con ngựa hoang đứng gặm cỏ. Chữ nhỏ trên đỉnh: "Chuyện kể trên mạng" |
+| S022 | 0:30,8 | 1,1 s | bị dơi cắn vào chân, | Đồng cỏ lúc hoàng hôn, trời cam rộng | Cận cái chân ngựa to như cột nhà, một con dơi bé tí bám gần móng (không máu) |
+| S023 | 0:31,9 | 1,3 s | mất chừng một thìa máu. | Đồng cỏ lúc hoàng hôn, trời cam rộng | Một chiếc thìa sạch xoay giữa khung hình, chữ "1 thìa" — mất có chừng ấy · **Chữ: 1 thìa** |
+| S024 | 0:33,2 | 1,1 s | Con dơi bay mất rồi, | Đồng cỏ lúc hoàng hôn, trời cam rộng | Con dơi bay vút đi mất; con ngựa giật mình, trừng mắt nhìn xuống chân |
+| S025 | 0:34,2 | 1,5 s | con ngựa vẫn điên cuồng chạy mãi, | Đồng cỏ ban đêm có trăng (nền cuộn ngang khi ngựa chạy) | Đêm: con ngựa phi điên cuồng. Phía sau nó không có ai đuổi, trên lưng cũng không còn gì |
+| S026 | 0:35,7 | 1,2 s | tới khi kiệt sức mà chết. | Đồng cỏ lúc bình minh nhìn từ trên cây xuống | Trời rạng: con ngựa lảo đảo rồi từ từ nằm xuống cỏ, nhắm mắt; chỉ còn dáng tối trên nền nắng sớm |
+| S027 | 0:36,9 | 2,2 s | Nổi giận vì chuyện nhỏ rồi tự hại mình, | Đồng cỏ lúc bình minh nhìn từ trên cây xuống | Máy lùi ra từ trên cao: đồng cỏ trống trơn, con ngựa bé xíu nằm giữa; ngay gần máy, con dơi treo ngược trên cành ngủ ngon — nó chẳng hề biết gì |
+| S028 | 0:39,2 | 1,9 s | người ta gọi là hiệu ứng ngựa hoang. | Đồng cỏ lúc hoàng hôn, trời cam rộng | Hai cái bóng đen trên nền trời cam: phía trên con ngựa phi không ngừng, phía dưới con rắn siết cái cưa — cùng một kiểu tự hại mình. Chữ lớn "HIỆU ỨNG NGỰA HOANG" bật lên giữa hai bóng · **Chữ: HIỆU ỨNG NGỰA HOANG** |
+| S029 | 0:41,1 | 2,2 s | Ngoài đời, ai cũng có lúc bị xước: | Con hẻm sáng sớm, nắng cuối đường (dùng lại nền ep30) | Con hẻm buổi sáng, ba người đứng đó: cậu bé, người đàn ông, cậu sinh viên. Theo nhịp đọc, mỗi người bật lên một miếng băng nhỏ trên đầu — ai cũng có lúc bị xước |
+| S030 | 0:43,2 | 1,2 s | một câu nói khó nghe, | Phòng khách (dùng lại nền ep33/ep45) | Người đàn ông mở điện thoại: một tin nhắn bật ra — khung thoại bằng thép, mép dưới là răng cưa — bay sượt qua ngực anh |
+| S031 | 0:44,4 | 1,3 s | một cú tạt đầu xe. | Đường phố hôm nay (dùng lại nền ep20) | Trên đường, một chiếc xe máy vọt từ sau lên, tạt ngang trước đầu xe anh; anh phanh gấp, giật mình |
+| S032 | 0:45,8 | 0,9 s | Chuyện qua rồi, | Đường phố hôm nay (dùng lại nền ep20) | Chiếc xe kia đã đi xa tít, mất hút. Chỉ còn anh đứng lại giữa đường, giơ nắm tay |
+| S033 | 0:46,7 | 1,3 s | mà mình vẫn bực cả ngày. | Phòng ngủ ban đêm, bức tường trống sau giường | Đêm khuya, anh vẫn ngồi trên giường, ôm siết cái khung thoại răng cưa vào ngực. Trên tường sau lưng anh: đúng cái bóng con rắn quấn cưa |
+| S034 | 0:48,0 | 2,0 s | Con rắn không chết vì vết xước, | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Trở lại vết xước 2 cm và cây thước; đúng chữ "vết xước" một dấu ✗ đỏ hiện lên — không phải vì nó |
+| S035 | 0:49,9 | 2,0 s | nó chết vì chính cú siết của mình. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | CÂU ĐÁNG KỂ LẠI, hình rõ nhất phim: bắt đầu từ cái đầu quái vật trên tường, rồi máy lùi ra — thấy ngọn đèn, thấy con rắn đang tự siết mình. Con quái vật chính là cái bóng của nó; nanh và mắt sáng tan đi, còn bóng cái cưa từ đầu tới cuối vẫn nằm im |
+| S036 | 0:51,9 | 1,9 s | Xước rồi thì đi tiếp. | Con hẻm sáng sớm, nắng cuối đường (dùng lại nền ep30) | Sáng hôm sau, vẫn con hẻm ấy: anh buông cái khung thoại răng cưa rơi lại phía sau, tay dán miếng băng nhỏ, mỉm cười đi tiếp về phía có nắng |
+| S037 | 0:53,8 | 2,7 s | Đừng quay lại siết cái cưa. | Xưởng mộc nhỏ ban đêm: bức tường trống lớn, sàn gỗ | Đúng góc máy của khung 0: vẫn vết xước nhỏ ấy, nhưng lần này con rắn không ngoái lại, mặt nhẹ nhõm trườn đi về phía cửa. Chữ lớn "ĐỪNG SIẾT CÁI CƯA". Cái cưa nằm lại một mình — xem lại thì nối thẳng vào khung 0 · **Chữ: ĐỪNG SIẾT CÁI CƯA** |

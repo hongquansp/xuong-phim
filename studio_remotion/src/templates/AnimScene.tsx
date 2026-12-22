@@ -12,6 +12,7 @@ import {Multi, Rewind, Rope, Scent, SourceNote, Straw, Swarm, Taps, rewindOf} fr
 import {Burst, Fleet, Heat, Labels, LayerLabel, Mist, OrderBar, PaintStrokes, Phieu, Places, Ripple, Scribble, ShadowWipe, Smoke, Snow, Tracers, camOf, darkOf} from './AnimSigns';
 import {WaterStage} from './WaterStage';
 import {MathStage} from './AnimMath';
+import {SnakeStage} from './AnimSnake';
 
 /**
  * anim_scene — cảnh hoạt hình tách lớp (kiểu phim phim_hoat_hinh, rules.md mục 3).
@@ -46,6 +47,7 @@ import {MathStage} from './AnimMath';
  *   labels[], order, phieu, fleet, mist, cam… — nhãn dán theo phối cảnh, thanh đơn hàng, phiếu, bảng ảnh lặp, sương, máy quay theo điểm: xem AnimSigns.tsx
  *   hocba, pointers[], labels[] style "chalk", doc_frame — quyển học bạ, mũi tên sơ đồ, chữ phấn, khung hồ sơ: xem AnimCards.tsx
  *   math                hình toán học dựng bằng mã (điện thoại máy tính, dãy số, đèn kéo quân, vòng số dư, chat, vở/bảng phấn): xem AnimMath.tsx
+ *   ran                 con rắn, cái cưa và bóng của chúng trên tường, dựng bằng mã (trườn, quấn, siết, bóng đứt khúc): xem AnimSnake.tsx
  *   depth, air, smoke_close — tranh tĩnh có chiều sâu: clip assets/motion/<cảnh>.mp4 do pipelines/depth_motion.py xuất
  *                       thay ảnh nền; clip đã gồm bg_zoom, bg_focus và camera_motion (2026-12-14, ep28). Thiếu clip → dùng ảnh như thường
  *   on_screen_text      hộp chữ (mặc định ở đỉnh khung, tránh dải phụ đề) · caption_position? "top" | "center" | "bottom"
@@ -473,6 +475,7 @@ const LayeredScene: React.FC<TemplateProps> = ({scene, sb}) => {
         {Array.isArray(p.taps) && <Taps list={(p.taps as unknown[]).filter(isBag)} sb={sb} />}
         {isBag(p.snow) && <Snow s={p.snow} sb={sb} seed={seed} />}
         {isBag(p.phieu) && <Phieu p={p.phieu} sb={sb} />}
+        {isBag(p.ran) && <SnakeStage r={p.ran} sb={sb} f={f} seed={seed} />}
         {layers.map((l, i) => (
           <Layer key={i} l={l} idx={i} sb={sb} dur={scene.duration_frames} words={wordsOf(l)} sceneStart={scene.start_frame} />
         ))}
