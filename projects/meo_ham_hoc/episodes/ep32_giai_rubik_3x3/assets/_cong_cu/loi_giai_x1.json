@@ -1,0 +1,303 @@
+{
+  "scramble": "R2 U F' R2 F2 L2 D R2 L U L' R2 U' L F2 R' F' U D' R2",
+  "steps": [
+    {
+      "buoc": "1a",
+      "truong_hop": "A",
+      "nuoc": "y R"
+    },
+    {
+      "buoc": "1a",
+      "truong_hop": "D",
+      "nuoc": "y' F R"
+    },
+    {
+      "buoc": "1a",
+      "truong_hop": "B",
+      "nuoc": "y' F2"
+    },
+    {
+      "buoc": "1a",
+      "truong_hop": "C",
+      "nuoc": "y' U2 F U L'"
+    },
+    {
+      "buoc": "1b",
+      "truong_hop": "ha_canh",
+      "nuoc": "y F2"
+    },
+    {
+      "buoc": "1b",
+      "truong_hop": "ha_canh",
+      "nuoc": "U' y' F2"
+    },
+    {
+      "buoc": "1b",
+      "truong_hop": "ha_canh",
+      "nuoc": "y' F2"
+    },
+    {
+      "buoc": "1b",
+      "truong_hop": "ha_canh",
+      "nuoc": "U' y' F2"
+    },
+    {
+      "buoc": "2",
+      "truong_hop": "tren_1",
+      "nuoc": "R U R' U'"
+    },
+    {
+      "buoc": "2",
+      "truong_hop": "tren_3",
+      "nuoc": "y2 R U R' U' R U R' U' R U R' U'"
+    },
+    {
+      "buoc": "2",
+      "truong_hop": "tren_1",
+      "nuoc": "U y' R U R' U'"
+    },
+    {
+      "buoc": "3",
+      "truong_hop": "phai",
+      "nuoc": "U R U' R' U' F' U F"
+    },
+    {
+      "buoc": "3",
+      "truong_hop": "trai",
+      "nuoc": "U U' L' U L U F U' F'"
+    },
+    {
+      "buoc": "3",
+      "truong_hop": "ket",
+      "nuoc": "y U R U' R' U' F' U F"
+    },
+    {
+      "buoc": "3",
+      "truong_hop": "phai",
+      "nuoc": "U2 U R U' R' U' F' U F"
+    },
+    {
+      "buoc": "4",
+      "truong_hop": "cham",
+      "nuoc": "F R U R' U' F'"
+    },
+    {
+      "buoc": "4",
+      "truong_hop": "L",
+      "nuoc": "U2 F R U R' U' F'"
+    },
+    {
+      "buoc": "4",
+      "truong_hop": "thang",
+      "nuoc": "F R U R' U' F'"
+    },
+    {
+      "buoc": "5",
+      "truong_hop": "doi_dien",
+      "nuoc": "U R U R' U R U2 R' U"
+    },
+    {
+      "buoc": "5",
+      "truong_hop": "ke_nhau",
+      "nuoc": "U y R U R' U R U2 R' U"
+    },
+    {
+      "buoc": "6",
+      "truong_hop": "khong_goc_dung",
+      "nuoc": "U R U' L' U R' U' L"
+    },
+    {
+      "buoc": "6",
+      "truong_hop": "mot_goc_dung_1",
+      "nuoc": "y' U R U' L' U R' U' L"
+    },
+    {
+      "buoc": "7",
+      "truong_hop": "vang_nhin_F_4_lan",
+      "nuoc": "R' D' R D R' D' R D R' D' R D R' D' R D"
+    },
+    {
+      "buoc": "7",
+      "truong_hop": "vang_nhin_R_2_lan",
+      "nuoc": "U' R' D' R D R' D' R D"
+    },
+    {
+      "buoc": "7",
+      "truong_hop": "khop_tang_tren",
+      "nuoc": "U"
+    }
+  ],
+  "marks": {
+    "2": 22,
+    "3": 45,
+    "4": 80,
+    "5": 99,
+    "6": 118,
+    "7": 135,
+    "1a": 0,
+    "1b": 12
+  },
+  "moves": [
+    "y",
+    "R",
+    "y'",
+    "F",
+    "R",
+    "y'",
+    "F2",
+    "y'",
+    "U2",
+    "F",
+    "U",
+    "L'",
+    "y",
+    "F2",
+    "U'",
+    "y'",
+    "F2",
+    "y'",
+    "F2",
+    "U'",
+    "y'",
+    "F2",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "y2",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "U",
+    "y'",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "U",
+    "R",
+    "U'",
+    "R'",
+    "U'",
+    "F'",
+    "U",
+    "F",
+    "U",
+    "U'",
+    "L'",
+    "U",
+    "L",
+    "U",
+    "F",
+    "U'",
+    "F'",
+    "y",
+    "U",
+    "R",
+    "U'",
+    "R'",
+    "U'",
+    "F'",
+    "U",
+    "F",
+    "U2",
+    "U",
+    "R",
+    "U'",
+    "R'",
+    "U'",
+    "F'",
+    "U",
+    "F",
+    "F",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "F'",
+    "U2",
+    "F",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "F'",
+    "F",
+    "R",
+    "U",
+    "R'",
+    "U'",
+    "F'",
+    "U",
+    "R",
+    "U",
+    "R'",
+    "U",
+    "R",
+    "U2",
+    "R'",
+    "U",
+    "U",
+    "y",
+    "R",
+    "U",
+    "R'",
+    "U",
+    "R",
+    "U2",
+    "R'",
+    "U",
+    "U",
+    "R",
+    "U'",
+    "L'",
+    "U",
+    "R'",
+    "U'",
+    "L",
+    "y'",
+    "U",
+    "R",
+    "U'",
+    "L'",
+    "U",
+    "R'",
+    "U'",
+    "L",
+    "R'",
+    "D'",
+    "R",
+    "D",
+    "R'",
+    "D'",
+    "R",
+    "D",
+    "R'",
+    "D'",
+    "R",
+    "D",
+    "R'",
+    "D'",
+    "R",
+    "D",
+    "U'",
+    "R'",
+    "D'",
+    "R",
+    "D",
+    "R'",
+    "D'",
+    "R",
+    "D",
+    "U"
+  ]
+}

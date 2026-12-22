@@ -32,7 +32,9 @@
 *.rar
 
 # --- Media theo tập (asset tạo ra, video mẫu tải về, bản render) ---
-projects/*/episodes/*/assets/
+projects/*/episodes/*/assets/*
+# …trừ script công cụ riêng của tập (dựng storyboard, cắt ghép…) — chữ, nhỏ, cần khi làm tiếp trên máy khác
+!projects/*/episodes/*/assets/_cong_cu/
 projects/*/research/**/assets/
 projects/*/episodes/*/raw_ref/
 projects/*/episodes/*/renders/

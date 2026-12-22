@@ -1,0 +1,62 @@
+{
+ "xao": "R U' F2 R2 F2 U2 F' R2 F'",
+ "giai": "R U R' U' R U R' U' R U R' U' y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U' y2 R U R' U' R U R' U' U R U' L' U R' U' L y' U R U' L' U R' U' L R' D' R D R' D' R D R' D' R D R' D' R D U R' D' R D R' D' R D U'",
+ "moc": "BDL",
+ "marks": {
+  "1": 0,
+  "2": 42,
+  "3": 59
+ },
+ "cases": [
+  {
+   "buoc": 1,
+   "truong_hop": "moc_co_san",
+   "nuoc": ""
+  },
+  {
+   "buoc": 1,
+   "truong_hop": "tren_trang_nhin_U_3_lan",
+   "nuoc": "R U R' U' R U R' U' R U R' U'"
+  },
+  {
+   "buoc": 1,
+   "truong_hop": "tren_trang_nhin_F_5_lan",
+   "nuoc": "y' R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'"
+  },
+  {
+   "buoc": 1,
+   "truong_hop": "ket_keo_len",
+   "nuoc": "y2 R U R' U'"
+  },
+  {
+   "buoc": 1,
+   "truong_hop": "tren_trang_nhin_R_1_lan",
+   "nuoc": "R U R' U'"
+  },
+  {
+   "buoc": 2,
+   "truong_hop": "khong_nac_nao_1_goc(0,2,0,2)",
+   "nuoc": "U R U' L' U R' U' L"
+  },
+  {
+   "buoc": 2,
+   "truong_hop": "mot_goc_dung_B_1_lan",
+   "nuoc": "y' U R U' L' U R' U' L"
+  },
+  {
+   "buoc": 3,
+   "truong_hop": "vang_nhin_F_4_lan",
+   "nuoc": "R' D' R D R' D' R D R' D' R D R' D' R D"
+  },
+  {
+   "buoc": 3,
+   "truong_hop": "vang_nhin_R_2_lan",
+   "nuoc": "U R' D' R D R' D' R D"
+  },
+  {
+   "buoc": 3,
+   "truong_hop": "khop_tang_tren",
+   "nuoc": "U'"
+  }
+ ]
+}

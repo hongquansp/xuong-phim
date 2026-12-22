@@ -1,0 +1,31 @@
+{
+ "rand": "U' R2 U2 R2 F' U2 R",
+ "randCorner": "BDL",
+ "flip": "z2 U R' F U2",
+ "flipCorner": "DFR",
+ "find": "U2 F U2 F' U",
+ "findU": "U",
+ "c": {
+  "R": "R U R' U' R U R' U' R U R' U' R U R' U' R U R' U'",
+  "U": "R U R' U' R U R' U' R U R' U'",
+  "F": "R U R' U'"
+ },
+ "twist": "U R U' R' U R U' R'",
+ "swap": "x2 R U R' U' R' F R2 U' R' U' R U R' F' x2",
+ "swapBad": [
+  "BDR",
+  "DFR"
+ ],
+ "stuckL": "y' U R U' R' U R U' R' y",
+ "rule": {
+  "alg": "U R U' L' U R' U' L U",
+  "y": "y'",
+  "key": "FLU",
+  "n0": 2
+ },
+ "tw": {
+  "R": 2,
+  "F": 1
+ },
+ "leave": "BDR"
+}

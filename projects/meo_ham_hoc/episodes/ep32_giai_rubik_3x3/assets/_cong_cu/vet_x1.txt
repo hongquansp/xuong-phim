@@ -1,0 +1,131 @@
+XÁO: R2 U F' R2 F2 L2 D R2 L U L' R2 U' L F2 R' F' U D' R2 | trước=đỏ, phải=xanh lá
+
+B1a A | trước khi làm: trước=đỏ, phải=xanh lá
+  chuẩn bị: y → trước=xanh lá, phải=cam
+  cạnh trắng chưa lên: xanh dương→sang phải, trắng→ra trước @ giữa–trước–phải ; trắng→sang phải, cam→ra sau @ giữa–sau–phải ; trắng→sang trái, đỏ→lên trên @ trên–trái ; xanh lá→ra sau, trắng→xuống dưới @ dưới–sau
+  chính: R
+
+B1a D | trước khi làm: trước=xanh lá, phải=cam
+  chuẩn bị: y' → trước=đỏ, phải=xanh lá
+  cạnh trắng chưa lên: trắng→ra sau, cam→xuống dưới @ dưới–sau ; trắng→ra trước, đỏ→lên trên @ trên–trước ; xanh lá→sang trái, trắng→xuống dưới @ dưới–trái
+  chính: F R
+
+B1a B | trước khi làm: trước=đỏ, phải=xanh lá
+  chuẩn bị: y' → trước=xanh dương, phải=đỏ
+  cạnh trắng chưa lên: trắng→sang trái, cam→xuống dưới @ dưới–trái ; xanh lá→ra trước, trắng→xuống dưới @ dưới–trước
+  chính: F2
+
+B1a C | trước khi làm: trước=xanh dương, phải=đỏ
+  chuẩn bị: y' U2 → trước=cam, phải=xanh dương
+  cạnh trắng chưa lên: trắng→ra trước, cam→xuống dưới @ dưới–trước
+  chính: F U L'
+
+B1b ha_canh | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: y → trước=xanh dương, phải=đỏ
+  cánh ở trên–trước: xanh dương→ra trước, trắng→lên trên @ trên–trước
+  chính: F2
+
+B1b ha_canh | trước khi làm: trước=xanh dương, phải=đỏ
+  chuẩn bị: U' y' → trước=cam, phải=xanh dương
+  cánh ở trên–trước: trắng→lên trên, cam→ra trước @ trên–trước
+  chính: F2
+
+B1b ha_canh | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: y' → trước=xanh lá, phải=cam
+  cánh ở trên–trước: xanh lá→ra trước, trắng→lên trên @ trên–trước
+  chính: F2
+
+B1b ha_canh | trước khi làm: trước=xanh lá, phải=cam
+  chuẩn bị: U' y' → trước=đỏ, phải=xanh lá
+  cánh ở trên–trước: trắng→lên trên, đỏ→ra trước @ trên–trước
+  chính: F2
+
+B2 tren_1 | trước khi làm: trước=đỏ, phải=xanh lá
+  chuẩn bị: — → trước=đỏ, phải=xanh lá
+  góc trên–trước–phải: xanh lá→lên trên, trắng→sang phải, đỏ→ra trước @ trên–trước–phải | góc dưới–trước–phải: xanh lá→ra trước, vàng→sang phải, cam→xuống dưới @ dưới–trước–phải
+  chính: R U R' U'
+
+B2 tren_3 | trước khi làm: trước=đỏ, phải=xanh lá
+  chuẩn bị: y2 → trước=cam, phải=xanh dương
+  góc trên–trước–phải: xanh dương→ra trước, trắng→lên trên, cam→sang phải @ trên–trước–phải | góc dưới–trước–phải: xanh lá→sang phải, trắng→ra trước, cam→xuống dưới @ dưới–trước–phải
+  chính: R U R' U' R U R' U' R U R' U'
+
+B2 tren_1 | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: U y' → trước=xanh lá, phải=cam
+  góc trên–trước–phải: xanh lá→ra trước, trắng→sang phải, cam→lên trên @ trên–trước–phải | góc dưới–trước–phải: xanh dương→sang phải, vàng→ra trước, cam→xuống dưới @ dưới–trước–phải
+  chính: R U R' U'
+
+B3 phai | trước khi làm: trước=xanh lá, phải=cam
+  chuẩn bị: — → trước=xanh lá, phải=cam
+  cạnh trên–trước: xanh lá→ra trước, cam→lên trên @ trên–trước | cạnh giữa–trước–phải: xanh dương→ra trước, vàng→sang phải @ giữa–trước–phải
+  chính: U R U' R' U' F' U F
+
+B3 trai | trước khi làm: trước=xanh lá, phải=cam
+  chuẩn bị: U → trước=xanh lá, phải=cam
+  cạnh trên–trước: xanh lá→ra trước, đỏ→lên trên @ trên–trước | cạnh giữa–trước–phải: xanh lá→ra trước, cam→sang phải @ giữa–trước–phải
+  chính: U' L' U L U F U' F'
+
+B3 ket | trước khi làm: trước=xanh lá, phải=cam
+  chuẩn bị: y → trước=cam, phải=xanh dương
+  cạnh trên–trước: vàng→lên trên, đỏ→ra trước @ trên–trước | cạnh giữa–trước–phải: xanh dương→ra trước, cam→sang phải @ giữa–trước–phải
+  chính: U R U' R' U' F' U F
+
+B3 phai | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: U2 → trước=cam, phải=xanh dương
+  cạnh trên–trước: xanh dương→lên trên, cam→ra trước @ trên–trước | cạnh giữa–trước–phải: vàng→sang phải, đỏ→ra trước @ giữa–trước–phải
+  chính: U R U' R' U' F' U F
+
+B4 cham | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: — → trước=cam, phải=xanh dương
+  cạnh tầng trên: F:vc↑ R:x↑v B:vđ↑ L:x↑v
+  chính: F R U R' U' F'
+  sau: F:v↑đ R:v↑c B:x↑v L:x↑v
+
+B4 L | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: U2 → trước=cam, phải=xanh dương
+  cạnh tầng trên: F:x↑v R:x↑v B:v↑đ L:v↑c
+  chính: F R U R' U' F'
+  sau: F:vđ↑ R:xv↑ B:x↑v L:v↑c
+
+B4 thang | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: — → trước=cam, phải=xanh dương
+  cạnh tầng trên: F:vđ↑ R:xv↑ B:x↑v L:v↑c
+  chính: F R U R' U' F'
+  sau: F:xv↑ R:v↑đ B:xv↑ L:v↑c
+
+B5 doi_dien | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: U → trước=cam, phải=xanh dương
+  cạnh tầng trên: F:v↑đ R:xv↑ B:v↑c L:xv↑
+  chính: R U R' U R U2 R' U
+  sau: F:xv↑ R:xv↑ B:v↑c L:v↑đ
+
+B5 ke_nhau | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: U y → trước=xanh dương, phải=đỏ
+  cạnh tầng trên: F:v↑c R:v↑đ B:xv↑ L:xv↑
+  chính: R U R' U R U2 R' U
+  sau: F:xv↑ R:v↑đ B:xv↑ L:v↑c
+
+B6 khong_goc_dung | trước khi làm: trước=xanh dương, phải=đỏ
+  chuẩn bị: — → trước=xanh dương, phải=đỏ
+  góc trên–trước–phải: xanh lá→lên trên, vàng→ra trước, đỏ→sang phải @ trên–trước–phải
+  chính: U R U' L' U R' U' L
+
+B6 mot_goc_dung_1 | trước khi làm: trước=xanh dương, phải=đỏ
+  chuẩn bị: y' → trước=cam, phải=xanh dương
+  góc trên–trước–phải: xanh dương→lên trên, vàng→ra trước, cam→sang phải @ trên–trước–phải
+  chính: U R U' L' U R' U' L
+
+B7 vang_nhin_F_4_lan | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: — → trước=cam, phải=xanh dương
+  góc trên–trước–phải: xanh dương→lên trên, vàng→ra trước, cam→sang phải @ trên–trước–phải
+  chính: R' D' R D R' D' R D R' D' R D R' D' R D
+
+B7 vang_nhin_R_2_lan | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: U' → trước=cam, phải=xanh dương
+  góc trên–trước–phải: xanh lá→lên trên, vàng→sang phải, cam→ra trước @ trên–trước–phải
+  chính: R' D' R D R' D' R D
+
+B7 khop_tang_tren | trước khi làm: trước=cam, phải=xanh dương
+  chuẩn bị: — → trước=cam, phải=xanh dương
+  góc trên–trước–phải: xanh lá→ra trước, vàng→lên trên, cam→sang phải @ trên–trước–phải
+  chính: U

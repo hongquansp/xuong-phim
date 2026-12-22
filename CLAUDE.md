@@ -42,6 +42,7 @@ Bảng trên là **cách gán mặc định hiện nay**; nguồn sự thật l�
   - Giữ `STATUS.md` cập nhật để ứng dụng hiển thị đúng.
 - **Kho khóa & API chính thức:** khóa của người dùng lưu mã hóa (DPAPI) ở `.secrets/vault.json` qua ứng dụng (*Khóa API*) — bạn **không mở**; script lấy khóa qua `_workflows/lib/vault.mjs` (biến môi trường cùng tên được ưu tiên). Kết nối `gemini_api`/`openai_api`/`anthropic_api` (runner `api` → `_workflows/bin/api_run.mjs`) mặc định tắt.
 - **Đóng gói:** `node _workflows/bin/build_release.mjs [--protect]` → `dist/xuong-phim-<phiên bản>/` + `.zip` chỉ chứa lõi (dò dấu vân tay dự án trước khi nén). Kiểm máy: `node _workflows/bin/setup.mjs [--install] [--shortcut]`.
+- **Nhiều máy, một kho git** (chủ kênh 2026-12-22): cài máy mới theo `CAI_DAT_MAY_MOI.md`. Quy trình git dùng chung ở mục 9 của file đó: đầu phiên `git pull --rebase`, xong một việc trọn vẹn thì commit (tiếng Việt) + push; không force-push; xung đột ở trường chốt duyệt thì giữ `review` và hỏi chủ kênh. Đổi công cụ/lệnh/cách đăng nhập thì cập nhật file đó.
 
 ## Lệnh điều phối
 

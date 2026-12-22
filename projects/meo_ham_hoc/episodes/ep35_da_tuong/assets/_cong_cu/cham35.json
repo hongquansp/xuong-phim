@@ -1,0 +1,176 @@
+{
+ "B01": [
+  [
+   "đúng",
+   "Cha dặn Trần Hưng Đạo giành ngôi vua."
+  ],
+  [
+   "Hương",
+   "Cha dặn Trần Hương Đạo giành ngôi vua."
+  ],
+  [
+   "Hùng",
+   "Cha dặn Trần Hùng Đạo giành ngôi vua."
+  ]
+ ],
+ "B03": [
+  [
+   "đúng",
+   "Vì mối hiềm cũ của cha, nhiều người nghi ông."
+  ],
+  [
+   "hiểm",
+   "Vì mối hiểm cũ của cha, nhiều người nghi ông."
+  ],
+  [
+   "hiếm",
+   "Vì mối hiếm cũ của cha, nhiều người nghi ông."
+  ]
+ ],
+ "B05": [
+  [
+   "đúng",
+   "Sử chép, lúc nước loạn, quyền binh trong tay, ông kể lời cha với hai gia nô: Dã Tượng và Yết Kiêu."
+  ],
+  [
+   "Sự",
+   "Sự chép, lúc nước loạn, quyền binh trong tay, ông kể lời cha với hai gia nô: Dã Tượng và Yết Kiêu."
+  ],
+  [
+   "Dạ",
+   "Sử chép, lúc nước loạn, quyền binh trong tay, ông kể lời cha với hai gia nô: Dạ Tượng và Yết Kiêu."
+  ],
+  [
+   "Kiều",
+   "Sử chép, lúc nước loạn, quyền binh trong tay, ông kể lời cha với hai gia nô: Dã Tượng và Yết Kiều."
+  ],
+  [
+   "ít kêu",
+   "Sử chép, lúc nước loạn, quyền binh trong tay, ông kể lời cha với hai gia nô: Dã Tượng và ít kêu."
+  ]
+ ],
+ "B06": [
+  [
+   "đúng",
+   "Hai người can: Làm kế ấy, giàu sang được một thời, tiếng xấu để lại nghìn năm."
+  ],
+  [
+   "giâu",
+   "Hai người can: Làm kế ấy, giâu sang được một thời, tiếng xấu để lại nghìn năm."
+  ],
+  [
+   "bỏ ấy",
+   "Hai người can: Làm kế, giàu sang được một thời, tiếng xấu để lại nghìn năm."
+  ]
+ ],
+ "B07": [
+  [
+   "đúng",
+   "Đại vương đã đủ giàu sang rồi, chẳng phải sao?"
+  ],
+  [
+   "giâu",
+   "Đại vương đã đủ giâu sang rồi, chẳng phải sao?"
+  ],
+  [
+   "dầu",
+   "Đại vương đã đủ dầu sang rồi, chẳng phải sao?"
+  ]
+ ],
+ "B08": [
+  [
+   "đúng",
+   "Chúng tôi thề chết già làm gia nô, chứ không muốn làm quan mà không có trung hiếu."
+  ],
+  [
+   "thể",
+   "Chúng tôi thể chết già làm gia nô, chứ không muốn làm quan mà không có trung hiếu."
+  ],
+  [
+   "thế",
+   "Chúng tôi thế chết già làm gia nô, chứ không muốn làm quan mà không có trung hiếu."
+  ]
+ ],
+ "B10": [
+  [
+   "đúng",
+   "Một hôm, ông giả vờ hỏi một người con: Người xưa có cả thiên hạ rồi truyền cho con cháu. Con nghĩ sao?"
+  ],
+  [
+   "già vờ",
+   "Một hôm, ông già vờ hỏi một người con: Người xưa có cả thiên hạ rồi truyền cho con cháu. Con nghĩ sao?"
+  ],
+  [
+   "giả vợ",
+   "Một hôm, ông giả vợ hỏi một người con: Người xưa có cả thiên hạ rồi truyền cho con cháu. Con nghĩ sao?"
+  ],
+  [
+   "già vợ",
+   "Một hôm, ông già vợ hỏi một người con: Người xưa có cả thiên hạ rồi truyền cho con cháu. Con nghĩ sao?"
+  ]
+ ],
+ "B11": [
+  [
+   "đúng",
+   "Hôm khác, ông hỏi lại. Con thứ hai, Quốc Tảng, đáp: Vua lập nhà Tống vốn là ông già làm ruộng, gặp thời mà có thiên hạ."
+  ],
+  [
+   "Táng",
+   "Hôm khác, ông hỏi lại. Con thứ hai, Quốc Táng, đáp: Vua lập nhà Tống vốn là ông già làm ruộng, gặp thời mà có thiên hạ."
+  ],
+  [
+   "Tang",
+   "Hôm khác, ông hỏi lại. Con thứ hai, Quốc Tang, đáp: Vua lập nhà Tống vốn là ông già làm ruộng, gặp thời mà có thiên hạ."
+  ]
+ ],
+ "B12": [
+  [
+   "đúng",
+   "Ông rút gươm: Loạn thần sinh ra từ đứa con bất hiếu! Rồi định giết con."
+  ],
+  [
+   "gương",
+   "Ông rút gương: Loạn thần sinh ra từ đứa con bất hiếu! Rồi định giết con."
+  ],
+  [
+   "ruốt",
+   "Ông ruốt gươm: Loạn thần sinh ra từ đứa con bất hiếu! Rồi định giết con."
+  ],
+  [
+   "hiểu",
+   "Ông rút gươm: Loạn thần sinh ra từ đứa con bất hiểu! Rồi định giết con."
+  ]
+ ],
+ "B13": [
+  [
+   "đúng",
+   "Lúc sắp mất, ông dặn: đậy nắp quan tài rồi mới cho Quốc Tảng vào viếng."
+  ],
+  [
+   "Táng",
+   "Lúc sắp mất, ông dặn: đậy nắp quan tài rồi mới cho Quốc Táng vào viếng."
+  ],
+  [
+   "Tang",
+   "Lúc sắp mất, ông dặn: đậy nắp quan tài rồi mới cho Quốc Tang vào viếng."
+  ]
+ ],
+ "B14": [
+  [
+   "đúng",
+   "Cùng chuyện ngai vàng: gia nô can, Trần Hưng Đạo rơi nước mắt; con trai đáp, ông rút gươm."
+  ],
+  [
+   "ngay",
+   "Cùng chuyện ngay vàng: gia nô can, Trần Hưng Đạo rơi nước mắt; con trai đáp, ông rút gươm."
+  ],
+  [
+   "gương",
+   "Cùng chuyện ngai vàng: gia nô can, Trần Hưng Đạo rơi nước mắt; con trai đáp, ông rút gương."
+  ],
+  [
+   "Hương",
+   "Cùng chuyện ngai vàng: gia nô can, Trần Hương Đạo rơi nước mắt; con trai đáp, ông rút gươm."
+  ]
+ ]
+}

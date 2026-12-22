@@ -1,0 +1,104 @@
+{
+ "B02": [
+  [
+   "đúng",
+   "Quân Nguyên đưa hắn lên phía bắc để vào chầu Hốt Tất Liệt."
+  ],
+  [
+   "châu",
+   "Quân Nguyên đưa hắn lên phía bắc để vào châu Hốt Tất Liệt."
+  ],
+  [
+   "chậu",
+   "Quân Nguyên đưa hắn lên phía bắc để vào chậu Hốt Tất Liệt."
+  ]
+ ],
+ "B04": [
+  [
+   "đúng",
+   "Qua được ải Chi Lăng là gần tới biên giới."
+  ],
+  [
+   "Trì",
+   "Qua được ải Trì Lăng là gần tới biên giới."
+  ],
+  [
+   "Chì",
+   "Qua được ải Chì Lăng là gần tới biên giới."
+  ]
+ ],
+ "B05": [
+  [
+   "Lạng",
+   "Tới chạy Chi Lăng, giữa hai dãy núi, người Lạng Giang kéo ra đánh. Đoàn bị vây suốt ngày đêm."
+  ],
+  [
+   "lặng",
+   "Tới chạy Chi Lăng, giữa hai dãy núi, người lặng Giang kéo ra đánh. Đoàn bị vây suốt ngày đêm."
+  ],
+  [
+   "Lang",
+   "Tới chạy Chi Lăng, giữa hai dãy núi, người Lang Giang kéo ra đánh. Đoàn bị vây suốt ngày đêm."
+  ],
+  [
+   "Lãng",
+   "Tới chạy Chi Lăng, giữa hai dãy núi, người Lãng Giang kéo ra đánh. Đoàn bị vây suốt ngày đêm."
+  ]
+ ],
+ "B10": [
+  [
+   "đúng",
+   "Chuyến vào chầu Hốt Tất Liệt dừng lại ở Chi Lăng, khi còn chưa ra khỏi nước."
+  ],
+  [
+   "châu",
+   "Chuyến vào châu Hốt Tất Liệt dừng lại ở Chi Lăng, khi còn chưa ra khỏi nước."
+  ]
+ ],
+ "B12": [
+  [
+   "đúng",
+   "Bốn năm sau khi Kiện chết, triều đình còn đổi họ hắn: Trần Kiện thành Mai Kiện."
+  ],
+  [
+   "đinh",
+   "Bốn năm sau khi Kiện chết, triều đinh còn đổi họ hắn: Trần Kiện thành Mai Kiện."
+  ],
+  [
+   "Mại",
+   "Bốn năm sau khi Kiện chết, triều đình còn đổi họ hắn: Trần Kiện thành Mại Kiện."
+  ]
+ ],
+ "B13": [
+  [
+   "đúng",
+   "Ông hoàng theo giặc mất cả họ vua, còn người hầu bắn chết hắn được sử ghi tên: Nguyễn Địa Lô."
+  ],
+  [
+   "dạc",
+   "Ông hoàng theo dạc mất cả họ vua, còn người hầu bắn chết hắn được sử ghi tên: Nguyễn Địa Lô."
+  ],
+  [
+   "sửa",
+   "Ông hoàng theo giặc mất cả họ vua, còn người hầu bắn chết hắn được sửa ghi tên: Nguyễn Địa Lô."
+  ],
+  [
+   "Lồ",
+   "Ông hoàng theo giặc mất cả họ vua, còn người hầu bắn chết hắn được sử ghi tên: Nguyễn Địa Lồ."
+  ]
+ ],
+ "B08": [
+  [
+   "đúng",
+   "Ông tên là Nguyễn Địa Lô."
+  ],
+  [
+   "Lồ",
+   "Ông tên là Nguyễn Địa Lồ."
+  ],
+  [
+   "Lố",
+   "Ông tên là Nguyễn Địa Lố."
+  ]
+ ]
+}
