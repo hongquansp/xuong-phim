@@ -2,10 +2,10 @@
 ep_id: ep49_con_ran_va_cai_cua
 file: 01_research_or_dna
 gate: G1
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null
-approved_at: null
-gate_notes: "Viết cùng lúc với brief và kịch bản vì chủ kênh giao cả ba việc trong một tin nhắn (2026-12-22: \"Tìm hiểu về hiệu ứng ngựa hoang. kể 1 câu chuyện về con rắn và cái cưa. Sau đó lênh kịch bản\"), rồi chỉnh hướng cùng ngày: kể chuyện đạo lý nghiêm túc. Chưa chốt nào được duyệt."
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: Chủ kênh
+approved_at: 2026-12-22
+gate_notes: "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-22): \"Duyệt G1\" — trả lời câu hỏi \"Anh/chị có duyệt hồ sơ nghiên cứu (G1) của Short 'Con rắn và cái cưa' không?\"; đã báo chỗ chưa chắc: chưa tra kho tạp chí tiếng Trung, nên chỉ nói chưa thấy nghiên cứu nào."
 produced_by: Claude (skill 02; vai trò nghien_cuu → claude_code)
 model: claude-opus-5-6
 dna_file: null              # chế độ B; nhịp mượn từ templates_dna/dna_kechuyen_phanthuong_cuolat_nhanh_short.json (brief dna_ref)

@@ -5,7 +5,7 @@ gate: G2
 gate_status: review         # draft | review | approved | changes_requested
 approved_by: null           # G2 phải duyệt TRƯỚC KHI THU ÂM
 approved_at: null
-gate_notes: "Viết lại từ đầu ngày 2026-12-22 theo lời chủ kênh: kể chuyện đạo lý nghiêm túc (con rắn bò lên cái cưa → cắn → quấn → đứt thành nhiều khúc và chết), nối sang hiệu ứng ngựa hoang, rồi rút ra bài học cuộc sống. Bản hài 'cái cưa đang ngủ' đã bỏ. Đã sửa theo AI soát (02_script_review.md). G0 đã duyệt 2026-12-22; G1 đang chờ duyệt."
+gate_notes: "Viết lại từ đầu ngày 2026-12-22 theo lời chủ kênh: kể chuyện đạo lý nghiêm túc (con rắn bò lên cái cưa → cắn → quấn → đứt thành nhiều khúc và chết), nối sang hiệu ứng ngựa hoang, rồi rút ra bài học cuộc sống. Bản hài 'cái cưa đang ngủ' đã bỏ. Đã sửa theo AI soát (02_script_review.md). G0 và G1 đã duyệt 2026-12-22."
 produced_by: Claude (skill 03)
 based_on: 01_research_or_dna.md
 dna_ref: null               # không mượn DNA: mạch truyện do chủ kênh đặt
