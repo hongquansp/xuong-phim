@@ -10,7 +10,7 @@
 
 | Dự án | Mã | Kiểu phim | P0 Hồ sơ | Tập | Tiến độ |
 |---|---|---|---|---|---|
-| Mèo Ham Học | `meo_ham_hoc` | Short giải thích · Video dài · Phim hoạt hình · Tái sinh giả định | ✅ 2026-12-07 | 46 (ep02–ep47) | [projects/meo_ham_hoc/STATUS.md](projects/meo_ham_hoc/STATUS.md) |
+| Mèo Ham Học | `meo_ham_hoc` | Short giải thích · Video dài · Phim hoạt hình · Tái sinh giả định | ✅ 2026-12-07 | 48 (ep02–ep49) | [projects/meo_ham_hoc/STATUS.md](projects/meo_ham_hoc/STATUS.md) |
 | Professor Oops (tiếng Anh) | `professor_oops` | Short giải thích · Video dài · Phim hoạt hình | ✅ 2026-12-07 (đổi phong cách theo kênh mẫu) | 4 (ep01–ep04) | [projects/professor_oops/STATUS.md](projects/professor_oops/STATUS.md) |
 
 ## Bảng tác vụ (việc chung của xưởng)
