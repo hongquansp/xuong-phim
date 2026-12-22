@@ -237,7 +237,7 @@ Mục nào ✗: ghi lỗi nguyên văn và cách sửa đề xuất. Ghi một d
 
 Người khác clone **kho chia sẻ** về làm kênh riêng của họ. Kho này chỉ có lõi: quy trình, skill, công cụ, ứng dụng, không có kênh, tập, số liệu hay khóa nào. Nó khác hẳn kho riêng ở đầu file.
 
-- **Kho chia sẻ:** `<KHO_CHIA_SE — chủ kênh tạo trên GitHub rồi điền link vào đây>`
+- **Kho chia sẻ:** `https://github.com/hongquansp/xuong-phim-mau.git` (công khai — ai có link cũng clone được)
 - **Thư mục trên máy:** `dist/kho-chia-se/`. `dist/` nằm ngoài git của kho riêng. Máy mới thì clone kho chia sẻ vào đúng chỗ này, rồi đặt `git config user.name "Xưởng Phim"` và `git config user.email "hongquansp@users.noreply.github.com"` để không lộ email cá nhân.
 - **Trang đầu cho người nhận:** `_workflows/templates/studio/README.md`. Công cụ đóng gói chép file này thành `README.md`.
 
