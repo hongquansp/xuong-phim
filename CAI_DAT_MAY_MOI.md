@@ -11,9 +11,7 @@
 >
 > Soạn ngày 2026-12-22, theo máy đang chạy tốt: Windows 11 Pro, Node 24.19, Git 2.55, uv 0.13.10, ffmpeg 9.1, yt-dlp 2026.11.23, Claude Code 2.1.349, Remotion 4.0.542.
 
-**Kho git của xưởng:** `CHƯA CÓ — chủ kênh điền link kho GitHub riêng tư vào đây, vd https://github.com/<tài-khoản>/xuong-phim`
-
-> Ô trên còn `CHƯA CÓ` → Claude hỏi chủ kênh link kho trước khi làm mục 2.
+**Kho git của xưởng (riêng tư):** `https://github.com/hongquansp/xuong-phim.git`
 
 ---
 
@@ -46,7 +44,7 @@ Công cụ của xưởng tự tìm các thư mục winget này, nên ứng dụ
 **Thư mục chỉ có mỗi file này:** dời file ra ngoài, clone vào, rồi xóa bản tạm (trong kho đã có bản mới nhất của file này).
 ```bash
 mv CAI_DAT_MAY_MOI.md ../CAI_DAT_MAY_MOI.tam.md
-git clone <KHO_GIT> .
+git clone https://github.com/hongquansp/xuong-phim.git .
 rm ../CAI_DAT_MAY_MOI.tam.md
 ```
 - Kho là kho riêng tư, nên lần clone đầu máy sẽ bật cửa sổ trình duyệt đăng nhập GitHub. Chủ kênh đăng nhập một lần, Git Credential Manager nhớ cho các lần sau.
