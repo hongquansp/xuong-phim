@@ -24,7 +24,7 @@
     "status": "approved",
     "approved_by": "Claude (chủ kênh ủy quyền)",
     "approved_at": "2026-12-23",
-    "notes": "23 cảnh · 892 khung = 29,73 giây · timing measured (giọng Tony Hoang eleven_v4; lượt chọn ở assets/voice/_takes/CHON.md, chưa ai nghe bằng tai). Cụm gây tò mò \"Bố thua con gái bảy ván\" nghe từ giây 0,07 tới giây 1,17, cả câu trọn ở giây 2,03 (đo bằng words[]). Khung 0 kể được khi tắt tiếng: con gái giơ tờ giấy \"BỐ 0 – 7 CON\", bố ôm đầu. Câu đố hiện 2,73 giây, lời giải ở giây 17,37, câu đáng nhớ từ giây 22,87. Mọi cảnh dùng anim_scene vì kênh dùng nhân vật 2D tách lớp trên nền 3D; thế cờ do tinh_co.mjs tính và builder tự kiểm. AI tự duyệt theo ủy quyền của chủ kênh cho riêng ep50 (STUDIO_RULES 4.2): validate ĐẠT, thế cờ máy kiểm, đã soi 18 khung dựng thử phần tờ giấy và sửa 4 lỗi bố cục trước khi vẽ. Các cảnh ngắn dưới 1 giây là cố ý (ván thua dồn dập)."
+    "notes": "23 cảnh · 892 khung = 29,73 giây · timing measured (giọng Tony Hoang eleven_v4; lượt chọn ở assets/voice/_takes/CHON.md, chưa ai nghe bằng tai). Cụm gây tò mò \"Bố thua con gái bảy ván\" nghe từ giây 0,07 tới giây 1,17, cả câu trọn ở giây 2,03 (đo bằng words[]). Khung 0 kể được khi tắt tiếng: con gái giơ tờ giấy \"BỐ 0 – 7 CON\", bố ôm đầu. Câu đố hiện 2,73 giây, lời giải ở giây 17,37, câu đáng nhớ từ giây 22,87. Mọi cảnh dùng anim_scene vì kênh dùng nhân vật 2D tách lớp trên nền 3D; thế cờ do tinh_co.mjs tính và builder tự kiểm. AI tự duyệt theo ủy quyền của chủ kênh cho riêng ep50 (STUDIO_RULES 4.2): validate ĐẠT, thế cờ máy kiểm, đã soi 18 khung dựng thử phần tờ giấy và sửa 4 lỗi bố cục trước khi vẽ. Các cảnh ngắn dưới 1 giây là cố ý (ván thua dồn dập). Duyệt lại cùng ngày sau khi AI soát bản dựng: S012–S015 (câu đố không còn hình chồng, bố nhún vai ngay trước bàn cờ), S007 (tỉ số khớp số ván), S021 bỏ bóng trên tường, S023 bớt phóng; lời, thời lượng, số cảnh không đổi."
   },
   "scenes": [
     {
@@ -65,7 +65,7 @@
           "lamp": {
             "at": [
               0.36,
-              0.6
+              0.53
             ],
             "h": 0,
             "r": 0.75,
@@ -581,7 +581,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_phong_cup_dien.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1125,7 +1125,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_phong_cup_dien.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1207,8 +1207,8 @@
               "file": "assets/cast/tay_con_but_do.png",
               "who": "X",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.32,
               "rest": [
@@ -1226,7 +1226,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1481,7 +1481,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1618,8 +1618,8 @@
               "file": "assets/cast/tay_bo_but_xanh.png",
               "who": "O",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.36,
               "rest": [
@@ -1657,7 +1657,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1853,8 +1853,8 @@
               "file": "assets/cast/tay_bo_but_xanh.png",
               "who": "O",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.36,
               "rest": [
@@ -1884,7 +1884,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -1970,27 +1970,27 @@
                 2
               ],
               [
-                11,
+                8,
                 0,
                 3
               ],
               [
-                12,
+                7,
                 0,
                 4
               ],
               [
-                15,
+                10,
                 0,
                 5
               ],
               [
-                18,
+                13,
                 0,
                 6
               ],
               [
-                21,
+                16,
                 0,
                 7
               ]
@@ -2459,7 +2459,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -2507,7 +2507,7 @@
           "lamp": {
             "at": [
               0.36,
-              0.6
+              0.53
             ],
             "h": 0,
             "r": 0.75,
@@ -2583,7 +2583,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_phong_cup_dien.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -2647,7 +2647,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_cua_so_trang.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -3209,7 +3209,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -3869,7 +3869,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -3891,7 +3891,7 @@
       "template_props": {
         "subtitle_y": 0.76,
         "source_note": "Chuyện minh họa",
-        "source_note_y": 0.05,
+        "source_note_y": 0.036,
         "source_note_size": 26,
         "cam": [
           [
@@ -4218,7 +4218,7 @@
               ],
               "s": 0.47,
               "seed": "van-lon",
-              "in": 2,
+              "in": 13,
               "moves": [
                 [
                   "X",
@@ -4267,7 +4267,7 @@
               "text": "Ô nào cứu được bố?",
               "at": [
                 0.5,
-                0.277
+                0.2803
               ],
               "size": 0.085,
               "color": "#2563B8",
@@ -4311,7 +4311,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -4337,7 +4337,7 @@
       "template_props": {
         "subtitle_y": 0.76,
         "source_note": "Chuyện minh họa",
-        "source_note_y": 0.05,
+        "source_note_y": 0.036,
         "source_note_size": 26,
         "cam": [
           [
@@ -4359,6 +4359,433 @@
               0,
               0.5,
               0.5,
+              1.1,
+              0
+            ]
+          ],
+          "ratio": 1.75,
+          "light": [
+            0.2,
+            0.1
+          ],
+          "seed": "to-lon",
+          "boards": [
+            {
+              "at": [
+                0.2,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  1,
+                  2
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.4,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  2,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  2,
+                  5.2
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.6,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  3,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  3,
+                  8.4
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.8,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  5,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  5,
+                  11.600000000000001
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.3,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  6,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  6,
+                  14.8
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  7,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  7,
+                  18
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.7,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  8,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "pulse": [
+                [
+                  8,
+                  21.200000000000003
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.9639
+              ],
+              "s": 0.47,
+              "seed": "van-lon",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "q": [
+                [
+                  1,
+                  -99,
+                  5
+                ],
+                [
+                  2,
+                  -99,
+                  8.2
+                ],
+                [
+                  3,
+                  -99,
+                  11.4
+                ],
+                [
+                  4,
+                  -99,
+                  33
+                ],
+                [
+                  5,
+                  -99,
+                  14.600000000000001
+                ],
+                [
+                  6,
+                  -99,
+                  17.8
+                ],
+                [
+                  7,
+                  -99,
+                  21
+                ],
+                [
+                  8,
+                  -99,
+                  24.200000000000003
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  9.2
+                ],
+                [
+                  3,
+                  12.4
+                ],
+                [
+                  5,
+                  15.600000000000001
+                ],
+                [
+                  6,
+                  18.8
+                ],
+                [
+                  7,
+                  22
+                ],
+                [
+                  8,
+                  25.200000000000003
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 6,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 9,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 12,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 16,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 19,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 22,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 25,
+            "gain_db": -15
+          }
+        ]
+      },
+      "voice_text": "Ván thứ tám,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "generated",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · Từng ván cũ chớp sáng, ô tương ứng ở ván thứ tám đỏ lên; còn đúng ô giữa có dấu hỏi"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Lời giải",
+      "script_ref": "B07",
+      "start_frame": 479,
+      "duration_frames": 32,
+      "start_sec": 15.967,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.036,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            32,
+            1.04,
+            0.5,
+            0.45
+          ]
+        ],
+        "caro": {
+          "place": [
+            [
+              0,
+              0.5,
+              0.5,
+              1.1,
+              0
+            ],
+            [
+              7,
+              0.5,
+              0.27,
               1.1,
               0
             ]
@@ -4575,236 +5002,92 @@
               ],
               "q": [
                 [
-                  1,
-                  -99,
-                  8
-                ],
-                [
-                  2,
-                  -99,
-                  11.2
-                ],
-                [
-                  3,
-                  -99,
-                  14.4
-                ],
-                [
                   4,
-                  -99,
-                  33
-                ],
-                [
-                  5,
-                  -99,
-                  17.6
-                ],
-                [
-                  6,
-                  -99,
-                  20.8
-                ],
-                [
-                  7,
-                  -99,
-                  24
-                ],
-                [
-                  8,
-                  -99,
-                  27.200000000000003
+                  -99
                 ]
               ],
               "tint": [
                 [
                   1,
-                  9
+                  -99
                 ],
                 [
                   2,
-                  12.2
+                  -99
                 ],
                 [
                   3,
-                  15.4
+                  -99
                 ],
                 [
                   5,
-                  18.6
+                  -99
                 ],
                 [
                   6,
-                  21.8
+                  -99
                 ],
                 [
                   7,
-                  25
+                  -99
                 ],
                 [
                   8,
-                  28.200000000000003
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  4,
+                  14
+                ],
+                [
+                  4,
+                  24
                 ]
               ]
             }
-          ],
-          "fly": [
-            {
-              "from": 0,
-              "cell": 1,
-              "to": 7,
-              "at": 1,
-              "dur": 8
-            },
-            {
-              "from": 1,
-              "cell": 2,
-              "to": 7,
-              "at": 4.2,
-              "dur": 8
-            },
-            {
-              "from": 2,
-              "cell": 3,
-              "to": 7,
-              "at": 7.4,
-              "dur": 8
-            },
-            {
-              "from": 3,
-              "cell": 5,
-              "to": 7,
-              "at": 10.600000000000001,
-              "dur": 8
-            },
-            {
-              "from": 4,
-              "cell": 6,
-              "to": 7,
-              "at": 13.8,
-              "dur": 8
-            },
-            {
-              "from": 5,
-              "cell": 7,
-              "to": 7,
-              "at": 17,
-              "dur": 8
-            },
-            {
-              "from": 6,
-              "cell": 8,
-              "to": 7,
-              "at": 20.200000000000003,
-              "dur": 8
-            }
           ]
         },
-        "sfx_extra": [
+        "layers": [
           {
-            "name": "pop_soft",
-            "offset_frames": 9,
-            "gain_db": -15
-          },
-          {
-            "name": "pop_soft",
-            "offset_frames": 12,
-            "gain_db": -15
-          },
-          {
-            "name": "pop_soft",
-            "offset_frames": 15,
-            "gain_db": -15
-          },
-          {
-            "name": "pop_soft",
-            "offset_frames": 19,
-            "gain_db": -15
-          },
-          {
-            "name": "pop_soft",
-            "offset_frames": 22,
-            "gain_db": -15
-          },
-          {
-            "name": "pop_soft",
-            "offset_frames": 25,
-            "gain_db": -15
-          },
-          {
-            "name": "pop_soft",
-            "offset_frames": 28,
-            "gain_db": -15
+            "file": "assets/cast/bo_tho_dai.png",
+            "at": [
+              0.5,
+              0.93
+            ],
+            "h": 0.42,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6,
+            "path": [
+              [
+                0,
+                0.5,
+                1.4
+              ],
+              [
+                8,
+                0.5,
+                0.905
+              ],
+              [
+                11,
+                0.5,
+                0.915
+              ]
+            ]
           }
         ]
       },
-      "voice_text": "Ván thứ tám,",
+      "voice_text": "hết ô để thua,",
       "on_screen_text": null,
       "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
       "asset": {
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
-        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
-        "aspect_ratio": "9:16",
-        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
-      },
-      "camera_motion": "static",
-      "sfx_cue": null,
-      "transition_in": "cut",
-      "notes": "N02 · G-VAT · Bảy ô đã thử bay từ ván cũ xuống, đỏ dần từng ô"
-    },
-    {
-      "scene_id": "S014",
-      "chapter": "Lời giải",
-      "script_ref": "B07",
-      "start_frame": 479,
-      "duration_frames": 32,
-      "start_sec": 15.967,
-      "duration_sec": 1.067,
-      "template_type": "anim_scene",
-      "template_props": {
-        "subtitle_y": 0.76,
-        "source_note": "Chuyện minh họa",
-        "source_note_y": 0.075,
-        "source_note_size": 26,
-        "bg_blur": 7,
-        "cam": [
-          [
-            0,
-            1,
-            0.5,
-            0.5
-          ],
-          [
-            32,
-            1.06,
-            0.45,
-            0.46
-          ]
-        ],
-        "layers": [
-          {
-            "file": "assets/cast/bo_tho_dai.png",
-            "at": [
-              0.46,
-              0.8
-            ],
-            "h": 0.55,
-            "bob": "idle",
-            "enter": "none",
-            "z": 6
-          }
-        ]
-      },
-      "voice_text": "hết ô để thua,",
-      "on_screen_text": null,
-      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nMedium shot in the SAME living room as attached image 1, another angle: a wooden window with a thin curtain at the upper right, deep-blue night sky with a full moon and stars outside, warm golden lamplight coming from the lower left on the wall and on the curtain, a blurry shelf with books at the far left. The lower half is an empty woven mat and wall, ready for a large character close-up to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
-      "asset": {
-        "kind": "ai_image",
-        "generator": "other",
-        "file": "assets/broll/N04_cua_so_trang.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -4816,7 +5099,7 @@
         "gain_db": -8
       },
       "transition_in": "cut",
-      "notes": "N04 · G-CAN · Cận mặt bố: nhún vai, \"hết ô để thua\""
+      "notes": "N02 · G-TRUOC · Bố ngoi lên trước tờ giấy, nhún vai \"hết ô để thua\"; bàn cờ bảy ô đỏ vẫn còn trên hình, ô giữa chớp"
     },
     {
       "scene_id": "S015",
@@ -4830,7 +5113,7 @@
       "template_props": {
         "subtitle_y": 0.76,
         "source_note": "Chuyện minh họa",
-        "source_note_y": 0.05,
+        "source_note_y": 0.036,
         "source_note_size": 26,
         "cam": [
           [
@@ -5077,7 +5360,7 @@
                   "X",
                   0,
                   -99,
-                  2.4
+                  2
                 ],
                 [
                   "O",
@@ -5088,44 +5371,44 @@
                 [
                   "X",
                   8,
-                  19,
-                  2.4
+                  18,
+                  2
                 ],
                 [
                   "O",
                   1,
-                  21,
-                  2.4
+                  19.3,
+                  2
                 ],
                 [
                   "X",
                   7,
-                  23,
-                  2.4
+                  20.6,
+                  2
                 ],
                 [
                   "O",
                   6,
-                  25,
-                  2.4
+                  21.9,
+                  2
                 ],
                 [
                   "X",
                   2,
-                  27,
-                  2.4
+                  23.2,
+                  2
                 ],
                 [
                   "O",
                   5,
-                  29,
-                  2.4
+                  24.5,
+                  2
                 ],
                 [
                   "X",
                   3,
-                  31,
-                  2.4
+                  25.8,
+                  2
                 ]
               ],
               "glow": [
@@ -5180,8 +5463,8 @@
               "file": "assets/cast/tay_bo_but_xanh.png",
               "who": "O",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.4,
               "rest": [
@@ -5217,7 +5500,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -5294,7 +5577,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_cua_so_trang.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -5965,7 +6248,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6025,7 +6308,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N04_cua_so_trang.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6122,8 +6405,8 @@
               "file": "assets/cast/tay_bo_but_xanh.png",
               "who": "O",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.36,
               "rest": [
@@ -6158,7 +6441,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6210,7 +6493,7 @@
           "lamp": {
             "at": [
               0.36,
-              0.6
+              0.53
             ],
             "h": 0,
             "r": 0.75,
@@ -6249,7 +6532,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N01_phong_cup_dien.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6291,21 +6574,6 @@
           {
             "file": "assets/cast/om_nhau.png",
             "at": [
-              0.55,
-              0.7
-            ],
-            "h": 0.62,
-            "bob": "idle",
-            "enter": "none",
-            "z": 2,
-            "dark": 1,
-            "blur": 9,
-            "opacity": 0.3,
-            "shadow": false
-          },
-          {
-            "file": "assets/cast/om_nhau.png",
-            "at": [
               0.47,
               0.79
             ],
@@ -6323,7 +6591,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N03_buc_tuong.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6331,7 +6599,7 @@
       "camera_motion": "static",
       "sfx_cue": null,
       "transition_in": "cut",
-      "notes": "N03 · G-THAP · CÂU ĐÁNG NHỚ. Con gái ôm chầm lấy bố, bóng hai bố con thật to trên tường; hết lời vẫn giữ hình"
+      "notes": "N03 · G-THAP · CÂU ĐÁNG NHỚ. Con gái ôm chầm lấy bố; hết lời vẫn giữ hình"
     },
     {
       "scene_id": "S022",
@@ -6860,8 +7128,8 @@
               "file": "assets/cast/tay_con_but_do.png",
               "who": "X",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.32,
               "rest": [
@@ -6877,8 +7145,8 @@
               "file": "assets/cast/tay_bo_but_xanh.png",
               "who": "O",
               "tip": [
-                0.02,
-                0.02
+                0.012,
+                0.012
               ],
               "h": 0.36,
               "rest": [
@@ -6916,7 +7184,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N02_mat_ban.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
@@ -6953,9 +7221,9 @@
           ],
           [
             67,
-            1.1,
+            1.05,
             0.5,
-            0.42
+            0.5
           ]
         ],
         "caro": {
@@ -7471,7 +7739,7 @@
         "kind": "ai_image",
         "generator": "other",
         "file": "assets/broll/N05_ngan_keo.png",
-        "status": "todo",
+        "status": "generated",
         "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
         "aspect_ratio": "9:16",
         "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"

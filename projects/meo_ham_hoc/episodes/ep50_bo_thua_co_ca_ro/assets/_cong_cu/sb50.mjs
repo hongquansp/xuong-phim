@@ -54,8 +54,8 @@ const F = (n) => `assets/cast/${n}.png`;
 const sx = (name, offset, gain) => ({name, offset_frames: Math.max(0, Math.round(offset)), gain_db: gain});
 const NOTE = {source_note: 'Chuyện minh họa', source_note_y: 0.075, source_note_size: 26};
 const HAND = {
-  bo: (o) => ({file: F('tay_bo_but_xanh'), who: 'O', tip: [0.02, 0.02], h: 0.36, rest: [1.05, 1.35], ...o}),
-  con: (o) => ({file: F('tay_con_but_do'), who: 'X', tip: [0.02, 0.02], h: 0.32, rest: [1.05, 1.35], ...o}),
+  bo: (o) => ({file: F('tay_bo_but_xanh'), who: 'O', tip: [0.012, 0.012], h: 0.36, rest: [1.05, 1.35], ...o}),
+  con: (o) => ({file: F('tay_con_but_do'), who: 'X', tip: [0.012, 0.012], h: 0.32, rest: [1.05, 1.35], ...o}),
 };
 const lamp = (x, y, r = 0.75, op = 0.3) => ({saw: {hide: true}, snake: {hide: true}, lamp: {at: [x, y], h: 0, r, op}});
 const layer = (file, x, y, h, o = {}) => ({file: F(file), at: [x, y], h, bob: 'idle', enter: 'none', z: 6, ...o});
@@ -67,7 +67,7 @@ const TS = 'BỐ 0 – 7 CON';
 const play = (i, o1, rest, step) => VAN[i].nuoc.map(([w, c], k) => [w, c, k === 0 ? OLD : k === 1 ? o1 : rest + (k - 2) * step, k === 1 ? 6 : 3]);
 const T = [
   ['B01', 0, N1, 'G-TOAN', (R, s) => ({
-    ...NOTE, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.07, 0.52, 0.44]], ran: lamp(0.36, 0.6),
+    ...NOTE, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.07, 0.52, 0.44]], ran: lamp(0.36, 0.53),
     caro: sheet({place: [[0, 0.57, 0.272, 0.54, -2], [8, 0.57, 0.262, 0.54, 2], [16, 0.57, 0.272, 0.54, -2], [24, 0.57, 0.262, 0.54, 2], [32, 0.57, 0.27, 0.54, -1]], z: 3, score: score([[OLD, 0, 7]]), boards: VAN.map((_, i) => lost(i))}),
     layers: [layer('con_gio_giay', 0.57, 0.775, 0.38, {z: 6, path: [[0, 0.57, 0.775], [8, 0.57, 0.765], [16, 0.57, 0.775], [24, 0.57, 0.765], [32, 0.57, 0.773]]}), layer('bo_om_dau', 0.2, 0.755, 0.34, {z: 8})],
     sfx_extra: [sx('be_cuoi_khuc_khich', 4, -20)],
@@ -103,11 +103,11 @@ const T = [
     const a = (i) => (i === 2 ? 2 : R(W('B03', 10)) - 4 + (i - 3) * 3);
     const e = (i) => (i === 2 ? 11 : a(i) + 5);
     return {...NOTE, cam: [look(0, 2, 2.3), [R(W('B03', 10)) - 6, 2.1, 0.7, 0.36], [R(W('B03', 10)) + 4, 1.0, 0.5, 0.5]], fx: [{kind: 'shake', from: e(6), dur: 8}],
-      caro: sheet({place: place(PL), score: score([[OLD, 0, 2], ...[2, 3, 4, 5, 6].map((i) => [e(i), 0, i + 1])]), boards: VAN.map((_, i) => (i < 2 ? lost(i, THUA(OLD, {rot: i ? 9 : -13})) : lost(i, {in: i === 2 ? undefined : a(i) - 1, moves: i === 2 ? play(2, 2, 6, 1) : all(i, OLD), dot: i === 2 ? OLD : a(i), win: {line: VAN[i].vach, at: i === 2 ? 8 : a(i)}, ...THUA(e(i), {rot: -14 + (i % 4) * 7})})))}),
+      caro: sheet({place: place(PL), score: score([[OLD, 0, 2], ...[2, 3, 4, 5, 6].map((i) => [i === 2 ? 8 : a(i), 0, i + 1])]), boards: VAN.map((_, i) => (i < 2 ? lost(i, THUA(OLD, {rot: i ? 9 : -13})) : lost(i, {in: i === 2 ? undefined : a(i) - 1, moves: i === 2 ? play(2, 2, 6, 1) : all(i, OLD), dot: i === 2 ? OLD : a(i), win: {line: VAN[i].vach, at: i === 2 ? 8 : a(i)}, ...THUA(e(i), {rot: -14 + (i % 4) * 7})})))}),
       sfx_extra: [2, 3, 4, 5, 6].map((i) => sx('stamp_thud', e(i), i === 6 ? -10 : -17))};
   }, null, TS, 'Máy lùi ra: ván 3 tới ván 7 thua liên tiếp, mỗi ván một ô khác nhau, tỉ số nhảy tới 0 – 7'],
   ['B04', 0, N1, 'G-TOAN', (R, s) => ({
-    ...NOTE, cam: [[0, 1.12, 0.52, 0.55], [s.dur, 1.2, 0.56, 0.56]], ran: lamp(0.36, 0.6),
+    ...NOTE, cam: [[0, 1.12, 0.52, 0.55], [s.dur, 1.2, 0.56, 0.56]], ran: lamp(0.36, 0.53),
     layers: [layer('con_cuoi_chia_but', 0.7, 0.76, 0.35, {path: [[0, 0.7, 0.76], [6, 0.7, 0.75], [12, 0.7, 0.76], [18, 0.7, 0.75], [24, 0.7, 0.76], [30, 0.7, 0.75], [36, 0.7, 0.76]]}), layer('bo_tho_dai', 0.24, 0.77, 0.38, {z: 7})],
   }), ['be_cuoi_khuc_khich', 2, -13], null, 'Con gái cười nắc nẻ, bố thở dài'],
   ['B04', 5, N4, 'G-CAN', (R, s) => ({
@@ -130,24 +130,25 @@ const T = [
   ['B06', 0, N2, 'G-VAT', (R, s) => {
     const q0 = R(W('B06', 2));
     return {...NOTE, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.045, 0.5, 0.53]],
-      source_note_y: 0.05, caro: qsheet({boards: [...VAN.map((_, i) => mini(i, {in: undefined, path: [[0, ...slot(i), 0.24], [9 + i, ...MINI[i], 0.125]]})), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', in: 2, moves: [['X', 0, OLD]], q: [1, 2, 3, 4, 5, 6, 7, 8].map((c, k) => [c, q0 + k * 1.5])}],
-        notes: [{text: 'Ô nào cứu được bố?', at: [qu(0.5), qv(0.13)], size: 0.085, color: '#2563B8', from: q0}]}),
+      source_note_y: 0.036, caro: qsheet({boards: [...VAN.map((_, i) => mini(i, {in: undefined, path: [[0, ...slot(i), 0.24], [9 + i, ...MINI[i], 0.125]]})), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', in: 13, moves: [['X', 0, OLD]], q: [1, 2, 3, 4, 5, 6, 7, 8].map((c, k) => [c, q0 + k * 1.5])}],
+        notes: [{text: 'Ô nào cứu được bố?', at: [qu(0.5), qv(0.132)], size: 0.085, color: '#2563B8', from: q0}]}),
       sfx_extra: [sx('pop_soft', q0, -9), ...[0, 1, 2, 3].map((k) => sx('clock_tick', R(WE('B06', 6)) - 2 + k * 9, -7))]};
   }, ['whoosh_soft', 0, -10], 'Ô nào cứu được bố?', 'CÂU ĐỐ: bảy ván đã thử ở trên, ván thứ tám ở dưới, tám ô đều có dấu "?" giống nhau; tiếng tích tắc, để người xem kịp tìm'],
   ['B07', 0, N2, 'G-VAT', (R, s) => {
     const a = (i) => 1 + i * 3.2;
     return {...NOTE, cam: [[0, 1.045, 0.5, 0.53], [s.dur, 1.06, 0.5, 0.54]],
-      source_note_y: 0.05, caro: qsheet({boards: [...VAN.map((_, i) => mini(i)), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', moves: [['X', 0, OLD]], q: [1, 2, 3, 4, 5, 6, 7, 8].map((c) => { const i = VAN.findIndex((v) => v.nuoc[1][1] === c); return i < 0 ? [c, OLD, R(W('B07', 3))] : [c, OLD, a(i) + 7]; }), tint: VAN.map((v, i) => [v.nuoc[1][1], a(i) + 8])}],
-        fly: VAN.map((v, i) => ({from: i, cell: v.nuoc[1][1], to: 7, at: a(i), dur: 8}))}),
-      sfx_extra: VAN.map((_, i) => sx('pop_soft', a(i) + 8, -15))};
-  }, null, null, 'Bảy ô đã thử bay từ ván cũ xuống, đỏ dần từng ô'],
-  ['B07', 3, N4, 'G-CAN', (R, s) => ({
-    ...NOTE, bg_blur: 7, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.06, 0.45, 0.46]], layers: [layer('bo_tho_dai', 0.46, 0.8, 0.55)],
-  }), ['comic_pluck', 2, -8], null, 'Cận mặt bố: nhún vai, "hết ô để thua"'],
+      source_note_y: 0.036, caro: qsheet({boards: [...VAN.map((v, i) => mini(i, {pulse: [[v.nuoc[1][1], a(i) + 1]]})), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', moves: [['X', 0, OLD]], q: [1, 2, 3, 4, 5, 6, 7, 8].map((c) => { const i = VAN.findIndex((v) => v.nuoc[1][1] === c); return i < 0 ? [c, OLD, R(W('B07', 3))] : [c, OLD, a(i) + 4]; }), tint: VAN.map((v, i) => [v.nuoc[1][1], a(i) + 5])}]}),
+      sfx_extra: VAN.map((_, i) => sx('pop_soft', a(i) + 5, -15))};
+  }, null, null, 'Từng ván cũ chớp sáng, ô tương ứng ở ván thứ tám đỏ lên; còn đúng ô giữa có dấu hỏi'],
+  ['B07', 3, N2, 'G-TRUOC', (R, s) => ({
+    ...NOTE, source_note_y: 0.036, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.04, 0.5, 0.45]],
+    caro: qsheet({place: [[0, ...Q.p, 0], [7, 0.5, 0.27, 1.1, 0]], boards: [...VAN.map((_, i) => mini(i)), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', moves: [['X', 0, OLD]], q: [[4, OLD]], tint: VAN.map((v) => [v.nuoc[1][1], OLD]), pulse: [[4, 14], [4, 24]]}]}),
+    layers: [layer('bo_tho_dai', 0.5, 0.93, 0.42, {path: [[0, 0.5, 1.4], [8, 0.5, 0.905], [11, 0.5, 0.915]]})],
+  }), ['comic_pluck', 2, -8], null, 'Bố ngoi lên trước tờ giấy, nhún vai "hết ô để thua"; bàn cờ bảy ô đỏ vẫn còn trên hình, ô giữa chớp'],
   ['B07', 7, N2, 'G-VAT', (R, s) => {
     const g = R(W('B07', 9)), h = R(W('B07', 12));
     return {...NOTE, cam: [[0, 1.42, 0.5, 0.6], [g + 9, 1.42, 0.5, 0.6], [h, 1.12, 0.5, 0.56]], fx: [{kind: 'shake', from: h + 2, dur: 7}],
-      source_note_y: 0.05, caro: qsheet({boards: [...VAN.map((_, i) => mini(i)), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', moves: HOA.map(([w, c], k) => [w, c, k === 0 ? OLD : k === 1 ? g - 1 : g + 9 + (k - 2) * 2, k === 1 ? 8 : 2.4]), glow: [[4, 0, g + 8]], tint: VAN.map((v) => [v.nuoc[1][1], OLD]), stamp: {text: 'HÒA', at: h + 1, color: '#1E8E4A', size: 0.27, rot: -9, dy: 0.36}}],
+      source_note_y: 0.036, caro: qsheet({boards: [...VAN.map((_, i) => mini(i)), {at: BIG.slice(0, 2), s: BIG[2], seed: 'van-lon', moves: HOA.map(([w, c], k) => [w, c, k === 0 ? OLD : k === 1 ? g - 1 : g + 8 + (k - 2) * 1.3, k === 1 ? 8 : 2]), glow: [[4, 0, g + 8]], tint: VAN.map((v) => [v.nuoc[1][1], OLD]), stamp: {text: 'HÒA', at: h + 1, color: '#1E8E4A', size: 0.27, rot: -9, dy: 0.36}}],
         hands: [HAND.bo({only: [7], h: 0.4, rest: [0.78, 1.25], to: g + 12, lead: 9})]}),
       sfx_extra: [sx('pencil_scratch', g - 1, -8), sx('reveal_hit', h + 1, -9)]};
   }, ['shimmer', 0, -12], 'HÒA', 'Ô giữa tỏa sáng, bút xanh của bố khoanh vào; các nước còn lại chạy nốt cho đầy bàn, rồi mộc HÒA'],
@@ -169,13 +170,13 @@ const T = [
     sfx_extra: [sx('pencil_scratch', 20, -11)],
   }), ['memory_chime', 0, -16], null, 'NHỚ LẠI ván đầu: bút bố đã chạm ô giữa, khựng lại, rồi cố ý dời sang ô khác', ],
   ['B10', 0, N1, 'G-TOAN', (R, s) => ({
-    ...NOTE, cam: [[0, 1.22, 0.5, 0.56], [s.dur, 1.3, 0.5, 0.56]], ran: lamp(0.36, 0.6),
+    ...NOTE, cam: [[0, 1.22, 0.5, 0.56], [s.dur, 1.3, 0.5, 0.56]], ran: lamp(0.36, 0.53),
     layers: [layer('bo_cuoi_hien', 0.3, 0.77, 0.38, {z: 7}), layer('con_tron_mat', 0.7, 0.76, 0.32)],
   }), null, null, 'Hai bố con ngồi bên đèn, bố nói với con'],
   ['B10', 4, N3, 'G-THAP', (R, s) => ({
     ...NOTE, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.1, 0.5, 0.52]],
-    layers: [layer('om_nhau', 0.55, 0.7, 0.62, {z: 2, dark: 1, blur: 9, opacity: 0.3, shadow: false}), layer('om_nhau', 0.47, 0.79, 0.44, {z: 7})],
-  }), null, null, 'CÂU ĐÁNG NHỚ. Con gái ôm chầm lấy bố, bóng hai bố con thật to trên tường; hết lời vẫn giữ hình'],
+    layers: [layer('om_nhau', 0.47, 0.79, 0.44, {z: 7})],
+  }), null, null, 'CÂU ĐÁNG NHỚ. Con gái ôm chầm lấy bố; hết lời vẫn giữ hình'],
   ['B10', 11, N2, 'G-CAO', (R, s) => ({
     ...NOTE, cam: [look(0, 8, 2.1), look(s.dur, 8, 2.25)],
     caro: sheet({place: place(PL), score: score([[OLD, 0, 7]]), boards: [...VAN.map((_, i) => lost(i)), draw(), {at: slot(8), s: S, seed: 'van8', grid: [1, 13], grid_by: 'X', moves: [['X', 0, 16, 7], ['O', 5, 29, 7]]}],
@@ -183,7 +184,7 @@ const T = [
     sfx_extra: [sx('pencil_scratch', 27, -11)],
   }), ['pencil_scratch', 0, -9], null, 'KHÔNG LỜI: con kẻ ngay ván thứ chín, đánh X vào góc; bút bố lướt qua ô giữa rồi lại đánh ô khác: chơi tiếp', 'HOLD'],
   ['B11', 0, N5, 'G-VAT', (R, s) => ({
-    ...NOTE, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.1, 0.5, 0.42]],
+    ...NOTE, cam: [[0, 1.0, 0.5, 0.5], [s.dur, 1.05, 0.5, 0.5]],
     caro: sheet({place: [[0, 0.5, 0.42, 0.74, 3], [s.dur, 0.5, 0.41, 0.76, 1.5]], age: 1, tape: true, light: [0.9, 0.0], score: score([[OLD, 0, 7]]), boards: [...VAN.map((_, i) => lost(i)), draw(), {at: slot(8), s: S, seed: 'van8', moves: [['X', 0, OLD], ['O', 5, OLD]]}]}),
     sfx_extra: [sx('soft_chime', 4, -12)],
   }), ['lat_trang', 0, -9], TS, 'NHIỀU NĂM SAU: đúng tờ giấy ấy, ngả vàng, có nếp gấp, nằm trong ngăn kéo cùng hai mẩu bút chì xanh đỏ. Xem lại là nối vào khung đầu'],
