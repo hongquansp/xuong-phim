@@ -55,7 +55,7 @@ Claude Code có lệnh `/new-ep`, `/research`…; Codex không có. Mỗi lệnh
 ## Bắt buộc
 - **Trả lời bằng tiếng Việt** khi người dùng viết tiếng Việt. Tên file, lệnh, G0–G5 giữ nguyên nhưng giải thích bằng tiếng Việt.
 - **Chốt duyệt (P0, G0–G5) là chữ ký của người dùng:**
-  - không bao giờ tự đặt `gate_status: approved`, không tự duyệt thay;
+  - không tự đặt `gate_status: approved`, không tự duyệt thay. Ngoại lệ duy nhất: bạn đang là agent điều phối và người dùng nói rõ cho AI tự duyệt một tập cụ thể → làm theo STUDIO_RULES mục 4.2 (ghi `approved_by: "Codex (chủ kênh ủy quyền)"`);
   - chỉ ghi duyệt khi người dùng nói rõ ("Tôi duyệt G2 cho ep01_x"), và ghi **nguyên văn** câu của họ vào `gate_notes` (STUDIO_RULES mục 4);
   - hỏi từng chốt một, nêu tên chốt và tên file;
   - chốt trước chưa duyệt thì bước sau không chạy: `node _workflows/bin/studio.mjs gate <tập> --require …`.

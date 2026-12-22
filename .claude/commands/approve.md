@@ -14,7 +14,7 @@ $ARGUMENTS
 
 > **Định vị tập** (chốt G0–G5, làm trước mọi bước): `D=$(node _workflows/bin/studio.mjs where <EP>)` = thư mục tập · `P=$(node _workflows/bin/studio.mjs where <EP> --project)` = thư mục dự án chứa tập (có `STATUS.md`, `project.json` hồ sơ kênh, `rules.md` luật riêng). Lệnh báo không thấy tập → dừng, gợi ý `/new-ep`. Bên dưới, `<D>` và `<P>` là hai đường dẫn đó; luật của dự án (`<P>/rules.md`) áp dụng cùng `STUDIO_RULES.md`.
 
-> Lệnh này là **chữ ký duyệt của chủ kênh**. Chỉ thực hiện khi chính chủ kênh gõ lệnh. Claude không bao giờ tự gọi lệnh này, tự duyệt thay, hay suy diễn "chắc chủ kênh đồng ý".
+> Lệnh này là **chữ ký duyệt của chủ kênh**. Chỉ thực hiện khi chính chủ kênh gõ lệnh. Claude không bao giờ tự gọi lệnh này, tự duyệt thay, hay suy diễn "chắc chủ kênh đồng ý". Tập được chủ kênh ủy quyền rõ ràng theo `STUDIO_RULES.md` mục 4.2 thì Claude không dùng lệnh này mà tự ghi chốt với `approved_by: "Claude (chủ kênh ủy quyền)"`.
 
 ## 1. Tách tham số
 

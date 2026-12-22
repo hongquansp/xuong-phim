@@ -162,11 +162,11 @@ Máy mới chưa có bộ nhớ của Claude. Hãy lưu các điều dưới đ�
 
 1. **Chỉ viết tiếng Việt** với chủ kênh. Tên file, lệnh, G0–G5 giữ nguyên nhưng giải thích bằng tiếng Việt.
 2. **Chốt duyệt là chữ ký của chủ kênh:**
-   - Claude không bao giờ tự đặt `approved`, không chạy `/approve`, không gọi `gates.mjs decide`, không bấm thử nút duyệt hay trả về, kể cả trên dự án thử.
+   - Mặc định Claude không tự đặt `approved` (ngoại lệ ở dòng "ủy quyền" bên dưới). Claude không bao giờ chạy `/approve`, không gọi `gates.mjs decide`, không bấm thử nút duyệt hay trả về, kể cả trên dự án thử.
    - Muốn chủ kênh duyệt thì hỏi **từng chốt một, nêu tên chốt và tên file**, thành một đoạn riêng ở cuối tin nhắn.
    - Chủ kênh trả lời duyệt bằng lời thì ghi **nguyên văn** câu trả lời (kèm câu hỏi) vào `gate_notes` và nhật ký `STATUS.md`.
    - Câu hỏi chọn phương án mà chủ kênh chỉ trả lời "ok" → lấy phương án Claude đã đề xuất, và nói rõ đã lấy phương án nào.
-   - Một lời "ủy quyền toàn bộ" không thay được việc duyệt từng chốt. Không xây cơ chế tự duyệt hay vượt chốt.
+   - **Chủ kênh nói rõ cho AI tự duyệt một tập** (từ 2026-12-23): làm theo `STUDIO_RULES.md` mục 4.2. Ghi `approved_by: "Claude (chủ kênh ủy quyền)"`, không ghi "Chủ kênh"; kiểm đủ như khi trình; một AI khác soát ở G2 và G4; báo một lần ở cuối. Chỉ áp cho tập được nêu, không gồm P0, sửa luật hay đăng video.
 3. **Khi được giao làm trọn một tập:** làm liền một mạch tới chốt kế tiếp, **báo một lần ở cuối**. Gặp trở ngại làm chậm hàng giờ (hết hạn mức ảnh…) thì báo ngay, kèm cách khác nhanh hơn.
 4. **Trước khi dựng lại storyboard đã duyệt:** xem `studio.mjs gate <tập>`, `.studio/jobs/` và nhật ký. Chủ kênh có thể vừa duyệt trong ứng dụng; dựng lại sẽ xóa chữ ký của họ.
 5. **Không dùng Gemini (`agy`)** (chủ kênh, 2026-12-11). Dùng Claude hoặc ChatGPT (Codex).

@@ -25,7 +25,7 @@ Bảng trên là **cách gán mặc định hiện nay**; nguồn sự thật l�
 
 - Trước khi bắt đầu một tác vụ, đọc `STATUS.md` của xưởng **và** `STATUS.md` của dự án liên quan, tuân thủ quy tắc phối hợp (mục 9 ở trên).
 - Trước khi làm một skill, đọc **toàn bộ** file skill tương ứng trong `_workflows/skills/` — không làm theo trí nhớ.
-- **Chốt duyệt:** không bao giờ tự đặt `gate_status: approved` hay tự chạy `/approve`. Chốt trước chưa duyệt thì dừng, nói rõ chủ kênh cần duyệt file nào.
+- **Chốt duyệt:** mặc định không tự đặt `gate_status: approved`; không bao giờ tự chạy `/approve`. Chốt trước chưa duyệt thì dừng, nói rõ chủ kênh cần duyệt file nào. **Ngoại lệ:** chủ kênh nói rõ cho AI tự duyệt một tập cụ thể → làm theo `STUDIO_RULES.md` mục 4.2 (ghi `approved_by: "Claude (chủ kênh ủy quyền)"`, kiểm đủ như khi trình, có AI khác soát ở G2 và G4, báo một lần ở cuối).
 - Giao việc cho Antigravity bằng `/agy [model] <yêu cầu>` hoặc các lệnh pipeline (`/analyze-sample`, `/research`, `/build-storyboard`, `/pack-seo`). Mọi lần gọi `agy` đều qua `_workflows/bin/agy_run.sh`. Sau khi `agy` chạy xong: kiểm các file nó đã tạo/sửa, chạy `node _workflows/bin/studio.mjs validate` cho file JSON, cập nhật `STATUS.md` thay cho `agy`, rồi báo kết quả cho chủ kênh.
 - Hợp với `agy`: các việc có phạm vi rõ và độc lập (vd: nháp 10 tiêu đề, nghiên cứu từ khóa, viết mô tả). Ghi rõ file đầu ra mong muốn trong yêu cầu.
 - **Vệ sinh ngữ cảnh:** không đọc file media (đã chặn trong `.claude/settings.json`). Muốn biết về một file media, dùng `ffprobe` hoặc bản tóm tắt JSON của pipeline.

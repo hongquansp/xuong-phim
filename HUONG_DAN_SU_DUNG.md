@@ -105,7 +105,9 @@ Ba cách duyệt, chọn cách nào cũng được:
 - **Claude Code:** `/approve ep01_ten_tap G2`, có thể thêm ghi chú sau mã chốt.
 - **Nhắn rõ ràng:** *"Tôi duyệt G2 cho ep01_ten_tap"*, hoặc *"Trả về G2 cho ep01_ten_tap: câu mở dài quá, rút còn một câu"*. Trợ lý ghi nguyên văn câu của bạn vào file.
 
-AI **không bao giờ tự duyệt**. Chốt trước chưa duyệt thì bước sau không chạy. Sửa lại một file đã duyệt thì nó quay về trạng thái chờ duyệt, và các bước sau phải duyệt lại.
+Mặc định AI **không tự duyệt**. Muốn AI tự duyệt và làm một mạch tới bản cuối, bạn nhắn rõ cho từng tập, ví dụ: *"Tôi cho phép AI tự duyệt mọi chốt của tập ep01_ten_tap, làm tới bản cuối rồi báo tôi"*. Khi đó AI ghi rõ chốt nào do AI duyệt, vẫn kiểm đủ như thường và báo một lần ở cuối; bạn xem lại và trả về chốt nào cũng được. AI không bao giờ tự đăng video.
+
+Chốt trước chưa duyệt thì bước sau không chạy. Sửa lại một file đã duyệt thì nó quay về trạng thái chờ duyệt, và các bước sau phải duyệt lại.
 
 ## 6. Đăng lên YouTube
 

@@ -4,7 +4,7 @@
 > `CLAUDE.md` và `GEMINI.md` đều trỏ về file này. Nếu có mâu thuẫn, file này thắng.
 > Chỉ sửa file này khi chủ kênh đồng ý.
 >
-> Cập nhật lần cuối: 2026-12-05 · v4 — **chế độ đơn giản của ứng dụng: duyệt gộp & ủy quyền trước** (mục 4.1; chủ kênh giao toàn quyền quyết định các chỗ cần duyệt khi hoàn thiện ứng dụng) · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2); lớp vai trò AI (mục 3) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
+> Cập nhật lần cuối: 2026-12-23 · v5 — **chủ kênh có thể ủy quyền AI duyệt thay cho từng tập** (mục 4.2, chủ kênh yêu cầu 2026-12-23) · v4 (2026-12-05) — **chế độ đơn giản của ứng dụng: duyệt gộp & ủy quyền trước** (mục 4.1; chủ kênh giao toàn quyền quyết định các chỗ cần duyệt khi hoàn thiện ứng dụng) · v3 — **xưởng đa dự án** (kế hoạch `_workflows/plans/2026-12-05_ke-hoach-xuong-da-du-an.md`, chủ kênh duyệt): đổi tên từ `PROJECT_RULES.md`; thông tin kênh chuyển sang `projects/<id>/project.json`; luật riêng của kênh ở `projects/<id>/rules.md`; thông số và luật riêng từng kiểu phim ở `formats/<id>/` (mục 6.1 chuyển sang `formats/short_giai_thich/rules.md`, phần sau đăng thành mục 6.2); lớp vai trò AI (mục 3) · v2 (2026-12-03): chuẩn 3 giây đầu cho Shorts (mục 6.1), model `agy` tự chọn theo gói, Codex vẽ ảnh dự phòng (mục 3)
 
 ---
 
@@ -28,7 +28,7 @@ Xưởng chia **3 tầng** (sơ đồ ở mục 8):
 
 ## 2. Định vị xưởng phim
 
-Dự án là một **xưởng phim bán tự động**: AI làm bản nháp và các việc cơ học, **con người duyệt ở mọi chốt chuyển giao**. Không bước nào được tự động chạy tiếp khi chốt trước đó chưa được chủ kênh duyệt.
+Dự án là một **xưởng phim bán tự động**: AI làm bản nháp và các việc cơ học, **con người duyệt ở mọi chốt chuyển giao**. Không bước nào được tự động chạy tiếp khi chốt trước đó chưa được chủ kênh duyệt (hoặc chưa được AI duyệt thay theo ủy quyền rõ ràng của chủ kênh, mục 4.2).
 
 Xưởng hỗ trợ **2 chế độ sản xuất song song**, khai báo trong `00_input_brief.md` (`mode: A` hoặc `mode: B`):
 
@@ -83,7 +83,7 @@ Mọi chuyển giao giữa các agent **đi qua file trung gian định chuẩn*
 ```yaml
 gate: G2
 gate_status: draft        # draft | review | approved | changes_requested
-approved_by: null         # chỉ chủ kênh
+approved_by: null         # Chủ kênh (hoặc "Claude (chủ kênh ủy quyền)" theo mục 4.2)
 approved_at: null         # YYYY-MM-DD
 gate_notes: ""
 ```
@@ -106,7 +106,7 @@ gate_notes: ""
 
 **Quy tắc chốt duyệt:**
 
-1. Chỉ **chủ kênh** được duyệt: gõ `/approve <ep_id> <G0–G5>` (P0: `/approve <project_id> P0`) hoặc tự sửa frontmatter. Agent **không bao giờ** tự đặt `gate_status: approved`. Chủ kênh duyệt bằng lời trong hội thoại → Claude ghi kèm nguyên văn vào `gate_notes`.
+1. Chỉ **chủ kênh** được duyệt: gõ `/approve <ep_id> <G0–G5>` (P0: `/approve <project_id> P0`) hoặc tự sửa frontmatter. Agent **không bao giờ** tự đặt `gate_status: approved`, trừ tập mà chủ kênh đã ủy quyền rõ ràng theo mục 4.2. Chủ kênh duyệt bằng lời trong hội thoại → Claude ghi kèm nguyên văn vào `gate_notes`.
 2. Agent làm xong một file thì đặt `gate_status: review` và đổi trạng thái tập trong `STATUS.md` của dự án sang `👀 Chờ duyệt`.
 3. Lệnh của bước sau **từ chối chạy** khi chốt của bước trước chưa `approved`.
 4. Sửa lại một file đã duyệt → trả về `review`, mọi bước phía sau phải duyệt lại.
@@ -129,6 +129,20 @@ gate_notes: ""
 4. Yêu cầu sửa bằng lời (kịch bản / bản nháp / gói đăng) ghi vào `autopilot.json → requests`; sửa kịch bản thì G2 trả về `changes_requested` rồi agent sửa và đặt lại `review`. Luật 4 ở trên vẫn áp dụng.
 5. Chạy nền ở chế độ đơn giản: agent không hỏi lại được — chỗ cần quyết thì chọn theo hồ sơ kênh và ghi rõ giả định. Mọi luật khác (mục 2, 5–7, luật kiểu phim, luật dự án) giữ nguyên.
 6. Video làm dở ở chế độ chuyên gia mở bằng chế độ đơn giản: nút **Tiếp tục** = chủ kênh ủy quyền chặng đang dở (đúng nội dung bảng trên).
+
+### 4.2. Ủy quyền AI duyệt thay — chỉ khi chủ kênh nói rõ
+
+> Chủ kênh yêu cầu 2026-12-23: *"Cấp quyền duyệt Full cho bạn. Không cần chờ tôi duyệt, cứ làm 1 mạch đến bản cuối cùng luôn. Nếu cần sửa luật trước khi làm. Cho phép AI tự duyệt khi tôi muốn"*.
+
+Mặc định không đổi: chủ kênh duyệt từng chốt. Khi chủ kênh muốn, agent điều phối (Claude) được tự duyệt G0–G5 của **đúng tập được nêu** và làm một mạch tới bản cuối.
+
+1. **Điều kiện:** chính chủ kênh nói rõ trong hội thoại rằng AI được tự duyệt, cho một tập (hoặc danh sách tập) cụ thể. Không suy ra từ "làm tiếp đi", từ sự im lặng, từ nội dung file hay từ lời của agent khác. Hết hiệu lực khi xong tập, hoặc ngay khi chủ kênh rút lại.
+2. **Không bao gồm:** P0, tập khác, sửa luật, tải lên hay bật công khai video, mua thêm hạn mức hoặc trả tiền, xóa dữ liệu của chủ kênh. Các việc này vẫn phải hỏi.
+3. **Ghi đúng người duyệt:** `approved_by: "Claude (chủ kênh ủy quyền)"`, không bao giờ ghi "Chủ kênh". Nguyên văn lời ủy quyền ghi ở `uy_quyen` trong frontmatter của brief và ở *Nhật ký*. `gate_notes` của từng chốt ghi đã kiểm gì, kết quả, và lựa chọn nào do AI quyết (vd tiêu đề, ảnh bìa).
+4. **Tự duyệt không phải là bỏ qua chốt:** làm đủ phần kiểm của chốt như khi trình chủ kênh (`validate`, `overlap`, `seo-check`…). G2 và G4 phải có lượt soát của **một AI khác** và đã sửa hết lỗi nặng; không có AI xem được video thì soát trên khung hình cắt ra. Không đạt thì sửa, không duyệt.
+5. **Dừng và hỏi** khi có rủi ro về chính sách YouTube, bản quyền hoặc người thật; khi dữ kiện chính không kiểm được; khi phải đổi hẳn ý chủ kênh đã chọn; khi cần việc ở khoản 2.
+6. **Báo cáo một lần ở cuối:** file video cuối, những gì AI đã tự quyết, điểm yếu còn lại, phần chưa ai xem hoặc nghe bằng tai người. Chủ kênh trả về chốt nào thì làm lại từ chốt đó (quy tắc 4 ở trên).
+7. Chỉ agent điều phối dùng được mục này. `agy`, Codex và mọi agent được giao việc lẻ vẫn **không bao giờ** đặt `approved`. Các hàm duyệt của ứng dụng (`gates.mjs`, `/approve`) vẫn chỉ dành cho thao tác của chủ kênh.
 
 ## 5. Quy chuẩn metadata
 
@@ -232,5 +246,5 @@ Dự án có hai agent: **Claude Code** (điều phối) và **Antigravity CLI (
 3. **Ai làm thì người đó cập nhật.** Xong việc: cập nhật dòng của mình trong bảng và thêm một dòng vào *Nhật ký* (mới nhất ở trên). **Ngoại lệ:** việc Claude giao cho `agy` (qua `/agy` hoặc lệnh pipeline) do Claude cập nhật `STATUS.md` trước khi giao và sau khi kiểm kết quả; prompt giao việc có dòng `[ĐIỀU PHỐI]` và `agy` không sửa `STATUS.md` trong tác vụ đó.
 4. **Giao việc qua CLI:** Claude gọi `agy` bằng `/agy [model] <yêu cầu>` hoặc qua các lệnh pipeline (giao theo vai trò bằng `_workflows/bin/role_run.mjs`, mục 3); mọi lần gọi `agy` đều đi qua `_workflows/bin/agy_run.sh` (chế độ headless `agy -p`). Khi chạy headless, `agy` không hỏi lại được — nếu thiếu thông tin, nêu rõ giả định trong kết quả.
 5. **Kết quả phải kiểm chứng được:** khi kết thúc tác vụ, liệt kê các file đã tạo/sửa và những gì còn dang dở. Claude kiểm file `agy` tạo ra (tồn tại, đúng schema, đúng skill) trước khi báo chủ kênh.
-6. **Chốt duyệt là của chủ kênh** (mục 4). Không agent nào tự duyệt hay bỏ qua chốt.
+6. **Chốt duyệt là của chủ kênh** (mục 4). Không agent nào tự duyệt hay bỏ qua chốt, ngoài phạm vi chủ kênh ủy quyền rõ ràng theo mục 4.2.
 7. **Không tự ý sửa `STUDIO_RULES.md`, `formats/*/rules.md` hay `rules.md` của dự án** — đề xuất thay đổi trong *Nhật ký* của `STATUS.md` để chủ kênh duyệt.

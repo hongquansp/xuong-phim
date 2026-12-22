@@ -3,7 +3,7 @@ ep_id: ep00_template
 file: 00_input_brief
 gate: G0
 gate_status: draft          # draft | review | approved | changes_requested
-approved_by: null           # chỉ chủ kênh — duyệt bằng: /approve <ep_id> G0
+approved_by: null           # chủ kênh — duyệt bằng: /approve <ep_id> G0 (AI chỉ duyệt thay khi có uy_quyen, STUDIO_RULES.md mục 4.2)
 approved_at: null
 gate_notes: ""
 created: {{CREATED}}

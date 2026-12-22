@@ -10,7 +10,7 @@
 
 | Dự án | Mã | Kiểu phim | P0 Hồ sơ | Tập | Tiến độ |
 |---|---|---|---|---|---|
-| Mèo Ham Học | `meo_ham_hoc` | Short giải thích · Video dài · Phim hoạt hình · Tái sinh giả định | ✅ 2026-12-07 | 48 (ep02–ep49) | [projects/meo_ham_hoc/STATUS.md](projects/meo_ham_hoc/STATUS.md) |
+| Mèo Ham Học | `meo_ham_hoc` | Short giải thích · Video dài · Phim hoạt hình · Tái sinh giả định | ✅ 2026-12-07 | 49 (ep02–ep50) | [projects/meo_ham_hoc/STATUS.md](projects/meo_ham_hoc/STATUS.md) |
 | Professor Oops (tiếng Anh) | `professor_oops` | Short giải thích · Video dài · Phim hoạt hình | ✅ 2026-12-07 (đổi phong cách theo kênh mẫu) | 4 (ep01–ep04) | [projects/professor_oops/STATUS.md](projects/professor_oops/STATUS.md) |
 
 ## Bảng tác vụ (việc chung của xưởng)
@@ -37,6 +37,7 @@
 ## Nhật ký
 
 > Mới nhất ở trên. Mẫu: `- YYYY-MM-DD · <Ai> · <Việc đã làm / quyết định / đề xuất>`. Từ 2026-12-05, việc của một dự án ghi vào nhật ký `STATUS.md` của dự án đó; nhật ký trước ngày này giữ nguyên ở đây.
+- 2026-12-23 · Claude (chủ kênh yêu cầu: *"Cấp quyền duyệt Full cho bạn. Không cần chờ tôi duyệt, cứ làm 1 mạch đến bản cuối cùng luôn. Nếu cần sửa luật trước khi làm. Cho phép AI tự duyệt khi tôi muốn"*) · **Sửa luật: `STUDIO_RULES.md` v5, thêm mục 4.2 "Ủy quyền AI duyệt thay".** Mặc định không đổi: chủ kênh duyệt từng chốt. Khi chủ kênh nói rõ cho một tập, Claude được tự duyệt G0–G5 của đúng tập đó; ghi người duyệt là "Claude (chủ kênh ủy quyền)"; G2 và G4 phải có AI khác soát; không gồm P0, tập khác, sửa luật, tải lên, trả tiền, xóa dữ liệu; báo một lần ở cuối. Sửa theo cho khớp: `CLAUDE.md`, `AGENTS.md`, `CAI_DAT_MAY_MOI.md`, `HUONG_DAN_SU_DUNG.md`, `.claude/commands/approve.md`, `_workflows/roles.json`, khuôn brief. Ứng dụng và hàm duyệt (`gates.mjs`) không đổi. Kiểm: `studio.mjs roles` ✓, `lint-core --warn` ✓. Tập đầu tiên dùng: ep50 (Mèo Ham Học).
 - 2026-12-23 · Claude (khi làm ep49 của Mèo Ham Học) · `AnimSnake.tsx`: thêm `ran.more` (rắn phụ đứng sau con chính, đổi màu bằng `hue`); cảnh không khai báo thì không đổi. Đã ghi ở đầu file và skill 05; `tsc --noEmit` sạch.
 - 2026-12-22 · Claude (khi làm ep49 của Mèo Ham Học) · `studio_remotion/src/templates/`: thêm `AnimSnake.tsx` (`template_props.ran`: con vật thân dài trườn, quấn, siết theo đường cong; bóng trên tường vẽ lại đúng dáng; đèn dầu, cưa, thước, vảy rơi) và hai tùy chọn dùng chung ở `AnimScene.tsx`: `bg_pan` (nền trượt theo mốc thay `bg_scroll`), `op` cho `fx` `flash` (độ đậm, mặc định 0,85 như cũ). Cảnh cũ không khai báo thì không đổi; `tsc` sạch. Ghi ở skill 05.
 - 2026-12-22 · Claude · Bản chia sẻ 0.2.1 (chủ kênh: *"Vậy viéte 1 file hướng dẫn sử dụng vào giúp tôi nhé"*, sau câu hỏi bạn của chủ kênh dùng Codex có làm được video không):

@@ -4,7 +4,7 @@
   "_doc": "Danh mục vai trò của xưởng (lõi — kế hoạch xưởng đa dự án mục 7). Vai trò AI ghi khả năng bắt buộc; chỉ kết nối đủ khả năng mới gán được. Kết nối và cách gán mặc định: studio.config.json ở gốc xưởng; dự án ghi đè trong project.json → roles. Kiểm: node _workflows/bin/studio.mjs roles.",
   "principles": [
     "Việc điều phối (trình tự bước, chốt duyệt, kiểm file) do code làm; AI chỉ làm nội dung — đổi model không làm hỏng quy trình.",
-    "AI \"soát\" không bao giờ thay người \"duyệt\": P0 và G0–G5 chỉ chủ kênh duyệt.",
+    "AI \"soát\" không bao giờ thay người \"duyệt\": P0 và G0–G5 do chủ kênh duyệt (ngoại lệ: chủ kênh ủy quyền rõ cho một tập, STUDIO_RULES.md mục 4.2).",
     "Vai trò soát nên dùng kết nối khác với vai trò được soát (review_of).",
     "Mọi file AI trả về đều qua schema và studio.mjs validate trước khi sang bước sau.",
     "Khóa API không bao giờ nằm trong studio.config.json hay project.json — khóa để trong .secrets/."
