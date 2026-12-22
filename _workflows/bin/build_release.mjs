@@ -7,8 +7,9 @@
 // Tạo dist/xuong-phim-<phiên bản>/ (+ .zip) chỉ chứa LÕI của xưởng — KHÔNG có dự án, tập,
 // media, khóa, lịch sử, kế hoạch nội bộ:
 //   _workflows/ (trừ plans/) · formats/ · templates_dna/ · pipelines/ · studio_remotion/ (trừ node_modules)
-//   · .claude/commands + settings.json · STUDIO_RULES.md · CLAUDE.md · GEMINI.md · HUONG_DAN.md
-//   · Xuong-Phim.cmd · studio.config.json · STATUS.md mới (khuôn) · projects/ trống
+//   · .claude/commands + settings.json · STUDIO_RULES.md · CLAUDE.md · GEMINI.md · AGENTS.md (Codex)
+//   · HUONG_DAN.md · HUONG_DAN_SU_DUNG.md · README.md (khuôn) · Xuong-Phim.cmd · STATUS.md mới (khuôn)
+//   · studio.config.json (phân vai của gói: không cần gói Gemini — mục 2b) · projects/ trống
 //
 // Trước khi đóng gói: lint-core phải sạch, các file JSON lõi phải đạt schema; sau khi chép:
 // dò lại toàn bộ gói theo "dấu vân tay" của các dự án hiện có (tên kênh, mã giọng…) — còn sót là dừng.
@@ -74,7 +75,8 @@ copy('pipelines');
 copy('studio_remotion', { skip: /^studio_remotion\/(public\/ep|src\/dev)(\/|$)/ });
 copy('.claude/commands');
 copy('.claude/settings.json');
-for (const f of ['STUDIO_RULES.md', 'CLAUDE.md', 'GEMINI.md', 'HUONG_DAN.md', 'Xuong-Phim.cmd', 'studio.config.json', '.gitignore', '.gitattributes']) copy(f);
+for (const f of ['STUDIO_RULES.md', 'CLAUDE.md', 'GEMINI.md', 'AGENTS.md', 'HUONG_DAN.md', 'HUONG_DAN_SU_DUNG.md', 'Xuong-Phim.cmd', 'studio.config.json', '.gitignore', '.gitattributes']) copy(f);
+for (const f of ['AGENTS.md', 'HUONG_DAN_SU_DUNG.md']) if (!fs.existsSync(path.join(DEST, f))) die(`Thiếu ${f} ở gốc xưởng — người nhận dùng Codex cần file này`);
 copy('_workflows/templates/studio/STATUS.md', { to: 'STATUS.md' });
 copy('_workflows/templates/studio/README.md', { to: 'README.md' }); // trang đầu cho người nhận (GitHub hiện file này)
 fs.mkdirSync(path.join(DEST, 'projects'), { recursive: true });
@@ -96,6 +98,31 @@ let stripped = 0;
   }
 })(DEST);
 out(`  ✓ Đã chép ${files} file${stripped ? ` (bỏ ${stripped} dòng ghi chú lịch sử)` : ''}`);
+
+// ---- 2b. Phân vai mặc định của bản chia sẻ ----
+// Người nhận thường không có gói Gemini (agy) → các vai trò làm được bằng chữ chuyển sang Claude Code / Codex
+// (ChatGPT Plus). Chỉ đổi trong gói; studio.config.json của xưởng gốc giữ nguyên. Hai vai trò phải XEM video /
+// NGHE tiếng (phan_tich_mau, kiem_ban_dung) chỉ agy làm được → giữ agy; máy không có agy thì bước đó báo
+// "chưa xem/nghe kiểm được" và không chặn chốt.
+const RELEASE_ROLES = {
+  nghien_cuu: { primary: 'claude_code', backup: null, note: 'Bản chia sẻ: không cần gói Gemini. Máy chỉ có Codex thì Codex tự làm (mã 10).' },
+  soat_kich_ban: { primary: 'codex', backup: 'claude_code', note: 'Soát trước G2 bằng model khác model viết (D7); không có ChatGPT thì Claude tự soát một lượt riêng.' },
+  prompt_hinh: { primary: 'claude_code', backup: null, note: 'Bản chia sẻ: không cần gói Gemini.' },
+  tao_anh: { primary: 'codex', backup: null, note: 'Vẽ ảnh bằng Codex (ChatGPT Plus) qua codex_image.mjs; hạn mức ảnh theo giờ.' },
+  seo: { primary: 'claude_code', backup: null, note: 'Bản chia sẻ: không cần gói Gemini.' },
+};
+{
+  const cfgPath = path.join(DEST, 'studio.config.json');
+  const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+  for (const [role, a] of Object.entries(RELEASE_ROLES)) {
+    if (!cfg.assignments?.[role]) die(`studio.config.json không có vai trò ${role} — sửa RELEASE_ROLES trong build_release.mjs`);
+    for (const c of [a.primary, a.backup].filter(Boolean)) if (!cfg.connections?.[c]) die(`studio.config.json không có kết nối ${c} (vai trò ${role})`);
+    cfg.assignments[role] = { ...cfg.assignments[role], ...a };
+  }
+  fs.writeFileSync(cfgPath, JSON.stringify(cfg, null, 2) + '\n', 'utf8');
+  const stillAgy = Object.entries(cfg.assignments).filter(([, a]) => a.primary === 'agy' || a.backup === 'agy').map(([r]) => r);
+  out(`  ✓ Phân vai của gói: ${Object.entries(RELEASE_ROLES).map(([r, a]) => `${r}→${a.primary}`).join(', ')}${stillAgy.length ? ` · còn cần agy: ${stillAgy.join(', ')}` : ''}`);
+}
 
 // ---- 3. Rút gọn mã (tùy chọn) ----
 if (flag('protect')) {
@@ -122,6 +149,16 @@ if (flag('protect')) {
   }
   fs.rmSync(path.join(DEST, '_workflows', 'lib'), { recursive: true, force: true }); // đã gộp vào từng file chạy
   out(`  ✓ Rút gọn ${entries.length} file chạy (đã gộp _workflows/lib/)`);
+}
+
+// ---- 3b. Gói tự kiểm bằng chính mã trong gói: cấu hình đạt schema, mọi vai trò gán đúng khả năng ----
+{
+  const run = (a) => spawnSync(process.execPath, [path.join(DEST, '_workflows', 'bin', 'studio.mjs'), ...a], { cwd: DEST, encoding: 'utf8' });
+  const vr = run(['validate', path.join(DEST, 'studio.config.json')]);
+  if (vr.status !== 0) die(`studio.config.json của gói chưa đạt schema:\n${vr.stdout}${vr.stderr}`);
+  const rr = run(['roles']);
+  if (rr.status !== 0) die(`Phân vai trong gói có lỗi:\n${rr.stdout}${rr.stderr}`);
+  out('  ✓ Gói tự kiểm: cấu hình đạt schema, phân vai hợp lệ');
 }
 
 // ---- 4. Dò dấu vân tay dự án trong gói ----

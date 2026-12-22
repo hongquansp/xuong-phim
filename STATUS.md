@@ -37,6 +37,13 @@
 ## Nhật ký
 
 > Mới nhất ở trên. Mẫu: `- YYYY-MM-DD · <Ai> · <Việc đã làm / quyết định / đề xuất>`. Từ 2026-12-05, việc của một dự án ghi vào nhật ký `STATUS.md` của dự án đó; nhật ký trước ngày này giữ nguyên ở đây.
+- 2026-12-22 · Claude · Bản chia sẻ 0.2.1 (chủ kênh: *"Vậy viéte 1 file hướng dẫn sử dụng vào giúp tôi nhé"*, sau câu hỏi bạn của chủ kênh dùng Codex có làm được video không):
+  - `HUONG_DAN_SU_DUNG.md`: hướng dẫn cho người nhận, từ lúc cài xong tới video đầu tiên. Có cách dùng Claude Code và Codex (mục 4C: tin nhắn mẫu cho từng bước), cách duyệt chốt, đăng YouTube, chi phí, lỗi thường gặp.
+  - `AGENTS.md`: luật cho Codex khi Codex lái xưởng. Đã thử: Codex tự nạp file này, nhận vai điều phối, và nêu đúng thứ tự cho `/make-script` (luật → file lệnh → kiểm chốt).
+  - `codex_image.mjs` chạy Codex trong thư mục tạm, như `codex_text.mjs`, để lượt vẽ ảnh không nạp `AGENTS.md`. Đã vẽ thử 1 ảnh từ gói (1 lượt ảnh ChatGPT Plus): đạt, có bản gốc `_goc/`, có ghi lượt dùng.
+  - `build_release.mjs`: chép thêm 2 file trên (thiếu thì dừng). Thêm mục 2b: trong gói, nghiên cứu, prompt ảnh, SEO giao Claude Code; soát kịch bản, vẽ ảnh giao Codex. Chỉ `phan_tich_mau`, `kiem_ban_dung` còn agy. `studio.config.json` của xưởng không đổi. Thêm bước gói tự kiểm: schema + `roles`.
+  - README người nhận, nhãn trang Kiểm tra máy (Codex "nên có"), `CAI_DAT_MAY_MOI.md` mục 6 và 11.
+  - Đóng gói 142 file, sạch dấu vân tay. Đã đẩy lên https://github.com/hongquansp/xuong-phim-mau (mốc 476c22d); mở 2 file mới không cần đăng nhập: HTTP 200.
 - 2026-12-22 · Claude · Bản chia sẻ cho người khác (chủ kênh: *"share để họ clone về dùng cho họ thôi chứ k dùng chung"*):
   - Dọn 27 chỗ lõi nhắc tên dự án; toàn là ghi chú lịch sử "epNN Mèo Ham Học" trong skill 05, mẫu Remotion, `depth_motion.py`, `master.mjs`. `mechanical_summary` của 2 DNA đặt `null`, vì file gốc nằm trong `raw_ref/`, ngoài git. `lint-core` đã sạch.
   - Trang đầu cho người nhận `_workflows/templates/studio/README.md`, `build_release.mjs` chép thành `README.md`. Dòng git riêng trong `CLAUDE.md` được bỏ khỏi bản chia sẻ.

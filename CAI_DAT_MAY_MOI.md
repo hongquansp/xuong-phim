@@ -97,7 +97,7 @@ Video, giọng, nhạc, ảnh dựng (`projects/*/episodes/*/assets/`, `renders/
 
 ## 6. Quy trình xưởng — đọc ở đâu
 
-Trước khi làm bất cứ việc gì, đọc **`CLAUDE.md`** (vai trò của Claude, lệnh, môi trường) và **`STUDIO_RULES.md`** (luật lõi, thắng mọi file khác). Hướng dẫn cho chủ kênh: **`HUONG_DAN.md`**.
+Trước khi làm bất cứ việc gì, đọc **`CLAUDE.md`** (vai trò của Claude, lệnh, môi trường) và **`STUDIO_RULES.md`** (luật lõi, thắng mọi file khác). Hướng dẫn cho chủ kênh: **`HUONG_DAN.md`** (từng màn hình của ứng dụng) và **`HUONG_DAN_SU_DUNG.md`** (làm một video từ đầu đến cuối). **`AGENTS.md`** là bản luật cho Codex khi Codex lái xưởng thay Claude. Đổi lệnh hay quy trình thì cập nhật cả file này.
 
 **Ba tầng luật:** Lõi (`STUDIO_RULES.md`) > Kiểu phim (`formats/<id>/rules.md`) > Dự án (`projects/<id>/rules.md`) > brief của tập. Tầng dưới chỉ được thêm hoặc siết luật, không được nới.
 
@@ -240,12 +240,15 @@ Người khác clone **kho chia sẻ** về làm kênh riêng của họ. Kho n�
 - **Kho chia sẻ:** `https://github.com/hongquansp/xuong-phim-mau.git` (công khai — ai có link cũng clone được)
 - **Thư mục trên máy:** `dist/kho-chia-se/`. `dist/` nằm ngoài git của kho riêng. Máy mới thì clone kho chia sẻ vào đúng chỗ này, rồi đặt `git config user.name "Xưởng Phim"` và `git config user.email "hongquansp@users.noreply.github.com"` để không lộ email cá nhân.
 - **Trang đầu cho người nhận:** `_workflows/templates/studio/README.md`. Công cụ đóng gói chép file này thành `README.md`.
+- **Cho người dùng Codex:** `AGENTS.md` và `HUONG_DAN_SU_DUNG.md` ở gốc kho riêng, công cụ đóng gói chép sang (thiếu thì dừng).
+- **Phân vai của gói** (`RELEASE_ROLES`, mục 2b của `build_release.mjs`): trong gói, nghiên cứu, prompt ảnh và SEO giao Claude Code; soát kịch bản và vẽ ảnh giao Codex (ChatGPT Plus). Người nhận không cần gói Gemini. Chỉ `phan_tich_mau` và `kiem_ban_dung` còn để agy, vì phải xem video và nghe tiếng. `studio.config.json` của xưởng gốc không đổi.
 
 **Mỗi lần phát hành:**
 1. Tăng `version` trong `_workflows/app/app.json` (và số ở dòng đầu `HUONG_DAN.md`).
 2. `node _workflows/bin/build_release.mjs`. Lệnh phải qua đủ các bước kiểm:
    - `lint-core` sạch; còn tên kênh thì sửa thành ghi chú chung, hoặc thêm `lint-core: cho phép` vào dòng `.md` muốn bỏ khỏi bản chia sẻ;
    - JSON đạt schema;
+   - gói tự kiểm bằng mã trong gói: cấu hình đạt schema, phân vai hợp lệ;
    - không còn dấu vân tay kênh.
 3. Chép sang kho chia sẻ, giữ `.git` và giữ `STATUS.md` của lần đầu để người dùng `git pull` không bị xung đột (robocopy trả mã 0–7 là thành công):
    ```powershell
