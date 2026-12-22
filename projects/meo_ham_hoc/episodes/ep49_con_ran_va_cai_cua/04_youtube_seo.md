@@ -2,14 +2,14 @@
 ep_id: ep49_con_ran_va_cai_cua
 file: 04_youtube_seo
 gate: G5
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null
-approved_at: null
-gate_notes: ""
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: Chủ kênh
+approved_at: 2026-12-23
+gate_notes: "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-23): \"Duyệt G5, tiêu đề xước hai phân, bìa Kẻ thù là ai\" — trả lời câu hỏi \"Anh/chị có duyệt gói đăng (G5) của Short 'Con rắn và cái cưa' không, và chọn tiêu đề số mấy, ảnh bìa số mấy?\" → tiêu đề 1 (Con rắn và cái cưa: xước hai phân mà chết), ảnh bìa 1 (KẺ THÙ LÀ AI?)."
 produced_by: Claude (skill 06, vai trò seo → claude_code; không dùng Gemini theo yêu cầu 2026-12-11)
 model: claude-opus-5-6
-chosen_title: null          # 1 | 2 | 3 — chủ kênh chọn khi duyệt
-chosen_thumbnail: null      # 1 | 2 | 3
+chosen_title: 1             # 1 | 2 | 3 — chủ kênh chọn khi duyệt
+chosen_thumbnail: 1         # 1 | 2 | 3
 updated: 2026-12-23
 ---
 
