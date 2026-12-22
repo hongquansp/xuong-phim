@@ -33,6 +33,7 @@ import type {Storyboard} from '../lib/types';
  *   scales?  {from [x,y], land [[x,y]…], at, every?, dur?, still?} vài chiếc vảy xanh bay lả tả rồi nằm yên (still = nằm sẵn) — nói cái chết bằng biểu tượng
  *   sparks?  [{at [x,y], from, n?, r? (bán kính văng, W), dur?, color?}…] tia lửa nhỏ văng ra (răng cưa cứa, răng cắn vào thép)
  *   plasters? [{at [x,y], w, rot?, from?}…] miếng băng cá nhân (chỗ "bị xước" của người) — đặt `z` ≥ 40 để nằm trên nhân vật
+ *   more?    [{như snake, thêm hue? (độ, đổi màu da), o? (hệ số độ dày viền, mặc định theo r), from? (khung bắt đầu hiện)}…] rắn phụ, vẽ SAU LƯNG con chính, không quấn cưa, không có bóng trên tường (gia đình nó đứng chờ ngoài cửa)
  *   z?       thứ tự lớp (mặc định 9 = dưới mọi `layers`) · flip? true = lật ngang cả sân khấu này (không dùng cùng `ruler`)
  *   lamp?    {at [x,y] (chân đèn), h? (cao, H; 0 = chỉ có quầng sáng), on? [[khung, 0–1]…] ngọn lửa (về 0 = tắt, có sợi khói), r, op} đèn dầu + quầng sáng bập bùng
  *   dim?     [[khung, 0–1]…] tối cả cảnh (nằm dưới rắn và cưa)
@@ -841,6 +842,19 @@ export const SnakeStage: React.FC<{r: Bag; sb: Storyboard; f: number; seed: stri
           </mask>
         )}
         {saw && saw.hide !== true && saw.blocks !== false && <Blocks s={saw} v={v} o={o} />}
+        {(Array.isArray(r.more) ? r.more : []).filter(isBag).map((m, i) => {
+          if (f < num(m.from, 0)) return null;
+          const mp = spineOf(m, v);
+          if (!mp) return null;
+          const oo = o * num(m.o, Math.min(1, num(m.r, 0.03) / 0.03 + 0.12));
+          return (
+            <g key={`m${i}`} style={num(m.hue, 0) ? {filter: `hue-rotate(${num(m.hue, 0)}deg)`} : undefined}>
+              {runsOf(mp).map((q, k) => <Run key={k} sp={mp} a={q.a} b={q.b} o={oo} />)}
+              {isBag(m.scratch) && <Scratch c={m.scratch} sp={mp} v={v} o={oo} />}
+              <Head s={m} sp={mp} v={v} o={oo} id={`${seed}-mat${i}`} />
+            </g>
+          );
+        })}
         {show && sp && runs.filter((q) => q.z !== 1).map((q, i) => <Run key={`s${i}`} sp={sp} a={q.a} b={q.b} o={o} blade={blade} />)}
         {!front && !headAlwaysFront && headEl}
         {saw && saw.hide !== true && <Saw s={saw} v={v} o={o} />}

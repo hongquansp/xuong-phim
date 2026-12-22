@@ -5,7 +5,7 @@
 // Chạy lại khi G3 đã duyệt: giữ chốt (đặt LAI_REVIEW=1 nếu nội dung cảnh đổi). Vạch chân tường trên nền và chỗ đứng của nhân vật
 // đặt tạm — đo lại trên ảnh thật sau khi vẽ (skill 05), như ep42, ep45, ep46.
 import fs from 'node:fs';
-import {SAW, FLOOR, LAMP, LIGHT, LOOSE, TIGHT, SINK, LIMP, LIE, GOON, OVER, BACK, BITE, HURT, dx, VT, GO, CAT} from './hinh49.mjs';
+import {SAW, FLOOR, LAMP, LIGHT, LOOSE, TIGHT, SINK, LIMP, LIE, GOON, OVER, BACK, BITE, HURT, HOI, RAVUON, CHO_LON, CHO_BE, dx, VT, GO, CAT, DAI} from './hinh49.mjs';
 const D = 'projects/meo_ham_hoc/episodes/ep49_con_ran_va_cai_cua/';
 const EP = 'projects/meo_ham_hoc/episodes/';
 const sb = JSON.parse(fs.readFileSync(D + '03_storyboard.json', 'utf8'));
@@ -14,10 +14,10 @@ const B = Object.fromEntries(tm.blocks.map((b) => [b.block_id, b]));
 const W = (bl, i) => B[bl].words[i].start_frame; // khung tuyệt đối của từ thứ i
 const WE = (bl, i) => B[bl].words[i].end_frame;
 const VOICE = tm.total_frames;
-const TAILF = 39;                                // giữ hình cuối 1,3 giây (kịch bản G2)
+const TAILF = 33;                                // giữ hình cuối 1,1 giây (kịch bản bản 3)
 const TOTAL = VOICE + TAILF;
 // kiểm thứ tự từ: chỉ số từ trong bảng T dựa trên cách tách này — giọng đổi thì báo ngay
-const EXPECT = {B01: 11, B02: 14, B03: 15, B04: 14, B05: 16, B06: 11, B07: 9, B08: 10, B09: 37, B10: 17, B11: 27, B12: 15, B13: 11};
+const EXPECT = {B01: 11, B02: 14, B03: 15, B04: 14, B05: 16, B06: 11, B07: 9, B08: 10, B081: 6, B09: 37, B10: 17, B11: 27, B12: 15, B13: 11, B14: 18};
 for (const [k, n] of Object.entries(EXPECT)) if (B[k].words.length !== n) throw new Error(`${k}: ${B[k].words.length} từ, cần ${n} — sửa chỉ số từ trong bảng T`);
 const DUT = W('B07', 3); // chữ "đứt": bóng con rắn đứt khúc, nhạc tắt hẳn
 const REO = W('B01', 10); // chữ "chết" ở câu mở đầu: bóng rũ xuống
@@ -80,7 +80,7 @@ const CAST = {
   O1: ['Đồ vật (chân ngựa có con dơi bám · thìa sạch · khung thoại răng cưa)', 'ref40 Z2, C4', [['chan_ngua_doi', 'cẳng chân ngựa, con dơi bé tí bám gần móng'], ['cai_thia', 'cái thìa kim loại sạch, trống'], ['khung_thoai_cua', 'khung thoại bằng thép, mép dưới là răng cưa, không chữ']],
     `Create one image: a sticker sheet of three pictures for a vertical Vietnamese educational video, in the SAME flat 2D style as the attached reference sheets: flat solid colors, thick uniform dark-brown outlines, no shading, very few details, instantly recognizable at a small size.\nLeft to right: (1) the lower part of ONE chestnut-brown horse leg, from the knee down to the dark hoof, standing straight, with the very small round chocolate-brown bat of attached reference sheet 2 clinging to it just above the hoof, its mouth touching the leg; no blood, no wound; (2) one shiny metal tablespoon, clean and EMPTY, lying horizontally, handle to the right; (3) ${BUB}, with a small tail at the lower left.\nEach picture LARGE, complete and separate, wide clear gaps between them.\n${CUT.replace('between poses', 'between objects')}\nAvoid: text, letters, numbers, logos, magenta or pink on the objects, 3D rendering, photorealism, shadows, blood, wounds.`],
 };
-const REUSE = {be_buon: 'ep42_meo_nho_cung_dien/assets/cast/be_buon.png', anh_hut: 'ep46_on_thi_tu_hoi/assets/cast/anh_hut.png'};
+const REUSE = {be_buon: 'ep42_meo_nho_cung_dien/assets/cast/be_buon.png', anh_hut: 'ep46_on_thi_tu_hoi/assets/cast/anh_hut.png', be_cuoi: 'ep45_so_1089/assets/cast/be_cuoi.png', anh_cuoi: 'ep46_on_thi_tu_hoi/assets/cast/anh_hut.png, ghép nét cười của anh_voi.png bằng mã: _cong_cu/anh_cuoi.py', nguoi_dua_may: 'ep46_on_thi_tu_hoi/assets/cast/bo_trao.png, đổi phong bao đỏ thành điện thoại bằng mã: _cong_cu/dien_thoai.py'};
 
 // ───── tiện ích ─────
 const F = (n) => `assets/cast/${n}.png`;
@@ -256,6 +256,16 @@ const T = [
     ran: {saw: {...SAW, glint: [[6, 0], [34, 1]]}, lamp: lamp({on: 0}), shadow: {pivot: [0.58, 0.64], k: 1.06, shift: [-0.02, -0.022], op: 0.26, blur: 9, sun: true, floor: FLOOR, snake: false}, scales: {size: 0.03, land: [[0.62, 0.553], [0.47, 0.705], [0.7, 0.72]], still: true}},
     sfx_extra: [sx('soft_chime', 10, -20)],
   }), ['birds_soft', 0, -14], null, 'Máy tiến lại gần: cái cưa im lìm, một vệt nắng lướt qua lưỡi, một chiếc vảy nằm trên răng cưa — giữ thêm một nhịp lặng'],
+  // ── B081 · câu hỏi giữa phim (thêm ở bản 3 theo ý chủ kênh)
+  ['B081', 0, 'N03_xuong_moc_sang', 'G-CAN', (R, S) => {
+    const xong = R(W('B081', 4)); // "con": dấu hỏi thành hình
+    return {
+      ...NGU,
+      cam: [[0, 1.55, 0.6, 0.52], [xong - 6, 1.22, 0.6, 0.462], [S.dur, 1.28, 0.6, 0.455]],
+      ran: {saw: SAW, lamp: lamp({on: 0}), snake: {paths: [HOI], go: [[0, 0.1], [xong, 1]], go_ease: 'inout', len: DAI(HOI), taper: 0.3, face: -1, hide: true, sway: 0.006}, shadow: {pivot: [0.58, 0.64], k: 1, op: [[0, 0.3], [14, 0.62]], blur: 5, sun: true, floor: FLOOR}, scales: {size: 0.036, land: [[0.62, 0.553], [0.47, 0.705], [0.7, 0.72]], still: true}},
+      sfx_extra: [sx('pop_soft', xong, -14)],
+    };
+  }, ['snake_slither', 0, -14], null, 'CÂU HỎI GIỮA PHIM: cái cưa vẫn nằm im trong nắng sớm. Trên tường, cái bóng con rắn từ sau lưỡi cưa trườn lên, cuộn lại thành một dấu hỏi lớn; chiếc vảy nằm trên răng cưa chính là dấu chấm. Không nhạc, giữ một nhịp cho người xem tự trả lời'],
   // ── B09 · con ngựa hoang
   ['B09', 0, 'N04_dong_co_chieu', 'G-TOAN', (R, S) => ({
     ...MANG,
@@ -403,17 +413,52 @@ const T = [
     const c = [t, ...CAM0];
     return {
       cam: [[0, 1.2, 0.58, 0.5], [t - 2, ...CAM0], [S.dur, ...CAM0]],
-      ran: {saw: SAW, lamp: lamp(), snake: {paths: [GOON], go: [[0, goX(0.68)], [S.dur, 0.93]], len: 1.6, mood: 'relax', scratch: {d: 0.17, w: 0.08, side: -6.4, at: -20}}, shadow: sh({k: 1.35, op: 0.3})},
+      ran: {saw: SAW, lamp: lamp(), snake: {paths: [GOON], go: [[0, goX(0.68)], [S.dur, +(goX(0.68) + ((0.93 - goX(0.68)) * S.dur) / 82).toFixed(4)]], len: 1.6, mood: 'relax', scratch: {d: 0.17, w: 0.08, side: -6.4, at: -20}}, shadow: sh({k: 1.35, op: 0.3})},
       math: {items: [
         {type: 'label', text: 'ĐỪNG SIẾT', at: SC(c, 0.5, 0.185), size: +(0.052 / CAM0[0]).toFixed(4), color: '#FFFFFF', bg: '#1B1410', from: t, z: 40},
         {type: 'label', text: 'CÁI CƯA', at: SC(c, 0.5, 0.283), size: +(0.068 / CAM0[0]).toFixed(4), color: '#FFFFFF', bg: RED, from: R(W('B13', 9)), z: 41},
       ]},
       sfx_extra: [sx('snake_slither', 0, -12), sx('soft_chime', t, -12)],
     };
-  }, ['night_crickets', 0, -14], 'ĐỪNG SIẾT CÁI CƯA', 'Đúng góc máy của khung 0: vẫn vết xước nhỏ ấy, nhưng lần này con rắn không ngoái lại, mặt nhẹ nhõm trườn đi về phía cửa. Chữ lớn "ĐỪNG SIẾT CÁI CƯA". Cái cưa nằm lại một mình — xem lại thì nối thẳng vào khung 0'],
+  }, ['night_crickets', 0, -14], 'ĐỪNG SIẾT CÁI CƯA', 'Đúng góc máy của khung 0: vẫn vết xước nhỏ ấy, nhưng lần này con rắn không ngoái lại, mặt nhẹ nhõm trườn đi về phía cửa. Chữ lớn "ĐỪNG SIẾT CÁI CƯA". Cái cưa nằm lại phía sau'],
+  // ── B14 · lời dặn cuối (thêm ở bản 3 theo ý chủ kênh)
+  ['B14', 0, 'P27_hem_sang_som', 'G-TOAN', (R, S) => {
+    const A = [[0.225, 0.73], [0.585, 0.715], [0.835, 0.735]], H = [0.325, 0.325, 0.27];
+    const b1 = R(W('B14', 4)), b2 = R(W('B14', 7)); // "bạn" · "người"
+    return {
+      cam: [[0, 1.0, 0.5, 0.52], [S.dur, 1.07, 0.5, 0.55]],
+      layers: [
+        {file: F('nguoi_dua_may'), path: [[0, 0.14, 0.73], [12, ...A[0]]], h: H[0], bob: 'idle', z: 4},
+        {file: F('anh_hut'), at: A[1], h: H[1], flip: true, bob: 'idle', z: 3, exit: 'none', exit_at: b1},
+        {file: F('anh_cuoi'), at: A[1], h: H[1], flip: true, bob: 'idle', z: 3, enter: 'none', enter_at: b1},
+        {file: F('be_buon'), at: A[2], h: H[2], bob: 'idle', z: 5, exit: 'none', exit_at: b2},
+        {file: F('be_cuoi'), at: A[2], h: H[2], flip: true, bob: 'idle', z: 5, enter: 'none', enter_at: b2},
+      ],
+      ran: {z: 60, plasters: [
+        {at: PT('nguoi_dua_may', A[0], H[0], 0.34, 0.1), w: 0.08, rot: 18, from: -20},
+        {at: PT('anh_cuoi', A[1], H[1], 0.42, 0.11), w: 0.075, rot: -18, from: -20},
+        {at: PT('be_buon', A[2], H[2], 0.72, 0.13), w: 0.07, rot: -24, from: -20},
+      ]},
+      sfx_extra: [sx('pop_soft', b1, -9), sx('pop_soft', b2, -9)],
+    };
+  }, ['morning_street', 0, -14], null, 'Con hẻm buổi sáng, vẫn ba người ấy, ai cũng còn miếng băng nhỏ. Người đàn ông chìa điện thoại đang mở đoạn phim cho bạn bè và người thân xem: đúng chữ "bạn bè" cậu sinh viên hết lo, mỉm cười; đúng chữ "người thân" cậu bé đang buồn bật cười'],
+  ['B14', 9, 'N02_cua_mo_ra_vuon', 'G-CAN', (R, S) => {
+    const toi = R(W('B14', 16)); // "đi": tới nơi
+    return {
+      cam: [[0, 1.0, 0.5, 0.5], [toi + 8, 1.9, 0.705, 0.485], [S.dur, 2.0, 0.71, 0.487]],
+      ran: {saw: {...SAW, at: [0.16, 0.64]}, lamp: lamp({at: [0.36, 0.735]}),
+        snake: {paths: [RAVUON], go: [[0, 0.7], [toi + 10, 1]], go_ease: 'out', len: 0.95, r: 0.0195, mood: 'relax', scratch: {d: 0.2, w: 0.05, side: -6.4, at: -20}},
+        more: [
+          {paths: [CHO_LON], len: DAI(CHO_LON), r: 0.017, face: -1, mood: 'relax', sway: 0.006, hue: 24},
+          {paths: [CHO_BE], len: DAI(CHO_BE), r: 0.0105, face: -1, mood: 'relax', sway: 0.009, hue: -18, head: 1.45},
+        ],
+        shadow: sh({pivot: [0.36, 0.664], k: 1.35, op: 0.32, snake: false})},
+      sfx_extra: [sx('snake_slither', 2, -14), sx('soft_chime', toi + 4, -11)],
+    };
+  }, ['night_crickets', 0, -14], null, 'KHUNG CUỐI: đúng góc máy của cảnh cánh cửa đầu phim, nhưng lần này con rắn bỏ cái cưa lại, mang theo vết xước nhỏ trườn qua cửa. Ngoài vườn trăng, con rắn lớn và con rắn bé vẫn đứng chờ nó. Giữ hình 1,1 giây rồi xem lại từ đầu'],
 ];
 
-const CHAP = {B01: 'Vết xước', B02: 'Vết xước', B03: 'Vết xước', B04: 'Ăn thua', B05: 'Ăn thua', B06: 'Ăn thua', B07: 'Ăn thua', B08: 'Ăn thua', B09: 'Ngựa hoang', B10: 'Ngựa hoang', B11: 'Bài học', B12: 'Bài học', B13: 'Bài học'};
+const CHAP = {B01: 'Vết xước', B02: 'Vết xước', B03: 'Vết xước', B04: 'Ăn thua', B05: 'Ăn thua', B06: 'Ăn thua', B07: 'Ăn thua', B08: 'Ăn thua', B081: 'Ăn thua', B09: 'Ngựa hoang', B10: 'Ngựa hoang', B11: 'Bài học', B12: 'Bài học', B13: 'Bài học', B14: 'Bài học'};
 const starts = T.map((r, i) => (i === 0 ? 0 : r[1] === 0 ? B[r[0]].start_frame : W(r[0], r[1]) - 1));
 for (let i = 1; i < starts.length; i++) if (starts[i] - starts[i - 1] < 15) throw new Error(`cảnh ${i} ngắn hơn 15 khung`);
 const goc = T.map((r) => r[3]);
@@ -468,7 +513,7 @@ const NEW_GATE = {
   status: 'review',
   approved_by: null,
   approved_at: null,
-  notes: `Claude 2026-12-22: ${scenes.length} cảnh · ${TOTAL} khung = ${sec(TOTAL)} giây (giọng ${sec(VOICE)} giây + giữ hình cuối ${sec(TAILF)} giây) · timing measured (giọng Tony Hoang eleven_v4, audio_sync --gap 0.25 --tempo 1.2 --pause B07=1.0,B08=0.8 --level -18; lượt chọn: assets/voice/_takes/CHON.md — mới kiểm bằng máy, chưa ai nghe bằng tai). Mở đầu: cụm gây tò mò "Con rắn này chỉ bị xước hai phân, vậy mà chết" nghe từ giây 0,00 tới giây ${sec(hookEnd)} (đo bằng words[], trọn trong 3 giây đầu); khung 0 = con rắn nằm trên răng cưa, vết xước, thước đo, chữ "2 cm". Khoảnh khắc nặng nhất: "đứt" ở giây ${sec(DUT)}, nhạc tắt từ đó; im lặng sau "chết" ${sec(B.B08.start_frame - WE('B07', 8))} giây. Câu đáng kể lại B12 từ giây ${sec(B.B12.start_frame)} (10 giây cuối bắt đầu từ giây ${sec(TOTAL - 300)}). Khung cuối trở về đúng góc máy khung 0. Nhịp cắt: ${scenes.length} cảnh ≈ ${Math.round((scenes.length * 1800) / TOTAL)} cắt/phút; nhanh nhất ở B06. Con rắn, cái cưa, đèn dầu, thước, vảy và mọi cái bóng VẼ BẰNG MÃ (${nCode} cảnh không cần ảnh nhân vật) — khác lệ thường của kênh (nhân vật là ảnh vẽ tách lớp, rules.md mục 1) để thân rắn trườn, quấn, siết được thật và bóng luôn đúng dáng rắn; đã có tiền lệ hình dựng bằng mã ở ep32, ep33, ep44, ep45. Không máu, không vết thương, không cảnh lưỡi cưa cắt da thịt: cái chết chỉ hiện bằng bóng trên tường, vảy rơi và ngọn đèn tắt. Cần vẽ sau G3 (Codex): ${NEWBG.length} nền mới + ${Object.keys(CAST).length} tờ nhân vật/đồ vật (${Object.values(CAST).reduce((a, c) => a + c[2].length, 0)} hình tách lớp). Dùng lại không vẽ: ${OLDBG.length} nền (${OLDBG.map((k) => IMG[k][3].split('/')[0].split('_')[0]).join(', ')}) và cậu bé (ep42), anh sinh viên (ep46).`,
+  notes: `Claude 2026-12-23, BẢN 3: thêm hai câu theo ý chủ kênh (câu hỏi giữa phim B081 "Vậy cái gì giết con rắn?" và lời dặn cuối B14 "Hãy chia sẻ đến bạn bè và người thân, để ai bị xước cũng nhẹ lòng đi tiếp.") → ba cảnh mới ở B081 và B14, cảnh cuối của B13 ngắn lại; các cảnh khác giữ nguyên như bản đã duyệt G3 ngày 2026-12-22. Không vẽ ảnh mới. Tổng: ${scenes.length} cảnh · ${TOTAL} khung = ${sec(TOTAL)} giây (giọng ${sec(VOICE)} giây + giữ hình cuối ${sec(TAILF)} giây) · timing measured (giọng Tony Hoang eleven_v4, audio_sync --gap 0.25 --tempo 1.2 --pause B07=1.0,B08=0.5,B081=0.55,B13=0.35 --level -18; lượt chọn: assets/voice/_takes/CHON.md — mới kiểm bằng máy, chưa ai nghe bằng tai). Mở đầu: cụm gây tò mò "Con rắn này chỉ bị xước hai phân, vậy mà chết" nghe từ giây 0,00 tới giây ${sec(hookEnd)} (đo bằng words[], trọn trong 3 giây đầu); khung 0 = con rắn nằm trên răng cưa, vết xước, thước đo, chữ "2 cm". Khoảnh khắc nặng nhất: "đứt" ở giây ${sec(DUT)}, nhạc tắt từ đó; im lặng sau "chết" ${sec(B.B08.start_frame - WE('B07', 8))} giây. Câu đáng kể lại B12 từ giây ${sec(B.B12.start_frame)} (10 giây cuối bắt đầu từ giây ${sec(TOTAL - 300)}). Khung cuối: con rắn qua cửa gặp gia đình nó, cùng xưởng mộc ban đêm với khung 0 nên xem lại vẫn liền. Nhịp cắt: ${scenes.length} cảnh ≈ ${Math.round((scenes.length * 1800) / TOTAL)} cắt/phút; nhanh nhất ở B06. Con rắn, cái cưa, đèn dầu, thước, vảy và mọi cái bóng VẼ BẰNG MÃ (${nCode} cảnh không cần ảnh nhân vật) — khác lệ thường của kênh (nhân vật là ảnh vẽ tách lớp, rules.md mục 1) để thân rắn trườn, quấn, siết được thật và bóng luôn đúng dáng rắn; đã có tiền lệ hình dựng bằng mã ở ep32, ep33, ep44, ep45. Không máu, không vết thương, không cảnh lưỡi cưa cắt da thịt: cái chết chỉ hiện bằng bóng trên tường, vảy rơi và ngọn đèn tắt. Cần vẽ sau G3 (Codex): ${NEWBG.length} nền mới + ${Object.keys(CAST).length} tờ nhân vật/đồ vật (${Object.values(CAST).reduce((a, c) => a + c[2].length, 0)} hình tách lớp). Dùng lại không vẽ: ${OLDBG.length} nền (${OLDBG.map((k) => IMG[k][3].split('/')[0].split('_')[0]).join(', ')}) và cậu bé (ep42, ep45), anh sinh viên và người đàn ông đưa điện thoại (ep46, đổi phong bao thành điện thoại và ghép nét cười bằng mã).`,
 };
 sb.gate = OLD_GATE?.status === 'approved' && process.env.LAI_REVIEW !== '1' ? OLD_GATE : NEW_GATE;
 fs.writeFileSync(D + '03_storyboard.json', JSON.stringify(sb, null, 2) + '\n');
@@ -491,7 +536,7 @@ updated: 2026-12-22
 >
 > - **Người đàn ông** là nhân vật hư cấu, không giống người thật.
 > - **Không máu, không vết thương, không xác:** con dơi chỉ bám vào chân, cái thìa sạch và trống, con ngựa nằm như ngủ.
-> - **Khung thoại răng cưa** thay cho "một câu nói khó nghe": bằng thép, mép dưới là răng cưa, không có chữ. Ở cảnh đêm anh ôm siết nó như con rắn siết cái cưa; ở cảnh cuối anh buông nó ra.
+> - **Khung thoại răng cưa** thay cho "một câu nói khó nghe": bằng thép, mép dưới là răng cưa, không có chữ. Ở cảnh đêm anh ôm siết nó như con rắn siết cái cưa; ở B13 anh buông nó ra.
 > - **Dùng lại, không vẽ:** ${Object.entries(REUSE).map(([k, v]) => `\`${k}.png\` (${v})`).join(' · ')}.
 > - **Máy tự dựng, không cần vẽ:** con rắn (mọi dáng, mọi nét mặt), cái cưa và khúc gỗ kê, mọi cái bóng trên tường, đèn dầu, thước gỗ, vảy rơi, miếng băng, vệt sáng tới cửa, chữ "2 cm", "1 thìa", "HIỆU ỨNG NGỰA HOANG", "ĐỪNG SIẾT CÁI CƯA", dấu ✗, chữ nhỏ "Chuyện ngụ ngôn", "Chuyện kể trên mạng".
 
@@ -505,9 +550,9 @@ fs.writeFileSync(D + '03_cast_prompts.md', c);
 const mm = (f) => `${Math.floor(f / 1800)}:${String(Math.floor((f % 1800) / 30)).padStart(2, '0')},${Math.floor((f % 30) / 3)}`;
 const v = `# Bảng hình tiếng Việt — Con rắn và cái cưa (ep49)
 
-> Để chủ kênh xem nhanh trước khi duyệt G3. Thời gian đo trên giọng đọc thật (${sec(VOICE)} giây) + giữ hình cuối ${sec(TAILF)} giây = **${sec(TOTAL)} giây**, ${scenes.length} cảnh. Con rắn, cái cưa, đèn dầu và mọi cái bóng do máy dựng bằng mã nên trườn, quấn, siết được thật. Cần vẽ mới sau khi duyệt: ${NEWBG.length} nền và ${Object.keys(CAST).length} tờ nhân vật (ngựa, dơi, người, xe máy). Không máu, không vết thương.
+> Để chủ kênh xem nhanh trước khi duyệt G3. Thời gian đo trên giọng đọc thật (${sec(VOICE)} giây) + giữ hình cuối ${sec(TAILF)} giây = **${sec(TOTAL)} giây**, ${scenes.length} cảnh. Con rắn, cái cưa, đèn dầu và mọi cái bóng do máy dựng bằng mã nên trườn, quấn, siết được thật. Ảnh đã vẽ xong từ bản 1 (${NEWBG.length} nền, ${Object.keys(CAST).length} tờ nhân vật); bản 3 không vẽ thêm. Không máu, không vết thương.
 >
-> **Mốc đo:** câu mở đầu nghe trọn ở giây ${sec(hookEnd)} · bóng con rắn đứt khúc giây ${sec(DUT)} (nhạc tắt) · câu đáng kể lại từ giây ${sec(B.B12.start_frame)} · khung cuối trở về đúng góc máy khung đầu.
+> **Mốc đo:** câu mở đầu nghe trọn ở giây ${sec(hookEnd)} · bóng con rắn đứt khúc giây ${sec(DUT)} (nhạc tắt) · câu đáng kể lại từ giây ${sec(B.B12.start_frame)} · câu hỏi giữa phim giây ${sec(B.B081.start_frame)} · lời dặn cuối từ giây ${sec(B.B14.start_frame)}. **Bản 3 (2026-12-23) thêm ba cảnh: câu hỏi giữa phim (khối B081) và lời dặn chia sẻ (khối B14); các cảnh khác giữ như bản đã duyệt.**
 
 | Cảnh | Lúc | Dài | Lời đọc | Nền | Thấy gì trên hình |
 |---|---|---|---|---|---|

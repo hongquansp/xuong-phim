@@ -72,7 +72,8 @@ if viec=="sfx": sys.exit()
 T=json.load(open(E+"audio_timing.json",encoding="utf8")); SB=json.load(open(E+"03_storyboard.json",encoding="utf8")); TOT=SB["audio"]["total_frames"]/30; N=int(TOT*R); bed=np.zeros((N,2))
 B={b["block_id"]:b for b in T["blocks"]}; s=lambda bid:B[bid]["start_frame"]/30
 DUT=B["B07"]["words"][3]["start_frame"]/30        # chữ "đứt" — nhạc tắt phụt tại đây
-print(f"mốc: B05 {s('B05'):.2f} · đứt {DUT:.2f} · B09 {s('B09'):.2f} · B11 {s('B11'):.2f} · B12 {s('B12'):.2f} · hết {TOT:.2f}")
+HOI=B["B081"]["words"][-1]["end_frame"]/30        # hết câu hỏi "Vậy cái gì giết con rắn?" — lặng nửa giây rồi đàn tranh vang lên
+print(f"mốc: B05 {s('B05'):.2f} · đứt {DUT:.2f} · hết câu hỏi {HOI:.2f} · B09 {s('B09'):.2f} · B11 {s('B11'):.2f} · B12 {s('B12'):.2f} · hết {TOT:.2f}")
 def env(x,w=R//10): return np.array([rms(x[i:i+w]) for i in range(0,len(x)-w,w)])
 def song(ep,f):  # (phần có tiếng, phần có tiếng + đuôi ngân)
     d=next(x for x in os.listdir(P) if x.startswith(ep)); x=load(P+d+"/assets/music/"+f+".mp3"); e=env(x); on=np.where(e>-32)[0]; tail=np.where(e>-55)[0]
@@ -95,10 +96,13 @@ on,_=song("ep35_da","m1_loi_dan"); a,b=0,s("B05")+0.1; print(f"m1_loi_dan {a:.2f
 # B05–B07 "đứt": nổi điên, quấn (m1_dem, khúc 7,2–10,9 giây: nhịp căng lớn dần) → siết (m3_gio, 4,9 giây đầu: trống dồn hết cỡ, chưa vào đoạn tắt dần) — cắt phụt đúng chữ "đứt"
 def cut(ep,f,a,b): d=next(x for x in os.listdir(P) if x.startswith(ep)); return load(P+d+"/assets/music/"+f+".mp3")[int(a*R):int(b*R)]
 k=cut("ep31_yet","m3_gio",0,4.9); g0=DUT-4.9; put(cut("ep37_b52","m1_dem",7.2,7.2+g0+0.15-(s("B05")-0.05)),s("B05")-0.05,0.12,0.2); put(k,g0,0.05,0.015,1); print(f"m1_dem {s('B05')-0.05:.2f}→{g0+0.15:.2f} · m3_gio {g0:.2f}→{DUT:.2f}")
-# "đứt" → hết B08: KHÔNG nhạc (chỉ tiếng vảy rơi, đèn tắt, chim sáng)
-# B09–B10: chuyện con ngựa — giọng kể chuyện xưa: đàn tranh trên nền dây trầm
-on,_=song("ep34_nguyen","m5_su"); a,b=s("B09")-0.05,s("B11")+0.85; print(f"m5_su {a:.2f}→{b:.2f} có tiếng {len(on)/R:.2f}s"); put(loop(on,int((b-a)*R)),a,0.15,0.4,4)   # +4 dB: bản gốc nhỏ hơn nhạc nửa đầu
-# B11–B13: ngoài đời, bài học — piano êm + đàn tranh, hợp âm kết rơi đúng khung cuối
-_,full=song("ep37_b52","m5_hom_nay"); need=int((TOT-s("B11")+0.05)*R); k=full[-need:] if len(full)>need else full; a=TOT-len(k)/R; print(f"m5_hom_nay {a:.2f}→{TOT:.2f} (lấy {len(k)/R:.2f}s cuối trên {len(full)/R:.2f}s)"); put(k,a,0.3,0.05,4)
-bed=limit(bed); i=int(DUT*R); j=int((s("B09")-0.05)*R); bed[i:j]=0
+# "đứt" → hết câu hỏi B081: KHÔNG nhạc (chỉ tiếng vảy rơi, đèn tắt, chim sáng, bóng rắn trườn)
+# hết câu hỏi → B10: chuyện con ngựa — giọng kể chuyện xưa: đàn tranh trên nền dây trầm
+_,full=song("ep34_nguyen","m5_su"); a=HOI+0.55; print(f"m5_su {a:.2f}→{a+len(full)/R:.2f} (trọn bản, tự ngân hết)"); put(full,a,0.15,0.05,4)   # +4 dB: bản gốc nhỏ hơn nhạc nửa đầu
+# B11–B14: ngoài đời, bài học, lời dặn cuối — piano êm + đàn tranh; hợp âm kết dâng lên đúng lúc giọng dứt (giây 12,5–13,5 của bản gốc → TOT−0,9)
+def them_cau(x,p,L,xf=0.06):  # nghe tới giây p+L rồi quay về p: câu nhạc lặp mỗi L giây nên mối nối không lộ
+    a=int(p*R); b=int((p+L)*R); k=int(xf*R); c=np.cos(np.linspace(0,np.pi/2,k))[:,None]; s_=np.sin(np.linspace(0,np.pi/2,k))[:,None]
+    return np.concatenate([x[:b-k],x[b-k:b]*c+x[a-k:a]*s_,x[a:]])
+_,full=song("ep37_b52","m5_hom_nay"); full=them_cau(full,1.39,4.496); a=TOT-len(full)/R+0.83; print(f"m5_hom_nay {a:.2f}→{TOT:.2f} (bản nối dài {len(full)/R:.2f}s, hợp âm kết quanh giây {a+4.496+13.1:.2f})"); put(full,a,0.12,0.05,4)
+bed=limit(bed); i=int(DUT*R); j=int((HOI+0.55)*R); bed[i:j]=0
 save(A+"music/bed.wav",bed); print("nhạc từng giây:"," ".join(f"{rms(bed[i:i+R]):.0f}" for i in range(0,N,R)))

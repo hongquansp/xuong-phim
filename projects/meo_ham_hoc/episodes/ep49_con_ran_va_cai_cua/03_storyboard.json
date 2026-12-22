@@ -12,19 +12,19 @@
   "timing_source": "measured",
   "audio": {
     "voice_file": "assets/voice/voice_full.wav",
-    "voice_frames": 1658,
-    "total_frames": 1697,
-    "total_duration_sec": 56.567,
+    "voice_frames": 1865,
+    "total_frames": 1898,
+    "total_duration_sec": 63.267,
     "music_file": "assets/music/bed.wav",
     "lufs_target": -14,
     "music_gain_db": 4
   },
   "gate": {
     "gate": "G3",
-    "status": "approved",
-    "approved_by": "Chủ kênh",
-    "approved_at": "2026-12-22",
-    "notes": "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-22): \"Duyệt G3, làm tiếp đi\" — trả lời câu hỏi \"Anh/chị có duyệt bảng chia cảnh (G3) của Short 'Con rắn và cái cưa' để tôi vẽ ảnh và dựng bản nháp không?\" · Claude 2026-12-22: 37 cảnh · 1697 khung = 56,57 giây (giọng 55,27 giây + giữ hình cuối 1,30 giây) · timing measured (giọng Tony Hoang eleven_v4, audio_sync --gap 0.25 --tempo 1.2 --pause B07=1.0,B08=0.8 --level -18; lượt chọn: assets/voice/_takes/CHON.md — mới kiểm bằng máy, chưa ai nghe bằng tai). Mở đầu: cụm gây tò mò \"Con rắn này chỉ bị xước hai phân, vậy mà chết\" nghe từ giây 0,00 tới giây 2,47 (đo bằng words[], trọn trong 3 giây đầu); khung 0 = con rắn nằm trên răng cưa, vết xước, thước đo, chữ \"2 cm\". Khoảnh khắc nặng nhất: \"đứt\" ở giây 21,43, nhạc tắt từ đó; im lặng sau \"chết\" 1,23 giây. Câu đáng kể lại B12 từ giây 48,00 (10 giây cuối bắt đầu từ giây 46,57). Khung cuối trở về đúng góc máy khung 0. Nhịp cắt: 37 cảnh ≈ 39 cắt/phút; nhanh nhất ở B06. Con rắn, cái cưa, đèn dầu, thước, vảy và mọi cái bóng VẼ BẰNG MÃ (23 cảnh không cần ảnh nhân vật) — khác lệ thường của kênh (nhân vật là ảnh vẽ tách lớp, rules.md mục 1) để thân rắn trườn, quấn, siết được thật và bóng luôn đúng dáng rắn; đã có tiền lệ hình dựng bằng mã ở ep32, ep33, ep44, ep45. Không máu, không vết thương, không cảnh lưỡi cưa cắt da thịt: cái chết chỉ hiện bằng bóng trên tường, vảy rơi và ngọn đèn tắt. Cần vẽ sau G3 (Codex): 7 nền mới + 7 tờ nhân vật/đồ vật (18 hình tách lớp). Dùng lại không vẽ: 3 nền (ep30, ep45, ep20) và cậu bé (ep42), anh sinh viên (ep46)."
+    "status": "review",
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "Claude 2026-12-23, BẢN 3: thêm hai câu theo ý chủ kênh (câu hỏi giữa phim B081 \"Vậy cái gì giết con rắn?\" và lời dặn cuối B14 \"Hãy chia sẻ đến bạn bè và người thân, để ai bị xước cũng nhẹ lòng đi tiếp.\") → ba cảnh mới ở B081 và B14, cảnh cuối của B13 ngắn lại; các cảnh khác giữ nguyên như bản đã duyệt G3 ngày 2026-12-22. Không vẽ ảnh mới. Tổng: 40 cảnh · 1898 khung = 63,27 giây (giọng 62,17 giây + giữ hình cuối 1,10 giây) · timing measured (giọng Tony Hoang eleven_v4, audio_sync --gap 0.25 --tempo 1.2 --pause B07=1.0,B08=0.5,B081=0.55,B13=0.35 --level -18; lượt chọn: assets/voice/_takes/CHON.md — mới kiểm bằng máy, chưa ai nghe bằng tai). Mở đầu: cụm gây tò mò \"Con rắn này chỉ bị xước hai phân, vậy mà chết\" nghe từ giây 0,00 tới giây 2,47 (đo bằng words[], trọn trong 3 giây đầu); khung 0 = con rắn nằm trên răng cưa, vết xước, thước đo, chữ \"2 cm\". Khoảnh khắc nặng nhất: \"đứt\" ở giây 21,43, nhạc tắt từ đó; im lặng sau \"chết\" 1,23 giây. Câu đáng kể lại B12 từ giây 50,60 (10 giây cuối bắt đầu từ giây 53,27). Khung cuối: con rắn qua cửa gặp gia đình nó, cùng xưởng mộc ban đêm với khung 0 nên xem lại vẫn liền. Nhịp cắt: 40 cảnh ≈ 38 cắt/phút; nhanh nhất ở B06. Con rắn, cái cưa, đèn dầu, thước, vảy và mọi cái bóng VẼ BẰNG MÃ (25 cảnh không cần ảnh nhân vật) — khác lệ thường của kênh (nhân vật là ảnh vẽ tách lớp, rules.md mục 1) để thân rắn trườn, quấn, siết được thật và bóng luôn đúng dáng rắn; đã có tiền lệ hình dựng bằng mã ở ep32, ep33, ep44, ep45. Không máu, không vết thương, không cảnh lưỡi cưa cắt da thịt: cái chết chỉ hiện bằng bóng trên tường, vảy rơi và ngọn đèn tắt. Cần vẽ sau G3 (Codex): 7 nền mới + 7 tờ nhân vật/đồ vật (18 hình tách lớp). Dùng lại không vẽ: 3 nền (ep30, ep45, ep20) và cậu bé (ep42, ep45), anh sinh viên và người đàn ông đưa điện thoại (ep46, đổi phong bao thành điện thoại và ghép nét cười bằng mã)."
   },
   "scenes": [
     {
@@ -5748,9 +5748,9 @@
       "chapter": "Ăn thua",
       "script_ref": "B08",
       "start_frame": 806,
-      "duration_frames": 53,
+      "duration_frames": 44,
       "start_sec": 26.867,
-      "duration_sec": 1.767,
+      "duration_sec": 1.467,
       "template_type": "anim_scene",
       "template_props": {
         "subtitle_y": 0.76,
@@ -5765,7 +5765,7 @@
             0.59
           ],
           [
-            53,
+            44,
             1.95,
             0.58,
             0.59
@@ -5865,11 +5865,208 @@
     },
     {
       "scene_id": "S021",
+      "chapter": "Ăn thua",
+      "script_ref": "B081",
+      "start_frame": 850,
+      "duration_frames": 86,
+      "start_sec": 28.333,
+      "duration_sec": 2.867,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện ngụ ngôn",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.55,
+            0.6,
+            0.52
+          ],
+          [
+            42,
+            1.22,
+            0.6,
+            0.462
+          ],
+          [
+            86,
+            1.28,
+            0.6,
+            0.455
+          ]
+        ],
+        "ran": {
+          "saw": {
+            "at": [
+              0.58,
+              0.64
+            ],
+            "w": 0.68
+          },
+          "lamp": {
+            "at": [
+              0.84,
+              0.772
+            ],
+            "h": 0.115,
+            "r": 0.8,
+            "op": 0.42,
+            "on": 0
+          },
+          "snake": {
+            "paths": [
+              [
+                [
+                  0.62,
+                  0.507,
+                  1
+                ],
+                [
+                  0.62,
+                  0.468,
+                  1
+                ],
+                [
+                  0.632,
+                  0.436,
+                  1
+                ],
+                [
+                  0.69,
+                  0.402,
+                  1
+                ],
+                [
+                  0.742,
+                  0.36,
+                  1
+                ],
+                [
+                  0.748,
+                  0.31,
+                  1
+                ],
+                [
+                  0.7,
+                  0.267,
+                  1
+                ],
+                [
+                  0.62,
+                  0.251,
+                  1
+                ],
+                [
+                  0.54,
+                  0.267,
+                  1
+                ],
+                [
+                  0.494,
+                  0.308,
+                  1
+                ],
+                [
+                  0.492,
+                  0.337,
+                  1
+                ]
+              ]
+            ],
+            "go": [
+              [
+                0,
+                0.1
+              ],
+              [
+                48,
+                1
+              ]
+            ],
+            "go_ease": "inout",
+            "len": 0.7974,
+            "taper": 0.3,
+            "face": -1,
+            "hide": true,
+            "sway": 0.006
+          },
+          "shadow": {
+            "pivot": [
+              0.58,
+              0.64
+            ],
+            "k": 1,
+            "op": [
+              [
+                0,
+                0.3
+              ],
+              [
+                14,
+                0.62
+              ]
+            ],
+            "blur": 5,
+            "sun": true,
+            "floor": 0.585
+          },
+          "scales": {
+            "size": 0.036,
+            "land": [
+              [
+                0.62,
+                0.553
+              ],
+              [
+                0.47,
+                0.705
+              ],
+              [
+                0.7,
+                0.72
+              ]
+            ],
+            "still": true
+          }
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 48,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "Vậy cái gì giết con rắn?",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). EXACTLY the same workshop, the same camera, the same wall, the same planks and the same straight wall-to-floor line at 58 percent of the image height as in attached image 1, but now it is EARLY MORNING: soft golden sunlight comes in low from the right and lays a warm patch with gentle leaf shadows on the plain ochre wall, light dust floats in the air, the floor is dry and clean. Calm, silent, fresh. Empty, ready for characters to be added later. Do NOT draw a lamp, a saw or any tool. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N03_xuong_moc_sang.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "snake_slither",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "N03 · G-CAN · CÂU HỎI GIỮA PHIM: cái cưa vẫn nằm im trong nắng sớm. Trên tường, cái bóng con rắn từ sau lưỡi cưa trườn lên, cuộn lại thành một dấu hỏi lớn; chiếc vảy nằm trên răng cưa chính là dấu chấm. Không nhạc, giữ một nhịp cho người xem tự trả lời"
+    },
+    {
+      "scene_id": "S022",
       "chapter": "Ngựa hoang",
       "script_ref": "B09",
-      "start_frame": 859,
+      "start_frame": 936,
       "duration_frames": 66,
-      "start_sec": 28.633,
+      "start_sec": 31.2,
       "duration_sec": 2.2,
       "template_type": "anim_scene",
       "template_props": {
@@ -5926,12 +6123,12 @@
       "notes": "N04 · G-TOAN · Đồng cỏ mênh mông lúc hoàng hôn, một con ngựa hoang đứng gặm cỏ. Chữ nhỏ trên đỉnh: \"Chuyện kể trên mạng\""
     },
     {
-      "scene_id": "S022",
+      "scene_id": "S023",
       "chapter": "Ngựa hoang",
       "script_ref": "B09",
-      "start_frame": 925,
+      "start_frame": 1002,
       "duration_frames": 32,
-      "start_sec": 30.833,
+      "start_sec": 33.4,
       "duration_sec": 1.067,
       "template_type": "anim_scene",
       "template_props": {
@@ -5995,12 +6192,12 @@
       "notes": "N04 · G-VAT · Cận cái chân ngựa to như cột nhà, một con dơi bé tí bám gần móng (không máu)"
     },
     {
-      "scene_id": "S023",
+      "scene_id": "S024",
       "chapter": "Ngựa hoang",
       "script_ref": "B09",
-      "start_frame": 957,
+      "start_frame": 1034,
       "duration_frames": 39,
-      "start_sec": 31.9,
+      "start_sec": 34.467,
       "duration_sec": 1.3,
       "template_type": "anim_scene",
       "template_props": {
@@ -6100,12 +6297,12 @@
       "notes": "N04 · G-VAT · Một chiếc thìa sạch xoay giữa khung hình, chữ \"1 thìa\" — mất có chừng ấy"
     },
     {
-      "scene_id": "S024",
+      "scene_id": "S025",
       "chapter": "Ngựa hoang",
       "script_ref": "B09",
-      "start_frame": 996,
+      "start_frame": 1073,
       "duration_frames": 32,
-      "start_sec": 33.2,
+      "start_sec": 35.767,
       "duration_sec": 1.067,
       "template_type": "anim_scene",
       "template_props": {
@@ -6201,12 +6398,12 @@
       "notes": "N04 · G-THAP · Con dơi bay vút đi mất; con ngựa giật mình, trừng mắt nhìn xuống chân"
     },
     {
-      "scene_id": "S025",
+      "scene_id": "S026",
       "chapter": "Ngựa hoang",
       "script_ref": "B09",
-      "start_frame": 1028,
+      "start_frame": 1105,
       "duration_frames": 44,
-      "start_sec": 34.267,
+      "start_sec": 36.833,
       "duration_sec": 1.467,
       "template_type": "anim_scene",
       "template_props": {
@@ -6282,13 +6479,13 @@
       "notes": "N05 · G-THAP · Đêm: con ngựa phi điên cuồng. Phía sau nó không có ai đuổi, trên lưng cũng không còn gì"
     },
     {
-      "scene_id": "S026",
+      "scene_id": "S027",
       "chapter": "Ngựa hoang",
       "script_ref": "B09",
-      "start_frame": 1072,
-      "duration_frames": 37,
-      "start_sec": 35.733,
-      "duration_sec": 1.233,
+      "start_frame": 1149,
+      "duration_frames": 38,
+      "start_sec": 38.3,
+      "duration_sec": 1.267,
       "template_type": "anim_scene",
       "template_props": {
         "subtitle_y": 0.76,
@@ -6306,7 +6503,7 @@
             0.5
           ],
           [
-            37,
+            38,
             0.4
           ]
         ],
@@ -6318,7 +6515,7 @@
             0.5
           ],
           [
-            37,
+            38,
             1.06,
             0.5,
             0.55
@@ -6383,12 +6580,12 @@
       "notes": "N06 · G-CAO · Trời rạng: con ngựa lảo đảo rồi từ từ nằm xuống cỏ, nhắm mắt; chỉ còn dáng tối trên nền nắng sớm"
     },
     {
-      "scene_id": "S027",
+      "scene_id": "S028",
       "chapter": "Ngựa hoang",
       "script_ref": "B10",
-      "start_frame": 1109,
+      "start_frame": 1187,
       "duration_frames": 67,
-      "start_sec": 36.967,
+      "start_sec": 39.567,
       "duration_sec": 2.233,
       "template_type": "anim_scene",
       "template_props": {
@@ -6489,12 +6686,12 @@
       "notes": "N06 · G-CAO · Máy lùi ra từ trên cao: đồng cỏ trống trơn, con ngựa bé xíu nằm giữa; ngay gần máy, con dơi treo ngược trên cành ngủ ngon — nó chẳng hề biết gì"
     },
     {
-      "scene_id": "S028",
+      "scene_id": "S029",
       "chapter": "Ngựa hoang",
       "script_ref": "B10",
-      "start_frame": 1176,
+      "start_frame": 1254,
       "duration_frames": 57,
-      "start_sec": 39.2,
+      "start_sec": 41.8,
       "duration_sec": 1.9,
       "template_type": "anim_scene",
       "template_props": {
@@ -7027,12 +7224,12 @@
       "notes": "N04 · G-NGUOC · Hai cái bóng đen trên nền trời cam: phía trên con ngựa phi không ngừng, phía dưới con rắn siết cái cưa — cùng một kiểu tự hại mình. Chữ lớn \"HIỆU ỨNG NGỰA HOANG\" bật lên giữa hai bóng"
     },
     {
-      "scene_id": "S029",
+      "scene_id": "S030",
       "chapter": "Bài học",
       "script_ref": "B11",
-      "start_frame": 1233,
+      "start_frame": 1311,
       "duration_frames": 65,
-      "start_sec": 41.1,
+      "start_sec": 43.7,
       "duration_sec": 2.167,
       "template_type": "anim_scene",
       "template_props": {
@@ -7150,12 +7347,12 @@
       "notes": "P27 · G-TOAN · Con hẻm buổi sáng, ba người đứng đó: cậu bé, người đàn ông, cậu sinh viên. Theo nhịp đọc, mỗi người bật lên một miếng băng nhỏ trên đầu — ai cũng có lúc bị xước"
     },
     {
-      "scene_id": "S030",
+      "scene_id": "S031",
       "chapter": "Bài học",
       "script_ref": "B11",
-      "start_frame": 1298,
+      "start_frame": 1376,
       "duration_frames": 36,
-      "start_sec": 43.267,
+      "start_sec": 45.867,
       "duration_sec": 1.2,
       "template_type": "anim_scene",
       "template_props": {
@@ -7295,12 +7492,12 @@
       "notes": "P03 · G-CAN · Người đàn ông mở điện thoại: một tin nhắn bật ra — khung thoại bằng thép, mép dưới là răng cưa — bay sượt qua ngực anh"
     },
     {
-      "scene_id": "S031",
+      "scene_id": "S032",
       "chapter": "Bài học",
       "script_ref": "B11",
-      "start_frame": 1334,
+      "start_frame": 1412,
       "duration_frames": 40,
-      "start_sec": 44.467,
+      "start_sec": 47.067,
       "duration_sec": 1.333,
       "template_type": "anim_scene",
       "template_props": {
@@ -7466,12 +7663,12 @@
       "notes": "P20 · G-THAP · Trên đường, một chiếc xe máy vọt từ sau lên, tạt ngang trước đầu xe anh; anh phanh gấp, giật mình"
     },
     {
-      "scene_id": "S032",
+      "scene_id": "S033",
       "chapter": "Bài học",
       "script_ref": "B11",
-      "start_frame": 1374,
+      "start_frame": 1452,
       "duration_frames": 28,
-      "start_sec": 45.8,
+      "start_sec": 48.4,
       "duration_sec": 0.933,
       "template_type": "anim_scene",
       "template_props": {
@@ -7550,12 +7747,12 @@
       "notes": "P20 · G-TOAN · Chiếc xe kia đã đi xa tít, mất hút. Chỉ còn anh đứng lại giữa đường, giơ nắm tay"
     },
     {
-      "scene_id": "S033",
+      "scene_id": "S034",
       "chapter": "Bài học",
       "script_ref": "B11",
-      "start_frame": 1402,
+      "start_frame": 1480,
       "duration_frames": 38,
-      "start_sec": 46.733,
+      "start_sec": 49.333,
       "duration_sec": 1.267,
       "template_type": "anim_scene",
       "template_props": {
@@ -8050,12 +8247,12 @@
       "notes": "N07 · G-CAN · Đêm khuya, anh vẫn ngồi trên giường, ôm siết cái khung thoại răng cưa vào ngực. Trên tường sau lưng anh: đúng cái bóng con rắn quấn cưa"
     },
     {
-      "scene_id": "S034",
+      "scene_id": "S035",
       "chapter": "Bài học",
       "script_ref": "B12",
-      "start_frame": 1440,
+      "start_frame": 1518,
       "duration_frames": 59,
-      "start_sec": 48,
+      "start_sec": 50.6,
       "duration_sec": 1.967,
       "template_type": "anim_scene",
       "template_props": {
@@ -8266,12 +8463,12 @@
       "notes": "N01 · G-VAT · Trở lại vết xước 2 cm và cây thước; đúng chữ \"vết xước\" một dấu ✗ đỏ hiện lên — không phải vì nó"
     },
     {
-      "scene_id": "S035",
+      "scene_id": "S036",
       "chapter": "Bài học",
       "script_ref": "B12",
-      "start_frame": 1499,
+      "start_frame": 1577,
       "duration_frames": 60,
-      "start_sec": 49.967,
+      "start_sec": 52.567,
       "duration_sec": 2,
       "template_type": "anim_scene",
       "template_props": {
@@ -8765,12 +8962,12 @@
       "notes": "N01 · G-THAP · CÂU ĐÁNG KỂ LẠI, hình rõ nhất phim: bắt đầu từ cái đầu quái vật trên tường, rồi máy lùi ra — thấy ngọn đèn, thấy con rắn đang tự siết mình. Con quái vật chính là cái bóng của nó; nanh và mắt sáng tan đi, còn bóng cái cưa từ đầu tới cuối vẫn nằm im"
     },
     {
-      "scene_id": "S036",
+      "scene_id": "S037",
       "chapter": "Bài học",
       "script_ref": "B13",
-      "start_frame": 1559,
+      "start_frame": 1637,
       "duration_frames": 56,
-      "start_sec": 51.967,
+      "start_sec": 54.567,
       "duration_sec": 1.867,
       "template_type": "anim_scene",
       "template_props": {
@@ -8890,13 +9087,13 @@
       "notes": "P27 · G-CAN · Sáng hôm sau, vẫn con hẻm ấy: anh buông cái khung thoại răng cưa rơi lại phía sau, tay dán miếng băng nhỏ, mỉm cười đi tiếp về phía có nắng"
     },
     {
-      "scene_id": "S037",
+      "scene_id": "S038",
       "chapter": "Bài học",
       "script_ref": "B13",
-      "start_frame": 1615,
-      "duration_frames": 82,
-      "start_sec": 53.833,
-      "duration_sec": 2.733,
+      "start_frame": 1693,
+      "duration_frames": 60,
+      "start_sec": 56.433,
+      "duration_sec": 2,
       "template_type": "anim_scene",
       "template_props": {
         "subtitle_y": 0.76,
@@ -8914,7 +9111,7 @@
             0.525
           ],
           [
-            82,
+            60,
             1.75,
             0.66,
             0.525
@@ -9038,8 +9235,8 @@
                 0.4125
               ],
               [
-                82,
-                0.93
+                60,
+                0.7912
               ]
             ],
             "len": 1.6,
@@ -9124,7 +9321,460 @@
         "gain_db": -14
       },
       "transition_in": "cut",
-      "notes": "N01 · G-VAT · Đúng góc máy của khung 0: vẫn vết xước nhỏ ấy, nhưng lần này con rắn không ngoái lại, mặt nhẹ nhõm trườn đi về phía cửa. Chữ lớn \"ĐỪNG SIẾT CÁI CƯA\". Cái cưa nằm lại một mình — xem lại thì nối thẳng vào khung 0"
+      "notes": "N01 · G-VAT · Đúng góc máy của khung 0: vẫn vết xước nhỏ ấy, nhưng lần này con rắn không ngoái lại, mặt nhẹ nhõm trườn đi về phía cửa. Chữ lớn \"ĐỪNG SIẾT CÁI CƯA\". Cái cưa nằm lại phía sau"
+    },
+    {
+      "scene_id": "S039",
+      "chapter": "Bài học",
+      "script_ref": "B14",
+      "start_frame": 1753,
+      "duration_frames": 57,
+      "start_sec": 58.433,
+      "duration_sec": 1.9,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.52
+          ],
+          [
+            57,
+            1.07,
+            0.5,
+            0.55
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/nguoi_dua_may.png",
+            "path": [
+              [
+                0,
+                0.14,
+                0.73
+              ],
+              [
+                12,
+                0.225,
+                0.73
+              ]
+            ],
+            "h": 0.325,
+            "bob": "idle",
+            "z": 4
+          },
+          {
+            "file": "assets/cast/anh_hut.png",
+            "at": [
+              0.585,
+              0.715
+            ],
+            "h": 0.325,
+            "flip": true,
+            "bob": "idle",
+            "z": 3,
+            "exit": "none",
+            "exit_at": 21
+          },
+          {
+            "file": "assets/cast/anh_cuoi.png",
+            "at": [
+              0.585,
+              0.715
+            ],
+            "h": 0.325,
+            "flip": true,
+            "bob": "idle",
+            "z": 3,
+            "enter": "none",
+            "enter_at": 21
+          },
+          {
+            "file": "assets/cast/be_buon.png",
+            "at": [
+              0.835,
+              0.735
+            ],
+            "h": 0.27,
+            "bob": "idle",
+            "z": 5,
+            "exit": "none",
+            "exit_at": 34
+          },
+          {
+            "file": "assets/cast/be_cuoi.png",
+            "at": [
+              0.835,
+              0.735
+            ],
+            "h": 0.27,
+            "flip": true,
+            "bob": "idle",
+            "z": 5,
+            "enter": "none",
+            "enter_at": 34
+          }
+        ],
+        "ran": {
+          "z": 60,
+          "plasters": [
+            {
+              "at": [
+                0.1651,
+                0.4375
+              ],
+              "w": 0.08,
+              "rot": 18,
+              "from": -20
+            },
+            {
+              "at": [
+                0.5563,
+                0.4257
+              ],
+              "w": 0.075,
+              "rot": -18,
+              "from": -20
+            },
+            {
+              "at": [
+                0.8954,
+                0.5001
+              ],
+              "w": 0.07,
+              "rot": -24,
+              "from": -20
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 21,
+            "gain_db": -9
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 34,
+            "gain_db": -9
+          }
+        ]
+      },
+      "voice_text": "Hãy chia sẻ đến bạn bè và người thân,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "[Dùng lại ảnh đã vẽ (ep30_tau_san_bay_card/assets/broll/P27_hem_sang_som.png) — không vẽ lại] Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination), matching the rendering style of the attached reference images. Camera: eye level, deep perspective. A narrow Saigon alley in the early morning of 1964: small wooden and tin houses, laundry, potted plants, an old bicycle against a wall, a steaming street-food stove far away, fresh golden sunlight coming from the end of the alley at 50% of the width and 38% of the height. The pavement is empty, ready for one character walking. Fresh, ordinary, peaceful. Keep the important content inside the central 80% of the width; keep the lowest 20% of the frame calm and simple. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/P27_hem_sang_som.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu (dùng lại ep30)"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "morning_street",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "P27 · G-TOAN · Con hẻm buổi sáng, vẫn ba người ấy, ai cũng còn miếng băng nhỏ. Người đàn ông chìa điện thoại đang mở đoạn phim cho bạn bè và người thân xem: đúng chữ \"bạn bè\" cậu sinh viên hết lo, mỉm cười; đúng chữ \"người thân\" cậu bé đang buồn bật cười"
+    },
+    {
+      "scene_id": "S040",
+      "chapter": "Bài học",
+      "script_ref": "B14",
+      "start_frame": 1810,
+      "duration_frames": 88,
+      "start_sec": 60.333,
+      "duration_sec": 2.933,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            52,
+            1.9,
+            0.705,
+            0.485
+          ],
+          [
+            88,
+            2,
+            0.71,
+            0.487
+          ]
+        ],
+        "ran": {
+          "saw": {
+            "at": [
+              0.16,
+              0.64
+            ],
+            "w": 0.68
+          },
+          "lamp": {
+            "at": [
+              0.36,
+              0.735
+            ],
+            "h": 0.115,
+            "r": 0.8,
+            "op": 0.42
+          },
+          "snake": {
+            "paths": [
+              [
+                [
+                  -0.5,
+                  0.72,
+                  1
+                ],
+                [
+                  -0.2,
+                  0.716,
+                  1
+                ],
+                [
+                  0.1,
+                  0.712,
+                  1
+                ],
+                [
+                  0.3,
+                  0.708,
+                  1
+                ],
+                [
+                  0.42,
+                  0.7,
+                  1
+                ],
+                [
+                  0.505,
+                  0.676,
+                  1
+                ],
+                [
+                  0.53,
+                  0.644,
+                  1
+                ],
+                [
+                  0.572,
+                  0.617,
+                  1
+                ],
+                [
+                  0.618,
+                  0.6,
+                  1
+                ],
+                [
+                  0.624,
+                  0.577,
+                  1
+                ],
+                [
+                  0.606,
+                  0.555,
+                  1
+                ],
+                [
+                  0.628,
+                  0.536,
+                  1
+                ]
+              ]
+            ],
+            "go": [
+              [
+                0,
+                0.7
+              ],
+              [
+                54,
+                1
+              ]
+            ],
+            "go_ease": "out",
+            "len": 0.95,
+            "r": 0.0195,
+            "mood": "relax",
+            "scratch": {
+              "d": 0.2,
+              "w": 0.05,
+              "side": -6.4,
+              "at": -20
+            }
+          },
+          "more": [
+            {
+              "paths": [
+                [
+                  [
+                    0.905,
+                    0.55,
+                    1
+                  ],
+                  [
+                    0.878,
+                    0.556,
+                    1
+                  ],
+                  [
+                    0.846,
+                    0.551,
+                    1
+                  ],
+                  [
+                    0.818,
+                    0.556,
+                    1
+                  ],
+                  [
+                    0.806,
+                    0.541,
+                    1
+                  ],
+                  [
+                    0.833,
+                    0.527,
+                    1
+                  ],
+                  [
+                    0.846,
+                    0.505,
+                    1
+                  ],
+                  [
+                    0.829,
+                    0.482,
+                    1
+                  ],
+                  [
+                    0.796,
+                    0.471,
+                    1
+                  ]
+                ]
+              ],
+              "len": 0.286,
+              "r": 0.017,
+              "face": -1,
+              "mood": "relax",
+              "sway": 0.006,
+              "hue": 24
+            },
+            {
+              "paths": [
+                [
+                  [
+                    0.832,
+                    0.573,
+                    1
+                  ],
+                  [
+                    0.814,
+                    0.577,
+                    1
+                  ],
+                  [
+                    0.795,
+                    0.572,
+                    1
+                  ],
+                  [
+                    0.78,
+                    0.576,
+                    1
+                  ],
+                  [
+                    0.774,
+                    0.564,
+                    1
+                  ],
+                  [
+                    0.786,
+                    0.554,
+                    1
+                  ],
+                  [
+                    0.78,
+                    0.542,
+                    1
+                  ],
+                  [
+                    0.763,
+                    0.537,
+                    1
+                  ]
+                ]
+              ],
+              "len": 0.1446,
+              "r": 0.0105,
+              "face": -1,
+              "mood": "relax",
+              "sway": 0.009,
+              "hue": -18,
+              "head": 1.45
+            }
+          ],
+          "shadow": {
+            "pivot": [
+              0.36,
+              0.664
+            ],
+            "k": 1.35,
+            "op": 0.32,
+            "floor": 0.585,
+            "snake": false
+          }
+        },
+        "sfx_extra": [
+          {
+            "name": "snake_slither",
+            "offset_frames": 2,
+            "gain_db": -14
+          },
+          {
+            "name": "soft_chime",
+            "offset_frames": 48,
+            "gain_db": -11
+          }
+        ]
+      },
+      "voice_text": "để ai bị xước cũng nhẹ lòng đi tiếp.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination). The SAME workshop as in attached image 1 (same ochre plaster wall, same dark plank floor, same light, same straight wall-to-floor line at 58 percent of the image height from the top), the camera has only moved to the right along the wall. LEFT half: the plain empty ochre wall. RIGHT half: a tall wooden double door standing WIDE OPEN, its threshold level with the floor line; outside is a peaceful moonlit garden with soft grass, a small earth path leading away, banana leaves, a few fireflies and a big soft moon. Cool blue moonlight falls through the door in a long bright patch on the wooden floor. The way out looks close, easy and inviting. Empty, ready for characters to be added later. Do NOT draw a lamp, a saw or any tool. No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_cua_mo_ra_vuon.png",
+        "status": "generated",
+        "negative_prompt": "people, human characters, animals, text, letters, numbers, digits, labels with writing, logos, watermark, photorealistic, blood",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "night_crickets",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-CAN · KHUNG CUỐI: đúng góc máy của cảnh cánh cửa đầu phim, nhưng lần này con rắn bỏ cái cưa lại, mang theo vết xước nhỏ trườn qua cửa. Ngoài vườn trăng, con rắn lớn và con rắn bé vẫn đứng chờ nó. Giữ hình 1,1 giây rồi xem lại từ đầu"
     }
   ]
 }

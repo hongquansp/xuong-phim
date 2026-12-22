@@ -12,16 +12,16 @@ updated: 2026-12-22
 >
 > - **Người đàn ông** là nhân vật hư cấu, không giống người thật.
 > - **Không máu, không vết thương, không xác:** con dơi chỉ bám vào chân, cái thìa sạch và trống, con ngựa nằm như ngủ.
-> - **Khung thoại răng cưa** thay cho "một câu nói khó nghe": bằng thép, mép dưới là răng cưa, không có chữ. Ở cảnh đêm anh ôm siết nó như con rắn siết cái cưa; ở cảnh cuối anh buông nó ra.
-> - **Dùng lại, không vẽ:** `be_buon.png` (ep42_meo_nho_cung_dien/assets/cast/be_buon.png) · `anh_hut.png` (ep46_on_thi_tu_hoi/assets/cast/anh_hut.png).
+> - **Khung thoại răng cưa** thay cho "một câu nói khó nghe": bằng thép, mép dưới là răng cưa, không có chữ. Ở cảnh đêm anh ôm siết nó như con rắn siết cái cưa; ở B13 anh buông nó ra.
+> - **Dùng lại, không vẽ:** `be_buon.png` (ep42_meo_nho_cung_dien/assets/cast/be_buon.png) · `anh_hut.png` (ep46_on_thi_tu_hoi/assets/cast/anh_hut.png) · `be_cuoi.png` (ep45_so_1089/assets/cast/be_cuoi.png) · `anh_cuoi.png` (ep46_on_thi_tu_hoi/assets/cast/anh_hut.png, ghép nét cười của anh_voi.png bằng mã: _cong_cu/anh_cuoi.py) · `nguoi_dua_may.png` (ep46_on_thi_tu_hoi/assets/cast/bo_trao.png, đổi phong bao đỏ thành điện thoại bằng mã: _cong_cu/dien_thoai.py).
 > - **Máy tự dựng, không cần vẽ:** con rắn (mọi dáng, mọi nét mặt), cái cưa và khúc gỗ kê, mọi cái bóng trên tường, đèn dầu, thước gỗ, vảy rơi, miếng băng, vệt sáng tới cửa, chữ "2 cm", "1 thìa", "HIỆU ỨNG NGỰA HOANG", "ĐỪNG SIẾT CÁI CƯA", dấu ✗, chữ nhỏ "Chuyện ngụ ngôn", "Chuyện kể trên mạng".
 
 ## C1 — Ngựa hoang (đứng yên · giật mình) (2 hình) · `assets/cast/_goc/C1.png` · `--parts 2` · tham chiếu: ref, ref40 Z2
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `ngua_dung.png` — đứng gặm cỏ, mắt lim dim, bình yên | S021 |
-| 2 | `ngua_giat.png` — giật mình, co một chân trước, cúi nhìn chân mình | S024 |
+| 1 | `ngua_dung.png` — đứng gặm cỏ, mắt lim dim, bình yên | S022 |
+| 2 | `ngua_giat.png` — giật mình, co một chân trước, cúi nhìn chân mình | S025 |
 
 ```
 Create one image: a pose sheet of ONE original 2D cartoon animal for a vertical Vietnamese educational video, in the same outline, flat colors and blush style as the attached reference sheets: thick uniform dark-brown outlines, flat solid colors, no shading, very few details, a big round head and a small body, round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheek (the channel's signature).
@@ -36,8 +36,8 @@ Avoid: realistic animals, 3D rendering, saddle, bridle, rope, rider, text, lette
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `ngua_phi_a.png` — chân duỗi hết cỡ | S025, S028 |
-| 2 | `ngua_phi_b.png` — chân thu dưới bụng | S025, S028 |
+| 1 | `ngua_phi_a.png` — chân duỗi hết cỡ | S026, S029 |
+| 2 | `ngua_phi_b.png` — chân thu dưới bụng | S026, S029 |
 
 ```
 Create one image: a pose sheet of ONE original 2D cartoon animal for a vertical Vietnamese educational video, in the same outline, flat colors and blush style as the attached reference sheets: thick uniform dark-brown outlines, flat solid colors, no shading, very few details, a big round head and a small body, round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheek (the channel's signature).
@@ -52,8 +52,8 @@ Avoid: realistic animals, 3D rendering, saddle, bridle, rope, rider, text, lette
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `ngua_kiet.png` — đứng run chân, đầu gục, thở dốc | S026 |
-| 2 | `ngua_nam.png` — nằm nghiêng trên cỏ, mắt nhắm | S026, S027 |
+| 1 | `ngua_kiet.png` — đứng run chân, đầu gục, thở dốc | S027 |
+| 2 | `ngua_nam.png` — nằm nghiêng trên cỏ, mắt nhắm | S027, S028 |
 
 ```
 Create one image: a pose sheet of ONE original 2D cartoon animal for a vertical Vietnamese educational video, in the same outline, flat colors and blush style as the attached reference sheets: thick uniform dark-brown outlines, flat solid colors, no shading, very few details, a big round head and a small body, round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheek (the channel's signature).
@@ -68,9 +68,9 @@ Avoid: realistic animals, 3D rendering, saddle, bridle, rope, rider, text, lette
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `doi_len.png` — bay, cánh giơ lên | S024 |
-| 2 | `doi_xuong.png` — bay, cánh cụp xuống | S024 |
-| 3 | `doi_ngu.png` — treo ngược, cánh quấn quanh người, ngủ ngon | S027 |
+| 1 | `doi_len.png` — bay, cánh giơ lên | S025 |
+| 2 | `doi_xuong.png` — bay, cánh cụp xuống | S025 |
+| 3 | `doi_ngu.png` — treo ngược, cánh quấn quanh người, ngủ ngon | S028 |
 
 ```
 Create one image: a pose sheet of ONE original 2D cartoon animal for a vertical Vietnamese educational video, in the same outline, flat colors and blush style as the attached reference sheets: thick uniform dark-brown outlines, flat solid colors, no shading, very few details, a big round head and a small body, round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheek (the channel's signature).
@@ -85,9 +85,9 @@ Avoid: realistic animals, 3D rendering, saddle, bridle, rope, rider, text, lette
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `nguoi_dien_thoai.png` — cầm điện thoại, tay kia đặt lên ngực, mặt đau | S030 |
-| 2 | `nguoi_om_cua.png` — ngồi, hai tay ôm siết khung thoại có răng cưa vào ngực, mặt bực | S033 |
-| 3 | `nguoi_di.png` — bước đi thong thả, mỉm cười, tay có miếng băng nhỏ | S029, S036 |
+| 1 | `nguoi_dien_thoai.png` — cầm điện thoại, tay kia đặt lên ngực, mặt đau | S031 |
+| 2 | `nguoi_om_cua.png` — ngồi, hai tay ôm siết khung thoại có răng cưa vào ngực, mặt bực | S034 |
+| 3 | `nguoi_di.png` — bước đi thong thả, mỉm cười, tay có miếng băng nhỏ | S030, S037 |
 
 ```
 Create one image: a pose sheet of original 2D cartoon characters for a vertical Vietnamese educational video. Match the drawing style of the attached reference sheets exactly (head size, outline, flat colors, noodle limbs, the small soft vermilion-red blush marks on the cheeks).
@@ -105,9 +105,9 @@ Avoid: realistic or normal human proportions, long detailed legs and arms, muscl
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `xe_minh.png` — người đàn ông phanh gấp, giật mình | S031 |
-| 2 | `xe_minh_gian.png` — xe dừng, chống chân, giơ nắm tay | S032 |
-| 3 | `xe_kia.png` — người áo đỏ chồm trên xe, phóng đi | S031, S032 |
+| 1 | `xe_minh.png` — người đàn ông phanh gấp, giật mình | S032 |
+| 2 | `xe_minh_gian.png` — xe dừng, chống chân, giơ nắm tay | S033 |
+| 3 | `xe_kia.png` — người áo đỏ chồm trên xe, phóng đi | S032, S033 |
 
 ```
 Create one image: a pose sheet of original 2D cartoon characters for a vertical Vietnamese educational video. Match the drawing style of the attached reference sheets exactly (head size, outline, flat colors, noodle limbs, the small soft vermilion-red blush marks on the cheeks).
@@ -124,9 +124,9 @@ Avoid: realistic or normal human proportions, long detailed legs and arms, muscl
 
 | # | File | Dùng ở |
 |---|---|---|
-| 1 | `chan_ngua_doi.png` — cẳng chân ngựa, con dơi bé tí bám gần móng | S022 |
-| 2 | `cai_thia.png` — cái thìa kim loại sạch, trống | S023 |
-| 3 | `khung_thoai_cua.png` — khung thoại bằng thép, mép dưới là răng cưa, không chữ | S030, S036 |
+| 1 | `chan_ngua_doi.png` — cẳng chân ngựa, con dơi bé tí bám gần móng | S023 |
+| 2 | `cai_thia.png` — cái thìa kim loại sạch, trống | S024 |
+| 3 | `khung_thoai_cua.png` — khung thoại bằng thép, mép dưới là răng cưa, không chữ | S031, S037 |
 
 ```
 Create one image: a sticker sheet of three pictures for a vertical Vietnamese educational video, in the SAME flat 2D style as the attached reference sheets: flat solid colors, thick uniform dark-brown outlines, no shading, very few details, instantly recognizable at a small size.
@@ -156,5 +156,8 @@ Vạch chân tường của N01, N02, N03 phải nằm ngang ở 58% chiều cao
 
 | File | Lấy từ | Dùng ở |
 |---|---|---|
-| `be_buon.png` | ep42_meo_nho_cung_dien/assets/cast/be_buon.png | S029 |
-| `anh_hut.png` | ep46_on_thi_tu_hoi/assets/cast/anh_hut.png | S029 |
+| `be_buon.png` | ep42_meo_nho_cung_dien/assets/cast/be_buon.png | S030, S039 |
+| `anh_hut.png` | ep46_on_thi_tu_hoi/assets/cast/anh_hut.png | S030, S039 |
+| `be_cuoi.png` | ep45_so_1089/assets/cast/be_cuoi.png | S039 |
+| `anh_cuoi.png` | ep46_on_thi_tu_hoi/assets/cast/anh_hut.png, ghép nét cười của anh_voi.png bằng mã: _cong_cu/anh_cuoi.py | S039 |
+| `nguoi_dua_may.png` | ep46_on_thi_tu_hoi/assets/cast/bo_trao.png, đổi phong bao đỏ thành điện thoại bằng mã: _cong_cu/dien_thoai.py | S039 |

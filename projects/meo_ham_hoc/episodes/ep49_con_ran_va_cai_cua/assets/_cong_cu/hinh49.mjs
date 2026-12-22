@@ -39,6 +39,13 @@ export const BACK = [...OVERFRONT, P(0.55, 0.53, 0), P(0.64, 0.562, 0), P(0.745,
 export const BITE = [...TAIL, P(0.26, 0.7, 1), P(0.36, 0.668, 1), P(0.41, 0.615, 1), P(0.45, 0.548, 1), P(0.505, 0.535, 0), P(0.62, 0.566, 0), P(0.78, 0.55, 0), P(0.82, 0.468, 0), P(0.72, 0.492, 0)];
 export const HURT = [...OVERFRONT, P(0.55, 0.53, 0), P(0.66, 0.562, 0), P(0.79, 0.548, 0), P(0.85, 0.475, 0), P(0.8, 0.415, 0)];               // giật lùi
 
+// bản 3: bóng con rắn cuộn thành DẤU HỎI đứng trên lưỡi cưa (đuôi = chân dấu hỏi, đầu = đầu móc); cái chấm là chiếc vảy nằm trên răng cưa [0.62, 0.553]
+export const HOI = [P(0.62, 0.507, 1), P(0.62, 0.468, 1), P(0.632, 0.436, 1), P(0.69, 0.402, 1), P(0.742, 0.36, 1), P(0.748, 0.31, 1), P(0.7, 0.267, 1), P(0.62, 0.251, 1), P(0.54, 0.267, 1), P(0.494, 0.308, 1), P(0.492, 0.337, 1)];
+// bản 3: trườn qua sàn, qua ngưỡng cửa của N02 ra lối đất trong vườn trăng; con lớn và con bé đứng chờ ngoài cửa
+export const RAVUON = [P(-0.5, 0.72, 1), P(-0.2, 0.716, 1), P(0.1, 0.712, 1), P(0.3, 0.708, 1), P(0.42, 0.7, 1), P(0.505, 0.676, 1), P(0.53, 0.644, 1), P(0.572, 0.617, 1), P(0.618, 0.6, 1), P(0.624, 0.577, 1), P(0.606, 0.555, 1), P(0.628, 0.536, 1)];
+export const CHO_LON = [P(0.905, 0.55, 1), P(0.878, 0.556, 1), P(0.846, 0.551, 1), P(0.818, 0.556, 1), P(0.806, 0.541, 1), P(0.833, 0.527, 1), P(0.846, 0.505, 1), P(0.829, 0.482, 1), P(0.796, 0.471, 1)];
+export const CHO_BE = [P(0.832, 0.573, 1), P(0.814, 0.577, 1), P(0.795, 0.572, 1), P(0.78, 0.576, 1), P(0.774, 0.564, 1), P(0.786, 0.554, 1), P(0.78, 0.542, 1), P(0.763, 0.537, 1)];
+
 export const dx = (path, d) => path.map(([x, y, z]) => [r(x + d), y, z]);
 const cr = (a, b, c, d, t) => 0.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t * t * t);
 const dense = (path) => {
@@ -62,6 +69,8 @@ export const VT = (path, d, go = 1) => {
   return [r((q[j][0] + (q[j + 1][0] - q[j][0]) * e) / W), r((q[j][1] + (q[j + 1][1] - q[j][1]) * e) / H)];
 };
 /** phần `go` của đường khi đầu tới hoành độ x (nhánh đi sang phải, tính từ 0,3) */
+/** chiều dài cả đường (W) */
+export const DAI = (path) => +(dense(path).L / W).toFixed(4);
 export const GO = (path, x) => {
   const {q, cum, L} = dense(path);
   for (let i = 1; i < q.length; i++) if (q[i][0] >= x * W && q[i][0] > 0.3 * W) return +(cum[i] / L).toFixed(4);
