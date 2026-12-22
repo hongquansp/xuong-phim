@@ -5,7 +5,7 @@ gate: G0
 gate_status: approved       # draft | review | approved | changes_requested
 approved_by: "Claude (chủ kênh ủy quyền)" # STUDIO_RULES.md mục 4.2 — chủ kênh chọn đề tài và cốt truyện bằng lời, AI duyệt phần chi tiết
 approved_at: 2026-12-23
-gate_notes: "Chủ kênh chọn đề tài + cốt truyện (nguyên văn ở uy_quyen). AI tự duyệt phần chi tiết sau khi kiểm: đủ mode/format/topic/thời lượng, không còn ô trống; bốn điều nói về ván cờ đã cho máy tính hết mọi ván (assets/_cong_cu/tinh_co.mjs); câu 1 và câu 2 đúng rules.md 6.4; bản kể thử giữ nguyên cốt truyện chủ kênh nêu. AI tự quyết: bối cảnh tối mất điện, manh mối 'bảy ván đánh đủ bảy ô thua', câu hỏi cuối cho người xem, thời lượng ~28 giây."
+gate_notes: "Chủ kênh chọn đề tài + cốt truyện (nguyên văn ở uy_quyen). AI tự duyệt phần chi tiết sau khi kiểm: đủ mode/format/topic/thời lượng, không còn ô trống; bốn điều nói về ván cờ đã cho máy tính hết mọi ván (assets/_cong_cu/tinh_co.mjs); câu 1 và câu 2 đúng rules.md 6.4; bản kể thử giữ nguyên cốt truyện chủ kênh nêu. AI tự quyết: bối cảnh tối mất điện, manh mối 'bảy ván đánh đủ bảy ô thua', câu hỏi cuối cho người xem, thời lượng ~28 giây. Sửa cùng ngày theo AI soát: mục 7.4 chỉ ghi một điều mới (duyệt lại, không đổi gì khác)."
 uy_quyen: "G0–G5, riêng tập này. Chủ kênh 2026-12-23: \"Cờ ca-rô: bố thua con gái bảy ván liền. Hóa ra bố biết mẹo từ đầu, nhưng bố có thua thì con mới rủ chơi tiếp. Làm phần này nhé. Cấp quyền duyệt Full cho bạn. Không cần chờ tôi duyệt, cứ làm 1 mạch đến bản cuối cùng luôn. Nếu cần sửa luật trước khi làm. Cho phép AI tự duyệt khi tôi muốn\""
 created: 2026-12-23
 # ---- Thông số tập (máy đọc được — giữ đúng dạng key: value) ----
@@ -66,7 +66,7 @@ publish_date: null          # YYYY-MM-DD
 - **Câu 2 — sự việc đi tiếp:** *"Ván nào con bé cũng đi trước, đánh vào góc."* (10 âm tiết)
 - **Câu đáng kể lại** (6.5): *"Bố có thua, thì con mới rủ bố chơi tiếp chứ."*
 - **Ai gửi cho ai** (8.3.1): con đã lớn gửi bố; bố gửi con gái; vợ gửi chồng.
-- **Điều mới đem thử** (7.4): kết bằng tình cảm thay cho thắng thua, và câu cuối hỏi về chính tuổi thơ người xem.
+- **Điều mới đem thử** (7.4): kết bằng tình cảm thay cho thắng thua.
 
 ### Bản kể thử (97 âm tiết; G2 viết lại cho đúng nhịp đọc)
 

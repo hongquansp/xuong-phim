@@ -13,6 +13,7 @@ import {Burst, Fleet, Heat, Labels, LayerLabel, Mist, OrderBar, PaintStrokes, Ph
 import {WaterStage} from './WaterStage';
 import {MathStage} from './AnimMath';
 import {SnakeStage} from './AnimSnake';
+import {CaroStage} from './AnimCaro';
 
 /**
  * anim_scene — cảnh hoạt hình tách lớp (kiểu phim phim_hoat_hinh, rules.md mục 3).
@@ -37,7 +38,7 @@ import {SnakeStage} from './AnimSnake';
  *     card?             true: ảnh khung tranh (viền giấy + bóng, không bóng chân) — vd ba khung cảnh ở câu hỏi cuối phim
  *     z?                thứ tự lớp (lớn = trước) · shadow? (mặc định true: bóng bầu dục dưới chân)
  *     drop?             true: bóng đổ theo hình dáng (đồ vật đặt trên mặt bàn — ep28), dùng cùng shadow: false
- *     glow?             màu hào quang (vd "#FFD54A") · opacity?
+ *     glow?             màu hào quang (vd "#FFD54A") · opacity? · blur? (px — bóng người trên tường: cùng ảnh với dark: 1 + blur, ep50)
  *   bg_scroll?          tốc độ cuộn nền ngang (phần chiều rộng khung / giây; âm = cuộn sang phải) — cảnh chạy/phi ngựa
  *   bg_pan?             nền trượt theo mốc [[khung, vị trí tính bằng chiều rộng khung]…] thay cho bg_scroll — xe phanh lại thì nền chậm dần (ep49)
  *   bg_blur?            xóa phông nền (px, vd 6–14) — cận cảnh nhân vật kiểu kênh mẫu; nền phóng nhẹ cho khỏi lộ mép mờ
@@ -49,6 +50,7 @@ import {SnakeStage} from './AnimSnake';
  *   hocba, pointers[], labels[] style "chalk", doc_frame — quyển học bạ, mũi tên sơ đồ, chữ phấn, khung hồ sơ: xem AnimCards.tsx
  *   math                hình toán học dựng bằng mã (điện thoại máy tính, dãy số, đèn kéo quân, vòng số dư, chat, vở/bảng phấn): xem AnimMath.tsx
  *   ran                 con rắn, cái cưa và bóng của chúng trên tường, dựng bằng mã (trườn, quấn, siết, bóng đứt khúc): xem AnimSnake.tsx
+ *   caro                tờ giấy chơi cờ ca-rô 3x3: nét bút tự chạy, bàn tay bám đầu bút, tỉ số viết tay, dấu mộc, giấy cũ có nếp gấp: xem AnimCaro.tsx
  *   depth, air, smoke_close — tranh tĩnh có chiều sâu: clip assets/motion/<cảnh>.mp4 do pipelines/depth_motion.py xuất
  *                       thay ảnh nền; clip đã gồm bg_zoom, bg_focus và camera_motion (2026-12-14, ep28). Thiếu clip → dùng ảnh như thường
  *   on_screen_text      hộp chữ (mặc định ở đỉnh khung, tránh dải phụ đề) · caption_position? "top" | "center" | "bottom"
@@ -225,6 +227,7 @@ const Layer: React.FC<{l: Bag; idx: number; sb: Storyboard; dur: number; words: 
                   glow ? `drop-shadow(0 0 ${h * 0.03}px ${glow}) drop-shadow(0 0 ${h * 0.06}px ${glow})` : dark > 0 ? `brightness(${(1 - dark).toFixed(3)})` : '',
                   l.drop === true ? 'drop-shadow(10px 14px 10px rgba(0,0,0,0.7)) drop-shadow(3px 4px 3px rgba(0,0,0,0.6))' : '', // vật nằm trên mặt bàn nhìn từ trên xuống (ep28)
                   num(l.hue, 0) ? `hue-rotate(${num(l.hue, 0)}deg)` : '', // đổi màu lớp (AnimDesk.tsx, ep26)
+                  num(l.blur, 0) > 0 ? `blur(${num(l.blur, 0)}px)` : '', // bóng người trên tường (ep50)
                 ]
                   .filter(Boolean)
                   .join(' ') || undefined,
@@ -478,6 +481,7 @@ const LayeredScene: React.FC<TemplateProps> = ({scene, sb}) => {
         {isBag(p.snow) && <Snow s={p.snow} sb={sb} seed={seed} />}
         {isBag(p.phieu) && <Phieu p={p.phieu} sb={sb} />}
         {isBag(p.ran) && <SnakeStage r={p.ran} sb={sb} f={f} seed={seed} />}
+        {isBag(p.caro) && <CaroStage c={p.caro} sb={sb} f={f} seed={seed} />}
         {layers.map((l, i) => (
           <Layer key={i} l={l} idx={i} sb={sb} dur={scene.duration_frames} words={wordsOf(l)} sceneStart={scene.start_frame} />
         ))}

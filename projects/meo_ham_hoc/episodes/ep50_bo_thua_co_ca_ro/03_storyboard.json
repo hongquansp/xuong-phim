@@ -9,115 +9,7481 @@
   "width": 1080,
   "height": 1920,
   "theme": "default",
-  "timing_source": "estimated",
+  "timing_source": "measured",
   "audio": {
-    "voice_file": null,
-    "voice_frames": 300,
-    "total_frames": 330,
-    "total_duration_sec": 11,
-    "music_file": null,
-    "lufs_target": -14
+    "voice_file": "assets/voice/voice_full.wav",
+    "voice_frames": 878,
+    "total_frames": 892,
+    "total_duration_sec": 29.733,
+    "music_file": "assets/music/bed.wav",
+    "lufs_target": -14,
+    "music_gain_db": 4
   },
   "gate": {
     "gate": "G3",
-    "status": "draft",
-    "approved_by": null,
-    "approved_at": null,
-    "notes": "File mẫu — /build-storyboard sẽ ghi đè toàn bộ."
+    "status": "approved",
+    "approved_by": "Claude (chủ kênh ủy quyền)",
+    "approved_at": "2026-12-23",
+    "notes": "23 cảnh · 892 khung = 29,73 giây · timing measured (giọng Tony Hoang eleven_v4; lượt chọn ở assets/voice/_takes/CHON.md, chưa ai nghe bằng tai). Cụm gây tò mò \"Bố thua con gái bảy ván\" nghe từ giây 0,07 tới giây 1,17, cả câu trọn ở giây 2,03 (đo bằng words[]). Khung 0 kể được khi tắt tiếng: con gái giơ tờ giấy \"BỐ 0 – 7 CON\", bố ôm đầu. Câu đố hiện 2,73 giây, lời giải ở giây 17,37, câu đáng nhớ từ giây 22,87. Mọi cảnh dùng anim_scene vì kênh dùng nhân vật 2D tách lớp trên nền 3D; thế cờ do tinh_co.mjs tính và builder tự kiểm. AI tự duyệt theo ủy quyền của chủ kênh cho riêng ep50 (STUDIO_RULES 4.2): validate ĐẠT, thế cờ máy kiểm, đã soi 18 khung dựng thử phần tờ giấy và sửa 4 lỗi bố cục trước khi vẽ. Các cảnh ngắn dưới 1 giây là cố ý (ván thua dồn dập)."
   },
   "scenes": [
     {
       "scene_id": "S001",
-      "chapter": "Mở đầu",
+      "chapter": "Bảy ván thua",
       "script_ref": "B01",
       "start_frame": 0,
-      "duration_frames": 75,
+      "duration_frames": 24,
       "start_sec": 0,
-      "duration_sec": 2.5,
-      "template_type": "hook_title",
+      "duration_sec": 0.8,
+      "template_type": "anim_scene",
       "template_props": {
-        "headline": "[VÍ DỤ] TỪ KHÓA",
-        "highlight_words": [
-          "TỪ KHÓA"
-        ]
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            24,
+            1.07,
+            0.52,
+            0.44
+          ]
+        ],
+        "ran": {
+          "saw": {
+            "hide": true
+          },
+          "snake": {
+            "hide": true
+          },
+          "lamp": {
+            "at": [
+              0.36,
+              0.6
+            ],
+            "h": 0,
+            "r": 0.75,
+            "op": 0.3
+          }
+        },
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.57,
+              0.272,
+              0.54,
+              -2
+            ],
+            [
+              8,
+              0.57,
+              0.262,
+              0.54,
+              2
+            ],
+            [
+              16,
+              0.57,
+              0.272,
+              0.54,
+              -2
+            ],
+            [
+              24,
+              0.57,
+              0.262,
+              0.54,
+              2
+            ],
+            [
+              32,
+              0.57,
+              0.27,
+              0.54,
+              -1
+            ]
+          ],
+          "z": 3,
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            }
+          ]
+        },
+        "layers": [
+          {
+            "file": "assets/cast/con_gio_giay.png",
+            "at": [
+              0.57,
+              0.775
+            ],
+            "h": 0.38,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6,
+            "path": [
+              [
+                0,
+                0.57,
+                0.775
+              ],
+              [
+                8,
+                0.57,
+                0.765
+              ],
+              [
+                16,
+                0.57,
+                0.775
+              ],
+              [
+                24,
+                0.57,
+                0.765
+              ],
+              [
+                32,
+                0.57,
+                0.773
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/bo_om_dau.png",
+            "at": [
+              0.2,
+              0.755
+            ],
+            "h": 0.34,
+            "bob": "idle",
+            "enter": "none",
+            "z": 8
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "be_cuoi_khuc_khich",
+            "offset_frames": 4,
+            "gain_db": -20
+          }
+        ],
+        "caption_hidden": true
       },
-      "voice_text": "[VÍ DỤ] Câu mở đầu gây tò mò, ngắn, vào thẳng vấn đề.",
-      "on_screen_text": "[VÍ DỤ] TỪ KHÓA",
-      "visual_asset_prompt": "[VÍ DỤ] Extreme close-up of a mysterious glowing object on a dark desk, hard rim light, shallow depth of field, cinematic, 35mm, no text, no watermark, no logo",
+      "voice_text": "Bố thua con gái",
+      "on_screen_text": "BỐ 0 – 7 CON",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nEye-level wide shot of a cosy modest Vietnamese living room at night during a power cut. In the LOWER MIDDLE (around 58% to 66% of the image height) a LOW wooden tea table seen from the front, its top almost empty, with one small lit antique oil lamp (glass chimney, brass base) standing on the LEFT part of the table top at about 36% of the image width. The floor in front is covered by a woven sedge mat, empty. Behind: a plain wall glowing warm orange from the lamp, a window at the upper left showing a deep-blue night sky, a switched-off ceiling fan, a small wooden shelf with a plant. Deep blue shadows in the corners, warm golden pool of light around the table. Large empty space at the left and right of the table, ready for characters to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
       "asset": {
         "kind": "ai_image",
-        "generator": "nano_banana_2",
-        "file": "assets/broll/S001.png",
+        "generator": "other",
+        "file": "assets/broll/N01_phong_cup_dien.png",
         "status": "todo",
-        "negative_prompt": "text, watermark, logo, extra fingers, distorted faces",
-        "aspect_ratio": "16:9",
-        "source_license": null
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
-      "camera_motion": "punch_in",
+      "camera_motion": "static",
       "sfx_cue": {
-        "name": "impact_low",
+        "name": "paper_flip",
         "offset_frames": 0,
-        "gain_db": -8
+        "gain_db": -17
       },
-      "transition_in": "fade_from_black"
+      "transition_in": "cut",
+      "notes": "N01 · G-TOAN · KHUNG 0: tối mất điện, đèn dầu. Con gái giơ cao tờ giấy \"BỐ 0 – 7 CON\", bố ôm đầu mà mắt hé nhìn, khóe miệng cười trộm"
     },
     {
       "scene_id": "S002",
-      "chapter": "Mở đầu",
-      "script_ref": "B02",
-      "start_frame": 75,
-      "duration_frames": 105,
-      "start_sec": 2.5,
-      "duration_sec": 3.5,
-      "template_type": "broll_fullscreen",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B01",
+      "start_frame": 24,
+      "duration_frames": 40,
+      "start_sec": 0.8,
+      "duration_sec": 1.333,
+      "template_type": "anim_scene",
       "template_props": {
-        "caption": null
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 14,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            40,
+            1.05,
+            0.5,
+            0.45
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 22,
+            "dur": 9
+          }
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.9,
+              -1.5
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 1,
+                "rot": -13
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 4.4,
+                "rot": -7
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 7.8,
+                "rot": -1
+              }
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 11.2,
+                "rot": -13
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 14.6,
+                "rot": -7
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 18,
+                "rot": -1
+              }
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 21.4,
+                "rot": -13
+              }
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "stamp_thud",
+            "offset_frames": 1,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 4,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 8,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 11,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 15,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 18,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 21,
+            "gain_db": -10
+          }
+        ],
+        "caption_hidden": true
       },
-      "voice_text": "[VÍ DỤ] Lời hứa của video trong một câu.",
-      "on_screen_text": null,
-      "visual_asset_prompt": "[VÍ DỤ] Slow dolly-in wide shot of a quiet city street at dawn, soft natural light, muted teal and amber palette, cinematic, no text, no watermark",
+      "voice_text": "bảy ván cờ ca-rô liền.",
+      "on_screen_text": "BỐ 0 – 7 CON",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nEye-level wide shot of a cosy modest Vietnamese living room at night during a power cut. In the LOWER MIDDLE (around 58% to 66% of the image height) a LOW wooden tea table seen from the front, its top almost empty, with one small lit antique oil lamp (glass chimney, brass base) standing on the LEFT part of the table top at about 36% of the image width. The floor in front is covered by a woven sedge mat, empty. Behind: a plain wall glowing warm orange from the lamp, a window at the upper left showing a deep-blue night sky, a switched-off ceiling fan, a small wooden shelf with a plant. Deep blue shadows in the corners, warm golden pool of light around the table. Large empty space at the left and right of the table, ready for characters to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
       "asset": {
-        "kind": "ai_video",
-        "generator": "veo",
-        "file": "assets/broll/S002.mp4",
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_phong_cup_dien.png",
         "status": "todo",
-        "negative_prompt": "text, watermark, logo, people looking at camera",
-        "aspect_ratio": "16:9",
-        "source_license": null
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": null,
-      "transition_in": "cut"
+      "transition_in": "cut",
+      "notes": "N01 · G-VAT · Cận tờ giấy: bảy ván thua, bảy dấu mộc THUA đóng dồn dập đúng nhịp \"bảy ván cờ ca-rô liền\""
     },
     {
       "scene_id": "S003",
-      "chapter": "Kết",
-      "script_ref": "B03",
-      "start_frame": 180,
-      "duration_frames": 150,
-      "start_sec": 6,
-      "duration_sec": 5,
-      "template_type": "outro_cta",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B02",
+      "start_frame": 64,
+      "duration_frames": 36,
+      "start_sec": 2.133,
+      "duration_sec": 1.2,
+      "template_type": "anim_scene",
       "template_props": {
-        "cta_text": "[VÍ DỤ] Xem tiếp video này",
-        "next_video_hint": null,
-        "end_screen_layout": "video_left_subscribe_right"
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            2.2,
+            0.2334,
+            0.3425
+          ],
+          [
+            36,
+            2.45,
+            0.2334,
+            0.339
+          ]
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "grid": [
+                2,
+                17
+              ],
+              "grid_by": "X",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  22,
+                  9
+                ]
+              ]
+            }
+          ],
+          "hands": [
+            {
+              "file": "assets/cast/tay_con_but_do.png",
+              "who": "X",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.32,
+              "rest": [
+                0.5,
+                0.75
+              ]
+            }
+          ]
+        }
       },
-      "voice_text": "[VÍ DỤ] Câu kêu gọi cuối video.",
+      "voice_text": "Ván nào con bé cũng đi trước,",
       "on_screen_text": null,
-      "visual_asset_prompt": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
       "asset": {
-        "kind": "text_only",
-        "generator": "none",
-        "file": null,
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
         "status": "todo",
-        "negative_prompt": null,
-        "aspect_ratio": "16:9",
-        "source_license": null
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-CAO · Nhìn từ trên xuống: tay con gái kẻ bàn cờ, đánh X vào góc trên trái"
+    },
+    {
+      "scene_id": "S004",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B02",
+      "start_frame": 100,
+      "duration_frames": 17,
+      "start_sec": 3.333,
+      "duration_sec": 0.567,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.5,
+            0.46
+          ],
+          [
+            17,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                0
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  2
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "in": 1.6,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  3.6
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "in": 3.2,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  5.2
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "in": 4.800000000000001,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  6.800000000000001
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "in": 6.4,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  8.4
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "in": 8,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  10
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "in": 9.600000000000001,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  0,
+                  11.600000000000001
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 4,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 8,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 12,
+            "gain_db": -15
+          }
+        ]
+      },
+      "voice_text": "đánh vào góc.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-CAO · Cả bảy ván hiện ra, ván nào quân X đầu tiên cũng nằm đúng góc ấy"
+    },
+    {
+      "scene_id": "S005",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B03",
+      "start_frame": 117,
+      "duration_frames": 34,
+      "start_sec": 3.9,
+      "duration_sec": 1.133,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            2.5,
+            0.2334,
+            0.3384
+          ],
+          [
+            34,
+            2.7,
+            0.2334,
+            0.3362
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 24,
+            "dur": 6
+          }
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99,
+                  3
+                ],
+                [
+                  "O",
+                  1,
+                  9,
+                  6
+                ],
+                [
+                  "X",
+                  3,
+                  16,
+                  3
+                ],
+                [
+                  "O",
+                  6,
+                  17.4,
+                  3
+                ],
+                [
+                  "X",
+                  4,
+                  18.8,
+                  3
+                ],
+                [
+                  "O",
+                  2,
+                  20.2,
+                  3
+                ],
+                [
+                  "X",
+                  5,
+                  21.6,
+                  3
+                ]
+              ],
+              "dot": 5,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": 20
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 24
+              }
+            }
+          ],
+          "hands": [
+            {
+              "file": "assets/cast/tay_bo_but_xanh.png",
+              "who": "O",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.36,
+              "rest": [
+                0.62,
+                0.8
+              ],
+              "only": [
+                0
+              ],
+              "touch": [
+                [
+                  0,
+                  "dot",
+                  3,
+                  3
+                ]
+              ],
+              "to": 19,
+              "lead": 5
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "stamp_thud",
+            "offset_frames": 24,
+            "gain_db": -7
+          }
+        ]
+      },
+      "voice_text": "Bố đánh ô này, thua.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 0,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · GÀI: bút bố chạm vào ô giữa, để lại một chấm nhỏ, rồi dời lên đánh ô cạnh trên. Thua, mộc THUA"
+    },
+    {
+      "scene_id": "S006",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B03",
+      "start_frame": 151,
+      "duration_frames": 25,
+      "start_sec": 5.033,
+      "duration_sec": 0.833,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            2.5,
+            0.5,
+            0.3384
+          ],
+          [
+            25,
+            2.7,
+            0.5,
+            0.3362
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 16,
+            "dur": 6
+          }
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99,
+                  3
+                ],
+                [
+                  "O",
+                  2,
+                  2,
+                  6
+                ],
+                [
+                  "X",
+                  3,
+                  7,
+                  3
+                ],
+                [
+                  "O",
+                  6,
+                  8.2,
+                  3
+                ],
+                [
+                  "X",
+                  4,
+                  9.4,
+                  3
+                ],
+                [
+                  "O",
+                  1,
+                  10.6,
+                  3
+                ],
+                [
+                  "X",
+                  5,
+                  11.8,
+                  3
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": 12
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 16,
+                "rot": 9
+              }
+            }
+          ],
+          "hands": [
+            {
+              "file": "assets/cast/tay_bo_but_xanh.png",
+              "who": "O",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.36,
+              "rest": [
+                0.8,
+                0.8
+              ],
+              "only": [
+                1
+              ],
+              "to": 11,
+              "lead": 3
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "stamp_thud",
+            "offset_frames": 16,
+            "gain_db": -10
+          }
+        ]
+      },
+      "voice_text": "Ô này, thua.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · Ván 2: bố đánh góc trên phải. Thua"
+    },
+    {
+      "scene_id": "S007",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B03",
+      "start_frame": 176,
+      "duration_frames": 29,
+      "start_sec": 5.867,
+      "duration_sec": 0.967,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            2.3,
+            0.7666,
+            0.341
+          ],
+          [
+            5,
+            2.1,
+            0.7,
+            0.36
+          ],
+          [
+            15,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 21,
+            "dur": 8
+          }
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                2
+              ],
+              [
+                11,
+                0,
+                3
+              ],
+              [
+                12,
+                0,
+                4
+              ],
+              [
+                15,
+                0,
+                5
+              ],
+              [
+                18,
+                0,
+                6
+              ],
+              [
+                21,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99,
+                "rot": -13
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99,
+                "rot": 9
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99,
+                  3
+                ],
+                [
+                  "O",
+                  3,
+                  2,
+                  6
+                ],
+                [
+                  "X",
+                  1,
+                  6,
+                  3
+                ],
+                [
+                  "O",
+                  2,
+                  7,
+                  3
+                ],
+                [
+                  "X",
+                  4,
+                  8,
+                  3
+                ],
+                [
+                  "O",
+                  5,
+                  9,
+                  3
+                ],
+                [
+                  "X",
+                  7,
+                  10,
+                  3
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": 8
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": 11,
+                "rot": 0
+              }
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": 7,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": 7
+              },
+              "in": 6,
+              "stamp": {
+                "text": "THUA",
+                "at": 12,
+                "rot": 7
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": 10,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": 10
+              },
+              "in": 9,
+              "stamp": {
+                "text": "THUA",
+                "at": 15,
+                "rot": -14
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": 13,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": 13
+              },
+              "in": 12,
+              "stamp": {
+                "text": "THUA",
+                "at": 18,
+                "rot": -7
+              }
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": 16,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": 16
+              },
+              "in": 15,
+              "stamp": {
+                "text": "THUA",
+                "at": 21,
+                "rot": 0
+              }
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "stamp_thud",
+            "offset_frames": 11,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 12,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 15,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 18,
+            "gain_db": -17
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 21,
+            "gain_db": -10
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Ô này, lại thua.",
+      "on_screen_text": "BỐ 0 – 7 CON",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
       },
       "camera_motion": "static",
       "sfx_cue": null,
-      "transition_in": "crossfade"
+      "transition_in": "cut",
+      "notes": "N02 · G-CAO · Máy lùi ra: ván 3 tới ván 7 thua liên tiếp, mỗi ván một ô khác nhau, tỉ số nhảy tới 0 – 7"
+    },
+    {
+      "scene_id": "S008",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B04",
+      "start_frame": 205,
+      "duration_frames": 42,
+      "start_sec": 6.833,
+      "duration_sec": 1.4,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.12,
+            0.52,
+            0.55
+          ],
+          [
+            42,
+            1.2,
+            0.56,
+            0.56
+          ]
+        ],
+        "ran": {
+          "saw": {
+            "hide": true
+          },
+          "snake": {
+            "hide": true
+          },
+          "lamp": {
+            "at": [
+              0.36,
+              0.6
+            ],
+            "h": 0,
+            "r": 0.75,
+            "op": 0.3
+          }
+        },
+        "layers": [
+          {
+            "file": "assets/cast/con_cuoi_chia_but.png",
+            "at": [
+              0.7,
+              0.76
+            ],
+            "h": 0.35,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6,
+            "path": [
+              [
+                0,
+                0.7,
+                0.76
+              ],
+              [
+                6,
+                0.7,
+                0.75
+              ],
+              [
+                12,
+                0.7,
+                0.76
+              ],
+              [
+                18,
+                0.7,
+                0.75
+              ],
+              [
+                24,
+                0.7,
+                0.76
+              ],
+              [
+                30,
+                0.7,
+                0.75
+              ],
+              [
+                36,
+                0.7,
+                0.76
+              ]
+            ]
+          },
+          {
+            "file": "assets/cast/bo_tho_dai.png",
+            "at": [
+              0.24,
+              0.77
+            ],
+            "h": 0.38,
+            "bob": "idle",
+            "enter": "none",
+            "z": 7
+          }
+        ]
+      },
+      "voice_text": "Con bé cười khanh khách:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nEye-level wide shot of a cosy modest Vietnamese living room at night during a power cut. In the LOWER MIDDLE (around 58% to 66% of the image height) a LOW wooden tea table seen from the front, its top almost empty, with one small lit antique oil lamp (glass chimney, brass base) standing on the LEFT part of the table top at about 36% of the image width. The floor in front is covered by a woven sedge mat, empty. Behind: a plain wall glowing warm orange from the lamp, a window at the upper left showing a deep-blue night sky, a switched-off ceiling fan, a small wooden shelf with a plant. Deep blue shadows in the corners, warm golden pool of light around the table. Large empty space at the left and right of the table, ready for characters to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_phong_cup_dien.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "be_cuoi_khuc_khich",
+        "offset_frames": 2,
+        "gain_db": -13
+      },
+      "transition_in": "cut",
+      "notes": "N01 · G-TOAN · Con gái cười nắc nẻ, bố thở dài"
+    },
+    {
+      "scene_id": "S009",
+      "chapter": "Bảy ván thua",
+      "script_ref": "B04",
+      "start_frame": 247,
+      "duration_frames": 30,
+      "start_sec": 8.233,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 7,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            30,
+            1.06,
+            0.55,
+            0.46
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/con_cuoi_chia_but.png",
+            "at": [
+              0.58,
+              0.79
+            ],
+            "h": 0.52,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6
+          }
+        ]
+      },
+      "voice_text": "\"Ván nữa đi bố!\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nMedium shot in the SAME living room as attached image 1, another angle: a wooden window with a thin curtain at the upper right, deep-blue night sky with a full moon and stars outside, warm golden lamplight coming from the lower left on the wall and on the curtain, a blurry shelf with books at the far left. The lower half is an empty woven mat and wall, ready for a large character close-up to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_cua_so_trang.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 2,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "N04 · G-CAN · Cận con gái chìa cây bút đỏ, rủ ván nữa"
+    },
+    {
+      "scene_id": "S010",
+      "chapter": "Câu đố",
+      "script_ref": "B05",
+      "start_frame": 277,
+      "duration_frames": 38,
+      "start_sec": 9.233,
+      "duration_sec": 1.267,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            2.45,
+            0.5,
+            0.6389
+          ],
+          [
+            38,
+            2.7,
+            0.5,
+            0.6361
+          ]
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "stamp": {
+                "text": "THUA",
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van7",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "pulse": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  9.4
+                ],
+                [
+                  3,
+                  11.8
+                ],
+                [
+                  4,
+                  14.2
+                ],
+                [
+                  5,
+                  16.6
+                ],
+                [
+                  6,
+                  19
+                ],
+                [
+                  7,
+                  21.4
+                ],
+                [
+                  8,
+                  23.8
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 7,
+            "gain_db": -13
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 12,
+            "gain_db": -13
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 17,
+            "gain_db": -13
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 21,
+            "gain_db": -13
+          }
+        ]
+      },
+      "voice_text": "Còn tám ô trống.",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pop_soft",
+        "offset_frames": 0,
+        "gain_db": -14
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · Bàn cờ mới: X ở góc, tám ô trống lần lượt chớp sáng"
+    },
+    {
+      "scene_id": "S011",
+      "chapter": "Câu đố",
+      "script_ref": "B05",
+      "start_frame": 315,
+      "duration_frames": 50,
+      "start_sec": 10.5,
+      "duration_sec": 1.667,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.05,
+            0.5,
+            0.48
+          ],
+          [
+            50,
+            1,
+            0.5,
+            0.5
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 40,
+            "dur": 8
+          }
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  1,
+                  1
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  28
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  2,
+                  4.4
+                ]
+              ],
+              "tint": [
+                [
+                  2,
+                  30
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  3,
+                  7.8
+                ]
+              ],
+              "tint": [
+                [
+                  3,
+                  32
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  5,
+                  11.2
+                ]
+              ],
+              "tint": [
+                [
+                  5,
+                  34
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  6,
+                  14.6
+                ]
+              ],
+              "tint": [
+                [
+                  6,
+                  36
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  7,
+                  18
+                ]
+              ],
+              "tint": [
+                [
+                  7,
+                  38
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "keep": [
+                0,
+                1
+              ],
+              "faint": [
+                [
+                  0,
+                  0.12
+                ]
+              ],
+              "pulse": [
+                [
+                  8,
+                  21.4
+                ]
+              ],
+              "tint": [
+                [
+                  8,
+                  40
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 1,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 4,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 8,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 11,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 15,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 18,
+            "gain_db": -12
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 21,
+            "gain_db": -12
+          },
+          {
+            "name": "stamp_thud",
+            "offset_frames": 40,
+            "gain_db": -8
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Bố thử bảy ô, thua cả bảy.",
+      "on_screen_text": "BỐ 0 – 7 CON",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "N02 · G-CAO · Cả tờ giấy: chỉ còn quân O đầu tiên của bố sáng lên ở bảy ván, bảy ô khác nhau; tới \"thua cả bảy\" bảy ô ấy đỏ lên"
+    },
+    {
+      "scene_id": "S012",
+      "chapter": "Câu đố",
+      "script_ref": "B06",
+      "start_frame": 365,
+      "duration_frames": 82,
+      "start_sec": 12.167,
+      "duration_sec": 2.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.05,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            82,
+            1.045,
+            0.5,
+            0.53
+          ]
+        ],
+        "caro": {
+          "place": [
+            [
+              0,
+              0.5,
+              0.5,
+              1.1,
+              0
+            ]
+          ],
+          "ratio": 1.75,
+          "light": [
+            0.2,
+            0.1
+          ],
+          "seed": "to-lon",
+          "boards": [
+            {
+              "at": [
+                0.2,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.19,
+                  0.39,
+                  0.24
+                ],
+                [
+                  9,
+                  0.2,
+                  0.3982,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.4,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  2,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.5,
+                  0.39,
+                  0.24
+                ],
+                [
+                  10,
+                  0.4,
+                  0.3982,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.6,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  3,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.81,
+                  0.39,
+                  0.24
+                ],
+                [
+                  11,
+                  0.6,
+                  0.3982,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.8,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  5,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.19,
+                  0.7,
+                  0.24
+                ],
+                [
+                  12,
+                  0.8,
+                  0.3982,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.3,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  6,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.5,
+                  0.7,
+                  0.24
+                ],
+                [
+                  13,
+                  0.3,
+                  0.5679,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  7,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.81,
+                  0.7,
+                  0.24
+                ],
+                [
+                  14,
+                  0.5,
+                  0.5679,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.7,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  8,
+                  -99
+                ]
+              ],
+              "pen": 0.13,
+              "path": [
+                [
+                  0,
+                  0.19,
+                  1.01,
+                  0.24
+                ],
+                [
+                  15,
+                  0.7,
+                  0.5679,
+                  0.125
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.5,
+                0.9639
+              ],
+              "s": 0.47,
+              "seed": "van-lon",
+              "in": 2,
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "q": [
+                [
+                  1,
+                  21
+                ],
+                [
+                  2,
+                  22.5
+                ],
+                [
+                  3,
+                  24
+                ],
+                [
+                  4,
+                  25.5
+                ],
+                [
+                  5,
+                  27
+                ],
+                [
+                  6,
+                  28.5
+                ],
+                [
+                  7,
+                  30
+                ],
+                [
+                  8,
+                  31.5
+                ]
+              ]
+            }
+          ],
+          "notes": [
+            {
+              "text": "Ô nào cứu được bố?",
+              "at": [
+                0.5,
+                0.277
+              ],
+              "size": 0.085,
+              "color": "#2563B8",
+              "from": 21
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 21,
+            "gain_db": -9
+          },
+          {
+            "name": "clock_tick",
+            "offset_frames": 47,
+            "gain_db": -7
+          },
+          {
+            "name": "clock_tick",
+            "offset_frames": 56,
+            "gain_db": -7
+          },
+          {
+            "name": "clock_tick",
+            "offset_frames": 65,
+            "gain_db": -7
+          },
+          {
+            "name": "clock_tick",
+            "offset_frames": 74,
+            "gain_db": -7
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Đố bạn: ô nào cứu được bố?",
+      "on_screen_text": "Ô nào cứu được bố?",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "whoosh_soft",
+        "offset_frames": 0,
+        "gain_db": -10
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · CÂU ĐỐ: bảy ván đã thử ở trên, ván thứ tám ở dưới, tám ô đều có dấu \"?\" giống nhau; tiếng tích tắc, để người xem kịp tìm"
+    },
+    {
+      "scene_id": "S013",
+      "chapter": "Lời giải",
+      "script_ref": "B07",
+      "start_frame": 447,
+      "duration_frames": 32,
+      "start_sec": 14.9,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.05,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.045,
+            0.5,
+            0.53
+          ],
+          [
+            32,
+            1.06,
+            0.5,
+            0.54
+          ]
+        ],
+        "caro": {
+          "place": [
+            [
+              0,
+              0.5,
+              0.5,
+              1.1,
+              0
+            ]
+          ],
+          "ratio": 1.75,
+          "light": [
+            0.2,
+            0.1
+          ],
+          "seed": "to-lon",
+          "boards": [
+            {
+              "at": [
+                0.2,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.4,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  2,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.6,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  3,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.8,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  5,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.3,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  6,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.5,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  7,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.7,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  8,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.5,
+                0.9639
+              ],
+              "s": 0.47,
+              "seed": "van-lon",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ]
+              ],
+              "q": [
+                [
+                  1,
+                  -99,
+                  8
+                ],
+                [
+                  2,
+                  -99,
+                  11.2
+                ],
+                [
+                  3,
+                  -99,
+                  14.4
+                ],
+                [
+                  4,
+                  -99,
+                  33
+                ],
+                [
+                  5,
+                  -99,
+                  17.6
+                ],
+                [
+                  6,
+                  -99,
+                  20.8
+                ],
+                [
+                  7,
+                  -99,
+                  24
+                ],
+                [
+                  8,
+                  -99,
+                  27.200000000000003
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  2,
+                  12.2
+                ],
+                [
+                  3,
+                  15.4
+                ],
+                [
+                  5,
+                  18.6
+                ],
+                [
+                  6,
+                  21.8
+                ],
+                [
+                  7,
+                  25
+                ],
+                [
+                  8,
+                  28.200000000000003
+                ]
+              ]
+            }
+          ],
+          "fly": [
+            {
+              "from": 0,
+              "cell": 1,
+              "to": 7,
+              "at": 1,
+              "dur": 8
+            },
+            {
+              "from": 1,
+              "cell": 2,
+              "to": 7,
+              "at": 4.2,
+              "dur": 8
+            },
+            {
+              "from": 2,
+              "cell": 3,
+              "to": 7,
+              "at": 7.4,
+              "dur": 8
+            },
+            {
+              "from": 3,
+              "cell": 5,
+              "to": 7,
+              "at": 10.600000000000001,
+              "dur": 8
+            },
+            {
+              "from": 4,
+              "cell": 6,
+              "to": 7,
+              "at": 13.8,
+              "dur": 8
+            },
+            {
+              "from": 5,
+              "cell": 7,
+              "to": 7,
+              "at": 17,
+              "dur": 8
+            },
+            {
+              "from": 6,
+              "cell": 8,
+              "to": 7,
+              "at": 20.200000000000003,
+              "dur": 8
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pop_soft",
+            "offset_frames": 9,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 12,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 15,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 19,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 22,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 25,
+            "gain_db": -15
+          },
+          {
+            "name": "pop_soft",
+            "offset_frames": 28,
+            "gain_db": -15
+          }
+        ]
+      },
+      "voice_text": "Ván thứ tám,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · Bảy ô đã thử bay từ ván cũ xuống, đỏ dần từng ô"
+    },
+    {
+      "scene_id": "S014",
+      "chapter": "Lời giải",
+      "script_ref": "B07",
+      "start_frame": 479,
+      "duration_frames": 32,
+      "start_sec": 15.967,
+      "duration_sec": 1.067,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 7,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            32,
+            1.06,
+            0.45,
+            0.46
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/bo_tho_dai.png",
+            "at": [
+              0.46,
+              0.8
+            ],
+            "h": 0.55,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6
+          }
+        ]
+      },
+      "voice_text": "hết ô để thua,",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nMedium shot in the SAME living room as attached image 1, another angle: a wooden window with a thin curtain at the upper right, deep-blue night sky with a full moon and stars outside, warm golden lamplight coming from the lower left on the wall and on the curtain, a blurry shelf with books at the far left. The lower half is an empty woven mat and wall, ready for a large character close-up to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_cua_so_trang.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "comic_pluck",
+        "offset_frames": 2,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "N04 · G-CAN · Cận mặt bố: nhún vai, \"hết ô để thua\""
+    },
+    {
+      "scene_id": "S015",
+      "chapter": "Lời giải",
+      "script_ref": "B07",
+      "start_frame": 511,
+      "duration_frames": 52,
+      "start_sec": 17.033,
+      "duration_sec": 1.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.05,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.42,
+            0.5,
+            0.6
+          ],
+          [
+            19,
+            1.42,
+            0.5,
+            0.6
+          ],
+          [
+            38,
+            1.12,
+            0.5,
+            0.56
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "shake",
+            "from": 40,
+            "dur": 7
+          }
+        ],
+        "caro": {
+          "place": [
+            [
+              0,
+              0.5,
+              0.5,
+              1.1,
+              0
+            ]
+          ],
+          "ratio": 1.75,
+          "light": [
+            0.2,
+            0.1
+          ],
+          "seed": "to-lon",
+          "boards": [
+            {
+              "at": [
+                0.2,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.4,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  2,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.6,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  3,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.8,
+                0.3982
+              ],
+              "s": 0.125,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  5,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.3,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  6,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.5,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  7,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.7,
+                0.5679
+              ],
+              "s": 0.125,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ]
+              ],
+              "tint": [
+                [
+                  8,
+                  -99
+                ]
+              ],
+              "pen": 0.13
+            },
+            {
+              "at": [
+                0.5,
+                0.9639
+              ],
+              "s": 0.47,
+              "seed": "van-lon",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99,
+                  2.4
+                ],
+                [
+                  "O",
+                  4,
+                  9,
+                  8
+                ],
+                [
+                  "X",
+                  8,
+                  19,
+                  2.4
+                ],
+                [
+                  "O",
+                  1,
+                  21,
+                  2.4
+                ],
+                [
+                  "X",
+                  7,
+                  23,
+                  2.4
+                ],
+                [
+                  "O",
+                  6,
+                  25,
+                  2.4
+                ],
+                [
+                  "X",
+                  2,
+                  27,
+                  2.4
+                ],
+                [
+                  "O",
+                  5,
+                  29,
+                  2.4
+                ],
+                [
+                  "X",
+                  3,
+                  31,
+                  2.4
+                ]
+              ],
+              "glow": [
+                [
+                  4,
+                  0,
+                  18
+                ]
+              ],
+              "tint": [
+                [
+                  1,
+                  -99
+                ],
+                [
+                  2,
+                  -99
+                ],
+                [
+                  3,
+                  -99
+                ],
+                [
+                  5,
+                  -99
+                ],
+                [
+                  6,
+                  -99
+                ],
+                [
+                  7,
+                  -99
+                ],
+                [
+                  8,
+                  -99
+                ]
+              ],
+              "stamp": {
+                "text": "HÒA",
+                "at": 39,
+                "color": "#1E8E4A",
+                "size": 0.27,
+                "rot": -9,
+                "dy": 0.36
+              }
+            }
+          ],
+          "hands": [
+            {
+              "file": "assets/cast/tay_bo_but_xanh.png",
+              "who": "O",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.4,
+              "rest": [
+                0.78,
+                1.25
+              ],
+              "only": [
+                7
+              ],
+              "to": 22,
+              "lead": 9
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 9,
+            "gain_db": -8
+          },
+          {
+            "name": "reveal_hit",
+            "offset_frames": 39,
+            "gain_db": -9
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "bố đành chọn ô giữa. Hòa.",
+      "on_screen_text": "HÒA",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "shimmer",
+        "offset_frames": 0,
+        "gain_db": -12
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · Ô giữa tỏa sáng, bút xanh của bố khoanh vào; các nước còn lại chạy nốt cho đầy bàn, rồi mộc HÒA"
+    },
+    {
+      "scene_id": "S016",
+      "chapter": "Vì sao",
+      "script_ref": "B08",
+      "start_frame": 563,
+      "duration_frames": 31,
+      "start_sec": 18.767,
+      "duration_sec": 1.033,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 7,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            6,
+            1.1,
+            0.5,
+            0.45
+          ],
+          [
+            31,
+            1.14,
+            0.5,
+            0.45
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/con_tron_mat.png",
+            "at": [
+              0.52,
+              0.79
+            ],
+            "h": 0.52,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6
+          }
+        ],
+        "sfx_extra": [
+          {
+            "name": "night_crickets",
+            "offset_frames": 0,
+            "gain_db": -12
+          }
+        ]
+      },
+      "voice_text": "Con bé tròn mắt:",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nMedium shot in the SAME living room as attached image 1, another angle: a wooden window with a thin curtain at the upper right, deep-blue night sky with a full moon and stars outside, warm golden lamplight coming from the lower left on the wall and on the curtain, a blurry shelf with books at the far left. The lower half is an empty woven mat and wall, ready for a large character close-up to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_cua_so_trang.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "ha_ngac_nhien",
+        "offset_frames": 3,
+        "gain_db": -8
+      },
+      "transition_in": "cut",
+      "notes": "N04 · G-CAN · NHẠC TẮT, chỉ còn tiếng dế. Con gái mắt tròn xoe"
+    },
+    {
+      "scene_id": "S017",
+      "chapter": "Vì sao",
+      "script_ref": "B08",
+      "start_frame": 594,
+      "duration_frames": 37,
+      "start_sec": 19.8,
+      "duration_sec": 1.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            37,
+            1.1,
+            0.5,
+            0.47
+          ]
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 2
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 6
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 10
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 14
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 18
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 22
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              },
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ],
+              "dot_glow": 26
+            },
+            {
+              "at": [
+                0.5,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van7",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  4,
+                  -99
+                ],
+                [
+                  "X",
+                  8,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ]
+              ],
+              "keep": [
+                99
+              ],
+              "faint": [
+                [
+                  0,
+                  0.5
+                ],
+                [
+                  6,
+                  0.22
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "ding_soft",
+            "offset_frames": 2,
+            "gain_db": -14
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 6,
+            "gain_db": -14
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 10,
+            "gain_db": -14
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 14,
+            "gain_db": -14
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 18,
+            "gain_db": -14
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 22,
+            "gain_db": -14
+          },
+          {
+            "name": "ding_soft",
+            "offset_frames": 26,
+            "gain_db": -14
+          },
+          {
+            "name": "night_crickets",
+            "offset_frames": 0,
+            "gain_db": -14
+          }
+        ]
+      },
+      "voice_text": "\"Bố biết từ bao giờ?\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · Con bé nhìn ra: ván nào ô giữa cũng có sẵn một chấm bút xanh của bố. Bảy chấm sáng dần"
+    },
+    {
+      "scene_id": "S018",
+      "chapter": "Vì sao",
+      "script_ref": "B09",
+      "start_frame": 631,
+      "duration_frames": 22,
+      "start_sec": 21.033,
+      "duration_sec": 0.733,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "bg_blur": 7,
+        "cam": [
+          [
+            0,
+            1.02,
+            0.5,
+            0.5
+          ],
+          [
+            22,
+            1.08,
+            0.48,
+            0.46
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/bo_cuoi_hien.png",
+            "at": [
+              0.48,
+              0.8
+            ],
+            "h": 0.55,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6
+          }
+        ]
+      },
+      "voice_text": "\"Từ ván đầu",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nMedium shot in the SAME living room as attached image 1, another angle: a wooden window with a thin curtain at the upper right, deep-blue night sky with a full moon and stars outside, warm golden lamplight coming from the lower left on the wall and on the curtain, a blurry shelf with books at the far left. The lower half is an empty woven mat and wall, ready for a large character close-up to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N04_cua_so_trang.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "night_crickets",
+        "offset_frames": 0,
+        "gain_db": -15
+      },
+      "transition_in": "cut",
+      "notes": "N04 · G-CAN · Bố cười hiền; tiếng đàn ấm bắt đầu"
+    },
+    {
+      "scene_id": "S019",
+      "chapter": "Vì sao",
+      "script_ref": "B09",
+      "start_frame": 653,
+      "duration_frames": 30,
+      "start_sec": 21.767,
+      "duration_sec": 1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            3,
+            0.2334,
+            0.3334
+          ],
+          [
+            30,
+            3.2,
+            0.2334,
+            0.3318
+          ]
+        ],
+        "fx": [
+          {
+            "kind": "flash",
+            "from": 0,
+            "dur": 9,
+            "color": "#FFE9B8",
+            "op": 0.6
+          }
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "age": 0.25,
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  20,
+                  7
+                ]
+              ],
+              "dot": 5
+            }
+          ],
+          "hands": [
+            {
+              "file": "assets/cast/tay_bo_but_xanh.png",
+              "who": "O",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.36,
+              "rest": [
+                0.5,
+                0.75
+              ],
+              "touch": [
+                [
+                  0,
+                  "dot",
+                  4,
+                  8
+                ]
+              ],
+              "lead": 4,
+              "stay": 4
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 20,
+            "gain_db": -11
+          }
+        ]
+      },
+      "voice_text": "tiên.\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "memory_chime",
+        "offset_frames": 0,
+        "gain_db": -16
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-VAT · NHỚ LẠI ván đầu: bút bố đã chạm ô giữa, khựng lại, rồi cố ý dời sang ô khác"
+    },
+    {
+      "scene_id": "S020",
+      "chapter": "Vì sao",
+      "script_ref": "B10",
+      "start_frame": 683,
+      "duration_frames": 39,
+      "start_sec": 22.767,
+      "duration_sec": 1.3,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1.22,
+            0.5,
+            0.56
+          ],
+          [
+            39,
+            1.3,
+            0.5,
+            0.56
+          ]
+        ],
+        "ran": {
+          "saw": {
+            "hide": true
+          },
+          "snake": {
+            "hide": true
+          },
+          "lamp": {
+            "at": [
+              0.36,
+              0.6
+            ],
+            "h": 0,
+            "r": 0.75,
+            "op": 0.3
+          }
+        },
+        "layers": [
+          {
+            "file": "assets/cast/bo_cuoi_hien.png",
+            "at": [
+              0.3,
+              0.77
+            ],
+            "h": 0.38,
+            "bob": "idle",
+            "enter": "none",
+            "z": 7
+          },
+          {
+            "file": "assets/cast/con_tron_mat.png",
+            "at": [
+              0.7,
+              0.76
+            ],
+            "h": 0.32,
+            "bob": "idle",
+            "enter": "none",
+            "z": 6
+          }
+        ]
+      },
+      "voice_text": "\"Bố có thua thì",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nEye-level wide shot of a cosy modest Vietnamese living room at night during a power cut. In the LOWER MIDDLE (around 58% to 66% of the image height) a LOW wooden tea table seen from the front, its top almost empty, with one small lit antique oil lamp (glass chimney, brass base) standing on the LEFT part of the table top at about 36% of the image width. The floor in front is covered by a woven sedge mat, empty. Behind: a plain wall glowing warm orange from the lamp, a window at the upper left showing a deep-blue night sky, a switched-off ceiling fan, a small wooden shelf with a plant. Deep blue shadows in the corners, warm golden pool of light around the table. Large empty space at the left and right of the table, ready for characters to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N01_phong_cup_dien.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "N01 · G-TOAN · Hai bố con ngồi bên đèn, bố nói với con"
+    },
+    {
+      "scene_id": "S021",
+      "chapter": "Vì sao",
+      "script_ref": "B10",
+      "start_frame": 722,
+      "duration_frames": 70,
+      "start_sec": 24.067,
+      "duration_sec": 2.333,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            70,
+            1.1,
+            0.5,
+            0.52
+          ]
+        ],
+        "layers": [
+          {
+            "file": "assets/cast/om_nhau.png",
+            "at": [
+              0.55,
+              0.7
+            ],
+            "h": 0.62,
+            "bob": "idle",
+            "enter": "none",
+            "z": 2,
+            "dark": 1,
+            "blur": 9,
+            "opacity": 0.3,
+            "shadow": false
+          },
+          {
+            "file": "assets/cast/om_nhau.png",
+            "at": [
+              0.47,
+              0.79
+            ],
+            "h": 0.44,
+            "bob": "idle",
+            "enter": "none",
+            "z": 7
+          }
+        ]
+      },
+      "voice_text": "con mới rủ bố chơi tiếp chứ.\"",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nSlightly low camera angle, the SAME living room as attached image 1: a large completely EMPTY plain plaster wall filling the upper three quarters of the image, lit by a strong warm golden oil-lamp glow coming from below, brightest in the middle, fading to deep blue-brown at the edges. At the bottom, from about 74% of the image height down, the woven sedge mat on the floor, empty. Nothing hangs on the wall.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N03_buc_tuong.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": null,
+      "transition_in": "cut",
+      "notes": "N03 · G-THAP · CÂU ĐÁNG NHỚ. Con gái ôm chầm lấy bố, bóng hai bố con thật to trên tường; hết lời vẫn giữ hình"
+    },
+    {
+      "scene_id": "S022",
+      "chapter": "Vì sao",
+      "script_ref": "B10",
+      "start_frame": 792,
+      "duration_frames": 33,
+      "start_sec": 26.4,
+      "duration_sec": 1.1,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            2.1,
+            0.7666,
+            0.6441
+          ],
+          [
+            33,
+            2.25,
+            0.7666,
+            0.6417
+          ]
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.1,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.41,
+              0.86,
+              0
+            ]
+          ],
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van7",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  4,
+                  -99
+                ],
+                [
+                  "X",
+                  8,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.81,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van8",
+              "grid": [
+                1,
+                13
+              ],
+              "grid_by": "X",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  16,
+                  7
+                ],
+                [
+                  "O",
+                  5,
+                  29,
+                  7
+                ]
+              ]
+            }
+          ],
+          "hands": [
+            {
+              "file": "assets/cast/tay_con_but_do.png",
+              "who": "X",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.32,
+              "rest": [
+                0.95,
+                1.4
+              ],
+              "only": [
+                8
+              ],
+              "stay": 1
+            },
+            {
+              "file": "assets/cast/tay_bo_but_xanh.png",
+              "who": "O",
+              "tip": [
+                0.02,
+                0.02
+              ],
+              "h": 0.36,
+              "rest": [
+                1.2,
+                1.4
+              ],
+              "only": [
+                8
+              ],
+              "from": 20,
+              "touch": [
+                [
+                  8,
+                  "dot",
+                  25,
+                  1
+                ]
+              ],
+              "stay": 6
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "pencil_scratch",
+            "offset_frames": 27,
+            "gain_db": -11
+          }
+        ]
+      },
+      "voice_text": "",
+      "on_screen_text": null,
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N02_mat_ban.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "pencil_scratch",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "N02 · G-CAO · KHÔNG LỜI: con kẻ ngay ván thứ chín, đánh X vào góc; bút bố lướt qua ô giữa rồi lại đánh ô khác: chơi tiếp"
+    },
+    {
+      "scene_id": "S023",
+      "chapter": "Hồi bé",
+      "script_ref": "B11",
+      "start_frame": 825,
+      "duration_frames": 67,
+      "start_sec": 27.5,
+      "duration_sec": 2.233,
+      "template_type": "anim_scene",
+      "template_props": {
+        "subtitle_y": 0.76,
+        "source_note": "Chuyện minh họa",
+        "source_note_y": 0.075,
+        "source_note_size": 26,
+        "cam": [
+          [
+            0,
+            1,
+            0.5,
+            0.5
+          ],
+          [
+            67,
+            1.1,
+            0.5,
+            0.42
+          ]
+        ],
+        "caro": {
+          "ratio": 1.2,
+          "light": [
+            0.9,
+            0
+          ],
+          "seed": "to-giay",
+          "place": [
+            [
+              0,
+              0.5,
+              0.42,
+              0.74,
+              3
+            ],
+            [
+              67,
+              0.5,
+              0.41,
+              0.76,
+              1.5
+            ]
+          ],
+          "age": 1,
+          "tape": true,
+          "score": {
+            "at": [
+              0.463,
+              0.13
+            ],
+            "size": 0.16,
+            "left": "BỐ",
+            "right": "CON",
+            "steps": [
+              [
+                -99,
+                0,
+                7
+              ]
+            ]
+          },
+          "boards": [
+            {
+              "at": [
+                0.19,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van0",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van1",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  5,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  3,
+                  4,
+                  5
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.39
+              ],
+              "s": 0.25,
+              "seed": "van2",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van3",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van4",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  1,
+                  -99
+                ],
+                [
+                  "O",
+                  2,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  1,
+                  4,
+                  7
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.81,
+                0.7
+              ],
+              "s": 0.25,
+              "seed": "van5",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  7,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.19,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van6",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  8,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  6,
+                  -99
+                ],
+                [
+                  "O",
+                  3,
+                  -99
+                ],
+                [
+                  "X",
+                  4,
+                  -99
+                ]
+              ],
+              "dot": -99,
+              "win": {
+                "line": [
+                  2,
+                  4,
+                  6
+                ],
+                "at": -99
+              }
+            },
+            {
+              "at": [
+                0.5,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van7",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  4,
+                  -99
+                ],
+                [
+                  "X",
+                  8,
+                  -99
+                ],
+                [
+                  "O",
+                  1,
+                  -99
+                ],
+                [
+                  "X",
+                  7,
+                  -99
+                ],
+                [
+                  "O",
+                  6,
+                  -99
+                ],
+                [
+                  "X",
+                  2,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ],
+                [
+                  "X",
+                  3,
+                  -99
+                ]
+              ]
+            },
+            {
+              "at": [
+                0.81,
+                1.01
+              ],
+              "s": 0.25,
+              "seed": "van8",
+              "moves": [
+                [
+                  "X",
+                  0,
+                  -99
+                ],
+                [
+                  "O",
+                  5,
+                  -99
+                ]
+              ]
+            }
+          ]
+        },
+        "sfx_extra": [
+          {
+            "name": "soft_chime",
+            "offset_frames": 4,
+            "gain_db": -12
+          }
+        ],
+        "caption_hidden": true
+      },
+      "voice_text": "Hồi bé, bạn thắng bố mấy ván?",
+      "on_screen_text": "BỐ 0 – 7 CON",
+      "visual_asset_prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view of an open old wooden drawer in soft bright morning daylight, many years later. The large centre of the drawer is an empty flat wooden bottom, ready for an old sheet of paper to be added later. Keepsakes only along the edges: at the bottom edge a very short worn RED pencil stub and a very short worn BLUE pencil stub lying side by side, two small yellow hair ties at the right edge, a few glass marbles in the lower left corner, an old brass oil lamp burner at the top right corner. Warm nostalgic mood.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+      "asset": {
+        "kind": "ai_image",
+        "generator": "other",
+        "file": "assets/broll/N05_ngan_keo.png",
+        "status": "todo",
+        "negative_prompt": "No people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood.",
+        "aspect_ratio": "9:16",
+        "source_license": "Tự tạo bằng AI (ChatGPT image qua Codex) — kênh sở hữu"
+      },
+      "camera_motion": "static",
+      "sfx_cue": {
+        "name": "lat_trang",
+        "offset_frames": 0,
+        "gain_db": -9
+      },
+      "transition_in": "cut",
+      "notes": "N05 · G-VAT · NHIỀU NĂM SAU: đúng tờ giấy ấy, ngả vàng, có nếp gấp, nằm trong ngăn kéo cùng hai mẩu bút chì xanh đỏ. Xem lại là nối vào khung đầu"
     }
   ]
 }

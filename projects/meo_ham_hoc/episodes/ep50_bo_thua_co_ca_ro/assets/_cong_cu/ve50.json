@@ -1,0 +1,88 @@
+{
+ "REF": {
+  "ref": "projects/meo_ham_hoc/episodes/ep13_to_vinh_dien/assets/cast/_goc/C1.png",
+  "ref46C1": "projects/meo_ham_hoc/episodes/ep46_on_thi_tu_hoi/assets/cast/_goc/C1.png",
+  "ref46C3": "projects/meo_ham_hoc/episodes/ep46_on_thi_tu_hoi/assets/cast/_goc/C3.png",
+  "ref42P07": "projects/meo_ham_hoc/episodes/ep42_meo_nho_cung_dien/assets/broll/P07_phong_ngu_toi.png"
+ },
+ "bg": {
+  "N01_phong_cup_dien": {
+   "refs": [
+    "ref42P07"
+   ],
+   "prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nEye-level wide shot of a cosy modest Vietnamese living room at night during a power cut. In the LOWER MIDDLE (around 58% to 66% of the image height) a LOW wooden tea table seen from the front, its top almost empty, with one small lit antique oil lamp (glass chimney, brass base) standing on the LEFT part of the table top at about 36% of the image width. The floor in front is covered by a woven sedge mat, empty. Behind: a plain wall glowing warm orange from the lamp, a window at the upper left showing a deep-blue night sky, a switched-off ceiling fan, a small wooden shelf with a plant. Deep blue shadows in the corners, warm golden pool of light around the table. Large empty space at the left and right of the table, ready for characters to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood."
+  },
+  "N02_mat_ban": {
+   "refs": [
+    "N01_phong_cup_dien"
+   ],
+   "prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view (camera looking directly down) of a dark brown wooden table top at night, wood planks running vertically, lit by warm golden lamplight coming from the UPPER LEFT corner, where only the round brass base of an oil lamp is partly visible at the very edge. The whole centre is completely empty, ready for a sheet of paper to be added later. Soft dark vignette toward the lower right.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood."
+  },
+  "N03_buc_tuong": {
+   "refs": [
+    "N01_phong_cup_dien"
+   ],
+   "prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nSlightly low camera angle, the SAME living room as attached image 1: a large completely EMPTY plain plaster wall filling the upper three quarters of the image, lit by a strong warm golden oil-lamp glow coming from below, brightest in the middle, fading to deep blue-brown at the edges. At the bottom, from about 74% of the image height down, the woven sedge mat on the floor, empty. Nothing hangs on the wall.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood."
+  },
+  "N04_cua_so_trang": {
+   "refs": [
+    "N01_phong_cup_dien"
+   ],
+   "prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nMedium shot in the SAME living room as attached image 1, another angle: a wooden window with a thin curtain at the upper right, deep-blue night sky with a full moon and stars outside, warm golden lamplight coming from the lower left on the wall and on the curtain, a blurry shelf with books at the far left. The lower half is an empty woven mat and wall, ready for a large character close-up to be added later.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood."
+  },
+  "N05_ngan_keo": {
+   "refs": [
+    "N02_mat_ban"
+   ],
+   "prompt": "Create one image, vertical 9:16 portrait: a stylized 3D animated-film environment rendered like a modern colorful 3D video game (clean smooth simplified surfaces, vivid saturated colors, soft global illumination).\nStraight top-down view of an open old wooden drawer in soft bright morning daylight, many years later. The large centre of the drawer is an empty flat wooden bottom, ready for an old sheet of paper to be added later. Keepsakes only along the edges: at the bottom edge a very short worn RED pencil stub and a very short worn BLUE pencil stub lying side by side, two small yellow hair ties at the right edge, a few glass marbles in the lower left corner, an old brass oil lamp burner at the top right corner. Warm nostalgic mood.\nNo people, no characters, no animals, no text, no letters, no numbers, no flags with symbols, no watermark, no logo, no blood."
+  }
+ },
+ "cast": {
+  "C1": {
+   "refs": [
+    "ref",
+    "ref46C3"
+   ],
+   "names": [
+    "con_gio_giay",
+    "con_cuoi_chia_but",
+    "con_tron_mat"
+   ],
+   "prompt": "Create one image: a pose sheet of original 2D cartoon characters for a vertical Vietnamese family video. Match the drawing style of the attached reference sheets exactly (head size, outline, flat colors, noodle limbs, the small soft vermilion-red blush marks on the cheeks).\nVERY SIMPLE flat 2D style for vertical Vietnamese history videos. Flat solid colors, thick uniform dark-brown outlines, no shading, very few details.\nPROPORTIONS ARE THE KEY: chibi stick-figure proportions — the round HEAD is as big as the whole body below it (head about half of the total height); the body is a small simple costume shape of the character's era; the arms and legs are thin dark single-line noodle limbs like a stick figure (no muscles, no knees drawn), ending in small round mitten hands with a tiny thumb and tiny oval feet.\nFACE: minimal and expressive — two round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, a tiny curved nose line, a simple line mouth, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheeks (the channel's signature). Each character has their OWN warm skin tone — never white.\nThe character, the same in all three poses — THE DAUGHTER: a cheerful Vietnamese girl about 8 years old, black hair with a short fringe and TWO SHORT PIGTAILS tied with small yellow hair ties, light-tan skin, plain sunny-yellow short-sleeved T-shirt with no print, teal-green knee-length shorts, bare feet. Generic face, no likeness of any real person.\nPose 1: STANDING on tiptoe, front view, both arms raised straight up high above her head and slightly apart (wider than her head), both mitten hands closed as if gripping the bottom edge of something, but the hands hold NOTHING; mouth wide open cheering, eyes happy closed curves. Pose 2: SITTING cross-legged on the floor, front three-quarter view facing LEFT, laughing out loud with her eyes squeezed shut, one arm stretched out to the LEFT offering a red pencil. Pose 3: SITTING cross-legged on the floor, front view, frozen in surprise: very big round wide-open eyes, eyebrows raised high, tiny round open mouth, both mitten hands on her cheeks.\nDraw the 3 poses side by side, evenly spaced, each complete and LARGE.\nIsolated on a solid flat pure magenta (#FF00FF) background, no ground, no cast shadow, wide clear magenta gaps between poses, 16:9 horizontal.\nAvoid: realistic or normal human proportions, long detailed legs and arms, muscles, pure white faces, capsule or pill-shaped bodies, 3D rendering, realistic humans, likeness of a real person or of any portrait photo, exaggerated ethnic features, anime style, magenta or pink on the characters, text, letters, numbers, flags with symbols, watermark, logo, extra fingers, blood, wounds."
+  },
+  "C2": {
+   "refs": [
+    "ref",
+    "ref46C1"
+   ],
+   "names": [
+    "bo_om_dau",
+    "bo_tho_dai",
+    "bo_cuoi_hien"
+   ],
+   "prompt": "Create one image: a pose sheet of original 2D cartoon characters for a vertical Vietnamese family video. Match the drawing style of the attached reference sheets exactly (head size, outline, flat colors, noodle limbs, the small soft vermilion-red blush marks on the cheeks).\nVERY SIMPLE flat 2D style for vertical Vietnamese history videos. Flat solid colors, thick uniform dark-brown outlines, no shading, very few details.\nPROPORTIONS ARE THE KEY: chibi stick-figure proportions — the round HEAD is as big as the whole body below it (head about half of the total height); the body is a small simple costume shape of the character's era; the arms and legs are thin dark single-line noodle limbs like a stick figure (no muscles, no knees drawn), ending in small round mitten hands with a tiny thumb and tiny oval feet.\nFACE: minimal and expressive — two round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, a tiny curved nose line, a simple line mouth, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheeks (the channel's signature). Each character has their OWN warm skin tone — never white.\nThe character, the same in all three poses — THE FATHER: the SAME friendly Vietnamese dad as in attached reference sheet 2 (same face, same short neat black hair, same warm medium-tan skin, same plain light-blue short-sleeved polo shirt with no logo, grey trousers), about 40, barefoot. Generic face, no likeness of any real person.\nPose 1: SITTING cross-legged on the floor, front view, both mitten hands clutching the top of his head in comic pretend despair, eyebrows slanted in distress, one eye shut, the OTHER eye open and peeking sideways to the RIGHT, and a tiny secret smile at one corner of his mouth. Pose 2: SITTING cross-legged on the floor, front view, a big comic shrug with both mitten hands open at shoulder height, eyes looking up to the side, mouth in a small crooked sigh. Pose 3: SITTING cross-legged on the floor, front three-quarter view facing RIGHT, a warm gentle loving smile, soft eyes looking down to the right (toward a small child), eyebrows relaxed, one mitten hand reaching out a little to the right, palm up.\nDraw the 3 poses side by side, evenly spaced, each complete and LARGE.\nIsolated on a solid flat pure magenta (#FF00FF) background, no ground, no cast shadow, wide clear magenta gaps between poses, 16:9 horizontal.\nAvoid: realistic or normal human proportions, long detailed legs and arms, muscles, pure white faces, capsule or pill-shaped bodies, 3D rendering, realistic humans, likeness of a real person or of any portrait photo, exaggerated ethnic features, anime style, magenta or pink on the characters, text, letters, numbers, flags with symbols, watermark, logo, extra fingers, blood, wounds."
+  },
+  "C3": {
+   "refs": [
+    "ref",
+    "C1",
+    "C2"
+   ],
+   "names": [
+    "om_nhau"
+   ],
+   "prompt": "Create one image: a pose sheet of original 2D cartoon characters for a vertical Vietnamese family video. Match the drawing style of the attached reference sheets exactly (head size, outline, flat colors, noodle limbs, the small soft vermilion-red blush marks on the cheeks).\nVERY SIMPLE flat 2D style for vertical Vietnamese history videos. Flat solid colors, thick uniform dark-brown outlines, no shading, very few details.\nPROPORTIONS ARE THE KEY: chibi stick-figure proportions — the round HEAD is as big as the whole body below it (head about half of the total height); the body is a small simple costume shape of the character's era; the arms and legs are thin dark single-line noodle limbs like a stick figure (no muscles, no knees drawn), ending in small round mitten hands with a tiny thumb and tiny oval feet.\nFACE: minimal and expressive — two round white eyes with small black dot pupils, short thick dark eyebrows that carry the emotion, a tiny curved nose line, a simple line mouth, and TWO SMALL SOFT VERMILION-RED BLUSH MARKS on the cheeks (the channel's signature). Each character has their OWN warm skin tone — never white.\nTwo characters TOGETHER in one single pose — the SAME daughter as in attached reference sheet 2 and the SAME father as in attached reference sheet 3 (same faces, same hair, same clothes, same colors).\nThe pose: the father sits cross-legged on the floor, front view; his little daughter kneels beside him and hugs him tightly around the neck with both arms, her cheek pressed against his cheek; he wraps one arm around her back; both have their eyes closed in happy curves and wide warm smiles. A tender family hug. Draw this one group large and complete, centred.\nIsolated on a solid flat pure magenta (#FF00FF) background, no ground, no cast shadow, 16:9 horizontal.\nAvoid: realistic or normal human proportions, long detailed legs and arms, muscles, pure white faces, capsule or pill-shaped bodies, 3D rendering, realistic humans, likeness of a real person or of any portrait photo, exaggerated ethnic features, anime style, magenta or pink on the characters, text, letters, numbers, flags with symbols, watermark, logo, extra fingers, blood, wounds."
+  },
+  "C4": {
+   "refs": [
+    "C1",
+    "C2"
+   ],
+   "names": [
+    "tay_con_but_do",
+    "tay_bo_but_xanh"
+   ],
+   "prompt": "Create one image: a sticker sheet of two cartoon hands for a vertical Vietnamese family video, in the SAME flat 2D style as the attached reference sheets: flat solid colors, thick uniform dark-brown outlines, no shading, very few details.\nBoth are RIGHT hands seen from ABOVE, writing on a table: a simple rounded cartoon hand holding a pencil near its tip, the forearm coming from the LOWER RIGHT corner. In BOTH drawings the sharpened pencil TIP points to the UPPER LEFT and is the uppermost and leftmost point of the whole drawing.\nLeft item: a small chubby CHILD's hand, light-tan skin, holding a RED pencil, bare forearm ending in a short sunny-yellow sleeve cuff at the lower right. Right item: a bigger ADULT hand, warm medium-tan skin, holding a BLUE pencil, bare forearm ending in a light-blue sleeve cuff at the lower right.\nIsolated on a solid flat pure magenta (#FF00FF) background, no ground, no cast shadow, wide clear magenta gaps between the two items, 16:9 horizontal.\nAvoid: 3D rendering, photorealism, shading, extra fingers, paper, text, letters, numbers, logos, watermark, magenta or pink on the hands."
+  }
+ }
+}
