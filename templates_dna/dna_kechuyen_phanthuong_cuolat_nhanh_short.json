@@ -13,7 +13,7 @@
   },
   "analyzed_at": "2026-12-17",
   "analysis_inputs": {
-    "mechanical_summary": "projects/meo_ham_hoc/episodes/ep42_meo_nho_cung_dien/raw_ref/mechanical_summary.json",
+    "mechanical_summary": null,
     "watched_video_directly": false,
     "keyframes_used": true,
     "transcript_used": true,

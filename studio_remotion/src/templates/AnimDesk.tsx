@@ -5,7 +5,7 @@ import type {Storyboard} from '../lib/types';
 import {project} from './AnimSigns';
 
 /**
- * Bàn làm việc cho anim_scene (2026-12-12, ep26 Mèo Ham Học — dạng "Bạn tự xây X", khung cố định) — cảnh không khai báo thì không đổi gì.
+ * Bàn làm việc cho anim_scene (2026-12-12 — dạng "Bạn tự xây X", khung cố định) — cảnh không khai báo thì không đổi gì.
  * Mọi mốc khung tính từ đầu cảnh; tọa độ 0–1 theo khung hình (nằm trong sân khấu → đi theo cam/camera_motion).
  *   screen   màn hình giao diện TỰ VẼ (không giống trang/ứng dụng thật) dán theo phối cảnh vào 4 góc màn hình trên ảnh nền:
  *            quad [[x,y]×4] (trái trên → phải trên → phải dưới → trái dưới) · steps [{at, mode, …}] (bước sau thay bước trước)

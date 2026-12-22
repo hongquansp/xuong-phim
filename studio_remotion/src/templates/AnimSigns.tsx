@@ -5,7 +5,7 @@ import {displayFont, theme, unit} from '../lib/theme';
 import type {Storyboard} from '../lib/types';
 
 /**
- * Nhãn dán, phiếu, thanh đơn hàng và không khí cho anim_scene (2026-12-12, ep24 Mèo Ham Học) — cảnh không khai báo thì không đổi gì.
+ * Nhãn dán, phiếu, thanh đơn hàng và không khí cho anim_scene (2026-12-12) — cảnh không khai báo thì không đổi gì.
  * Mọi mốc khung tính từ đầu cảnh; tọa độ 0–1 theo khung hình (nhãn gắn nền tự đi theo bg_zoom/bg_focus).
  *   labels[]     nhãn giấy dán theo phối cảnh: text · quad 4 góc [[x,y]×4] (trái trên → phải trên → phải dưới → trái dưới) đo trên ảnh nền
  *                enter_at? (bật ra) · stamp_at? (nảy + dấu giọt nước) · seal? (đã có dấu) · peel? [[khung,0–1],…] (bong mép phải, rủ quanh góc trái trên)

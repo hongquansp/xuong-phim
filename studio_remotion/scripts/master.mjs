@@ -5,7 +5,7 @@
 //
 // Đo âm lượng trước, rồi tăng/giảm âm + limiter (lấy mẫu 192 kHz để chặn cả đỉnh thật, trần ≈ -1,8 dBFS),
 // đo lại và bù tối đa 4 lượt cho tới khi lệch ≤ 0,3 LU. Hình chép nguyên (-c:v copy).
-// Thay cho loudnorm một lượt: ở chế độ động nó ra -14,6 / -14,9 LUFS với Shorts có nhiều SFX (ep03, ep04 professor_oops, 2026-12-07).
+// Thay cho loudnorm một lượt: ở chế độ động nó ra -14,6 / -14,9 LUFS với Shorts có nhiều SFX (Short nhiều tiếng động, thử 2026-12-07).
 import {spawnSync} from 'node:child_process';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';

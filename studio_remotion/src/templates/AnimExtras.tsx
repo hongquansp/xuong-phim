@@ -5,7 +5,7 @@ import {theme, unit} from '../lib/theme';
 import type {Storyboard} from '../lib/types';
 
 /**
- * Phần thêm cho anim_scene (2026-12-11, ep22 Mèo Ham Học) — cảnh không khai báo các mục này thì không đổi gì.
+ * Phần thêm cho anim_scene (2026-12-11) — cảnh không khai báo các mục này thì không đổi gì.
  * Mọi mốc khung tính từ đầu cảnh; tọa độ 0–1 theo khung hình.
  *   swarm[]      đàn côn trùng/chim: files [a, b] (hai hình vỗ cánh, vẽ quay TRÁI) · n · size (chiều cao mỗi con theo khung)
  *                path [[khung,x,y],…] tâm đàn · spread [x,y] nửa bề rộng đám · from? (hiện từ khung) · z? (mặc định 0 = sau nhân vật,

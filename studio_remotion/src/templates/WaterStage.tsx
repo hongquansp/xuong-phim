@@ -7,7 +7,7 @@ import type {Storyboard, TemplateProps, TimingWord} from '../lib/types';
 
 /**
  * Sân khấu RỐI NƯỚC — nhánh của anim_scene, chạy khi template_props.water có mặt (AnimScene chuyển sang đây).
- * Thêm 2026-12-11 cho ep21 Mèo Ham Học (từ đoạn thử src/dev/roi_nuoc_test.tsx). Cảnh không có `water` không bị ảnh hưởng.
+ * Thêm 2026-12-11 (từ đoạn thử src/dev/roi_nuoc_test.tsx). Cảnh không có `water` không bị ảnh hưởng.
  * Mọi mốc khung tính từ đầu cảnh. props (template_props):
  *   water {y}           mặt nước của ảnh nền, 0–1 theo chiều cao
  *   cam                 [[khung, phóng, tâm x, tâm y], …] — máy quay (thay camera_motion)

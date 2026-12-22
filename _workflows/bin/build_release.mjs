@@ -76,6 +76,7 @@ copy('.claude/commands');
 copy('.claude/settings.json');
 for (const f of ['STUDIO_RULES.md', 'CLAUDE.md', 'GEMINI.md', 'HUONG_DAN.md', 'Xuong-Phim.cmd', 'studio.config.json', '.gitignore', '.gitattributes']) copy(f);
 copy('_workflows/templates/studio/STATUS.md', { to: 'STATUS.md' });
+copy('_workflows/templates/studio/README.md', { to: 'README.md' }); // trang đầu cho người nhận (GitHub hiện file này)
 fs.mkdirSync(path.join(DEST, 'projects'), { recursive: true });
 fs.writeFileSync(path.join(DEST, 'projects', 'README.md'), '# projects/\n\nMỗi dự án (một kênh) là một thư mục con ở đây. Tạo bằng ứng dụng Xưởng Phim (Tạo dự án) hoặc lệnh `/new-project` trong Claude Code.\n', 'utf8');
 const stamp = fs.readFileSync(path.join(DEST, 'STATUS.md'), 'utf8').replaceAll('{{CREATED}}', new Date().toISOString().slice(0, 10));

@@ -7,7 +7,7 @@ import {displayFont, theme, unit} from '../lib/theme';
 import type {Storyboard} from '../lib/types';
 
 /**
- * Học bạ, mũi tên sơ đồ, chữ phấn, khung hồ sơ cho anim_scene (2026-12-12, ep25 Mèo Ham Học) — cảnh không khai báo thì không đổi gì.
+ * Học bạ, mũi tên sơ đồ, chữ phấn, khung hồ sơ cho anim_scene (2026-12-12) — cảnh không khai báo thì không đổi gì.
  * Mọi mốc khung tính từ đầu cảnh; tọa độ 0–1 theo khung hình.
  *   hocba        quyển học bạ: mode "cover" | "page" | "strip" · at [x,y] tâm · w (phần chiều rộng khung) · z? (mặc định cover 8, còn lại 15)
  *                tilt? (bìa: độ ngả ra sau, mặc định 46 = nằm trên bàn; ~10 = dựng đứng như tấm biển)

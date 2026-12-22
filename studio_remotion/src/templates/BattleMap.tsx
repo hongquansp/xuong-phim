@@ -18,9 +18,9 @@ import type {TemplateProps} from '../lib/types';
  *   title?: chú thích trên cùng · legend? (mặc định true) · legend_ta?, legend_dich? (vd "Quân Lý", "Quân Tống")
  *   note? (mặc định "Sơ đồ minh họa, không theo tỉ lệ") · legend_pos? (tl | tr | bl | br — mặc định tl, đổi khi góc đó có địa danh)
  *   safe_top? (0–0,3, tỉ lệ chiều cao khung — mép trên của tiêu đề và chú giải góc trên; Shorts mới đặt 0,09 để tránh dải giao diện 8% trên.
- *     Không đặt = như cũ, 40 đơn vị — thêm từ ep13 Mèo Ham Học, tập cũ dựng lại không đổi)
+ *     Không đặt = như cũ, 40 đơn vị — thêm 2026-12-07, tập cũ dựng lại không đổi)
  * Màu theo quy ước sách giáo khoa: quân ta đỏ, quân địch xanh.
- * Thêm 2026-12-16 (ep34 Mèo Ham Học — đoàn giải người lên biên giới), tập cũ không dùng nên không đổi:
+ * Thêm 2026-12-16 (đoàn giải người lên biên giới), tập cũ không dùng nên không đổi:
  *   arrows[].dash? true → thân mũi tên nét đứt (đường dự định đi) · arrows[].fade? [khung, số khung, độ mờ cuối = 0,3] mờ dần
  *   dots[]:    {side, path: [[khung, x, y], …] (trượt mượt giữa các mốc), r? (px ở cạnh ngắn 1080, mặc định 22), pulse? (mặc định true:
  *               vòng sáng lan ra), from? (khung hiện), fade? [khung, số khung] (tắt dần)} — một đoàn quân di chuyển như chấm trên bản đồ

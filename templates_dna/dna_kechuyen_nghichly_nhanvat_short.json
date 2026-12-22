@@ -13,7 +13,7 @@
   },
   "analyzed_at": "2026-12-06",
   "analysis_inputs": {
-    "mechanical_summary": "projects/professor_oops/episodes/ep02_golf_ball_dimples/raw_ref/mechanical_summary.json",
+    "mechanical_summary": null,
     "watched_video_directly": true,
     "keyframes_used": true,
     "transcript_used": true,

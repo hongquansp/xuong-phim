@@ -8,7 +8,7 @@ import {theme, unit} from '../lib/theme';
 import type {TemplateProps} from '../lib/types';
 
 /**
- * rubik_cube — khối Rubik 3x3 dựng bằng mã (thêm 2026-12-15, ep32 Mèo Ham Học). Bộ mô phỏng: lib/rubik.ts
+ * rubik_cube — khối Rubik 3x3 dựng bằng mã (thêm 2026-12-15). Bộ mô phỏng: lib/rubik.ts
  * (đúng quy ước file hướng dẫn: x = R, y = U, z = F; y = xoay cả khối theo chiều U, mặt phải ra trước).
  * MỌI MỐC KHUNG TÍNH TỪ ĐẦU CẢNH.
  * Khối:

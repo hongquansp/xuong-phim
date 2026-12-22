@@ -232,3 +232,24 @@ Báo chủ kênh **một lần**, bằng tiếng Việt, dạng bảng:
 | Ứng dụng Xưởng Phim mở được ở http://localhost:4321 | ✓ / ✗ |
 
 Mục nào ✗: ghi lỗi nguyên văn và cách sửa đề xuất. Ghi một dòng nhật ký vào `STATUS.md` của xưởng: `- <ngày> · Claude · Cài xưởng trên máy mới: …`, rồi commit và push theo mục 9.
+
+## 11. Phát hành bản chia sẻ (chỉ xưởng gốc)
+
+Người khác clone **kho chia sẻ** về làm kênh riêng của họ. Kho này chỉ có lõi: quy trình, skill, công cụ, ứng dụng, không có kênh, tập, số liệu hay khóa nào. Nó khác hẳn kho riêng ở đầu file.
+
+- **Kho chia sẻ:** `<KHO_CHIA_SE — chủ kênh tạo trên GitHub rồi điền link vào đây>`
+- **Thư mục trên máy:** `dist/kho-chia-se/`. `dist/` nằm ngoài git của kho riêng. Máy mới thì clone kho chia sẻ vào đúng chỗ này, rồi đặt `git config user.name "Xưởng Phim"` và `git config user.email "hongquansp@users.noreply.github.com"` để không lộ email cá nhân.
+- **Trang đầu cho người nhận:** `_workflows/templates/studio/README.md`. Công cụ đóng gói chép file này thành `README.md`.
+
+**Mỗi lần phát hành:**
+1. Tăng `version` trong `_workflows/app/app.json` (và số ở dòng đầu `HUONG_DAN.md`).
+2. `node _workflows/bin/build_release.mjs`. Lệnh phải qua đủ các bước kiểm:
+   - `lint-core` sạch; còn tên kênh thì sửa thành ghi chú chung, hoặc thêm `lint-core: cho phép` vào dòng `.md` muốn bỏ khỏi bản chia sẻ;
+   - JSON đạt schema;
+   - không còn dấu vân tay kênh.
+3. Chép sang kho chia sẻ, giữ `.git` và giữ `STATUS.md` của lần đầu để người dùng `git pull` không bị xung đột (robocopy trả mã 0–7 là thành công):
+   ```powershell
+   robocopy dist\xuong-phim-<phiên bản> dist\kho-chia-se /MIR /XD .git /XF STATUS.md
+   ```
+4. `cd dist/kho-chia-se`, rồi `git add -A`, `git commit -m "Xưởng Phim <phiên bản>"`, `git push`.
+5. Thử nhanh trên bản vừa đóng gói (thư mục tạm): `setup.mjs --install`, `studio.mjs projects`, `studio.mjs roles`, `syllables --selftest`, mở ứng dụng.

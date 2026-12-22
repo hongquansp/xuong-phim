@@ -2,7 +2,7 @@
 # requires-python = ">=3.12,<3.13"
 # dependencies = ["numpy","opencv-contrib-python-headless","onnxruntime","huggingface_hub"]
 # ///
-"""Tranh tĩnh → clip có chiều sâu (cảnh anim_scene có template_props.depth) — thêm 2026-12-14, ep28 Mèo Ham Học.
+"""Tranh tĩnh → clip có chiều sâu (cảnh anim_scene có template_props.depth) — thêm 2026-12-14.
 
   uv run pipelines/depth_motion.py --ep <ep_id> [--scenes S001,S002] [--jobs 4] [--force] [--draft]
 

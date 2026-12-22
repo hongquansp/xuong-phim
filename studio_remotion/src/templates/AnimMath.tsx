@@ -5,7 +5,7 @@ import {theme} from '../lib/theme';
 import type {Storyboard} from '../lib/types';
 
 /**
- * anim_scene — phần thêm `math`: hình toán học dựng bằng mã (thêm 2026-12-16, ep33 Mèo Ham Học — con số 142857).
+ * anim_scene — phần thêm `math`: hình toán học dựng bằng mã (thêm 2026-12-16 — con số 142857).
  * Số luôn đúng vì máy vẽ, không để AI vẽ chữ số. Cảnh không khai báo `math` thì không đổi.
  * Mọi mốc khung tính TỪ ĐẦU CẢNH; tọa độ 0–1 theo khung; cỡ chữ `size` = phần chiều cao khung.
  *
@@ -36,7 +36,7 @@ import type {Storyboard} from '../lib/types';
  *     lines  các dòng chữ hiện lần lượt (vở, bảng): at [x,y] (góc trái trên) · size · gap · style · lines [{t, at, c?}]
  *            font? (phông riêng, vd chữ Hán "SimSun") · lines[].glow? (màu hào quang quanh chữ) — thêm 2026-12-16 (ep34, cột chữ Hán trong trang sử)
  *     label  hộp chữ nhỏ: text · at · size · color · bg
- *   Thêm 2026-12-17 (ep40 Mèo Ham Học — can chi năm sinh); cảnh cũ không khai báo thì không đổi:
+ *   Thêm 2026-12-17 (can chi năm sinh); cảnh cũ không khai báo thì không đổi:
  *     path   [[khung,x,y]…] cho `digits`, `label` và `eq` (thêm cho eq: ep41): bay theo đường (thay `at`)
  *     tiles  lưới thẻ hai tầng (số trên, chữ dưới): cells [{top, bottom, c?}] · at (tâm lưới) · cols · cw (rộng thẻ, phần W) · ch (cao thẻ, phần W)
  *            gap (phần W) · size (cỡ số, phần H; chữ dưới = 0,5 cỡ số) · stagger (khung giữa hai thẻ khi hiện) · lit [[khung, ô]…] ô sáng từ khung đó

@@ -1,5 +1,5 @@
 /**
- * Bộ mô phỏng khối Rubik 3x3 cho khuôn `rubik_cube` (thêm 2026-12-15, ep32 Mèo Ham Học).
+ * Bộ mô phỏng khối Rubik 3x3 cho khuôn `rubik_cube` (thêm 2026-12-15).
  * Chép đúng quy ước của file hướng dẫn chủ kênh gửi (assets/_nguon/huong_dan_rubik_3x3.html của ep32):
  *   tọa độ x = R, y = U, z = F · MOVES = [trục, lớp, số phần tư theo hàm rot] · màu = chữ cái mặt gốc.
  * Xoay cả khối: y theo chiều U, x theo chiều R, z theo chiều F (mặt phải ra trước khi y).
