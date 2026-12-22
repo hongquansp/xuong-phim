@@ -2,13 +2,13 @@
 ep_id: ep27_dia_dao_cu_chi
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep27_dia_dao_cu_chi
 
 - Video: [Địa đạo Củ Chi: đào trong bóng tối, sao hai đầu gặp nhau?](https://www.youtube.com/shorts/3vb0L-gbCgw) · đăng 2026-12-14 11:15 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 201,6 giờ tuổi) · Analytics tính trong 2026-12-13 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 206,0 giờ tuổi) · Analytics tính trong 2026-12-13 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -36,3 +36,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:54+07:00 | 70,7 | 27 | 4 | 17 | 106,5% | 0 |
 | 2026-12-17T15:00+07:00 | 75,8 | 27 | 4 | 17 | 106,5% | 0 |
 | 2026-12-22T20:52+07:00 | 201,6 | 32 | 4 | 31 | 106,1% | 0 |
+| 2026-12-23T01:13+07:00 | 206,0 | 32 | 4 | 31 | 106,1% | 0 |

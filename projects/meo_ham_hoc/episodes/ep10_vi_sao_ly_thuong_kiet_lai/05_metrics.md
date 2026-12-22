@@ -2,13 +2,13 @@
 ep_id: ep10_vi_sao_ly_thuong_kiet_lai
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep10_vi_sao_ly_thuong_kiet_lai
 
 - Video: [Lý Thường Kiệt có trong top 10 thế giới? Sử chép gì](https://www.youtube.com/shorts/D5Bsb9P1gOA) · đăng 2026-12-05 19:26 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 409,4 giờ tuổi) · Analytics tính trong 2026-12-05 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 413,8 giờ tuổi) · Analytics tính trong 2026-12-05 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -44,3 +44,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:53+07:00 | 278,4 | 1.280 | 13 | 1.273 | 101,0% | 0 |
 | 2026-12-17T15:00+07:00 | 283,6 | 1.280 | 13 | 1.273 | 101,0% | 0 |
 | 2026-12-22T20:52+07:00 | 409,4 | 1.285 | 13 | 1.286 | 100,9% | 1 |
+| 2026-12-23T01:13+07:00 | 413,8 | 1.285 | 13 | 1.286 | 100,9% | 1 |

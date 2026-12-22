@@ -2,13 +2,13 @@
 ep_id: ep04_tay_son_than_toc
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:51+07:00
+updated: 2026-12-23T01:12+07:00
 ---
 
 # Số liệu sau đăng — ep04_tay_son_than_toc
 
 - Video: [Quang Trung đại phá quân Thanh: Sao lại ăn Tết trước?](https://www.youtube.com/shorts/tFbIzf2BrgY) · đăng 2026-11-30 18:48 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:51+07:00 (video 530,1 giờ tuổi) · Analytics tính trong 2026-11-30 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 534,4 giờ tuổi) · Analytics tính trong 2026-11-30 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -55,3 +55,4 @@ updated: 2026-12-22T20:51+07:00
 | 2026-12-17T09:53+07:00 | 399,1 | 2.318 | 23 | 2.279 | 83,2% | 2 |
 | 2026-12-17T14:59+07:00 | 404,2 | 2.318 | 23 | 2.279 | 83,2% | 2 |
 | 2026-12-22T20:51+07:00 | 530,1 | 2.323 | 0 | 2.322 | 83,3% | 2 |
+| 2026-12-23T01:12+07:00 | 534,4 | 2.323 | 23 | 2.322 | 83,3% | 2 |

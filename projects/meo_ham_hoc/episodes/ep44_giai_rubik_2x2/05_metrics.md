@@ -2,19 +2,19 @@
 ep_id: ep44_giai_rubik_2x2
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:53+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep44_giai_rubik_2x2
 
 - Video: [Cách giải Rubik 2x2 cho người mới: 3 bước, 3 công thức](https://youtu.be/NnX7Pcz-H84) · đăng 2026-12-19 11:09 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:53+07:00 (video 81,7 giờ tuổi) · Analytics tính trong 2026-12-18 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 86,1 giờ tuổi) · Analytics tính trong 2026-12-18 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 554 |
+| Lượt xem (tức thời) | 618 |
 | Lượt xem (Analytics) | 301 |
 | Lượt xem có tương tác (engaged) | 209 |
 | Giờ xem | 10,0 |
@@ -34,3 +34,4 @@ updated: 2026-12-22T20:53+07:00
 |---|---|---|---|---|---|---|
 | 2026-12-21T18:30+07:00 | 55,3 | 382 | 2 | 28 | 24,6% | 0 |
 | 2026-12-22T20:53+07:00 | 81,7 | 554 | 3 | 301 | 20,0% | 1 |
+| 2026-12-23T01:13+07:00 | 86,1 | 618 | 3 | 301 | 20,0% | 1 |

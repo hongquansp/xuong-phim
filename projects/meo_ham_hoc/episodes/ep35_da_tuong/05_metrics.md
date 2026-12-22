@@ -2,13 +2,13 @@
 ep_id: ep35_da_tuong
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:53+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep35_da_tuong
 
 - Video: [Dã Tượng, Yết Kiêu: giàu một thời, tiếng xấu nghìn năm](https://www.youtube.com/shorts/qFEf2xnpZlg) · đăng 2026-12-17 11:12 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:53+07:00 (video 129,7 giờ tuổi) · Analytics tính trong 2026-12-16 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 134,0 giờ tuổi) · Analytics tính trong 2026-12-16 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -34,3 +34,4 @@ updated: 2026-12-22T20:53+07:00
 |---|---|---|---|---|---|---|
 | 2026-12-17T15:00+07:00 | 3,8 | 223 | 2 | — | — | — |
 | 2026-12-22T20:53+07:00 | 129,7 | 544 | 5 | 540 | 106,3% | 0 |
+| 2026-12-23T01:13+07:00 | 134,0 | 544 | 5 | 540 | 106,3% | 0 |

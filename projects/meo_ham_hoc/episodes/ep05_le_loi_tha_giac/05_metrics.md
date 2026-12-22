@@ -2,13 +2,13 @@
 ep_id: ep05_le_loi_tha_giac
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:51+07:00
+updated: 2026-12-23T01:12+07:00
 ---
 
 # Số liệu sau đăng — ep05_le_loi_tha_giac
 
 - Video: [Lê Lợi tha quân Minh: Vì sao thắng rồi còn cấp thuyền ngựa?](https://www.youtube.com/shorts/xY5Z5GCqPo0) · đăng 2026-12-01 19:06 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:51+07:00 (video 505,8 giờ tuổi) · Analytics tính trong 2026-12-01 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 510,1 giờ tuổi) · Analytics tính trong 2026-12-01 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -49,3 +49,4 @@ updated: 2026-12-22T20:51+07:00
 | 2026-12-17T09:53+07:00 | 374,8 | 1.516 | 11 | 1.514 | 102,6% | 2 |
 | 2026-12-17T14:59+07:00 | 379,9 | 1.516 | 11 | 1.514 | 102,6% | 2 |
 | 2026-12-22T20:51+07:00 | 505,8 | 1.524 | 11 | 1.519 | 102,3% | 2 |
+| 2026-12-23T01:12+07:00 | 510,1 | 1.524 | 11 | 1.519 | 102,3% | 2 |

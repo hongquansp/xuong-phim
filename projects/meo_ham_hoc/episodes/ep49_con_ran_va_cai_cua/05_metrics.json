@@ -1,0 +1,33 @@
+{
+  "episode": "ep49_con_ran_va_cai_cua",
+  "video_id": "yq4p5CkcBTE",
+  "title": "Con rắn và cái cưa: xước hai phân mà chết",
+  "published_at": "2026-12-22T18:08:49Z",
+  "linked_by": "auto (khớp tiêu đề)",
+  "snapshots": [
+    {
+      "taken_at": "2026-12-23T01:14+07:00",
+      "age_hours": 0.1,
+      "duration_sec": 64,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 0,
+        "likeCount": 0,
+        "commentCount": 1
+      },
+      "notes": [
+        "Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)"
+      ],
+      "analytics_range": [
+        "2026-12-22",
+        "2026-12-22"
+      ],
+      "analytics": {},
+      "traffic": {},
+      "retention": []
+    }
+  ]
+}

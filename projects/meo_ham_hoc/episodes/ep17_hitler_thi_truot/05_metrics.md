@@ -2,13 +2,13 @@
 ep_id: ep17_hitler_thi_truot
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep17_hitler_thi_truot
 
 - Video: [Hitler thi trượt 2 lần: Nếu đỗ thì không có Thế chiến 2?](https://www.youtube.com/shorts/v6L-lpQGezE) · đăng 2026-12-11 11:15 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 273,6 giờ tuổi) · Analytics tính trong 2026-12-10 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 278,0 giờ tuổi) · Analytics tính trong 2026-12-10 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -41,3 +41,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:54+07:00 | 142,6 | 4.986 | 72 | 4.813 | 86,9% | 6 |
 | 2026-12-17T15:00+07:00 | 147,8 | 4.986 | 72 | 4.813 | 86,9% | 6 |
 | 2026-12-22T20:52+07:00 | 273,6 | 4.994 | 72 | 4.992 | 86,6% | 7 |
+| 2026-12-23T01:13+07:00 | 278,0 | 4.994 | 72 | 4.992 | 86,6% | 7 |

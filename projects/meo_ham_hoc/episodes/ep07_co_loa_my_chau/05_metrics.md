@@ -2,13 +2,13 @@
 ep_id: ep07_co_loa_my_chau
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:12+07:00
 ---
 
 # Số liệu sau đăng — ep07_co_loa_my_chau
 
 - Video: [Mỵ Châu Trọng Thủy: Đất Cổ Loa đang giấu bằng chứng gì?](https://www.youtube.com/shorts/riBr3u2sirI) · đăng 2026-12-04 18:00 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 434,9 giờ tuổi) · Analytics tính trong 2026-12-04 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 439,2 giờ tuổi) · Analytics tính trong 2026-12-04 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -47,3 +47,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:53+07:00 | 303,9 | 39 | 4 | 37 | 82,8% | 1 |
 | 2026-12-17T14:59+07:00 | 309,0 | 39 | 4 | 37 | 82,8% | 1 |
 | 2026-12-22T20:52+07:00 | 434,9 | 42 | 4 | 42 | 80,5% | 1 |
+| 2026-12-23T01:12+07:00 | 439,2 | 42 | 4 | 42 | 80,5% | 1 |

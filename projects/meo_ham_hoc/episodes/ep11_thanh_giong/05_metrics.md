@@ -2,13 +2,13 @@
 ep_id: ep11_thanh_giong
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep11_thanh_giong
 
 - Video: [Truyền thuyết Thánh Gióng: Chi tiết sách cổ không chép?](https://youtu.be/0htPGw8Evao) · đăng 2026-12-06 11:06 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 393,8 giờ tuổi) · Analytics tính trong 2026-12-05 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 398,1 giờ tuổi) · Analytics tính trong 2026-12-05 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -44,3 +44,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:53+07:00 | 262,8 | 12 | 1 | 11 | 52,0% | 0 |
 | 2026-12-17T15:00+07:00 | 267,9 | 12 | 1 | 11 | 52,0% | 0 |
 | 2026-12-22T20:52+07:00 | 393,8 | 14 | 1 | 13 | 45,1% | 0 |
+| 2026-12-23T01:13+07:00 | 398,1 | 14 | 1 | 13 | 45,1% | 0 |

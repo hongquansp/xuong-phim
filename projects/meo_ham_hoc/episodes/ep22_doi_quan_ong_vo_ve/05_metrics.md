@@ -2,13 +2,13 @@
 ep_id: ep22_doi_quan_ong_vo_ve
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep22_doi_quan_ong_vo_ve
 
 - Video: [Ong vò vẽ rượt cả trung đội lính: chuyện thật ở Bến Tre](https://www.youtube.com/shorts/gnMZum5SRKk) · đăng 2026-12-12 18:40 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 242,2 giờ tuổi) · Analytics tính trong 2026-12-12 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 246,6 giờ tuổi) · Analytics tính trong 2026-12-12 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -36,3 +36,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:54+07:00 | 111,2 | 20 | 2 | 14 | 1120,1% | 0 |
 | 2026-12-17T15:00+07:00 | 116,3 | 20 | 2 | 14 | 1120,1% | 0 |
 | 2026-12-22T20:52+07:00 | 242,2 | 23 | 2 | 22 | 759,0% | 0 |
+| 2026-12-23T01:13+07:00 | 246,6 | 23 | 2 | 22 | 759,0% | 0 |

@@ -2,19 +2,19 @@
 ep_id: ep42_meo_nho_cung_dien
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:53+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep42_meo_nho_cung_dien
 
 - Video: [Mẹo nhớ nhanh: nhớ 10 món nghe 1 lần để được xe đạp?](https://www.youtube.com/shorts/zoDvLXADPcM) · đăng 2026-12-18 11:03 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:53+07:00 (video 105,8 giờ tuổi) · Analytics tính trong 2026-12-17 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 110,2 giờ tuổi) · Analytics tính trong 2026-12-17 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 31.812 |
+| Lượt xem (tức thời) | 32.037 |
 | Lượt xem (Analytics) | 31.527 |
 | Lượt xem có tương tác (engaged) | 14.779 |
 | Giờ xem | 169,8 |
@@ -34,3 +34,4 @@ updated: 2026-12-22T20:53+07:00
 |---|---|---|---|---|---|---|
 | 2026-12-20T18:11+07:00 | 55,1 | 31.395 | 100 | 3.015 | 101,7% | 3 |
 | 2026-12-22T20:53+07:00 | 105,8 | 31.812 | 101 | 31.527 | 105,9% | 15 |
+| 2026-12-23T01:13+07:00 | 110,2 | 32.037 | 101 | 31.527 | 105,9% | 15 |

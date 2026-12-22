@@ -2,19 +2,19 @@
 ep_id: ep46_on_thi_tu_hoi
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:59+07:00
+updated: 2026-12-23T01:14+07:00
 ---
 
 # Số liệu sau đăng — ep46_on_thi_tu_hoi
 
 - Video: [Đọc bài 14 lần vẫn thua người gấp sách? Mẹo ôn thi nhớ lâu](https://www.youtube.com/shorts/RisyQBnCsWg) · đăng 2026-12-21 11:02 (giờ VN) · gắn: tay
-- Lần lấy gần nhất: 2026-12-22T20:59+07:00 (video 33,9 giờ tuổi) · Analytics tính trong 2026-12-20 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:14+07:00 (video 38,2 giờ tuổi) · Analytics tính trong 2026-12-20 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 2.336 |
+| Lượt xem (tức thời) | 2.406 |
 | Lượt xem (Analytics) | — |
 | Lượt xem có tương tác (engaged) | — |
 | Giờ xem | — |
@@ -35,3 +35,4 @@ updated: 2026-12-22T20:59+07:00
 | Lúc lấy | Tuổi (giờ) | View tức thời | Like | View (Analytics) | % xem TB | Sub + |
 |---|---|---|---|---|---|---|
 | 2026-12-22T20:59+07:00 | 33,9 | 2.336 | 17 | — | — | — |
+| 2026-12-23T01:14+07:00 | 38,2 | 2.406 | 17 | — | — | — |

@@ -2,13 +2,13 @@
 ep_id: ep08_nhu_nguyet_nam_quoc_son_ha
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:12+07:00
 ---
 
 # Số liệu sau đăng — ep08_nhu_nguyet_nam_quoc_son_ha
 
 - Video: [Nam quốc sơn hà & Trận Như Nguyệt: Ai là tác giả thật?](https://www.youtube.com/shorts/SshZkyvbq_4) · đăng 2026-12-03 18:45 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 458,1 giờ tuổi) · Analytics tính trong 2026-12-03 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 462,5 giờ tuổi) · Analytics tính trong 2026-12-03 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -47,3 +47,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:53+07:00 | 327,1 | 3.225 | 43 | 3.215 | 104,4% | 5 |
 | 2026-12-17T14:59+07:00 | 332,2 | 3.227 | 43 | 3.215 | 104,4% | 5 |
 | 2026-12-22T20:52+07:00 | 458,1 | 3.270 | 43 | 3.263 | 103,6% | 5 |
+| 2026-12-23T01:12+07:00 | 462,5 | 3.270 | 43 | 3.263 | 103,6% | 5 |

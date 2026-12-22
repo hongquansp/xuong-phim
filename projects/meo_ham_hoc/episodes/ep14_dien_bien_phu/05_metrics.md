@@ -2,19 +2,19 @@
 ep_id: ep14_dien_bien_phu
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep14_dien_bien_phu
 
 - Video: [Điện Biên Phủ: Vì sao cái bẫy Pháp dựng lại tự sập?](https://www.youtube.com/shorts/2n116M5xgKo) · đăng 2026-12-08 11:30 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 345,4 giờ tuổi) · Analytics tính trong 2026-12-07 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 349,7 giờ tuổi) · Analytics tính trong 2026-12-07 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 4.134 |
+| Lượt xem (tức thời) | 4.135 |
 | Lượt xem (Analytics) | 4.124 |
 | Lượt xem có tương tác (engaged) | 2.037 |
 | Giờ xem | 40,9 |
@@ -42,3 +42,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:53+07:00 | 214,4 | 4.092 | 28 | 4.080 | 102,5% | 9 |
 | 2026-12-17T15:00+07:00 | 219,5 | 4.092 | 28 | 4.080 | 102,5% | 9 |
 | 2026-12-22T20:52+07:00 | 345,4 | 4.134 | 28 | 4.124 | 102,0% | 9 |
+| 2026-12-23T01:13+07:00 | 349,7 | 4.135 | 28 | 4.124 | 102,0% | 9 |

@@ -2,13 +2,13 @@
 ep_id: ep31_yet_kieu_xich_bich
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:53+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep31_yet_kieu_xich_bich
 
 - Video: [Tào Tháo thua Xích Bích vì thiếu 1 người Việt?](https://www.youtube.com/shorts/TAC5cdj_iA4) · đăng 2026-12-16 11:17 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:53+07:00 (video 153,6 giờ tuổi) · Analytics tính trong 2026-12-15 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 157,9 giờ tuổi) · Analytics tính trong 2026-12-15 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -35,3 +35,4 @@ updated: 2026-12-22T20:53+07:00
 | 2026-12-17T09:54+07:00 | 22,6 | 2.487 | 20 | — | — | — |
 | 2026-12-17T15:00+07:00 | 27,7 | 2.587 | 24 | — | — | — |
 | 2026-12-22T20:53+07:00 | 153,6 | 2.796 | 28 | 2.787 | 87,3% | 1 |
+| 2026-12-23T01:13+07:00 | 157,9 | 2.796 | 28 | 2.787 | 87,3% | 1 |

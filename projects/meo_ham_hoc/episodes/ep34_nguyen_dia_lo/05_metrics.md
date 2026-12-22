@@ -2,19 +2,19 @@
 ep_id: ep34_nguyen_dia_lo
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:53+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep34_nguyen_dia_lo
 
 - Video: [Nguyễn Địa Lô: gia nô Hưng Đạo bắn chết cháu vua theo giặc](https://www.youtube.com/shorts/77MDKgJHP_U) · đăng 2026-12-20 11:24 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:53+07:00 (video 57,5 giờ tuổi) · Analytics tính trong 2026-12-19 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 61,8 giờ tuổi) · Analytics tính trong 2026-12-19 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 926 |
+| Lượt xem (tức thời) | 930 |
 | Lượt xem (Analytics) | 827 |
 | Lượt xem có tương tác (engaged) | 289 |
 | Giờ xem | 3,8 |
@@ -33,3 +33,4 @@ updated: 2026-12-22T20:53+07:00
 | Lúc lấy | Tuổi (giờ) | View tức thời | Like | View (Analytics) | % xem TB | Sub + |
 |---|---|---|---|---|---|---|
 | 2026-12-22T20:53+07:00 | 57,5 | 926 | 14 | 827 | 65,3% | 0 |
+| 2026-12-23T01:13+07:00 | 61,8 | 930 | 14 | 827 | 65,3% | 0 |

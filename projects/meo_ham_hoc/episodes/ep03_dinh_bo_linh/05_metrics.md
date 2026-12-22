@@ -2,13 +2,13 @@
 ep_id: ep03_dinh_bo_linh
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:51+07:00
+updated: 2026-12-23T01:12+07:00
 ---
 
 # Số liệu sau đăng — ep03_dinh_bo_linh
 
 - Video: [Đinh Bộ Lĩnh: Muốn làm vua lại đi làm con nuôi?](https://www.youtube.com/shorts/uGL_DxMEdVc) · đăng 2026-11-29 19:00 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:51+07:00 (video 553,9 giờ tuổi) · Analytics tính trong 2026-11-29 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 558,2 giờ tuổi) · Analytics tính trong 2026-11-29 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -55,3 +55,4 @@ updated: 2026-12-22T20:51+07:00
 | 2026-12-17T09:53+07:00 | 422,9 | 9 | 2 | 9 | 49,4% | 0 |
 | 2026-12-17T14:59+07:00 | 428,0 | 9 | 2 | 9 | 49,4% | 0 |
 | 2026-12-22T20:51+07:00 | 553,9 | 9 | 2 | 9 | 49,4% | 0 |
+| 2026-12-23T01:12+07:00 | 558,2 | 9 | 2 | 9 | 49,4% | 0 |

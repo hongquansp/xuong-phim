@@ -2,13 +2,13 @@
 ep_id: ep18_the_chien_1
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep18_the_chien_1
 
 - Video: [Thế chiến 1: hàng vạn người Việt từng bị đưa sang Pháp](https://youtu.be/kY7JJmhQ7_k) · đăng 2026-12-15 11:30 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 177,4 giờ tuổi) · Analytics tính trong 2026-12-14 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 181,7 giờ tuổi) · Analytics tính trong 2026-12-14 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -42,3 +42,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:54+07:00 | 46,4 | 64 | 1 | 0 | 0,0% | 0 |
 | 2026-12-17T15:00+07:00 | 51,5 | 64 | 1 | 0 | 0,0% | 0 |
 | 2026-12-22T20:52+07:00 | 177,4 | 71 | 1 | 70 | 38,3% | 1 |
+| 2026-12-23T01:13+07:00 | 181,7 | 71 | 1 | 70 | 38,3% | 1 |

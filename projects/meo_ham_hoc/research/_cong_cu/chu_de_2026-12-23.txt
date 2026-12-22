@@ -1,0 +1,5 @@
+Rubik bị bẻ góc | rubik bẻ góc ; rubik bị lật góc không giải được | (rubi[kxc]).*(bẻ|lệch|lật|góc)|(bẻ|lệch|lật).*(rubi[kxc])
+Rubik (mọi góc) | giải rubik 3x3 ; rubik shorts | rubi[kxc]|rô.?bích
+Cờ caro 9 ô | cờ caro luôn thắng ; mẹo chơi cờ caro 3x3 | ^(?!.*(kann|cờ ?vua|chess|điện tử|ẩm thực)).*(ca.?r[oô]|tic.?tac)
+Địa đạo Củ Chi | địa đạo Củ Chi ; lính Mỹ địa đạo Củ Chi | củ chi|địa đạo
+Con voi và sợi dây | con voi và sợi dây thừng | voi.*(dây|thừng)

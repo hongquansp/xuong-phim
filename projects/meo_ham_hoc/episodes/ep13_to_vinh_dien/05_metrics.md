@@ -2,13 +2,13 @@
 ep_id: ep13_to_vinh_dien
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-22T20:52+07:00
+updated: 2026-12-23T01:13+07:00
 ---
 
 # Số liệu sau đăng — ep13_to_vinh_dien
 
 - Video: [Tô Vĩnh Diện hy sinh khi kéo pháo ra — vì sao?](https://www.youtube.com/shorts/-ce9trU7eak) · đăng 2026-12-07 11:53 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 369,0 giờ tuổi) · Analytics tính trong 2026-12-06 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 373,3 giờ tuổi) · Analytics tính trong 2026-12-06 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -44,3 +44,4 @@ updated: 2026-12-22T20:52+07:00
 | 2026-12-17T09:53+07:00 | 238,0 | 7.045 | 65 | 7.029 | 71,1% | 9 |
 | 2026-12-17T15:00+07:00 | 243,1 | 7.045 | 65 | 7.029 | 71,1% | 9 |
 | 2026-12-22T20:52+07:00 | 369,0 | 7.063 | 65 | 7.059 | 71,0% | 9 |
+| 2026-12-23T01:13+07:00 | 373,3 | 7.063 | 65 | 7.059 | 71,0% | 9 |
