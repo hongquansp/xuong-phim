@@ -2,10 +2,10 @@
 ep_id: ep49_con_ran_va_cai_cua
 file: 00_input_brief
 gate: G0
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null           # chỉ chủ kênh — duyệt bằng: /approve <ep_id> G0
-approved_at: null
-gate_notes: ""
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: Chủ kênh       # chỉ chủ kênh — duyệt bằng: /approve <ep_id> G0
+approved_at: 2026-12-22
+gate_notes: "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-22): \"Duyệt G0\" — trả lời câu hỏi \"Anh/chị có duyệt brief (G0) của Short chuyện đạo lý 'Con rắn và cái cưa' này không?\"; gồm 2 điểm lệch luật kênh ở mục 0 (ngoài ngách lịch sử; theo mạch truyện chủ kênh đặt thay khung kể 5 đoạn)."
 created: 2026-12-22
 # ---- Thông số tập (máy đọc được — giữ đúng dạng key: value) ----
 mode: B                     # A = Remodel từ video mẫu · B = Sản xuất từ chủ đề gốc
