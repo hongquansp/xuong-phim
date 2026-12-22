@@ -2,10 +2,10 @@
 ep_id: ep49_con_ran_va_cai_cua
 file: 02_script_voice
 gate: G2
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null           # G2 phải duyệt TRƯỚC KHI THU ÂM
-approved_at: null
-gate_notes: "Viết lại từ đầu ngày 2026-12-22 theo lời chủ kênh: kể chuyện đạo lý nghiêm túc (con rắn bò lên cái cưa → cắn → quấn → đứt thành nhiều khúc và chết), nối sang hiệu ứng ngựa hoang, rồi rút ra bài học cuộc sống. Bản hài 'cái cưa đang ngủ' đã bỏ. Đã sửa theo AI soát (02_script_review.md). G0 và G1 đã duyệt 2026-12-22."
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: Chủ kênh       # G2 phải duyệt TRƯỚC KHI THU ÂM
+approved_at: 2026-12-22
+gate_notes: "Chủ kênh duyệt bằng lời trong hội thoại (2026-12-22): \"Duyệt G2, làm tiếp đi\" — trả lời câu hỏi \"Anh/chị có duyệt kịch bản (G2) của Short 'Con rắn và cái cưa' để tôi tạo giọng đọc và chia cảnh không?\"; bản sau bốn lượt AI soát (02_script_review.md). Viết theo mạch chuyện đạo lý chủ kênh kể ngày 2026-12-22; bản hài đã bỏ."
 produced_by: Claude (skill 03)
 based_on: 01_research_or_dna.md
 dna_ref: null               # không mượn DNA: mạch truyện do chủ kênh đặt
