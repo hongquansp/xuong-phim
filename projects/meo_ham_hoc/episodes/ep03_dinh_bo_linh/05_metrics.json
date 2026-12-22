@@ -742,6 +742,45 @@
         "NO_LINK_OTHER": 0
       },
       "retention": []
+    },
+    {
+      "taken_at": "2026-12-22T20:51+07:00",
+      "age_hours": 553.9,
+      "duration_sec": 61,
+      "privacy": "unlisted",
+      "publish_at": null,
+      "made_for_kids": false,
+      "synthetic_media": null,
+      "live": {
+        "viewCount": 9,
+        "likeCount": 2,
+        "commentCount": 0
+      },
+      "notes": [],
+      "analytics_range": [
+        "2026-11-29",
+        "2026-12-22"
+      ],
+      "analytics": {
+        "engagedViews": 5,
+        "views": 9,
+        "estimatedMinutesWatched": 2,
+        "averageViewDuration": 30,
+        "averageViewPercentage": 49.41,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "subscribersGained": 0,
+        "subscribersLost": 0
+      },
+      "traffic": {
+        "YT_CHANNEL": 3,
+        "SHORTS": 3,
+        "SUBSCRIBER": 2,
+        "NOTIFICATION": 1,
+        "NO_LINK_OTHER": 0
+      },
+      "retention": []
     }
   ],
   "stayed": [

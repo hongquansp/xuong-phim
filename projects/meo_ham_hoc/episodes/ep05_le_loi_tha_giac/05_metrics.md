@@ -2,31 +2,31 @@
 ep_id: ep05_le_loi_tha_giac
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-17T14:59+07:00
+updated: 2026-12-22T20:51+07:00
 ---
 
 # Số liệu sau đăng — ep05_le_loi_tha_giac
 
 - Video: [Lê Lợi tha quân Minh: Vì sao thắng rồi còn cấp thuyền ngựa?](https://www.youtube.com/shorts/xY5Z5GCqPo0) · đăng 2026-12-01 19:06 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-17T14:59+07:00 (video 379,9 giờ tuổi) · Analytics tính trong 2026-12-01 → 2026-12-16
+- Lần lấy gần nhất: 2026-12-22T20:51+07:00 (video 505,8 giờ tuổi) · Analytics tính trong 2026-12-01 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 1.516 |
-| Lượt xem (Analytics) | 1.514 |
-| Lượt xem có tương tác (engaged) | 708 |
+| Lượt xem (tức thời) | 1.524 |
+| Lượt xem (Analytics) | 1.519 |
+| Lượt xem có tương tác (engaged) | 711 |
 | Giờ xem | 13,7 |
 | Thời lượng xem TB | 66 giây / 65 giây |
-| % xem TB | 102,6% |
+| % xem TB | 102,3% |
 | Like · bình luận · chia sẻ | 11 · 3 · 0 |
 | Sub tăng / giảm | +2 / −0 |
 | Ở lại xem (Studio, ghi tay) | 64,8% (2026-12-14T19:07+07:00) |
 
 **Giữ chân theo % thời lượng:** 0%: 183% · 10%: 130% · 25%: 108% · 50%: 97% · 75%: 91% · 95%: 86%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 1.463 · Tìm kiếm YouTube 34 · Trang kênh 6 · Người đăng ký 5 · Trang YouTube khác 3 · Thông báo 3 · Trực tiếp / không rõ 0
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 1.465 · Tìm kiếm YouTube 35 · Trang kênh 8 · Người đăng ký 5 · Trang YouTube khác 3 · Thông báo 3 · Trực tiếp / không rõ 0
 
 ## Lịch sử các lần lấy
 
@@ -48,3 +48,4 @@ updated: 2026-12-17T14:59+07:00
 | 2026-12-14T13:15+07:00 | 306,2 | 1.512 | 11 | 1.510 | 102,6% | 2 |
 | 2026-12-17T09:53+07:00 | 374,8 | 1.516 | 11 | 1.514 | 102,6% | 2 |
 | 2026-12-17T14:59+07:00 | 379,9 | 1.516 | 11 | 1.514 | 102,6% | 2 |
+| 2026-12-22T20:51+07:00 | 505,8 | 1.524 | 11 | 1.519 | 102,3% | 2 |

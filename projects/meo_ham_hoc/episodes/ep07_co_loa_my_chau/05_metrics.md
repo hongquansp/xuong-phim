@@ -2,31 +2,31 @@
 ep_id: ep07_co_loa_my_chau
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-17T14:59+07:00
+updated: 2026-12-22T20:52+07:00
 ---
 
 # Số liệu sau đăng — ep07_co_loa_my_chau
 
 - Video: [Mỵ Châu Trọng Thủy: Đất Cổ Loa đang giấu bằng chứng gì?](https://www.youtube.com/shorts/riBr3u2sirI) · đăng 2026-12-04 18:00 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-17T14:59+07:00 (video 309,0 giờ tuổi) · Analytics tính trong 2026-12-04 → 2026-12-16
+- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 434,9 giờ tuổi) · Analytics tính trong 2026-12-04 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 39 |
-| Lượt xem (Analytics) | 37 |
-| Lượt xem có tương tác (engaged) | 19 |
+| Lượt xem (tức thời) | 42 |
+| Lượt xem (Analytics) | 42 |
+| Lượt xem có tương tác (engaged) | 21 |
 | Giờ xem | 0,3 |
-| Thời lượng xem TB | 54 giây / 66 giây |
-| % xem TB | 82,8% |
+| Thời lượng xem TB | 53 giây / 66 giây |
+| % xem TB | 80,5% |
 | Like · bình luận · chia sẻ | 4 · 2 · 0 |
 | Sub tăng / giảm | +1 / −0 |
 | Ở lại xem (Studio, ghi tay) | 73,9% (2026-12-14T19:07+07:00) |
 
-**Giữ chân theo % thời lượng:** 0%: 147% · 10%: 116% · 25%: 89% · 50%: 84% · 75%: 74% · 95%: 53%
+**Giữ chân theo % thời lượng:** 0%: 148% · 10%: 114% · 25%: 86% · 50%: 81% · 75%: 71% · 95%: 52%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 15 · Trang kênh 8 · Người đăng ký 7 · Tìm kiếm YouTube 4 · Thông báo 2 · Danh sách phát 1 · Trực tiếp / không rõ 0
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 17 · Trang kênh 11 · Người đăng ký 7 · Tìm kiếm YouTube 4 · Thông báo 2 · Danh sách phát 1 · Trực tiếp / không rõ 0
 
 ## Lịch sử các lần lấy
 
@@ -46,3 +46,4 @@ updated: 2026-12-17T14:59+07:00
 | 2026-12-14T13:16+07:00 | 235,3 | 34 | 4 | 34 | 86,4% | 1 |
 | 2026-12-17T09:53+07:00 | 303,9 | 39 | 4 | 37 | 82,8% | 1 |
 | 2026-12-17T14:59+07:00 | 309,0 | 39 | 4 | 37 | 82,8% | 1 |
+| 2026-12-22T20:52+07:00 | 434,9 | 42 | 4 | 42 | 80,5% | 1 |

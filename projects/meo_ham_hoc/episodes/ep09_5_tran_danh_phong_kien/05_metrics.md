@@ -2,31 +2,31 @@
 ep_id: ep09_5_tran_danh_phong_kien
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-17T14:59+07:00
+updated: 2026-12-22T20:52+07:00
 ---
 
 # Số liệu sau đăng — ep09_5_tran_danh_phong_kien
 
 - Video: [5 trận đánh lịch sử Việt Nam: 5 triều đại thua vì đâu?](https://youtu.be/ArBL7_CIY_g) · đăng 2026-12-02 18:45 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-17T14:59+07:00 (video 356,2 giờ tuổi) · Analytics tính trong 2026-12-02 → 2026-12-16
+- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 482,1 giờ tuổi) · Analytics tính trong 2026-12-02 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 68 |
-| Lượt xem (Analytics) | 45 |
-| Lượt xem có tương tác (engaged) | 17 |
+| Lượt xem (tức thời) | 66 |
+| Lượt xem (Analytics) | 66 |
+| Lượt xem có tương tác (engaged) | 28 |
 | Giờ xem | 0,8 |
-| Thời lượng xem TB | 160 giây / 427 giây |
-| % xem TB | 37,6% |
+| Thời lượng xem TB | 103 giây / 427 giây |
+| % xem TB | 24,3% |
 | Like · bình luận · chia sẻ | 1 · 0 · 0 |
 | Sub tăng / giảm | +0 / −0 |
 | Ở lại xem (Studio, ghi tay) | — (API không có — chụp Studio rồi: yt_analytics.py stayed ep09_5_tran_danh_phong_kien <số>) |
 
-**Giữ chân theo % thời lượng:** 0%: 106% · 10%: 59% · 25%: 35% · 50%: 35% · 75%: 29% · 95%: 24%
+**Giữ chân theo % thời lượng:** 0%: 104% · 10%: 36% · 25%: 21% · 50%: 21% · 75%: 18% · 95%: 14%
 
-**Nguồn lượt xem:** Người đăng ký 34 · Trang kênh 3 · Liên kết từ Shorts 3 · Video đề xuất 2 · Trực tiếp / không rõ 1 · Tìm kiếm YouTube 1 · Bên ngoài 1
+**Nguồn lượt xem:** Người đăng ký 34 · Tìm kiếm YouTube 20 · Trang kênh 5 · Liên kết từ Shorts 3 · Video đề xuất 2 · Trực tiếp / không rõ 1 · Bên ngoài 1
 
 ## Lịch sử các lần lấy
 
@@ -47,3 +47,4 @@ updated: 2026-12-17T14:59+07:00
 | 2026-12-14T13:16+07:00 | 282,5 | 44 | 1 | 44 | 33,8% | 0 |
 | 2026-12-17T09:53+07:00 | 351,1 | 68 | 1 | 45 | 37,6% | 0 |
 | 2026-12-17T14:59+07:00 | 356,2 | 68 | 1 | 45 | 37,6% | 0 |
+| 2026-12-22T20:52+07:00 | 482,1 | 66 | 1 | 66 | 24,3% | 0 |

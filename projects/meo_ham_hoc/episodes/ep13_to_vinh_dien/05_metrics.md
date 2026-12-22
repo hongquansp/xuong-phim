@@ -2,31 +2,31 @@
 ep_id: ep13_to_vinh_dien
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-17T15:00+07:00
+updated: 2026-12-22T20:52+07:00
 ---
 
 # Số liệu sau đăng — ep13_to_vinh_dien
 
 - Video: [Tô Vĩnh Diện hy sinh khi kéo pháo ra — vì sao?](https://www.youtube.com/shorts/-ce9trU7eak) · đăng 2026-12-07 11:53 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-17T15:00+07:00 (video 243,1 giờ tuổi) · Analytics tính trong 2026-12-06 → 2026-12-17
+- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 369,0 giờ tuổi) · Analytics tính trong 2026-12-06 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 7.045 |
-| Lượt xem (Analytics) | 7.029 |
-| Lượt xem có tương tác (engaged) | 3.448 |
-| Giờ xem | 60,5 |
+| Lượt xem (tức thời) | 7.063 |
+| Lượt xem (Analytics) | 7.059 |
+| Lượt xem có tương tác (engaged) | 3.462 |
+| Giờ xem | 60,7 |
 | Thời lượng xem TB | 46 giây / 66 giây |
-| % xem TB | 71,1% |
+| % xem TB | 71,0% |
 | Like · bình luận · chia sẻ | 65 · 2 · 4 |
 | Sub tăng / giảm | +9 / −0 |
 | Ở lại xem (Studio, ghi tay) | 73,2% (2026-12-14T19:07+07:00) |
 
 **Giữ chân theo % thời lượng:** 0%: 150% · 10%: 108% · 25%: 77% · 50%: 66% · 75%: 61% · 95%: 53%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 6.692 · Tìm kiếm YouTube 288 · Trang kênh 18 · Thông báo 9 · Trang YouTube khác 8 · Liên kết từ Shorts 7 · Trực tiếp / không rõ 4 · Bên ngoài 2 · Danh sách phát 1 · Người đăng ký 0
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 6.694 · Tìm kiếm YouTube 314 · Trang kênh 20 · Thông báo 9 · Trang YouTube khác 8 · Liên kết từ Shorts 7 · Trực tiếp / không rõ 4 · Bên ngoài 2 · Danh sách phát 1 · Người đăng ký 0
 
 ## Lịch sử các lần lấy
 
@@ -43,3 +43,4 @@ updated: 2026-12-17T15:00+07:00
 | 2026-12-14T13:16+07:00 | 169,4 | 7.026 | 65 | 6.994 | 71,1% | 9 |
 | 2026-12-17T09:53+07:00 | 238,0 | 7.045 | 65 | 7.029 | 71,1% | 9 |
 | 2026-12-17T15:00+07:00 | 243,1 | 7.045 | 65 | 7.029 | 71,1% | 9 |
+| 2026-12-22T20:52+07:00 | 369,0 | 7.063 | 65 | 7.059 | 71,0% | 9 |

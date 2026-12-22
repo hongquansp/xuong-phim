@@ -2,31 +2,31 @@
 ep_id: ep18_the_chien_1
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-17T15:00+07:00
+updated: 2026-12-22T20:52+07:00
 ---
 
 # Số liệu sau đăng — ep18_the_chien_1
 
 - Video: [Thế chiến 1: hàng vạn người Việt từng bị đưa sang Pháp](https://youtu.be/kY7JJmhQ7_k) · đăng 2026-12-15 11:30 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-17T15:00+07:00 (video 51,5 giờ tuổi) · Analytics tính trong 2026-12-14 → 2026-12-17
+- Lần lấy gần nhất: 2026-12-22T20:52+07:00 (video 177,4 giờ tuổi) · Analytics tính trong 2026-12-14 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 64 |
-| Lượt xem (Analytics) | 0 |
-| Lượt xem có tương tác (engaged) | 0 |
-| Giờ xem | 0,0 |
-| Thời lượng xem TB | 0 giây / 617 giây |
-| % xem TB | 0,0% |
-| Like · bình luận · chia sẻ | 0 · 0 · 0 |
-| Sub tăng / giảm | +0 / −0 |
+| Lượt xem (tức thời) | 71 |
+| Lượt xem (Analytics) | 70 |
+| Lượt xem có tương tác (engaged) | 58 |
+| Giờ xem | 4,7 |
+| Thời lượng xem TB | 236 giây / 617 giây |
+| % xem TB | 38,3% |
+| Like · bình luận · chia sẻ | 1 · 0 · 0 |
+| Sub tăng / giảm | +1 / −0 |
 | Ở lại xem (Studio, ghi tay) | — (API không có — chụp Studio rồi: yt_analytics.py stayed ep18_the_chien_1 <số>) |
 
-**Giữ chân theo % thời lượng:** chưa đủ dữ liệu
+**Giữ chân theo % thời lượng:** 0%: 100% · 10%: 55% · 25%: 47% · 50%: 33% · 75%: 33% · 95%: 29%
 
-**Nguồn lượt xem:** chưa có
+**Nguồn lượt xem:** Video đề xuất 61 · Người đăng ký 3 · Trang kênh 3 · Bên ngoài 1 · Thông báo 1 · Liên kết từ Shorts 1 · Trực tiếp / không rõ 0
 
 ## Lịch sử các lần lấy
 
@@ -41,3 +41,4 @@ updated: 2026-12-17T15:00+07:00
 | 2026-12-14T13:16+07:00 | 107,7 | 0 | 0 | 0 | 0,0% | 0 |
 | 2026-12-17T09:54+07:00 | 46,4 | 64 | 1 | 0 | 0,0% | 0 |
 | 2026-12-17T15:00+07:00 | 51,5 | 64 | 1 | 0 | 0,0% | 0 |
+| 2026-12-22T20:52+07:00 | 177,4 | 71 | 1 | 70 | 38,3% | 1 |

@@ -2,34 +2,35 @@
 ep_id: ep44_giai_rubik_2x2
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-21T18:30+07:00
+updated: 2026-12-22T20:53+07:00
 ---
 
 # Số liệu sau đăng — ep44_giai_rubik_2x2
 
 - Video: [Cách giải Rubik 2x2 cho người mới: 3 bước, 3 công thức](https://youtu.be/NnX7Pcz-H84) · đăng 2026-12-19 11:09 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-21T18:30+07:00 (video 55,3 giờ tuổi) · Analytics tính trong 2026-12-18 → 2026-12-21
+- Lần lấy gần nhất: 2026-12-22T20:53+07:00 (video 81,7 giờ tuổi) · Analytics tính trong 2026-12-18 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 382 |
-| Lượt xem (Analytics) | 28 |
-| Lượt xem có tương tác (engaged) | 19 |
-| Giờ xem | 1,0 |
-| Thời lượng xem TB | 163 giây / 666 giây |
-| % xem TB | 24,6% |
+| Lượt xem (tức thời) | 554 |
+| Lượt xem (Analytics) | 301 |
+| Lượt xem có tương tác (engaged) | 209 |
+| Giờ xem | 10,0 |
+| Thời lượng xem TB | 133 giây / 666 giây |
+| % xem TB | 20,0% |
 | Like · bình luận · chia sẻ | 2 · 2 · 1 |
-| Sub tăng / giảm | +0 / −0 |
+| Sub tăng / giảm | +1 / −0 |
 | Ở lại xem (Studio, ghi tay) | — (API không có — chụp Studio rồi: yt_analytics.py stayed ep44_giai_rubik_2x2 <số>) |
 
-**Giữ chân theo % thời lượng:** 0%: 105% · 10%: 58% · 25%: 32% · 50%: 21% · 75%: 16% · 95%: 11%
+**Giữ chân theo % thời lượng:** 0%: 100% · 10%: 46% · 25%: 26% · 50%: 17% · 75%: 9% · 95%: 5%
 
-**Nguồn lượt xem:** Người đăng ký 16 · Tìm kiếm YouTube 4 · Video đề xuất 4 · Trang kênh 1 · Bên ngoài 1 · Thông báo 1 · Màn hình kết thúc 1 · Trực tiếp / không rõ 0
+**Nguồn lượt xem:** Video đề xuất 150 · Người đăng ký 84 · Tìm kiếm YouTube 36 · Trang kênh 14 · Màn hình kết thúc 9 · Bên ngoài 4 · Trang YouTube khác 2 · Trực tiếp / không rõ 1 · Thông báo 1
 
 ## Lịch sử các lần lấy
 
 | Lúc lấy | Tuổi (giờ) | View tức thời | Like | View (Analytics) | % xem TB | Sub + |
 |---|---|---|---|---|---|---|
 | 2026-12-21T18:30+07:00 | 55,3 | 382 | 2 | 28 | 24,6% | 0 |
+| 2026-12-22T20:53+07:00 | 81,7 | 554 | 3 | 301 | 20,0% | 1 |
