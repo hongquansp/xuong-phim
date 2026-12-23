@@ -27,6 +27,7 @@ Chạy trong PowerShell. Thêm `--accept-source-agreements --accept-package-agre
 | ffmpeg + ffprobe | `winget install --id Gyan.FFmpeg -e` | bắt buộc |
 | yt-dlp (tải video mẫu) | `uv tool install yt-dlp` (sau khi có uv) | nên có |
 | GitHub CLI | `winget install --id GitHub.cli -e` | tùy chọn |
+| Blender 4.5 LTS (cảnh 3D, đang thử từ 2026-12-23) | `winget install --id BlenderFoundation.Blender.LTS.4.5 -e` | tùy chọn |
 
 **Trong Cursor** (chủ kênh tự cài và đăng nhập):
 - **Claude Code**: extension `anthropic.claude-code`, đăng nhập tài khoản Claude. Ứng dụng xưởng tự tìm `claude.exe` trong thư mục extension, nên không cần `claude` có sẵn trên PATH.
