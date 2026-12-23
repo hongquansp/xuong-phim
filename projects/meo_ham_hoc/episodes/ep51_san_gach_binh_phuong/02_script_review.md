@@ -63,3 +63,11 @@ KẾT LUẬN: CẦN SỬA — 2 lỗi nặng
 - Lượt 2, lỗi 2 (vòng tò mò chính đóng ~65%, skill 03 muốn sau 70%): **giữ, để chủ kênh quyết**. Đẩy lời giải muộn hơn thì phải kéo dài đoạn đố hoặc bỏ ví dụ 48; câu đố 97 × 97 ở cuối giữ vai trò kéo người xem tới hết phim.
 - B02, B06, B07: sửa theo gợi ý (B07 giữ "bốn mươi bốn nhân năm mươi" để tai nghe khớp với con số bố nhẩm).
 - Hai lượt soát trước ba câu sửa cuối; chưa soát lại sau đó.
+
+
+# Lượt 3 (sau khi chủ kênh duyệt; chỉ tìm lỗi nặng ở các câu vừa sửa)
+
+ĐẠT
+
+- **B06** — Nhìn thẳng từ trên xuống. Tô cùng một màu cho ba cột bên phải và giữ màu đó khi xoay chúng thành ba hàng bên dưới.
+- **B07** — Khi ba hàng khớp vào, hiện **44** trên cạnh ngang và **50** trên cạnh dọc. Khi hình quay về sân vuông, làm nổi riêng chín ô trống ở góc.

@@ -2,10 +2,10 @@
 ep_id: ep51_san_gach_binh_phuong
 file: 01_research_or_dna
 gate: G1
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null
-approved_at: null
-gate_notes: ""
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: "Claude (chủ kênh ủy quyền)"
+approved_at: 2026-12-23
+gate_notes: "Kiểm: mọi phép tính máy tính hết 801 trường hợp, đúng; nguồn Arthur Benjamin (2012) có đúng ví dụ 48; đã đọc lời ba video đối thủ."
 produced_by: Claude (skill 02; vai trò nghien_cuu → claude_code)
 model: claude-opus-5-6
 dna_file: null

@@ -2,10 +2,11 @@
 ep_id: ep51_san_gach_binh_phuong
 file: 00_input_brief
 gate: G0
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null           # chủ kênh — AI chỉ duyệt thay khi có uy_quyen (STUDIO_RULES.md mục 4.2); tập này CHƯA có
-approved_at: null
-gate_notes: ""
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: "Claude (chủ kênh ủy quyền)"
+approved_at: 2026-12-23
+gate_notes: "Chủ kênh chọn đề tài bằng lời và đồng ý kịch bản (nguyên văn ở uy_quyen). AI kiểm: đủ mode/format/topic/thời lượng, câu 1 và câu 2 đúng rules.md 6.4. AI tự quyết: câu chuyện lát sân 47 × 47, câu cuối 97 × 97."
+uy_quyen: "G0–G5, riêng tập này. Chủ kênh 2026-12-23: \"Đồng ý, cho tự duyệt tập bình phương, làm một mạch luôn\""
 created: 2026-12-23
 # ---- Thông số tập (máy đọc được — giữ đúng dạng key: value) ----
 mode: B                     # A = Remodel từ video mẫu · B = Sản xuất từ chủ đề gốc

@@ -2,10 +2,10 @@
 ep_id: ep51_san_gach_binh_phuong
 file: 02_script_voice
 gate: G2
-gate_status: review         # draft | review | approved | changes_requested
-approved_by: null
-approved_at: null
-gate_notes: ""
+gate_status: approved       # draft | review | approved | changes_requested
+approved_by: "Chủ kênh"
+approved_at: 2026-12-23
+gate_notes: "Chủ kênh duyệt bằng lời sau khi đọc trọn lời đọc trong hội thoại (Claude ghi): \"Đồng ý, cho tự duyệt tập bình phương, làm một mạch luôn\". Đã được báo trước: lời giải đóng ở khoảng 65% phim, ba câu sửa cuối chưa soát lại."
 produced_by: Claude (skill 03)
 based_on: 01_research_or_dna.md
 dna_ref: templates_dna/dna_kechuyen_phanthuong_cuolat_nhanh_short.json
