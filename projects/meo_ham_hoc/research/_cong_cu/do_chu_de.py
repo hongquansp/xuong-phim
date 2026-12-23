@@ -61,7 +61,7 @@ for i, (ten, _, rx) in enumerate(CD):
         v = V.get(x)
         if not v or not re.search(rx, v['snippet']['title'], re.I) or M.iso_dur(v['contentDetails'].get('duration', '')) > 185:
             continue
-        L.append({'chu_de': ten, 'id': x, 't': v['snippet']['title'], 'ngay': v['snippet']['publishedAt'][:10], 'd': M.iso_dur(v['contentDetails']['duration']),
+        L.append({'chu_de': ten, 'id': x, 't': v['snippet']['title'], 'ngay': v['snippet']['publishedAt'][:10], 'd': M.iso_dur(v['contentDetails'].get('duration', '')),
                   'v': int(v['statistics'].get('viewCount', 0)), 'kenh': v['snippet']['channelTitle'], 'sub': C.get(v['snippet']['channelId'], 0)})
     rows += L
     tuoi = lambda r: (now - datetime.fromisoformat(r['ngay'] + 'T00:00:00+00:00')).days

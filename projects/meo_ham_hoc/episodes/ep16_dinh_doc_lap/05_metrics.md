@@ -2,13 +2,13 @@
 ep_id: ep16_dinh_doc_lap
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:13+07:00
+updated: 2026-12-23T09:11+07:00
 ---
 
 # Số liệu sau đăng — ep16_dinh_doc_lap
 
 - Video: [Dinh Độc Lập: Xe tăng đi đầu kẹt cứng, chiếc nào mở cổng?](https://www.youtube.com/shorts/Om1qSFmGgYI) · đăng 2026-12-10 11:45 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 301,5 giờ tuổi) · Analytics tính trong 2026-12-09 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:11+07:00 (video 309,4 giờ tuổi) · Analytics tính trong 2026-12-09 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -26,7 +26,7 @@ updated: 2026-12-23T01:13+07:00
 
 **Giữ chân theo % thời lượng:** 0%: 160% · 10%: 110% · 25%: 88% · 50%: 81% · 75%: 74% · 95%: 64%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 5.059 · Tìm kiếm YouTube 210 · Trang kênh 10 · Thông báo 4 · Trang YouTube khác 3 · Người đăng ký 2 · Trực tiếp / không rõ 1 · Bên ngoài 1
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 5.059 · Tìm kiếm YouTube 212 · Trang kênh 10 · Thông báo 4 · Trang YouTube khác 3 · Người đăng ký 2 · Trực tiếp / không rõ 1 · Bên ngoài 1
 
 ## Lịch sử các lần lấy
 
@@ -42,3 +42,4 @@ updated: 2026-12-23T01:13+07:00
 | 2026-12-17T15:00+07:00 | 171,3 | 5.268 | 49 | 5.243 | 84,2% | 11 |
 | 2026-12-22T20:52+07:00 | 297,1 | 5.295 | 49 | 5.292 | 84,0% | 11 |
 | 2026-12-23T01:13+07:00 | 301,5 | 5.296 | 49 | 5.292 | 84,0% | 11 |
+| 2026-12-23T09:11+07:00 | 309,4 | 5.296 | 49 | 5.292 | 84,0% | 11 |

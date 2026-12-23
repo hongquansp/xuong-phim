@@ -2,21 +2,21 @@
 ep_id: ep08_nhu_nguyet_nam_quoc_son_ha
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:12+07:00
+updated: 2026-12-23T09:10+07:00
 ---
 
 # Số liệu sau đăng — ep08_nhu_nguyet_nam_quoc_son_ha
 
 - Video: [Nam quốc sơn hà & Trận Như Nguyệt: Ai là tác giả thật?](https://www.youtube.com/shorts/SshZkyvbq_4) · đăng 2026-12-03 18:45 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 462,5 giờ tuổi) · Analytics tính trong 2026-12-03 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:10+07:00 (video 470,4 giờ tuổi) · Analytics tính trong 2026-12-03 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 3.270 |
-| Lượt xem (Analytics) | 3.263 |
-| Lượt xem có tương tác (engaged) | 1.510 |
+| Lượt xem (tức thời) | 3.275 |
+| Lượt xem (Analytics) | 3.265 |
+| Lượt xem có tương tác (engaged) | 1.511 |
 | Giờ xem | 30,6 |
 | Thời lượng xem TB | 68 giây / 66 giây |
 | % xem TB | 103,6% |
@@ -24,9 +24,9 @@ updated: 2026-12-23T01:12+07:00
 | Sub tăng / giảm | +5 / −0 |
 | Ở lại xem (Studio, ghi tay) | 62,5% (2026-12-14T19:07+07:00) |
 
-**Giữ chân theo % thời lượng:** 0%: 179% · 10%: 135% · 25%: 114% · 50%: 104% · 75%: 95% · 95%: 84%
+**Giữ chân theo % thời lượng:** 0%: 179% · 10%: 135% · 25%: 114% · 50%: 104% · 75%: 94% · 95%: 84%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 2.931 · Tìm kiếm YouTube 287 · Trang kênh 17 · Trang YouTube khác 9 · Người đăng ký 7 · Thông báo 5 · Liên kết từ Shorts 5 · Bên ngoài 1 · Danh sách phát 1 · Trực tiếp / không rõ 0
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 2.931 · Tìm kiếm YouTube 289 · Trang kênh 17 · Trang YouTube khác 9 · Người đăng ký 7 · Thông báo 5 · Liên kết từ Shorts 5 · Bên ngoài 1 · Danh sách phát 1 · Trực tiếp / không rõ 0
 
 ## Lịch sử các lần lấy
 
@@ -48,3 +48,4 @@ updated: 2026-12-23T01:12+07:00
 | 2026-12-17T14:59+07:00 | 332,2 | 3.227 | 43 | 3.215 | 104,4% | 5 |
 | 2026-12-22T20:52+07:00 | 458,1 | 3.270 | 43 | 3.263 | 103,6% | 5 |
 | 2026-12-23T01:12+07:00 | 462,5 | 3.270 | 43 | 3.263 | 103,6% | 5 |
+| 2026-12-23T09:10+07:00 | 470,4 | 3.275 | 43 | 3.265 | 103,6% | 5 |

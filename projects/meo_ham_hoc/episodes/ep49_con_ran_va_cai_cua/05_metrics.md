@@ -2,13 +2,13 @@
 ep_id: ep49_con_ran_va_cai_cua
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:14+07:00
+updated: 2026-12-23T09:11+07:00
 ---
 
 # Số liệu sau đăng — ep49_con_ran_va_cai_cua
 
 - Video: [Con rắn và cái cưa: xước hai phân mà chết](https://www.youtube.com/shorts/yq4p5CkcBTE) · đăng 2026-12-23 01:08 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:14+07:00 (video 0,1 giờ tuổi) · Analytics tính trong 2026-12-22 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:11+07:00 (video 8,0 giờ tuổi) · Analytics tính trong 2026-12-22 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -28,10 +28,11 @@ updated: 2026-12-23T01:14+07:00
 
 **Nguồn lượt xem:** chưa có
 
-**Ghi chú:** Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)
+**Ghi chú:** Giữ chân: 500: Internal error encountered. · Analytics chưa có dữ liệu (YouTube thường trễ 1–3 ngày)
 
 ## Lịch sử các lần lấy
 
 | Lúc lấy | Tuổi (giờ) | View tức thời | Like | View (Analytics) | % xem TB | Sub + |
 |---|---|---|---|---|---|---|
 | 2026-12-23T01:14+07:00 | 0,1 | 0 | 0 | — | — | — |
+| 2026-12-23T09:11+07:00 | 8,0 | 0 | 0 | — | — | — |

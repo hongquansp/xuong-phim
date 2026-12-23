@@ -2,19 +2,19 @@
 ep_id: ep28_pham_ngu_lao
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:13+07:00
+updated: 2026-12-23T09:11+07:00
 ---
 
 # Số liệu sau đăng — ep28_pham_ngu_lao
 
 - Video: [Phạm Ngũ Lão mạnh hơn cả Quan Vũ, Triệu Vân?](https://www.youtube.com/shorts/LNFwAEs9XS4) · đăng 2026-12-15 11:10 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 182,1 giờ tuổi) · Analytics tính trong 2026-12-14 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:11+07:00 (video 190,0 giờ tuổi) · Analytics tính trong 2026-12-14 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
-| Lượt xem (tức thời) | 3.945 |
+| Lượt xem (tức thời) | 3.948 |
 | Lượt xem (Analytics) | 3.943 |
 | Lượt xem có tương tác (engaged) | 1.924 |
 | Giờ xem | 34,6 |
@@ -36,3 +36,4 @@ updated: 2026-12-23T01:13+07:00
 | 2026-12-17T15:00+07:00 | 51,8 | 3.510 | 45 | 1.203 | 87,8% | 2 |
 | 2026-12-22T20:52+07:00 | 177,7 | 3.945 | 49 | 3.943 | 94,0% | 11 |
 | 2026-12-23T01:13+07:00 | 182,1 | 3.945 | 49 | 3.943 | 94,0% | 11 |
+| 2026-12-23T09:11+07:00 | 190,0 | 3.948 | 49 | 3.943 | 94,0% | 11 |

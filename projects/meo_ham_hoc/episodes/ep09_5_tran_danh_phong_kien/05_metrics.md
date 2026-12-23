@@ -2,13 +2,13 @@
 ep_id: ep09_5_tran_danh_phong_kien
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:12+07:00
+updated: 2026-12-23T09:10+07:00
 ---
 
 # Số liệu sau đăng — ep09_5_tran_danh_phong_kien
 
 - Video: [5 trận đánh lịch sử Việt Nam: 5 triều đại thua vì đâu?](https://youtu.be/ArBL7_CIY_g) · đăng 2026-12-02 18:45 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 486,5 giờ tuổi) · Analytics tính trong 2026-12-02 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:10+07:00 (video 494,4 giờ tuổi) · Analytics tính trong 2026-12-02 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -49,3 +49,4 @@ updated: 2026-12-23T01:12+07:00
 | 2026-12-17T14:59+07:00 | 356,2 | 68 | 1 | 45 | 37,6% | 0 |
 | 2026-12-22T20:52+07:00 | 482,1 | 66 | 1 | 66 | 24,3% | 0 |
 | 2026-12-23T01:12+07:00 | 486,5 | 66 | 1 | 66 | 24,3% | 0 |
+| 2026-12-23T09:10+07:00 | 494,4 | 66 | 1 | 66 | 24,3% | 0 |

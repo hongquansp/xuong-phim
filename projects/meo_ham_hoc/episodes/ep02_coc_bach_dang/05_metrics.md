@@ -2,21 +2,21 @@
 ep_id: ep02_coc_bach_dang
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:12+07:00
+updated: 2026-12-23T09:10+07:00
 ---
 
 # Số liệu sau đăng — ep02_coc_bach_dang
 
 - Video: [Trận Bạch Đằng: Cắm cọc rồi rút quân để làm gì?](https://www.youtube.com/shorts/z6UMKRwAvXA) · đăng 2026-11-28 11:40 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:12+07:00 (video 589,5 giờ tuổi) · Analytics tính trong 2026-11-27 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:10+07:00 (video 597,5 giờ tuổi) · Analytics tính trong 2026-11-27 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
 | Chỉ số | Giá trị |
 |---|---|
 | Lượt xem (tức thời) | 5.222 |
-| Lượt xem (Analytics) | 5.203 |
-| Lượt xem có tương tác (engaged) | 2.356 |
+| Lượt xem (Analytics) | 5.206 |
+| Lượt xem có tương tác (engaged) | 2.358 |
 | Giờ xem | 41,0 |
 | Thời lượng xem TB | 54 giây / 59 giây |
 | % xem TB | 91,6% |
@@ -26,7 +26,7 @@ updated: 2026-12-23T01:12+07:00
 
 **Giữ chân theo % thời lượng:** 0%: 165% · 10%: 121% · 25%: 99% · 50%: 90% · 75%: 80% · 95%: 70%
 
-**Nguồn lượt xem:** Trang video ngắn (Shorts) 4.576 · Tìm kiếm YouTube 551 · Trang YouTube khác 31 · Trang kênh 30 · Người đăng ký 7 · Trực tiếp / không rõ 4 · Thông báo 2 · Bên ngoài 1 · Liên kết từ Shorts 1
+**Nguồn lượt xem:** Trang video ngắn (Shorts) 4.576 · Tìm kiếm YouTube 554 · Trang YouTube khác 31 · Trang kênh 30 · Người đăng ký 7 · Trực tiếp / không rõ 4 · Thông báo 2 · Bên ngoài 1 · Liên kết từ Shorts 1
 
 ## Lịch sử các lần lấy
 
@@ -60,3 +60,4 @@ updated: 2026-12-23T01:12+07:00
 | 2026-12-17T14:59+07:00 | 459,3 | 5.165 | 41 | 5.149 | 91,8% | 6 |
 | 2026-12-22T20:51+07:00 | 585,2 | 5.217 | 42 | 5.203 | 91,6% | 6 |
 | 2026-12-23T01:12+07:00 | 589,5 | 5.222 | 42 | 5.203 | 91,6% | 6 |
+| 2026-12-23T09:10+07:00 | 597,5 | 5.222 | 42 | 5.206 | 91,6% | 6 |

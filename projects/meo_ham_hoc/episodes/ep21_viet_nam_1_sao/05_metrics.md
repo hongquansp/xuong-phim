@@ -2,13 +2,13 @@
 ep_id: ep21_viet_nam_1_sao
 file: 05_metrics
 source: pipelines/yt_analytics.py (YouTube Data + Analytics API, chỉ đọc)
-updated: 2026-12-23T01:13+07:00
+updated: 2026-12-23T09:11+07:00
 ---
 
 # Số liệu sau đăng — ep21_viet_nam_1_sao
 
 - Video: [Giặc chấm sông Bạch Đằng 1 sao: "Đừng ai đến!"](https://www.youtube.com/shorts/7uXnH3X52os) · đăng 2026-12-12 11:00 (giờ VN) · gắn: auto (khớp tiêu đề)
-- Lần lấy gần nhất: 2026-12-23T01:13+07:00 (video 254,2 giờ tuổi) · Analytics tính trong 2026-12-11 → 2026-12-22
+- Lần lấy gần nhất: 2026-12-23T09:11+07:00 (video 262,2 giờ tuổi) · Analytics tính trong 2026-12-11 → 2026-12-22
 
 ## Chỉ số chính (lần gần nhất)
 
@@ -42,3 +42,4 @@ updated: 2026-12-23T01:13+07:00
 | 2026-12-17T15:00+07:00 | 124,0 | 18 | 4 | 14 | 109,9% | 0 |
 | 2026-12-22T20:52+07:00 | 249,9 | 24 | 4 | 23 | 105,9% | 0 |
 | 2026-12-23T01:13+07:00 | 254,2 | 24 | 4 | 23 | 105,9% | 0 |
+| 2026-12-23T09:11+07:00 | 262,2 | 24 | 4 | 23 | 105,9% | 0 |
